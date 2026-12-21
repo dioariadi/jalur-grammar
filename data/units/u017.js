@@ -1,169 +1,690 @@
 registerUnit({
   "id": "u017",
-  "hook": "You meet a friend in a café. She says: *I**'ve got** a new job!* Then the waiter comes and asks: *Are you **having** lunch?* Both use *have*. But the first is about owning something, and the second is about doing something.",
-  "hook_id": "Temanmu bilang *I've got a new job!* (aku punya kerjaan baru). Lalu pelayan bertanya *Are you having lunch?* (mau makan siang?). Dua-duanya pakai *have*, tapi yang pertama tentang **punya**, yang kedua tentang **melakukan** sesuatu.",
+  "hook": "You meet a friend in a café. She says: *I**'ve got** a new job!* Then the waiter comes and asks: *Are you **having** lunch?* Both sentences use *have*. The first is about owning something, and the second is about doing something.",
+  "hook_id": "Temanmu bilang *I've got a new job!* (aku punya kerjaan baru). Lalu pelayan bertanya *Are you having lunch?* (mau makan siang?). Dua-duanya pakai *have*. Yang pertama soal **punya**, yang kedua soal **melakukan** sesuatu.",
   "explain": [
     {
-      "heading": "have and have got = possess (punya)",
-      "en": "For **things you own**, **family and friends**, **illnesses** and **appointments**, you can say **have** or **have got**. They mean the same. *Have got* is common in British speaking. With these meanings, do **not** use the continuous (-ing).",
+      "heading": "have and have got: owning things",
+      "en": "You can use **have** or **have got** for things you own, family and friends, illnesses and appointments. They mean the same. *Have got* is common in spoken British English. With these meanings, do not use the -ing form.",
       "form": "I / you / we / they **have** = **have got** ('ve got) · he / she / it **has** = **has got** ('s got)",
       "visual": {
         "type": "table",
-        "headers": ["meaning", "have", "have got"],
+        "headers": [
+          "meaning",
+          "have",
+          "have got"
+        ],
         "rows": [
-          ["things", "I have a laptop.", "I've got a laptop."],
-          ["family", "She has two sisters.", "She's got two sisters."],
-          ["illness", "He has a sore throat.", "He's got a sore throat."],
-          ["appointments", "We have a meeting at ten.", "We've got a meeting at ten."]
+          [
+            "things",
+            "I have a laptop.",
+            "I've got a laptop."
+          ],
+          [
+            "family",
+            "She has two sisters.",
+            "She's got two sisters."
+          ],
+          [
+            "illness",
+            "He has a sore throat.",
+            "He's got a sore throat."
+          ],
+          [
+            "appointments",
+            "We have a meeting at ten.",
+            "We've got a meeting at ten."
+          ]
         ]
       },
       "examples": [
-        { "en": "Tari has long hair.", "note": "= Tari's got long hair" },
-        { "en": "I've got a headache.", "note": "not: I'm having a headache" },
-        { "en": "We have a nice room with a view.", "note": "not: We're having a nice room" }
+        {
+          "en": "Tari has long hair.",
+          "note": "also: Tari's got long hair"
+        },
+        {
+          "en": "I've got a headache.",
+          "note": "not: I'm having a headache"
+        },
+        {
+          "en": "We have a nice room with a view.",
+          "note": "not: We're having a nice room"
+        }
       ],
-      "id": "Untuk **punya** (barang, keluarga, penyakit, janji/jadwal), *have* dan *have got* artinya sama. Jangan pakai -ing: *Aku lagi sakit kepala* = **I've got a headache** atau **I have a headache**, bukan *I'm having a headache*."
+      "id": "Kalau artinya punya (barang, keluarga, penyakit, janji atau jadwal), *have* dan *have got* sama saja. Jangan pakai -ing. *Aku lagi sakit kepala* jadinya **I've got a headache** atau *I have a headache*, bukan *I'm having a headache*."
     },
     {
       "heading": "Questions, negatives and the past",
-      "en": "With **have**, make questions and negatives with **do / does**. With **have got**, move **have** to the front, or add **not**. In the past, use **had**, and **did / didn't have** for questions and negatives. We don't normally say *had got* for the past.",
+      "en": "With **have**, you make questions and negatives with *do* or *does*. With **have got**, you move *have* to the front, or you add *not*. In the past, use *had*. For past questions and negatives, use *did* or *didn't have*. We do not normally say *had got* for the past.",
       "visual": {
         "type": "table",
-        "headers": ["", "have", "have got", "past"],
+        "headers": [
+          "",
+          "have",
+          "have got",
+          "past"
+        ],
         "rows": [
-          ["positive", "I have a car.", "I've got a car.", "I had a car."],
-          ["negative", "I don't have a car.", "I haven't got a car.", "I didn't have a car."],
-          ["question", "Do you have a car?", "Have you got a car?", "Did you have a car?"],
-          ["he / she", "Does she have a car?", "Has she got a car?", "Did she have a car?"]
+          [
+            "positive",
+            "I have a car.",
+            "I've got a car.",
+            "I had a car."
+          ],
+          [
+            "negative",
+            "I don't have a car.",
+            "I haven't got a car.",
+            "I didn't have a car."
+          ],
+          [
+            "question",
+            "Do you have a car?",
+            "Have you got a car?",
+            "Did you have a car?"
+          ],
+          [
+            "he / she",
+            "Does she have a car?",
+            "Has she got a car?",
+            "Did she have a car?"
+          ]
         ]
       },
       "examples": [
-        { "en": "Do you have any brothers? / Have you got any brothers?" },
-        { "en": "Dani doesn't have time today. / Dani hasn't got time today." },
-        { "en": "When I was a child, I had a dog. I didn't have a bike.", "note": "past: had / didn't have" }
+        {
+          "en": "Do you have any brothers? / Have you got any brothers?"
+        },
+        {
+          "en": "Dani doesn't have time today. / Dani hasn't got time today."
+        },
+        {
+          "en": "When I was a child, I had a dog. I didn't have a bike.",
+          "note": "past: had / didn't have"
+        }
       ],
-      "id": "Dua pola: **Do you have…?** atau **Have you got…?** Negatif: **I don't have** atau **I haven't got**. Untuk masa lalu pakai **had**, dan untuk tanya/negatif **Did you have…? / I didn't have**. Jangan campur: *Do you have got* salah."
+      "id": "Ada dua pola: **Do you have…?** atau **Have you got…?** Kalimat negatifnya *I don't have* atau *I haven't got*. Untuk masa lalu, pakai *had*. Pertanyaan dan negatifnya *Did you have…?* dan *I didn't have*. Jangan campur dua pola, jadi *Do you have got* salah."
     },
     {
       "heading": "have for actions: have lunch, have a shower",
-      "en": "**have** is also used for **actions** and **experiences**: have breakfast, have a shower, have a good time, have a look, have a break, have a chat, have a baby. With these, you **cannot** use *have got*. And the continuous **is** possible: *I'm having a shower*.",
+      "en": "You also use **have** for actions and experiences. Some examples are have breakfast, have a shower, have a good time and have a look. Others are have a break, have a chat and have a baby. With these, you cannot use *have got*. But the -ing form is possible: *I'm having a shower*.",
       "form": "have + **breakfast / a shower / a break / a good time / a look …**",
       "visual": {
         "type": "scene",
         "items": [
-          { "emoji": "🍳", "en": "have breakfast", "id": "sarapan" },
-          { "emoji": "🚿", "en": "have a shower", "id": "mandi" },
-          { "emoji": "☕", "en": "have a break", "id": "istirahat sebentar" },
-          { "emoji": "🎉", "en": "have a party / a good time", "id": "mengadakan pesta / bersenang-senang" },
-          { "emoji": "👀", "en": "have a look", "id": "melihat sebentar" },
-          { "emoji": "💬", "en": "have a chat", "id": "ngobrol" }
+          {
+            "emoji": "🍳",
+            "en": "have breakfast",
+            "id": "sarapan"
+          },
+          {
+            "emoji": "🚿",
+            "en": "have a shower",
+            "id": "mandi"
+          },
+          {
+            "emoji": "☕",
+            "en": "have a break",
+            "id": "istirahat sebentar"
+          },
+          {
+            "emoji": "🎉",
+            "en": "have a party / a good time",
+            "id": "mengadakan pesta / bersenang-senang"
+          },
+          {
+            "emoji": "👀",
+            "en": "have a look",
+            "id": "melihat sebentar"
+          },
+          {
+            "emoji": "💬",
+            "en": "have a chat",
+            "id": "ngobrol"
+          }
         ],
-        "caption": "In these phrases, have = do or take. No *got*."
+        "caption": "In these phrases, have means do or take. There is no *got*."
       },
       "examples": [
-        { "en": "Bayu can't come to the phone. He's having a shower.", "note": "action → -ing is fine" },
-        { "en": "We usually have dinner at seven.", "note": "not: have got dinner" },
-        { "en": "Have a good time in Lombok!" },
-        { "en": "How often do you have a haircut?", "note": "do + have" }
+        {
+          "en": "Bayu can't come to the phone. He's having a shower.",
+          "note": "an action, so -ing is fine"
+        },
+        {
+          "en": "We usually have dinner at seven.",
+          "note": "not: have got dinner"
+        },
+        {
+          "en": "Have a good time in Lombok!"
+        },
+        {
+          "en": "How often do you have a haircut?",
+          "note": "do + have"
+        }
       ],
-      "id": "*have* juga berarti **melakukan**: *have breakfast* (sarapan), *have a shower* (mandi), *have a break* (istirahat). Di sini **tidak boleh** pakai *got*, dan **boleh** pakai -ing: *I'm having lunch* (aku sedang makan siang)."
+      "id": "*have* juga bisa berarti **melakukan**: *have breakfast* (sarapan), *have a shower* (mandi), *have a break* (istirahat). Di sini kamu tidak boleh pakai *got*. Tapi bentuk -ing boleh: *I'm having lunch* (aku sedang makan siang)."
     }
   ],
   "when": {
     "uses": [
-      { "en": "**have / have got** for things you own, family, illness and appointments.", "example": "I've got a dentist appointment at four.", "id": "Punya barang, keluarga, penyakit, janji." },
-      { "en": "**had** (not *had got*) for possession in the past.", "example": "My grandfather had a small shop.", "id": "Punya di masa lalu → had." },
-      { "en": "**have** (no *got*) for actions: meals, a shower, a break, a party.", "example": "Let's have a break.", "id": "Have untuk kegiatan, tanpa got." },
-      { "en": "**be having** for an action in progress now.", "example": "We're having a great time here!", "id": "Kegiatan yang sedang berlangsung → having." }
+      {
+        "en": "When you talk about things you own, family, illness or appointments, use **have** or **have got**.",
+        "example": "I've got a dentist appointment at four.",
+        "id": "Kalau bicara soal barang, keluarga, penyakit atau janji yang kamu punya, pakai *have* atau *have got*."
+      },
+      {
+        "en": "When you talk about owning something in the past, use **had**, not *had got*.",
+        "example": "My grandfather had a small shop.",
+        "id": "Kalau punya sesuatu di masa lalu, pakai *had*."
+      },
+      {
+        "en": "When you talk about actions like meals, a shower, a break or a party, use **have** with no *got*.",
+        "example": "Let's have a break.",
+        "id": "Kalau bicara soal kegiatan seperti makan, mandi atau istirahat, pakai *have* tanpa *got*."
+      },
+      {
+        "en": "When the action is in progress now, use **be having**.",
+        "example": "We're having a great time here!",
+        "id": "Kalau kegiatannya sedang berlangsung, pakai *having*."
+      }
     ],
-    "signals": ["own / family / illness / appointment → have or have got, no -ing", "meals, shower, break, party, look, chat → have only, -ing possible", "past → had / did you have / didn't have"],
+    "signals": [
+      "own / family / illness / appointment → have or have got, no -ing",
+      "meals, shower, break, party, look, chat → have only, -ing possible",
+      "past → had / did you have / didn't have"
+    ],
     "pairs": [
-      { "a": "I have a big bathroom.", "b": "I'm having a bath.", "diff": "Left: **own** (state, no -ing). Right: an **action** now (-ing fine).", "diff_id": "Kiri: punya kamar mandi besar. Kanan: sedang berendam." },
-      { "a": "Have you got a pen?", "b": "Do you have lunch at home?", "diff": "Left: possession → *have got* OK. Right: an action (lunch) → only *do you have*.", "diff_id": "Kiri: punya pulpen? Kanan: makan siang (kegiatan), tidak bisa pakai got." },
-      { "a": "I didn't have a phone then.", "b": "I haven't got a phone.", "diff": "Left: **past** → didn't have. Right: **now** → haven't got.", "diff_id": "Kiri: dulu tidak punya. Kanan: sekarang tidak punya." }
+      {
+        "a": "I have a big bathroom.",
+        "b": "I'm having a bath.",
+        "diff": "The first sentence is about owning something, so there is no -ing. The second is an **action** now, so -ing is fine.",
+        "diff_id": "Kalimat pertama bilang aku punya kamar mandi besar. Kalimat kedua bilang aku sedang berendam."
+      },
+      {
+        "a": "Have you got a pen?",
+        "b": "Do you have lunch at home?",
+        "diff": "The first sentence is about owning a pen, so *have got* is fine. The second is about an action, lunch, so only *do you have* works.",
+        "diff_id": "Kalimat pertama menanyakan apakah kamu punya pulpen. Kalimat kedua soal makan siang, itu kegiatan, jadi tidak bisa pakai *got*."
+      },
+      {
+        "a": "I didn't have a phone then.",
+        "b": "I haven't got a phone.",
+        "diff": "The first sentence is about the **past**, so it uses *didn't have*. The second is about **now**, so it uses *haven't got*.",
+        "diff_id": "Kalimat pertama bilang dulu aku tidak punya ponsel. Kalimat kedua bilang sekarang aku tidak punya."
+      }
     ]
   },
   "sim": {
     "title": "Simulation: have, have got or having?",
     "intro": "Pick a meaning and a sentence type. See which forms work.",
     "controls": [
-      { "name": "meaning", "label": "Meaning", "options": [ { "value": "own", "label": "Own (a scooter)" }, { "value": "ill", "label": "Illness (a cold)" }, { "value": "action", "label": "Action (breakfast)" } ] },
-      { "name": "type", "label": "Sentence", "options": [ { "value": "pos", "label": "Positive" }, { "value": "neg", "label": "Negative" }, { "value": "q", "label": "Question" } ] }
+      {
+        "name": "meaning",
+        "label": "Meaning",
+        "options": [
+          {
+            "value": "own",
+            "label": "Own (a scooter)"
+          },
+          {
+            "value": "ill",
+            "label": "Illness (a cold)"
+          },
+          {
+            "value": "action",
+            "label": "Action (breakfast)"
+          }
+        ]
+      },
+      {
+        "name": "type",
+        "label": "Sentence",
+        "options": [
+          {
+            "value": "pos",
+            "label": "Positive"
+          },
+          {
+            "value": "neg",
+            "label": "Negative"
+          },
+          {
+            "value": "q",
+            "label": "Question"
+          }
+        ]
+      }
     ],
     "results": {
-      "own|pos": { "en": "Sari **has** a scooter. / Sari**'s got** a scooter.", "note": "possession → have or have got", "id": "Sari punya motor skuter." },
-      "own|neg": { "en": "Sari **doesn't have** a scooter. / Sari **hasn't got** a scooter.", "note": "doesn't have = hasn't got", "id": "Sari tidak punya motor skuter." },
-      "own|q": { "en": "**Does** Sari **have** a scooter? / **Has** Sari **got** a scooter?", "note": "two question patterns", "id": "Apakah Sari punya motor skuter?" },
-      "ill|pos": { "en": "I **have** a cold. / I**'ve got** a cold.", "note": "illness → no -ing", "id": "Aku lagi pilek." },
-      "ill|neg": { "en": "I **don't have** a fever. / I **haven't got** a fever.", "note": "don't have = haven't got", "id": "Aku tidak demam." },
-      "ill|q": { "en": "**Do** you **have** a cough? / **Have** you **got** a cough?", "note": "two question patterns", "id": "Kamu batuk?" },
-      "action|pos": { "en": "We **have** breakfast at six. (Now: We**'re having** breakfast.)", "note": "action → have, never have got; -ing possible", "id": "Kami sarapan jam enam. (Sekarang: sedang sarapan.)" },
-      "action|neg": { "en": "We **don't have** breakfast on Sundays.", "note": "do-negative only, no *haven't got*", "id": "Kami tidak sarapan di hari Minggu." },
-      "action|q": { "en": "What time **do** you **have** breakfast?", "note": "do-question only, no *have you got*", "id": "Jam berapa kamu sarapan?" }
+      "own|pos": {
+        "en": "Sari **has** a scooter. / Sari**'s got** a scooter.",
+        "note": "This is about owning something, so *have* and *have got* both work.",
+        "id": "Sari punya motor skuter."
+      },
+      "own|neg": {
+        "en": "Sari **doesn't have** a scooter. / Sari **hasn't got** a scooter.",
+        "note": "*doesn't have* and *hasn't got* mean the same.",
+        "id": "Sari tidak punya motor skuter."
+      },
+      "own|q": {
+        "en": "**Does** Sari **have** a scooter? / **Has** Sari **got** a scooter?",
+        "note": "You can use either question pattern.",
+        "id": "Apakah Sari punya motor skuter?"
+      },
+      "ill|pos": {
+        "en": "I **have** a cold. / I**'ve got** a cold.",
+        "note": "An illness is a state, so there is no -ing.",
+        "id": "Aku lagi pilek."
+      },
+      "ill|neg": {
+        "en": "I **don't have** a fever. / I **haven't got** a fever.",
+        "note": "*don't have* and *haven't got* mean the same.",
+        "id": "Aku tidak demam."
+      },
+      "ill|q": {
+        "en": "**Do** you **have** a cough? / **Have** you **got** a cough?",
+        "note": "You can use either question pattern.",
+        "id": "Kamu batuk?"
+      },
+      "action|pos": {
+        "en": "We **have** breakfast at six. (Now: We**'re having** breakfast.)",
+        "note": "This is an action, so use *have*, never *have got*. The -ing form is possible.",
+        "id": "Kami sarapan jam enam. (Sekarang: kami sedang sarapan.)"
+      },
+      "action|neg": {
+        "en": "We **don't have** breakfast on Sundays.",
+        "note": "For an action, the negative uses *do* only. You cannot say *haven't got*.",
+        "id": "Kami tidak sarapan di hari Minggu."
+      },
+      "action|q": {
+        "en": "What time **do** you **have** breakfast?",
+        "note": "For an action, the question uses *do* only. You cannot say *have you got*.",
+        "id": "Jam berapa kamu sarapan?"
+      }
     }
   },
   "mistakes": [
-    { "wrong": "I'm having a headache.", "right": "I **have** a headache. / I**'ve got** a headache.", "why": "Illness = a state → no -ing.", "why_id": "Sakit = keadaan, tidak pakai -ing." },
-    { "wrong": "Do you have got a pen?", "right": "**Do you have** a pen? / **Have you got** a pen?", "why": "Use one pattern, not both.", "why_id": "Pilih salah satu: *Do you have* atau *Have you got*." },
-    { "wrong": "When I was young, I had got a bicycle.", "right": "When I was young, I **had** a bicycle.", "why": "For past possession, use **had** (without got).", "why_id": "Masa lalu cukup *had*." },
-    { "wrong": "I hadn't any money yesterday.", "right": "I **didn't have** any money yesterday.", "why": "Past negative → **didn't have**.", "why_id": "Negatif masa lalu → didn't have." },
-    { "wrong": "I've got lunch at twelve every day.", "right": "I **have** lunch at twelve every day.", "why": "Meals are actions → **have**, not have got.", "why_id": "Makan = kegiatan, jadi tanpa got." }
+    {
+      "wrong": "I'm having a headache.",
+      "right": "I **have** a headache. / I**'ve got** a headache.",
+      "why": "An illness is a state, not an action. So you cannot use -ing.",
+      "why_id": "Sakit itu keadaan, bukan kegiatan, jadi tidak pakai -ing."
+    },
+    {
+      "wrong": "Do you have got a pen?",
+      "right": "**Do you have** a pen? / **Have you got** a pen?",
+      "why": "This mixes two patterns. Use one of them, not both.",
+      "why_id": "Pilih salah satu pola: *Do you have* atau *Have you got*."
+    },
+    {
+      "wrong": "When I was young, I had got a bicycle.",
+      "right": "When I was young, I **had** a bicycle.",
+      "why": "For owning something in the past, use **had** without *got*.",
+      "why_id": "Untuk masa lalu, cukup pakai *had*."
+    },
+    {
+      "wrong": "I hadn't any money yesterday.",
+      "right": "I **didn't have** any money yesterday.",
+      "why": "In the past, the negative uses *did*, so say **didn't have**.",
+      "why_id": "Negatif masa lalu pakai *did*, jadi *didn't have*."
+    },
+    {
+      "wrong": "I've got lunch at twelve every day.",
+      "right": "I **have** lunch at twelve every day.",
+      "why": "A meal is an action, so use **have**, not *have got*.",
+      "why_id": "Makan itu kegiatan, jadi tidak pakai *got*."
+    }
   ],
   "vocab": [
-    { "word": "have got", "meaning": "punya (lisan, British)", "example": "Have you got a minute?" },
-    { "word": "a sore throat", "meaning": "sakit tenggorokan", "example": "I've got a sore throat." },
-    { "word": "an appointment", "meaning": "janji temu (dokter, dll.)", "example": "She has an appointment at three." },
-    { "word": "have a break", "meaning": "istirahat sebentar", "example": "Let's have a break for ten minutes." },
-    { "word": "have a look", "meaning": "melihat sebentar", "example": "Can I have a look at your photos?" },
-    { "word": "have a chat", "meaning": "ngobrol santai", "example": "We had a chat over coffee." },
-    { "word": "have trouble", "meaning": "kesulitan", "example": "I'm having trouble with my laptop." },
-    { "word": "have a baby", "meaning": "melahirkan, punya bayi", "example": "My cousin is having a baby in May." },
-    { "word": "plenty of time", "meaning": "banyak waktu", "example": "Relax, we've got plenty of time." }
+    {
+      "word": "have got",
+      "meaning": "punya (lisan, British)",
+      "example": "Have you got a minute?"
+    },
+    {
+      "word": "a sore throat",
+      "meaning": "sakit tenggorokan",
+      "example": "I've got a sore throat."
+    },
+    {
+      "word": "an appointment",
+      "meaning": "janji temu",
+      "example": "She has an appointment at three."
+    },
+    {
+      "word": "have a break",
+      "meaning": "istirahat sebentar",
+      "example": "Let's have a break for ten minutes."
+    },
+    {
+      "word": "have a look",
+      "meaning": "melihat sebentar",
+      "example": "Can I have a look at your photos?"
+    },
+    {
+      "word": "have a chat",
+      "meaning": "ngobrol santai",
+      "example": "We had a chat over coffee."
+    },
+    {
+      "word": "have trouble",
+      "meaning": "kesulitan",
+      "example": "I'm having trouble with my laptop."
+    },
+    {
+      "word": "have a baby",
+      "meaning": "melahirkan",
+      "example": "My cousin is having a baby in May."
+    },
+    {
+      "word": "plenty of time",
+      "meaning": "banyak waktu",
+      "example": "Relax, we've got plenty of time."
+    }
   ],
   "listening": [
-    { "task": "type", "say": "Have you got a charger?" },
-    { "task": "type", "say": "We're having dinner at the moment." },
-    { "task": "mcq", "say": "Sorry, I haven't got any cash.", "q": "What is the problem?", "options": ["The speaker has no cash.", "The speaker lost his card.", "The speaker has a lot of cash."], "answer": 0, "explain": "*haven't got* = don't have." },
-    { "task": "mcq", "say": "Did you have a good time at the wedding?", "q": "What do you hear?", "options": ["Do you have a good time at the wedding?", "Did you have a good time at the wedding?", "Had you a good time at the wedding?"], "answer": 1 }
+    {
+      "task": "type",
+      "say": "Have you got a charger?"
+    },
+    {
+      "task": "type",
+      "say": "We're having dinner at the moment."
+    },
+    {
+      "task": "mcq",
+      "say": "Sorry, I haven't got any cash.",
+      "q": "What is the problem?",
+      "options": [
+        "The speaker has no cash.",
+        "The speaker lost his card.",
+        "The speaker has a lot of cash."
+      ],
+      "answer": 0,
+      "explain": "*haven't got* means the same as *don't have*."
+    },
+    {
+      "task": "mcq",
+      "say": "Did you have a good time at the wedding?",
+      "q": "What do you hear?",
+      "options": [
+        "Do you have a good time at the wedding?",
+        "Did you have a good time at the wedding?",
+        "Had you a good time at the wedding?"
+      ],
+      "answer": 1
+    }
   ],
   "practice": [
-    { "type": "mcq", "q": "My father ___ a small farm in Garut.", "options": ["has", "is having", "have"], "answer": 0, "explain": "Possession; *my father* = he → **has**.", "explain_id": "Punya; he → has." },
-    { "type": "mcq", "q": "___ you got a spare umbrella?", "options": ["Do", "Have", "Are"], "answer": 1, "explain": "*have got* pattern → **Have** you got…?", "explain_id": "Pola have got → Have you got." },
-    { "type": "mcq", "q": "I can't talk now. I ___ a shower.", "options": ["have got", "'m having", "had"], "answer": 1, "explain": "The shower is happening now (an action) → **'m having**.", "explain_id": "Rapatnya sedang berlangsung → having." },
-    { "type": "gap", "q": "She ___ (not / have) any brothers or sisters.", "answer": ["doesn't have", "does not have", "She doesn't have", "She does not have", "hasn't got", "has not got", "She hasn't got", "She has not got"], "explain": "do-pattern negative: **doesn't have**.", "explain_id": "Negatif: doesn't have." },
-    { "type": "gap", "q": "We ___ (not / have got) much time. Hurry!", "answer": ["haven't got", "have not got", "We haven't got", "We have not got"], "explain": "got-pattern negative: **haven't got**.", "explain_id": "Negatif have got: haven't got." },
-    { "type": "gap", "q": "Last year I ___ (have) a part-time job in a café.", "answer": ["had", "I had"], "explain": "Past → **had**.", "explain_id": "Masa lalu → had." },
-    { "type": "gap", "q": "___ you have a big breakfast this morning?", "answer": ["Did"], "explain": "Past question → **Did** you have…?", "explain_id": "Pertanyaan masa lalu → Did." },
-    { "type": "order", "words": ["got", "has", "she", "eyes", "brown"], "answer": ["She has got brown eyes.", "Has she got brown eyes?"], "explain": "has + **got** + noun.", "explain_id": "has got = punya." },
-    { "type": "order", "words": ["a", "let's", "break", "have"], "answer": ["Let's have a break."], "explain": "have + **a break** (action).", "explain_id": "have a break = istirahat." },
-    { "type": "fix", "q": "How often have you got a haircut?", "answer": ["How often do you have a haircut?", "How often do you get a haircut?"], "explain": "A haircut is an action → **do you have**.", "explain_id": "Potong rambut = kegiatan → do you have." },
-    { "type": "fix", "q": "Are you having a car?", "answer": ["Do you have a car?", "Have you got a car?"], "explain": "Possession → no -ing.", "explain_id": "Punya → tanpa -ing." },
-    { "type": "mcq", "q": "Which sentence is **wrong**?", "options": ["We usually have lunch at one.", "We've usually got lunch at one.", "We're having lunch now."], "answer": 1, "explain": "Lunch is an action → **have**, never *have got*.", "explain_id": "Makan siang = kegiatan, jadi tidak boleh pakai got." }
+    {
+      "type": "mcq",
+      "q": "My father ___ a small farm in Garut.",
+      "options": [
+        "has",
+        "is having",
+        "have"
+      ],
+      "answer": 0,
+      "explain": "This is about owning a farm. *My father* is like *he*, so use **has**.",
+      "explain_id": "Ini soal punya. Subjeknya *he*, jadi pakai *has*."
+    },
+    {
+      "type": "mcq",
+      "q": "___ you got a spare umbrella?",
+      "options": [
+        "Do",
+        "Have",
+        "Are"
+      ],
+      "answer": 1,
+      "explain": "The sentence has *got*, so the question starts with **Have**.",
+      "explain_id": "Ada kata *got*, jadi pertanyaannya mulai dengan *Have*."
+    },
+    {
+      "type": "mcq",
+      "q": "I can't talk now. I ___ a shower.",
+      "options": [
+        "have got",
+        "'m having",
+        "had"
+      ],
+      "answer": 1,
+      "explain": "The shower is happening now. It is an action, so use **'m having**.",
+      "explain_id": "Dia sedang mandi sekarang, jadi pakai *having*."
+    },
+    {
+      "type": "gap",
+      "q": "She ___ (not / have) any brothers or sisters.",
+      "answer": [
+        "doesn't have",
+        "does not have",
+        "She doesn't have",
+        "She does not have",
+        "hasn't got",
+        "has not got",
+        "She hasn't got",
+        "She has not got"
+      ],
+      "explain": "With the *do* pattern, the negative is **doesn't have**.",
+      "explain_id": "Pola *do* untuk negatif: *doesn't have*."
+    },
+    {
+      "type": "gap",
+      "q": "We ___ (not / have got) much time. Hurry!",
+      "answer": [
+        "haven't got",
+        "have not got",
+        "We haven't got",
+        "We have not got"
+      ],
+      "explain": "With the *have got* pattern, the negative is **haven't got**.",
+      "explain_id": "Pola *have got* untuk negatif: *haven't got*."
+    },
+    {
+      "type": "gap",
+      "q": "Last year I ___ (have) a part-time job in a café.",
+      "answer": [
+        "had",
+        "I had"
+      ],
+      "explain": "*Last year* is the past, so use **had**.",
+      "explain_id": "*Last year* artinya masa lalu, jadi pakai *had*."
+    },
+    {
+      "type": "gap",
+      "q": "___ you have a big breakfast this morning?",
+      "answer": [
+        "Did"
+      ],
+      "explain": "The words *this morning* show a finished time, so the question uses **Did**.",
+      "explain_id": "Pagi tadi sudah lewat, jadi pertanyaannya pakai *Did*."
+    },
+    {
+      "type": "order",
+      "words": [
+        "got",
+        "has",
+        "she",
+        "eyes",
+        "brown"
+      ],
+      "answer": [
+        "She has got brown eyes.",
+        "Has she got brown eyes?"
+      ],
+      "explain": "The order is *has* + **got** + the thing she has.",
+      "explain_id": "*has got* di sini artinya punya."
+    },
+    {
+      "type": "order",
+      "words": [
+        "a",
+        "let's",
+        "break",
+        "have"
+      ],
+      "answer": [
+        "Let's have a break."
+      ],
+      "explain": "*have a break* is an action, so there is no *got*.",
+      "explain_id": "*have a break* artinya istirahat."
+    },
+    {
+      "type": "fix",
+      "q": "How often have you got a haircut?",
+      "answer": [
+        "How often do you have a haircut?",
+        "How often do you get a haircut?"
+      ],
+      "explain": "A haircut is an action, so use **do you have**.",
+      "explain_id": "Potong rambut itu kegiatan, jadi pakai *do you have*."
+    },
+    {
+      "type": "fix",
+      "q": "Are you having a car?",
+      "answer": [
+        "Do you have a car?",
+        "Have you got a car?"
+      ],
+      "explain": "This is about owning a car, so there is no -ing.",
+      "explain_id": "Ini soal punya, jadi tidak pakai -ing."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is **wrong**?",
+      "options": [
+        "We usually have lunch at one.",
+        "We've usually got lunch at one.",
+        "We're having lunch now."
+      ],
+      "answer": 1,
+      "explain": "Lunch is an action, so use **have**, never *have got*.",
+      "explain_id": "Makan siang itu kegiatan, jadi tidak boleh pakai *got*."
+    }
   ],
   "test": [
-    { "type": "mcq", "q": "Ana ___ a bad cough, so she's staying at home.", "options": ["is having", "has got", "have got", "having"], "answer": 1, "explain": "Illness → **has got** (or has). No -ing." },
-    { "type": "mcq", "q": "Shh! The baby ___ a nap.", "options": ["has got", "is having", "have", "has"], "answer": 1, "explain": "*have a nap* = an action now → **is having**." },
-    { "type": "mcq", "q": "I ___ a phone when I was at school.", "options": ["hadn't got", "didn't have", "don't have", "haven't"], "answer": 1, "explain": "Past negative → **didn't have**." },
-    { "type": "gap", "q": "___ your brother have a driving licence?", "answer": ["Does"], "explain": "do-pattern with he → **Does**." },
-    { "type": "gap", "q": "Mira can't answer the door. She ___ (have) a shower.", "answer": ["is having", "'s having", "She is having", "She's having"], "explain": "An action in progress now → **is having**." },
-    { "type": "gap", "q": "They ___ (have got) three children.", "answer": ["'ve got", "have got", "They've got", "They have got"], "explain": "**have got** = have." },
-    { "type": "order", "words": ["got", "you", "have", "a", "minute"], "answer": ["Have you got a minute?"], "explain": "Question: **Have** + you + **got**…?" },
-    { "type": "fix", "q": "We're having a lovely garden.", "answer": ["We have a lovely garden.", "We've got a lovely garden.", "We have got a lovely garden."], "explain": "Possession → no -ing." },
-    { "type": "listen", "task": "mcq", "say": "Can I call you back? I'm having lunch with a client.", "q": "Why can't the speaker talk?", "options": ["He has a client meeting tomorrow.", "He is eating lunch now.", "He has no phone."], "answer": 1, "explain": "*I'm having lunch* = eating lunch now." },
-    { "type": "listen", "task": "type", "say": "She hasn't got a sister.", "explain": "*hasn't got* = doesn't have." }
+    {
+      "type": "mcq",
+      "q": "Ana ___ a bad cough, so she's staying at home.",
+      "options": [
+        "is having",
+        "has got",
+        "have got",
+        "having"
+      ],
+      "answer": 1,
+      "explain": "A cough is an illness, so use **has got** or *has*. There is no -ing."
+    },
+    {
+      "type": "mcq",
+      "q": "Shh! The baby ___ a nap.",
+      "options": [
+        "has got",
+        "is having",
+        "have",
+        "has"
+      ],
+      "answer": 1,
+      "explain": "*Shh!* tells you the nap is happening now, so use **is having**."
+    },
+    {
+      "type": "mcq",
+      "q": "I ___ a phone when I was at school.",
+      "options": [
+        "hadn't got",
+        "didn't have",
+        "don't have",
+        "haven't"
+      ],
+      "answer": 1,
+      "explain": "The words *when I was at school* show the past, so the negative is **didn't have**."
+    },
+    {
+      "type": "gap",
+      "q": "___ your brother have a driving licence?",
+      "answer": [
+        "Does"
+      ],
+      "explain": "The subject is like *he*, so the *do* pattern uses **Does**."
+    },
+    {
+      "type": "gap",
+      "q": "Mira can't answer the door. She ___ (have) a shower.",
+      "answer": [
+        "is having",
+        "'s having",
+        "She is having",
+        "She's having"
+      ],
+      "explain": "She cannot answer the door because the action is in progress now. Use **is having**."
+    },
+    {
+      "type": "gap",
+      "q": "They ___ (have got) three children.",
+      "answer": [
+        "'ve got",
+        "have got",
+        "They've got",
+        "They have got"
+      ],
+      "explain": "**have got** means the same as *have* here."
+    },
+    {
+      "type": "order",
+      "words": [
+        "got",
+        "you",
+        "have",
+        "a",
+        "minute"
+      ],
+      "answer": [
+        "Have you got a minute?"
+      ],
+      "explain": "The question order is **Have** + *you* + *got*."
+    },
+    {
+      "type": "fix",
+      "q": "We're having a lovely garden.",
+      "answer": [
+        "We have a lovely garden.",
+        "We've got a lovely garden.",
+        "We have got a lovely garden."
+      ],
+      "explain": "This is about owning a garden, so there is no -ing."
+    },
+    {
+      "type": "listen",
+      "task": "mcq",
+      "say": "Can I call you back? I'm having lunch with a client.",
+      "q": "Why can't the speaker talk?",
+      "options": [
+        "He has a client meeting tomorrow.",
+        "He is eating lunch now.",
+        "He has no phone."
+      ],
+      "answer": 1,
+      "explain": "*I'm having lunch* means he is eating lunch now."
+    },
+    {
+      "type": "listen",
+      "task": "type",
+      "say": "She hasn't got a sister.",
+      "explain": "*hasn't got* means the same as *doesn't have*."
+    }
   ],
   "summary": {
     "en": [
-      "**have = have got** for things, family, illness, appointments. No -ing.",
-      "Questions: *Do you have…?* or *Have you got…?* Negatives: *I don't have* / *I haven't got*.",
-      "Past: **had**, *Did you have…?*, *I didn't have*. Not *had got*.",
-      "**have** for actions (breakfast, a shower, a break, fun): no *got*, -ing is OK."
+      "Use **have** or **have got** for things, family, illness and appointments, with no -ing.",
+      "Ask *Do you have…?* or *Have you got…?*, and say *I don't have* or *I haven't got*.",
+      "In the past, use **had**, *Did you have…?* and *I didn't have*, not *had got*.",
+      "Use *have* for actions like breakfast or a shower, with no *got*, and -ing is fine."
     ],
     "id": [
-      "Punya → *have* atau *have got*, tanpa -ing.",
-      "Jangan campur: *Do you have* ATAU *Have you got*.",
-      "Masa lalu → *had*, *did you have*, *didn't have*.",
-      "*have* = melakukan (sarapan, mandi, istirahat): tanpa got, boleh -ing."
+      "Untuk punya, pakai *have* atau *have got*, tanpa -ing.",
+      "Jangan campur pola: pilih *Do you have* atau *Have you got*.",
+      "Untuk masa lalu, pakai *had*, *did you have* dan *didn't have*.",
+      "Kalau *have* artinya melakukan (sarapan, mandi, istirahat), tidak pakai *got* dan boleh pakai -ing."
     ]
   }
 });

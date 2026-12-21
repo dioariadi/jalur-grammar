@@ -55,7 +55,7 @@ window.SYLLABUS = {
         ["u079", "Singular and plural"],
         ["u081", "-'s and of (my sister's name / the name of the book)"]
       ] },
-    { id: "M05", level: "L1", name: "Modul 5 · Kata ganti & jumlah", goal: "some, any, much, many, myself, there/it tanpa ragu.",
+    { id: "M05", level: "L1", name: "Modul 5 · Kata ganti & jumlah", goal: "Memakai some, any, much, many, myself, dan there/it tanpa ragu.",
       units: [
         ["u082", "myself / yourself / themselves"],
         ["u083", "a friend of mine, my own, by myself"],
@@ -197,7 +197,7 @@ window.SYLLABUS = {
         ["u096", "Relative clauses (5): extra information (2)"],
         ["u097", "-ing and -ed clauses (the woman talking to Tom)"]
       ] },
-    { id: "M21", level: "L3", name: "Modul 21 · Penekanan & urutan kata", goal: "so/such, too/enough, still/yet, dan posisi adverb.",
+    { id: "M21", level: "L3", name: "Modul 21 · Penekanan & urutan kata", goal: "Memakai so/such, too/enough, still/yet, dan menaruh adverb di tempat yang benar.",
       units: [
         ["u102", "so and such"],
         ["u103", "enough and too"],
@@ -218,7 +218,7 @@ window.SYLLABUS = {
         ["u119", "during, for, while"],
         ["u120", "by and until, by the time …"]
       ] },
-    { id: "M23", level: "L3", name: "Modul 23 · Pasangan preposisi", goal: "Kombinasi kata + preposisi yang harus dihafal sebagai satu paket.",
+    { id: "M23", level: "L3", name: "Modul 23 · Pasangan preposisi", goal: "Pasangan kata dan preposisi yang paling gampang dihafal sebagai satu paket.",
       units: [
         ["u127", "in / on / at (other uses)"],
         ["u128", "by"],

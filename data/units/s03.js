@@ -1,195 +1,756 @@
 registerUnit({
   "id": "s03",
-  "hook": "At the market you say: *I want **an** apple and two **bananas**.* Indonesian says *apel satu* and *dua pisang*, with no change to the word. English adds **a / an** before one thing and **-s** for more than one.",
-  "hook_id": "Di pasar kamu bilang: *I want an apple and two bananas.* Bahasa Indonesia cukup *satu apel* dan *dua pisang*, katanya tidak berubah. Bahasa Inggris wajib pakai **a/an** untuk satu benda, dan **-s** untuk lebih dari satu.",
+  "hook": "At the market you say: *I want an apple and two bananas.* Indonesian says *apel satu* and *dua pisang*, and the word does not change. English adds **a or an** before one thing, and **-s** for more than one.",
+  "hook_id": "Di pasar kamu bilang: *I want an apple and two bananas.* (Aku mau satu apel dan dua pisang.) Di bahasa Indonesia, *satu apel* dan *dua pisang* tidak mengubah katanya. Bahasa Inggris harus pakai **a** atau an untuk satu benda, dan **-s** untuk lebih dari satu.",
   "explain": [
     {
       "heading": "a or an? Listen to the first sound",
-      "en": "Use **a** or **an** before **one** thing or person. Use **an** before a vowel **sound** (a, e, i, o, u sounds). Use **a** before other sounds. The sound matters, not the letter.",
+      "en": "Use a or an before one thing or person. Use **an** before a vowel sound (the sounds a, e, i, o and u). Use **a** before other sounds. The sound decides, not the letter.",
       "form": "**a** + consonant sound (a book, a car) / **an** + vowel sound (an egg, an orange)",
       "visual": {
         "type": "scene",
         "items": [
-          { "emoji": "🍎", "en": "an apple", "id": "sebuah apel" },
-          { "emoji": "🥚", "en": "an egg", "id": "sebutir telur" },
-          { "emoji": "☂️", "en": "an umbrella", "id": "sebuah payung" },
-          { "emoji": "🍌", "en": "a banana", "id": "sebuah pisang" },
-          { "emoji": "🐱", "en": "a cat", "id": "seekor kucing" },
-          { "emoji": "⏰", "en": "an hour", "id": "satu jam (h tidak dibaca)" },
-          { "emoji": "🎓", "en": "a university", "id": "sebuah universitas (bunyi 'yu')" }
+          {
+            "emoji": "🍎",
+            "en": "an apple",
+            "id": "sebuah apel"
+          },
+          {
+            "emoji": "🥚",
+            "en": "an egg",
+            "id": "sebutir telur"
+          },
+          {
+            "emoji": "☂️",
+            "en": "an umbrella",
+            "id": "sebuah payung"
+          },
+          {
+            "emoji": "🍌",
+            "en": "a banana",
+            "id": "sebuah pisang"
+          },
+          {
+            "emoji": "🐱",
+            "en": "a cat",
+            "id": "seekor kucing"
+          },
+          {
+            "emoji": "⏰",
+            "en": "an hour",
+            "id": "satu jam (h tidak dibaca)"
+          },
+          {
+            "emoji": "🎓",
+            "en": "a university",
+            "id": "sebuah universitas (bunyi 'yu')"
+          }
         ],
-        "caption": "hour starts with an 'a' sound → an. university starts with a 'y' sound → a."
+        "caption": "Hour starts with an 'a' sound, so it takes an. University starts with a 'y' sound, so it takes a."
       },
       "examples": [
-        { "en": "I have a brother and a sister." },
-        { "en": "She's an engineer.", "note": "jobs need a / an" },
-        { "en": "It's an old house.", "note": "old starts with a vowel sound → an" },
-        { "en": "Wait an hour.", "note": "the h in hour is silent → an" }
+        {
+          "en": "I have a brother and a sister."
+        },
+        {
+          "en": "She's an engineer.",
+          "note": "A job needs a or an."
+        },
+        {
+          "en": "It's an old house.",
+          "note": "Old starts with a vowel sound, so use an."
+        },
+        {
+          "en": "Wait an hour.",
+          "note": "The h in hour is silent, so use an."
+        }
       ],
-      "id": "**a / an** artinya *satu* atau *sebuah / seekor / seorang*. Pakai **an** kalau kata berikutnya diawali **bunyi** vokal (a, i, u, e, o). Yang dilihat **bunyinya**, bukan hurufnya. *hour* dibaca 'awer' → **an** hour. *university* dibaca 'yuniversiti' → **a** university. Bahasa Inggris juga wajib pakai a/an untuk pekerjaan: *Saya guru* = **I'm a teacher**."
+      "id": "*A* atau *an* artinya satu, seperti *sebuah*, *seekor* atau *seorang*. Pakai **an** kalau kata berikutnya diawali bunyi vokal (a, i, u, e, o). Yang menentukan bunyinya, bukan hurufnya. *Hour* dibaca 'awer', jadi *an hour*, sedangkan *university* dibaca 'yuniversiti', jadi *a university*. Untuk pekerjaan, bahasa Inggris juga harus pakai a atau an: *Saya guru* jadi **I'm a teacher**."
     },
     {
       "heading": "Plurals: add -s",
-      "en": "**Plural** means more than one. For most nouns, add **-s**. Don't use a / an with plurals.",
+      "en": "A **plural** is the form for more than one. For most nouns, add **-s**. Do not use a or an with a plural.",
       "form": "one book → two book**s** / one car → many car**s**",
       "examples": [
-        { "en": "one cat → three cats" },
-        { "en": "a student → twenty students" },
-        { "en": "My shoes are dirty.", "note": "not: a shoes" }
+        {
+          "en": "one cat → three cats"
+        },
+        {
+          "en": "a student → twenty students"
+        },
+        {
+          "en": "My shoes are dirty.",
+          "note": "Do not say a shoes."
+        }
       ],
-      "id": "**Plural** = jamak, lebih dari satu. Bahasa Indonesia bisa mengulang kata (*buku-buku*) atau tidak sama sekali (*dua buku*). Bahasa Inggris **wajib** menambah **-s** kalau lebih dari satu: *two book* salah, yang benar **two books**. Dan jangan pakai a/an untuk jamak: *a books* salah."
+      "id": "**Plural** artinya jamak, yaitu lebih dari satu. Bahasa Indonesia bisa mengulang kata (*buku-buku*) atau tidak mengubahnya sama sekali (*dua buku*). Bahasa Inggris harus menambah **-s**: *two book* salah, yang benar *two books*. Jamak juga tidak pakai a atau an, jadi *a books* salah."
     },
     {
       "heading": "Spelling: -s, -es, -ies, -ves",
-      "en": "Some words change their spelling. After **s, sh, ch, x**, add **-es**. After a consonant + **y**, change y to **-ies**. Many words ending in **-f / -fe** change to **-ves**.",
+      "en": "Some words change their spelling. After s, sh, ch or x, add **-es**. After a consonant and y, change the y to **-ies**. Many words that end in -f or -fe change to -ves.",
       "visual": {
         "type": "table",
-        "headers": ["Word ends in…", "Rule", "Examples"],
-        "rows": [
-          ["most letters", "+ s", "book → books, bag → bags"],
-          ["-s, -sh, -ch, -x", "+ es", "bus → buses, dish → dishes, watch → watches, box → boxes"],
-          ["consonant + y", "y → ies", "city → cities, baby → babies, party → parties"],
-          ["vowel + y", "+ s", "day → days, key → keys, toy → toys"],
-          ["-f / -fe", "→ ves", "knife → knives, leaf → leaves, wife → wives"],
-          ["-o (some words)", "+ es", "tomato → tomatoes, potato → potatoes"]
+        "headers": [
+          "Word ends in…",
+          "Rule",
+          "Examples"
         ],
-        "caption": "photo → photos, radio → radios: many -o words just add s."
+        "rows": [
+          [
+            "most letters",
+            "+ s",
+            "book → books, bag → bags"
+          ],
+          [
+            "-s, -sh, -ch, -x",
+            "+ es",
+            "bus → buses, dish → dishes, watch → watches, box → boxes"
+          ],
+          [
+            "consonant + y",
+            "y → ies",
+            "city → cities, baby → babies, party → parties"
+          ],
+          [
+            "vowel + y",
+            "+ s",
+            "day → days, key → keys, toy → toys"
+          ],
+          [
+            "-f / -fe",
+            "→ ves",
+            "knife → knives, leaf → leaves, wife → wives"
+          ],
+          [
+            "-o (some words)",
+            "+ es",
+            "tomato → tomatoes, potato → potatoes"
+          ]
+        ],
+        "caption": "Many words that end in -o add only s: photos, radios."
       },
       "examples": [
-        { "en": "two buses, three boxes", "note": "-es after s / x" },
-        { "en": "big cities", "note": "y → ies" },
-        { "en": "seven days", "note": "vowel + y → just s" },
-        { "en": "Put the knives on the table.", "note": "f → ves" }
+        {
+          "en": "two buses, three boxes",
+          "note": "Add -es after s or x."
+        },
+        {
+          "en": "big cities",
+          "note": "The y changes to ies."
+        },
+        {
+          "en": "seven days",
+          "note": "After a vowel and y, add only s."
+        },
+        {
+          "en": "Put the knives on the table.",
+          "note": "The f changes to ves."
+        }
       ],
-      "id": "Aturan ejaan jamak: setelah **s, sh, ch, x** tambah **-es** (bisa dibaca dengan mudah: 'bus-iz'). Konsonan + **y** jadi **-ies** (*city → cities*). Tapi vokal + y cukup tambah s (*day → days*). Beberapa kata berakhiran **f/fe** jadi **-ves** (*knife → knives*)."
+      "id": "Ejaan jamak punya beberapa aturan. Setelah s, sh, ch atau x, tambahkan **-es**, supaya mudah dibaca ('bus-iz'). Kalau kata berakhir dengan konsonan dan y, y-nya jadi **-ies**, misalnya *city* jadi *cities*. Tapi kalau sebelum y ada vokal, cukup tambah s: *day* jadi *days*. Beberapa kata yang berakhir dengan f atau fe berubah jadi -ves, misalnya *knife* jadi *knives*."
     },
     {
       "heading": "Irregular plurals",
-      "en": "Some common nouns don't add -s. They change completely. Learn these by heart.",
+      "en": "Some common nouns do not add -s. They change completely. You must learn these by heart.",
       "visual": {
         "type": "table",
-        "headers": ["One", "More than one"],
+        "headers": [
+          "One",
+          "More than one"
+        ],
         "rows": [
-          ["man", "men"],
-          ["woman", "women"],
-          ["child", "children"],
-          ["person", "people"],
-          ["foot", "feet"],
-          ["tooth", "teeth"],
-          ["mouse", "mice"],
-          ["fish", "fish"],
-          ["sheep", "sheep"]
+          [
+            "man",
+            "men"
+          ],
+          [
+            "woman",
+            "women"
+          ],
+          [
+            "child",
+            "children"
+          ],
+          [
+            "person",
+            "people"
+          ],
+          [
+            "foot",
+            "feet"
+          ],
+          [
+            "tooth",
+            "teeth"
+          ],
+          [
+            "mouse",
+            "mice"
+          ],
+          [
+            "fish",
+            "fish"
+          ],
+          [
+            "sheep",
+            "sheep"
+          ]
         ]
       },
       "examples": [
-        { "en": "There are three children in the room.", "note": "not: childs" },
-        { "en": "Many people live in Jakarta.", "note": "not: peoples" },
-        { "en": "I brush my teeth twice a day." }
+        {
+          "en": "There are three children in the room.",
+          "note": "Do not say childs."
+        },
+        {
+          "en": "Many people live in Jakarta.",
+          "note": "Do not say peoples."
+        },
+        {
+          "en": "I brush my teeth twice a day."
+        }
       ],
-      "id": "Beberapa kata jamaknya **tidak beraturan**. Harus dihafal. Yang paling sering: *man → men*, *woman → women*, *child → children*, *person → people*. *People* sudah jamak, jadi jangan tambah s: *many people*, bukan *many peoples*. *fish* dan *sheep* sama saja bentuknya."
+      "id": "Ada kata yang bentuk jamaknya **tidak beraturan**, jadi harus dihafal. Yang paling sering muncul: *man* jadi *men*, *woman* jadi *women*, *child* jadi *children* dan *person* jadi *people*. *People* sudah jamak, jadi jangan ditambah s lagi. Bilang *many people*, bukan *many peoples*. *Fish* dan *sheep* bentuknya tetap sama."
     }
   ],
   "when": {
     "uses": [
-      { "en": "**One** thing or person, mentioned for the first time → **a / an**.", "example": "I have a car.", "id": "Satu benda atau orang → **a / an**." },
-      { "en": "Say someone's **job** → a / an + job.", "example": "My mother is a doctor.", "id": "Pekerjaan → wajib a/an: *She's a doctor*." },
-      { "en": "**More than one** → noun + -s (or the irregular form). No a / an.", "example": "I have two cars.", "id": "Lebih dari satu → tambah -s, tanpa a/an." },
-      { "en": "After numbers bigger than one, and after *many*, *some*, *a lot of*, use the **plural**.", "example": "There are many students here.", "id": "Setelah angka, *many*, *some* → jamak. *Many student* salah." }
+      {
+        "en": "When you talk about one thing or person for the first time, use **a** or **an**.",
+        "example": "I have a car.",
+        "id": "Kalau kamu menyebut satu benda atau satu orang, pakai **a** atau an."
+      },
+      {
+        "en": "When you say someone's job, use a or an before the job.",
+        "example": "My mother is a doctor.",
+        "id": "Kalau kamu menyebut pekerjaan, harus pakai a atau an: *She's a doctor*."
+      },
+      {
+        "en": "When there is more than one, add -s to the noun or use the irregular form. Do not use a or an.",
+        "example": "I have two cars.",
+        "id": "Kalau jumlahnya lebih dari satu, tambahkan -s dan jangan pakai a atau an."
+      },
+      {
+        "en": "When a number bigger than one or *many*, *some* or *a lot of* comes first, use the **plural**.",
+        "example": "There are many students here.",
+        "id": "Kalau ada angka, *many* atau *some* di depannya, pakai bentuk jamak. *Many student* salah."
+      }
     ],
-    "signals": ["one / a / an", "two, three, ten…", "many", "some", "a lot of", "these / those"],
+    "signals": [
+      "one / a / an",
+      "two, three, ten…",
+      "many",
+      "some",
+      "a lot of",
+      "these / those"
+    ],
     "pairs": [
-      { "a": "a uniform", "b": "an umbrella", "diff": "Both start with **u**, but *uniform* starts with a 'y' sound → a. *Umbrella* starts with a vowel sound → an.", "diff_id": "Sama-sama huruf **u**, tapi bunyinya beda: *uniform* dibaca 'yu' → a, *umbrella* dibaca 'a' → an." },
-      { "a": "a house", "b": "an hour", "diff": "In *house* we say the h → a. In *hour* the h is silent → an.", "diff_id": "*house*: h dibaca → a. *hour*: h tidak dibaca → an." },
-      { "a": "one child", "b": "two children", "diff": "Irregular: **child → children**, not childs.", "diff_id": "Jamak tidak beraturan: child → children." }
+      {
+        "a": "a uniform",
+        "b": "an umbrella",
+        "diff": "Both words start with u. But *uniform* starts with a 'y' sound, so it takes **a**. *Umbrella* starts with a vowel sound, so it takes **an**.",
+        "diff_id": "Dua-duanya diawali huruf u, tapi bunyinya beda. *Uniform* dibaca 'yu', jadi pakai a. *Umbrella* dibaca 'a', jadi pakai an."
+      },
+      {
+        "a": "a house",
+        "b": "an hour",
+        "diff": "In *house* we say the h, so use **a**. In *hour* the h is silent, so use **an**.",
+        "diff_id": "Di *house*, huruf h-nya dibaca, jadi pakai a. Di *hour*, huruf h-nya tidak dibaca, jadi pakai an."
+      },
+      {
+        "a": "one child",
+        "b": "two children",
+        "diff": "The first word has an irregular plural. The plural of child is **children**, not childs.",
+        "diff_id": "Jamaknya tidak beraturan: *child* jadi *children*."
+      }
     ]
   },
   "sim": {
     "title": "Simulation: a, an or plural?",
     "intro": "Pick a word and how many. Watch the a / an and the ending change.",
     "controls": [
-      { "name": "word", "label": "Word", "options": [ { "value": "apple", "label": "🍎 apple" }, { "value": "box", "label": "📦 box" }, { "value": "city", "label": "🏙️ city" }, { "value": "hour", "label": "⏰ hour" }, { "value": "child", "label": "🧒 child" }, { "value": "uni", "label": "🎓 university" } ] },
-      { "name": "count", "label": "How many?", "options": [ { "value": "one", "label": "One" }, { "value": "three", "label": "Three" } ] }
+      {
+        "name": "word",
+        "label": "Word",
+        "options": [
+          {
+            "value": "apple",
+            "label": "🍎 apple"
+          },
+          {
+            "value": "box",
+            "label": "📦 box"
+          },
+          {
+            "value": "city",
+            "label": "🏙️ city"
+          },
+          {
+            "value": "hour",
+            "label": "⏰ hour"
+          },
+          {
+            "value": "child",
+            "label": "🧒 child"
+          },
+          {
+            "value": "uni",
+            "label": "🎓 university"
+          }
+        ]
+      },
+      {
+        "name": "count",
+        "label": "How many?",
+        "options": [
+          {
+            "value": "one",
+            "label": "One"
+          },
+          {
+            "value": "three",
+            "label": "Three"
+          }
+        ]
+      }
     ],
     "results": {
-      "apple|one": { "en": "I want **an** apple.", "note": "Vowel sound 'a' → an", "id": "Aku mau sebuah apel." },
-      "apple|three": { "en": "I want three apple**s**.", "note": "Plural → + s, no an", "id": "Aku mau tiga apel." },
-      "box|one": { "en": "I need **a** box.", "note": "Consonant sound 'b' → a", "id": "Aku butuh sebuah kotak." },
-      "box|three": { "en": "I need three box**es**.", "note": "Ends in x → + es", "id": "Aku butuh tiga kotak." },
-      "city|one": { "en": "Bandung is **a** big city.", "note": "Consonant sound 's' → a", "id": "Bandung adalah kota besar." },
-      "city|three": { "en": "I know three big cit**ies**.", "note": "Consonant + y → ies", "id": "Aku tahu tiga kota besar." },
-      "hour|one": { "en": "Wait **an** hour.", "note": "Silent h → vowel sound → an", "id": "Tunggu satu jam." },
-      "hour|three": { "en": "Wait three hour**s**.", "note": "Plural → + s", "id": "Tunggu tiga jam." },
-      "child|one": { "en": "She has **a** child.", "note": "Consonant sound → a", "id": "Dia punya satu anak." },
-      "child|three": { "en": "She has three **children**.", "note": "Irregular plural: child → children", "id": "Dia punya tiga anak." },
-      "uni|one": { "en": "It's **a** university.", "note": "Starts with a 'y' sound (yu-) → a", "id": "Itu sebuah universitas." },
-      "uni|three": { "en": "There are three universit**ies** here.", "note": "Consonant + y → ies", "id": "Ada tiga universitas di sini." }
+      "apple|one": {
+        "en": "I want **an** apple.",
+        "note": "Apple starts with the vowel sound 'a', so use an.",
+        "id": "Aku mau sebuah apel."
+      },
+      "apple|three": {
+        "en": "I want three apple**s**.",
+        "note": "This is a plural, so add s and drop an.",
+        "id": "Aku mau tiga apel."
+      },
+      "box|one": {
+        "en": "I need **a** box.",
+        "note": "Box starts with the consonant sound 'b', so use a.",
+        "id": "Aku butuh sebuah kotak."
+      },
+      "box|three": {
+        "en": "I need three box**es**.",
+        "note": "Box ends in x, so add es.",
+        "id": "Aku butuh tiga kotak."
+      },
+      "city|one": {
+        "en": "Bandung is **a** big city.",
+        "note": "City starts with the consonant sound 's', so use a.",
+        "id": "Bandung itu kota besar."
+      },
+      "city|three": {
+        "en": "I know three big cit**ies**.",
+        "note": "City ends in a consonant and y, so it becomes cities.",
+        "id": "Aku tahu tiga kota besar."
+      },
+      "hour|one": {
+        "en": "Wait **an** hour.",
+        "note": "The h is silent and the word starts with a vowel sound, so use an.",
+        "id": "Tunggu satu jam."
+      },
+      "hour|three": {
+        "en": "Wait three hour**s**.",
+        "note": "This is a plural, so add s.",
+        "id": "Tunggu tiga jam."
+      },
+      "child|one": {
+        "en": "She has **a** child.",
+        "note": "Child starts with a consonant sound, so use a.",
+        "id": "Dia punya satu anak."
+      },
+      "child|three": {
+        "en": "She has three **children**.",
+        "note": "Child has an irregular plural: children.",
+        "id": "Dia punya tiga anak."
+      },
+      "uni|one": {
+        "en": "It's **a** university.",
+        "note": "University starts with a 'y' sound (yu-), so use a.",
+        "id": "Itu sebuah universitas."
+      },
+      "uni|three": {
+        "en": "There are three universit**ies** here.",
+        "note": "University ends in a consonant and y, so it becomes universities.",
+        "id": "Ada tiga universitas di sini."
+      }
     }
   },
   "mistakes": [
-    { "wrong": "My father is teacher.", "right": "My father is **a** teacher.", "why": "Jobs need **a / an** in English.", "why_id": "*Ayahku guru*: bahasa Indonesia tidak perlu kata *seorang*, tapi bahasa Inggris **wajib** pakai a." },
-    { "wrong": "I have two cat.", "right": "I have two cat**s**.", "why": "More than one → add **-s**.", "why_id": "Setelah angka lebih dari satu, kata benda wajib jamak." },
-    { "wrong": "a apple", "right": "**an** apple", "why": "Before a vowel sound, use **an**.", "why_id": "Kata yang diawali bunyi vokal pakai **an**." },
-    { "wrong": "many peoples / three childs", "right": "many **people** / three **children**", "why": "*people* and *children* are already plural.", "why_id": "*people* dan *children* sudah bentuk jamak. Jangan tambah -s lagi." },
-    { "wrong": "a books", "right": "a book / books", "why": "Don't use **a / an** with plural nouns.", "why_id": "a/an hanya untuk satu. Jamak tidak pakai a/an." }
+    {
+      "wrong": "My father is teacher.",
+      "right": "My father is **a** teacher.",
+      "why": "English puts **a** or an before a job. Indonesian does not need a word here, but English does.",
+      "why_id": "Di *Ayahku guru*, bahasa Indonesia tidak butuh kata *seorang*. Bahasa Inggris tetap harus pakai **a**."
+    },
+    {
+      "wrong": "I have two cat.",
+      "right": "I have two cat**s**.",
+      "why": "The number shows more than one, so the noun needs **-s**.",
+      "why_id": "Angkanya lebih dari satu, jadi kata bendanya harus jamak."
+    },
+    {
+      "wrong": "a apple",
+      "right": "**an** apple",
+      "why": "The next word starts with a vowel sound, so use **an**.",
+      "why_id": "Kata berikutnya diawali bunyi vokal, jadi pakai **an**."
+    },
+    {
+      "wrong": "many peoples / three childs",
+      "right": "many **people** / three **children**",
+      "why": "*people* and *children* are already plural, so they do not take -s.",
+      "why_id": "*people* dan *children* sudah jamak. Jangan tambah -s lagi."
+    },
+    {
+      "wrong": "a books",
+      "right": "a book / books",
+      "why": "**A** and an mean one, so they cannot go with a plural noun.",
+      "why_id": "*A* dan *an* artinya satu, jadi tidak bisa dipakai dengan kata benda jamak."
+    }
   ],
   "vocab": [
-    { "word": "apple", "meaning": "apel", "example": "I eat an apple every day." },
-    { "word": "egg", "meaning": "telur", "example": "Two eggs, please." },
-    { "word": "umbrella", "meaning": "payung", "example": "Take an umbrella. It's raining." },
-    { "word": "box", "meaning": "kotak, kardus", "example": "Put the books in the boxes." },
-    { "word": "child / children", "meaning": "anak / anak-anak", "example": "They have two children." },
-    { "word": "person / people", "meaning": "orang / orang-orang", "example": "Five people are waiting." },
-    { "word": "knife / knives", "meaning": "pisau", "example": "The knives are in the kitchen." },
-    { "word": "engineer", "meaning": "insinyur", "example": "She's an engineer." }
+    {
+      "word": "apple",
+      "meaning": "apel",
+      "example": "I eat an apple every day."
+    },
+    {
+      "word": "egg",
+      "meaning": "telur",
+      "example": "Two eggs, please."
+    },
+    {
+      "word": "umbrella",
+      "meaning": "payung",
+      "example": "Take an umbrella. It's raining."
+    },
+    {
+      "word": "box",
+      "meaning": "kotak, kardus",
+      "example": "Put the books in the boxes."
+    },
+    {
+      "word": "child / children",
+      "meaning": "anak / anak-anak",
+      "example": "They have two children."
+    },
+    {
+      "word": "person / people",
+      "meaning": "orang / orang-orang",
+      "example": "Five people are waiting."
+    },
+    {
+      "word": "knife / knives",
+      "meaning": "pisau",
+      "example": "The knives are in the kitchen."
+    },
+    {
+      "word": "engineer",
+      "meaning": "insinyur",
+      "example": "She's an engineer."
+    }
   ],
   "listening": [
-    { "task": "type", "say": "I have an umbrella." },
-    { "task": "type", "say": "There are three buses." },
-    { "task": "mcq", "say": "She's an artist.", "q": "What do you hear?", "options": ["She's a artist.", "She's an artist.", "She's artists."], "answer": 1 },
-    { "task": "mcq", "say": "We have two children and a dog.", "q": "How many children do they have?", "options": ["one", "two", "three"], "answer": 1, "explain": "*two children* = dua anak." },
-    { "task": "mcq", "say": "I need four boxes.", "q": "What does the speaker need?", "options": ["one box", "four boxes", "a fox"], "answer": 1 }
+    {
+      "task": "type",
+      "say": "I have an umbrella."
+    },
+    {
+      "task": "type",
+      "say": "There are three buses."
+    },
+    {
+      "task": "mcq",
+      "say": "She's an artist.",
+      "q": "What do you hear?",
+      "options": [
+        "She's a artist.",
+        "She's an artist.",
+        "She's artists."
+      ],
+      "answer": 1
+    },
+    {
+      "task": "mcq",
+      "say": "We have two children and a dog.",
+      "q": "How many children do they have?",
+      "options": [
+        "one",
+        "two",
+        "three"
+      ],
+      "answer": 1,
+      "explain": "*two children* means dua anak."
+    },
+    {
+      "task": "mcq",
+      "say": "I need four boxes.",
+      "q": "What does the speaker need?",
+      "options": [
+        "one box",
+        "four boxes",
+        "a fox"
+      ],
+      "answer": 1
+    }
   ],
   "practice": [
-    { "type": "mcq", "q": "I'm eating ___ orange.", "options": ["a", "an", "—"], "answer": 1, "explain": "*orange* starts with a vowel sound → **an**.", "explain_id": "*orange* diawali bunyi vokal → **an**." },
-    { "type": "mcq", "q": "Bayu is ___ pilot.", "options": ["a", "an", "—"], "answer": 0, "explain": "*pilot* starts with a 'p' sound → **a**. Jobs need a / an.", "explain_id": "Pekerjaan wajib a/an. *pilot* → **a**." },
-    { "type": "mcq", "q": "We waited ___ hour.", "options": ["a", "an", "—"], "answer": 1, "explain": "The h in *hour* is silent → **an**.", "explain_id": "Huruf h di *hour* tidak dibaca → **an**." },
-    { "type": "mcq", "q": "UGM is ___ university in Yogyakarta.", "options": ["a", "an", "—"], "answer": 0, "explain": "*university* starts with a 'y' sound → **a**.", "explain_id": "*university* dibaca 'yu' → **a**." },
-    { "type": "gap", "q": "two ___ (bus)", "answer": ["buses"], "explain": "Ends in s → **-es**.", "explain_id": "Berakhiran s → tambah **-es**." },
-    { "type": "gap", "q": "five ___ (baby)", "answer": ["babies"], "explain": "Consonant + y → **-ies**.", "explain_id": "Konsonan + y → **-ies**." },
-    { "type": "gap", "q": "seven ___ (day)", "answer": ["days"], "explain": "Vowel + y → just **-s**.", "explain_id": "Vokal + y → cukup tambah **s**." },
-    { "type": "gap", "q": "three ___ (woman)", "answer": ["women"], "explain": "Irregular: **woman → women**.", "explain_id": "Tidak beraturan: woman → women." },
-    { "type": "gap", "q": "Wash all the ___ (dish), please.", "answer": ["dishes"], "explain": "Ends in sh → **-es**.", "explain_id": "Berakhiran sh → **-es**." },
-    { "type": "order", "words": ["an", "is", "she", "engineer"], "answer": ["She is an engineer.", "Is she an engineer?"], "explain": "Job → **an** engineer.", "explain_id": "Pekerjaan → an engineer." },
-    { "type": "fix", "q": "My sister is doctor.", "answer": ["My sister is a doctor.", "My sister's a doctor."], "explain": "Jobs need **a**.", "explain_id": "Pekerjaan wajib pakai **a**." },
-    { "type": "fix", "q": "There are many childs in the park.", "answer": ["There are many children in the park."], "explain": "Irregular plural: **children**.", "explain_id": "Jamak dari child adalah **children**." },
-    { "type": "fix", "q": "I need a new shoes.", "answer": ["I need new shoes.", "I need some new shoes.", "I need a new pair of shoes."], "explain": "No **a** with a plural noun.", "explain_id": "Jamak tidak pakai a." }
+    {
+      "type": "mcq",
+      "q": "I'm eating ___ orange.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 1,
+      "explain": "*orange* starts with a vowel sound, so use **an**.",
+      "explain_id": "*Orange* diawali bunyi vokal, jadi pakai **an**."
+    },
+    {
+      "type": "mcq",
+      "q": "Bayu is ___ pilot.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 0,
+      "explain": "*pilot* starts with a 'p' sound, so use **a**. A job needs a or an.",
+      "explain_id": "Pekerjaan harus pakai a atau an. *Pilot* diawali bunyi 'p', jadi pakai **a**."
+    },
+    {
+      "type": "mcq",
+      "q": "We waited ___ hour.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 1,
+      "explain": "The h in *hour* is silent, so use **an**.",
+      "explain_id": "Huruf h di *hour* tidak dibaca, jadi pakai **an**."
+    },
+    {
+      "type": "mcq",
+      "q": "UGM is ___ university in Yogyakarta.",
+      "options": [
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 0,
+      "explain": "*university* starts with a 'y' sound, so use **a**.",
+      "explain_id": "*University* dibaca 'yu', jadi pakai **a**."
+    },
+    {
+      "type": "gap",
+      "q": "two ___ (bus)",
+      "answer": [
+        "buses"
+      ],
+      "explain": "The word ends in s, so add **-es**.",
+      "explain_id": "Katanya berakhir dengan s, jadi tambahkan **-es**."
+    },
+    {
+      "type": "gap",
+      "q": "five ___ (baby)",
+      "answer": [
+        "babies"
+      ],
+      "explain": "A consonant comes before the y, so use **-ies**.",
+      "explain_id": "Sebelum y ada konsonan, jadi ganti jadi **-ies**."
+    },
+    {
+      "type": "gap",
+      "q": "seven ___ (day)",
+      "answer": [
+        "days"
+      ],
+      "explain": "A vowel comes before the y, so add only **-s**.",
+      "explain_id": "Sebelum y ada vokal, jadi cukup tambah **s**."
+    },
+    {
+      "type": "gap",
+      "q": "three ___ (woman)",
+      "answer": [
+        "women"
+      ],
+      "explain": "This plural is irregular: **women**.",
+      "explain_id": "Jamaknya tidak beraturan: *woman* jadi *women*."
+    },
+    {
+      "type": "gap",
+      "q": "Wash all the ___ (dish), please.",
+      "answer": [
+        "dishes"
+      ],
+      "explain": "The word ends in sh, so add **-es**.",
+      "explain_id": "Katanya berakhir dengan sh, jadi tambahkan **-es**."
+    },
+    {
+      "type": "order",
+      "words": [
+        "an",
+        "is",
+        "she",
+        "engineer"
+      ],
+      "answer": [
+        "She is an engineer.",
+        "Is she an engineer?"
+      ],
+      "explain": "It is a job and starts with a vowel sound, so use **an** engineer.",
+      "explain_id": "Ini pekerjaan dan diawali bunyi vokal, jadi pakai an engineer."
+    },
+    {
+      "type": "fix",
+      "q": "My sister is doctor.",
+      "answer": [
+        "My sister is a doctor.",
+        "My sister's a doctor."
+      ],
+      "explain": "A job needs **a**.",
+      "explain_id": "Pekerjaan harus pakai **a**."
+    },
+    {
+      "type": "fix",
+      "q": "There are many childs in the park.",
+      "answer": [
+        "There are many children in the park."
+      ],
+      "explain": "The plural of child is irregular: **children**.",
+      "explain_id": "Bentuk jamak dari *child* adalah **children**."
+    },
+    {
+      "type": "fix",
+      "q": "I need a new shoes.",
+      "answer": [
+        "I need new shoes.",
+        "I need some new shoes.",
+        "I need a new pair of shoes."
+      ],
+      "explain": "Do not use **a** with a plural noun.",
+      "explain_id": "Kata benda jamak tidak pakai a."
+    }
   ],
   "test": [
-    { "type": "mcq", "q": "I have ___ idea!", "options": ["a", "an", "—", "two"], "answer": 1, "explain": "*idea* starts with a vowel sound → **an**." },
-    { "type": "mcq", "q": "Which is correct?", "options": ["three knifes", "three knives", "three knive", "three knifs"], "answer": 1, "explain": "f / fe → **ves**: knives." },
-    { "type": "mcq", "q": "Which is correct?", "options": ["a uniform", "an uniform", "a uniforms", "an uniforms"], "answer": 0, "explain": "*uniform* starts with a 'y' sound → **a**, and one thing → no -s." },
-    { "type": "gap", "q": "Many ___ (person) use the MRT every day.", "answer": ["people"], "explain": "Irregular: **person → people**." },
-    { "type": "gap", "q": "I need two ___ (watch) for my kids.", "answer": ["watches"], "explain": "Ends in ch → **-es**." },
-    { "type": "gap", "q": "Surabaya and Medan are big ___ (city).", "answer": ["cities"], "explain": "Consonant + y → **-ies**." },
-    { "type": "order", "words": ["an", "egg", "and", "eat", "I", "a", "banana"], "answer": ["I eat an egg and a banana.", "I eat a banana and an egg."], "explain": "**an** egg (vowel sound), **a** banana." },
-    { "type": "fix", "q": "He is a honest man.", "answer": ["He is an honest man.", "He's an honest man."], "explain": "The h in *honest* is silent → **an**." },
-    { "type": "fix", "q": "I brush my tooths every night.", "answer": ["I brush my teeth every night."], "explain": "Irregular: **tooth → teeth**." },
-    { "type": "listen", "task": "type", "say": "She has a cat and two fish.", "explain": "*fish* has the same form for one and many." }
+    {
+      "type": "mcq",
+      "q": "I have ___ idea!",
+      "options": [
+        "a",
+        "an",
+        "—",
+        "two"
+      ],
+      "answer": 1,
+      "explain": "*idea* starts with a vowel sound, so use **an**."
+    },
+    {
+      "type": "mcq",
+      "q": "Which is correct?",
+      "options": [
+        "three knifes",
+        "three knives",
+        "three knive",
+        "three knifs"
+      ],
+      "answer": 1,
+      "explain": "Words with f or fe change to **ves**: knives."
+    },
+    {
+      "type": "mcq",
+      "q": "Which is correct?",
+      "options": [
+        "a uniform",
+        "an uniform",
+        "a uniforms",
+        "an uniforms"
+      ],
+      "answer": 0,
+      "explain": "*uniform* starts with a 'y' sound, so use **a**. It is one thing, so it has no -s."
+    },
+    {
+      "type": "gap",
+      "q": "Many ___ (person) use the MRT every day.",
+      "answer": [
+        "people"
+      ],
+      "explain": "The plural of person is irregular: **people**."
+    },
+    {
+      "type": "gap",
+      "q": "I need two ___ (watch) for my kids.",
+      "answer": [
+        "watches"
+      ],
+      "explain": "The word ends in ch, so add **-es**."
+    },
+    {
+      "type": "gap",
+      "q": "Surabaya and Medan are big ___ (city).",
+      "answer": [
+        "cities"
+      ],
+      "explain": "A consonant comes before the y, so use **-ies**."
+    },
+    {
+      "type": "order",
+      "words": [
+        "an",
+        "egg",
+        "and",
+        "eat",
+        "I",
+        "a",
+        "banana"
+      ],
+      "answer": [
+        "I eat an egg and a banana.",
+        "I eat a banana and an egg."
+      ],
+      "explain": "Egg starts with a vowel sound, so it is **an** egg. Banana takes **a**."
+    },
+    {
+      "type": "fix",
+      "q": "He is a honest man.",
+      "answer": [
+        "He is an honest man.",
+        "He's an honest man."
+      ],
+      "explain": "The h in *honest* is silent, so use **an**."
+    },
+    {
+      "type": "fix",
+      "q": "I brush my tooths every night.",
+      "answer": [
+        "I brush my teeth every night."
+      ],
+      "explain": "The plural of tooth is irregular: **teeth**."
+    },
+    {
+      "type": "listen",
+      "task": "type",
+      "say": "She has a cat and two fish.",
+      "explain": "*fish* has the same form for one and many."
+    }
   ],
   "summary": {
     "en": [
-      "**a / an** = one. **an** before a vowel **sound**: an apple, an hour. **a** before other sounds: a car, a university.",
-      "Jobs need a / an: She's **a** nurse.",
-      "Plural = more than one: add **-s** (books). No a / an with plurals.",
-      "Spelling: **-es** after s, sh, ch, x; consonant + y → **-ies**; f / fe → **-ves**.",
-      "Irregular: men, women, children, people, feet, teeth."
+      "**A** and **an** mean one. Use an before a vowel sound (an apple, an hour) and a before other sounds (a car, a university).",
+      "A job needs a or an: She's **a** nurse.",
+      "For more than one, add **-s** (books). Do not use a or an with a plural.",
+      "Add **-es** after s, sh, ch and x. Consonant and y becomes **-ies**, and f or fe becomes -ves.",
+      "Some plurals are irregular: men, women, children, people, feet, teeth."
     ],
     "id": [
-      "a/an = *sebuah / seekor / seorang*. **an** untuk bunyi vokal (apel, hour).",
-      "Pekerjaan wajib a/an: *I'm a student*, bukan *I'm student*.",
-      "Lebih dari satu wajib **-s**: *two books*, bukan *two book*.",
-      "Ejaan: bus → buses, city → cities, day → days, knife → knives.",
-      "Hafalkan: man → men, child → children, person → people."
+      "*A* dan *an* artinya satu. Pakai **an** untuk kata yang diawali bunyi vokal (apple, hour).",
+      "Pekerjaan harus pakai a atau an: *I'm a student*, bukan *I'm student*.",
+      "Kalau lebih dari satu, tambahkan **-s**: *two books*, bukan *two book*.",
+      "Perhatikan ejaannya: buses, cities, days, knives.",
+      "Hafalkan yang tidak beraturan: men, children, people."
     ]
   }
 });

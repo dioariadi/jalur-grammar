@@ -284,8 +284,8 @@
         const again = el("button", { class: "btn", type: "button", onclick: () => { run(); holder.scrollIntoView(); } }, "Ulangi dengan urutan baru");
         result.replaceChildren(el("div", { class: "result " + (passed ? "pass" : "fail") },
           el("div", { class: "score" }, pct + "%"),
-          el("p", null, el("b", null, passed ? "LULUS. " : "Belum lulus. "), `${ok} dari ${qs.length} benar. Batas lulus ${Math.round(pass * 100)}%.`),
-          el("p", null, passed ? (opts.passMsg || "Lanjut ke materi berikutnya.") : (opts.failMsg || "Baca lagi bagian yang salah (lihat penjelasan di tiap soal), lalu ulangi tes.")),
+          el("p", null, el("b", null, passed ? "Lulus! " : "Belum lulus. "), `${ok} dari ${qs.length} benar. Batas lulus ${Math.round(pass * 100)}%.`),
+          el("p", null, passed ? (opts.passMsg || "Lanjut ke materi berikutnya.") : (opts.failMsg || "Baca penjelasan di soal yang salah, lalu coba tes sekali lagi.")),
           opts.extra ? opts.extra(per) : null, again));
         result.scrollIntoView({ block: "center" });
         if (opts.onDone) opts.onDone({ ok, total: qs.length, passed, per });
@@ -338,7 +338,7 @@
       el("div", { class: "row", style: "margin:0" }, sayBtn(p.a), R("span", p.a)), el("div", { class: "row", style: "margin:0" }, sayBtn(p.b), R("span", p.b)),
       el("div", { class: "pair-diff" }, R("div", p.diff), ...idToggle(p.diff_id))))));
     // 3 mistakes
-    S("hindari", "Hindari salah", "Kesalahan yang paling sering dibuat orang Indonesia.");
+    S("hindari", "Hindari salah", "Kesalahan yang paling sering muncul kalau kita berpikir dalam bahasa Indonesia.");
     arr(d.mistakes).forEach((m) => sec.hindari.append(el("div", { class: "mistake" },
       el("div", { class: "wrong" }, "✗ ", el("s", null, plain(m.wrong))), el("div", { class: "right" }, "✓ ", R("span", m.right)),
       el("div", { class: "why" }, R("div", m.why || ""), ...idToggle(m.why_id)))));
@@ -352,7 +352,7 @@
     S("latihan", "Latihan", "Jawab satu per satu. Penjelasan muncul setelah kamu cek.");
     sec.latihan.append(practice(arr(d.practice)));
     // 7 summary
-    S("ringkasan", "Ringkasan", "Kartu ringkas untuk diingat. Bisa di-screenshot, disalin, atau dicetak.");
+    S("ringkasan", "Ringkasan", "Kartu ringkas buat diingat. Kamu bisa screenshot, salin, atau cetak.");
     const sm = d.summary || {};
     const card = el("div", { class: "summary", id: "summary-card" }, el("h3", null, meta.title),
       el("ul", null, arr(sm.en).map((t) => R("li", t))), ...idToggle(arr(sm.id), "Ringkasan dalam Bahasa Indonesia"),
@@ -384,7 +384,7 @@
     document.body.prepend(topbar());
     root.append(el("section", { class: "hero" }, el("div", { class: "wrap" },
       el("h1", null, "Belajar grammar Inggris, satu stasiun demi satu stasiun."),
-      el("p", { class: "lead" }, `${idx.length} pelajaran dari nol sampai level menengah-atas. Tiap pelajaran menjelaskan polanya, kapan dipakai, latihan dengan suara, lalu tes untuk tahu kamu lulus atau belum.`),
+      el("p", { class: "lead" }, `${idx.length} pelajaran, dari nol sampai level menengah-atas. Di tiap pelajaran kamu belajar polanya dan kapan dipakai, latihan sambil mendengar, lalu ikut tes untuk tahu sudah lulus atau belum.`),
       el("div", { class: "hero-actions" },
         el("a", { class: "btn", href: "unit.html?u=" + idx[0].id }, "Mulai dari pelajaran 1"),
         el("a", { class: "btn ghost", href: "test.html?placement=1" }, "Tes penempatan: cari titik mulaimu")),
@@ -437,7 +437,7 @@
     // placement
     document.title = "Tes penempatan · Jalur Grammar";
     wrap.append(el("h1", null, "Tes penempatan"),
-      el("p", { class: "lead" }, "30 soal, dari yang paling mudah ke yang paling sulit. Kalau tidak tahu, lewati saja: hasilnya akan menyarankan dari mana kamu mulai."), voiceBar());
+      el("p", { class: "lead" }, "30 soal, dari yang paling mudah sampai yang paling sulit. Kalau tidak tahu jawabannya, lewati saja. Di akhir, kamu dapat saran mulai dari level mana."), voiceBar());
     const pick = [];
     for (const L of S.levels) {
       const ids = shuffle(idx.filter((u) => u.level.id === L.id).map((u) => u.id)).slice(0, 14);

@@ -1,218 +1,786 @@
 registerUnit({
   "id": "u073",
-  "hook": "Rina looks up at night: *Look at **the** moon!* There is only one moon, so it's **the** moon. Then she says: *Let's go to **the** cinema after dinner.* But: *I don't watch TV.* Indonesian just says *bulan*, *bioskop*, *TV*. English must choose: **a**, **the**, or nothing.",
-  "hook_id": "Bahasa Indonesia tidak punya *a* atau *the*. Kita cukup bilang *bulan*, *bioskop*, *TV*. Bahasa Inggris harus memilih: **a**, **the**, atau **tanpa kata sandang**. Unit ini membahas kapan kita memakai **the** untuk benda yang hanya ada satu, dan beberapa ungkapan tetap yang harus dihafal.",
+  "hook": "Rina looks up at night: *Look at **the** moon!* There is only one moon, so she says *the* moon. Then she says: *Let's go to **the** cinema after dinner.* But later: *I don't watch TV.* Indonesian says *bulan*, *bioskop* and *TV* with no extra word. English must choose a, the, or nothing.",
+  "hook_id": "Malam-malam Rina melihat ke langit: *Look at the moon!* (lihat bulannya!). Bulan cuma satu, jadi dia pakai *the*. Lalu dia bilang *Let's go to the cinema after dinner* (habis makan malam, kita ke bioskop yuk). Tapi dia juga bilang *I don't watch TV* (aku tidak nonton TV), tanpa *the*. Bahasa Indonesia cukup bilang *bulan*, *bioskop*, *TV*, sedangkan bahasa Inggris harus memilih: **a**, **the**, atau tanpa kata sandang.",
   "explain": [
     {
       "heading": "Quick map: a, the, or nothing?",
-      "en": "**a / an** = one of many, the listener doesn't know which (*a star*). **the** = the listener knows which one, often because **there is only one** (*the sun*). **No article** = a general idea, or a fixed phrase (*have lunch*, *watch TV*, *platform 5*). Indonesian has no articles, so you have to make this choice consciously.",
+      "en": "Use *a* or *an* for one of many, when the listener does not know which one (*a star*). Use **the** when the listener knows which one, often because there is only one (*the sun*). Use no article for a general idea or a fixed phrase, for example *have lunch*. Indonesian has no articles, so you must make this choice each time.",
       "visual": {
         "type": "scene",
         "items": [
-          { "emoji": "⭐", "en": "a star (one of millions)", "id": "sebuah bintang (salah satu dari banyak)" },
-          { "emoji": "☀️", "en": "the sun (only one)", "id": "matahari (hanya satu)" },
-          { "emoji": "🌕", "en": "the moon (only one)", "id": "bulan (hanya satu)" },
-          { "emoji": "🍽️", "en": "have dinner (no article)", "id": "makan malam (tanpa kata sandang)" },
-          { "emoji": "🚉", "en": "platform 5 (no article)", "id": "peron 5 (tanpa kata sandang)" }
+          {
+            "emoji": "⭐",
+            "en": "a star (one of millions)",
+            "id": "sebuah bintang (salah satu dari banyak)"
+          },
+          {
+            "emoji": "☀️",
+            "en": "the sun (only one)",
+            "id": "matahari (hanya satu)"
+          },
+          {
+            "emoji": "🌕",
+            "en": "the moon (only one)",
+            "id": "bulan (hanya satu)"
+          },
+          {
+            "emoji": "🍽️",
+            "en": "have dinner (no article)",
+            "id": "makan malam (tanpa kata sandang)"
+          },
+          {
+            "emoji": "🚉",
+            "en": "platform 5 (no article)",
+            "id": "peron 5 (tanpa kata sandang)"
+          }
         ],
-        "caption": "The sun is a star: the = the only one; a = one of many."
+        "caption": "The sun is a star. The sun is the only one, and a star is one of many."
       },
       "examples": [
-        { "en": "The sun is a star.", "note": "the sun = only one; a star = one of many" },
-        { "en": "We stayed in a small hotel. The hotel was near the beach.", "note": "first mention a, then the (unit 72)" },
-        { "en": "Let's have lunch at the food court.", "note": "lunch = no article" }
+        {
+          "en": "The sun is a star.",
+          "note": "There is only one sun, but a star is one of many."
+        },
+        {
+          "en": "We stayed in a small hotel. The hotel was near the beach.",
+          "note": "The first mention takes a, the second takes the (unit 72)."
+        },
+        {
+          "en": "Let's have lunch at the food court.",
+          "note": "Lunch has no article."
+        }
       ],
-      "id": "Ringkasnya: **a/an** = salah satu dari banyak, pendengar belum tahu yang mana. **the** = pendengar tahu yang mana, sering karena bendanya **hanya ada satu**. **Tanpa kata sandang** = ide umum atau ungkapan tetap. Karena bahasa Indonesia tidak punya kata sandang, kamu harus memilihnya dengan sadar setiap kali."
+      "id": "Ringkasnya begini. **a/an** dipakai untuk salah satu dari banyak benda, dan pendengar belum tahu yang mana. **the** dipakai kalau pendengar tahu yang mana, sering karena bendanya cuma ada satu. Tanpa kata sandang dipakai untuk ide umum atau ungkapan tetap. Bahasa Indonesia tidak punya kata sandang, jadi kamu perlu memilihnya dengan sadar setiap kali."
     },
     {
       "heading": "Only one: the equator, the capital, the best … and the same",
-      "en": "Use **the** when there is **only one** of something in the situation: *the equator*, *the capital of Indonesia*, *the end of the month*, *the top floor*. Use **the** with **superlatives** (*the biggest, the best*), because there is only one 'biggest'. Always say **the same**, never just *same*.",
+      "en": "Use **the** when there is only one of something in the situation: *the equator*, *the capital of Indonesia*, *the end of the month*, *the top floor*. Also use *the* with superlatives (the -est form, like *the biggest*), because only one thing can be the biggest. Always say **the same**, never *same* alone.",
       "form": "**the** + only-one noun  |  **the** + superlative  |  **the same** (as …)",
       "examples": [
-        { "en": "Pontianak is on the equator.", "note": "there is only one equator" },
-        { "en": "Jakarta is the capital of Indonesia.", "note": "a country has one capital" },
-        { "en": "What's the tallest building in the city?", "note": "superlative" },
-        { "en": "Your phone is the same as mine.", "note": "not is same as" }
+        {
+          "en": "Pontianak is on the equator.",
+          "note": "There is only one equator."
+        },
+        {
+          "en": "Jakarta is the capital of Indonesia.",
+          "note": "A country has one capital."
+        },
+        {
+          "en": "What's the tallest building in the city?",
+          "note": "This is a superlative."
+        },
+        {
+          "en": "Your phone is the same as mine.",
+          "note": "Do not say: is same as."
+        }
       ],
-      "id": "Pakai **the** kalau dalam situasi itu bendanya **hanya ada satu**: *the equator* (garis khatulistiwa), *the capital* (ibu kota), *the end of the month* (akhir bulan). Juga dengan **superlatif**: *the best, the biggest* (paling …). Kata *sama* selalu **the same**: *Our shirts are **the same** colour*, bukan *same colour*."
+      "id": "Pakai **the** kalau dalam situasi itu bendanya cuma ada satu, misalnya *the equator* (garis khatulistiwa), *the capital* (ibu kota) atau *the end of the month* (akhir bulan). Kata \"paling\" (*the best, the biggest*) juga selalu pakai *the*. Kata *sama* dalam bahasa Inggris selalu **the same**, tidak pernah *same* saja."
     },
     {
       "heading": "The world around us: the sky, the sea, the ground …",
-      "en": "We normally say **the world, the universe, the sun, the moon, the earth, the sky, the sea, the ground, the country** (= not the city). But **Earth** (no *the*) is fine when you mean the planet, like Mars. And **space** (no *the*) means outer space. *The space* means a specific empty area.",
+      "en": "We normally say **the world, the sun, the moon, the earth, the sky, the sea, the ground**. *The country* means the countryside, not the city. You can say *Earth* with no *the* when you mean the planet, like Mars. *Space* with no *the* means outer space, but *the space* means one specific empty area.",
       "form": "**the** sky / sea / sun / moon / earth / world / ground / country  |  **space** (no the) = outer space",
       "visual": {
         "type": "scene",
         "items": [
-          { "emoji": "🌌", "en": "the sky", "id": "langit" },
-          { "emoji": "🌊", "en": "the sea", "id": "laut" },
-          { "emoji": "🌍", "en": "the earth / the world", "id": "bumi / dunia" },
-          { "emoji": "🌾", "en": "the country (= the countryside)", "id": "pedesaan, desa" },
-          { "emoji": "🟫", "en": "the ground", "id": "tanah, permukaan tanah" },
-          { "emoji": "🚀", "en": "space (no the)", "id": "luar angkasa (tanpa the)" },
-          { "emoji": "🪐", "en": "Mars, Venus, Earth (planet names)", "id": "nama planet (tanpa the)" }
+          {
+            "emoji": "🌌",
+            "en": "the sky",
+            "id": "langit"
+          },
+          {
+            "emoji": "🌊",
+            "en": "the sea",
+            "id": "laut"
+          },
+          {
+            "emoji": "🌍",
+            "en": "the earth / the world",
+            "id": "bumi / dunia"
+          },
+          {
+            "emoji": "🌾",
+            "en": "the country (= the countryside)",
+            "id": "pedesaan, desa"
+          },
+          {
+            "emoji": "🟫",
+            "en": "the ground",
+            "id": "tanah, permukaan tanah"
+          },
+          {
+            "emoji": "🚀",
+            "en": "space (no the)",
+            "id": "luar angkasa (tanpa the)"
+          },
+          {
+            "emoji": "🪐",
+            "en": "Mars, Venus, Earth (planet names)",
+            "id": "nama planet (tanpa the)"
+          }
         ],
-        "caption": "the + nature words; no the for space and planet names."
+        "caption": "Nature words take the. Space and planet names do not."
       },
       "examples": [
-        { "en": "There are no clouds in the sky today.", "note": "not in sky" },
-        { "en": "My grandparents live in the country, not in the city." },
-        { "en": "Astronauts can see Earth from space.", "note": "Earth = planet name; space = outer space" },
-        { "en": "I found a parking space, but the space was too small.", "note": "the space = that specific gap" }
+        {
+          "en": "There are no clouds in the sky today.",
+          "note": "Do not say: in sky."
+        },
+        {
+          "en": "My grandparents live in the country, not in the city."
+        },
+        {
+          "en": "Astronauts can see Earth from space.",
+          "note": "Earth is the planet name, and space means outer space."
+        },
+        {
+          "en": "I found a parking space, but the space was too small.",
+          "note": "The space is that one specific gap."
+        }
       ],
-      "id": "Kata-kata alam ini biasanya memakai **the**: *the sky* (langit), *the sea* (laut), *the ground* (tanah), *the world* (dunia). **the country** = pedesaan, lawan dari kota. **space** tanpa *the* = luar angkasa. Tetapi *the space* = ruang/tempat tertentu (misalnya tempat parkir). Nama planet, termasuk *Earth*, boleh tanpa *the*."
+      "id": "Kata-kata alam seperti *the sky* (langit), *the sea* (laut), *the ground* (tanah) dan *the world* (dunia) biasanya pakai **the**. *The country* artinya pedesaan, lawan dari kota. *Space* tanpa *the* artinya luar angkasa. Tapi *the space* artinya ruang atau tempat tertentu, misalnya tempat parkir. Nama planet, termasuk *Earth*, boleh tanpa *the*."
     },
     {
       "heading": "Habits: the cinema, the theatre, the radio, the internet, but TV",
-      "en": "Some phrases are fixed by habit. We say **go to the cinema / the theatre**, **listen to the radio**, **on the internet**. But we say **watch TV / television** with **no** *the*. *The TV* or *the television* means the TV set (the machine).",
+      "en": "Some phrases are fixed by habit. We say *go to the cinema*, *listen to the radio* and *on the internet*. But we say **watch TV** with no *the*. *The TV* means the TV set, the machine itself.",
       "visual": {
         "type": "scene",
         "items": [
-          { "emoji": "🎬", "en": "go to the cinema", "id": "pergi ke bioskop" },
-          { "emoji": "🎭", "en": "go to the theatre", "id": "pergi ke teater" },
-          { "emoji": "📻", "en": "listen to the radio", "id": "mendengarkan radio" },
-          { "emoji": "🌐", "en": "on the internet", "id": "di internet" },
-          { "emoji": "📺", "en": "watch TV (no the)", "id": "menonton TV (tanpa the)" },
-          { "emoji": "🔌", "en": "turn off the TV (the machine)", "id": "matikan TV-nya (alatnya)" }
+          {
+            "emoji": "🎬",
+            "en": "go to the cinema",
+            "id": "pergi ke bioskop"
+          },
+          {
+            "emoji": "🎭",
+            "en": "go to the theatre",
+            "id": "pergi ke teater"
+          },
+          {
+            "emoji": "📻",
+            "en": "listen to the radio",
+            "id": "mendengarkan radio"
+          },
+          {
+            "emoji": "🌐",
+            "en": "on the internet",
+            "id": "di internet"
+          },
+          {
+            "emoji": "📺",
+            "en": "watch TV (no the)",
+            "id": "menonton TV (tanpa the)"
+          },
+          {
+            "emoji": "🔌",
+            "en": "turn off the TV (the machine)",
+            "id": "matikan TV-nya (alatnya)"
+          }
         ],
-        "caption": "TV as entertainment: no the. The TV set: the."
+        "caption": "TV as entertainment takes no article. The TV set takes the."
       },
       "examples": [
-        { "en": "We went to the cinema on Saturday night." },
-        { "en": "My dad listens to the radio in the car." },
-        { "en": "I don't watch TV much. I watch videos on the internet.", "note": "watch TV, on the internet" },
-        { "en": "Can you turn down the TV? It's too loud.", "note": "the TV = the machine" }
+        {
+          "en": "We went to the cinema on Saturday night."
+        },
+        {
+          "en": "My dad listens to the radio in the car."
+        },
+        {
+          "en": "I don't watch TV much. I watch videos on the internet.",
+          "note": "Watch TV has no article, but on the internet has the."
+        },
+        {
+          "en": "Can you turn down the TV? It's too loud.",
+          "note": "The TV here is the machine."
+        }
       ],
-      "id": "Ini kebiasaan bahasa yang perlu dihafal: **the cinema** (bioskop), **the theatre**, **the radio**, **the internet** memakai *the*. Tetapi **watch TV** tanpa *the*. Kalau maksudnya alat TV-nya (*matikan TV-nya*), pakai *the*: *turn off the TV*."
+      "id": "Bagian ini kebiasaan bahasa, jadi perlu dihafal. *The cinema* (bioskop), *the theatre*, *the radio* dan *the internet* pakai *the*. Tapi \"nonton TV\" bahasa Inggrisnya **watch TV**, tanpa *the*. Kalau yang kamu maksud alat TV-nya, misalnya \"matikan TV-nya\", baru pakai *the*: *turn off the TV*."
     },
     {
-      "heading": "Meals and numbers: have lunch, a big lunch; platform 5, room 214",
-      "en": "Meal names (**breakfast, lunch, dinner**) usually have **no article**: *have breakfast*, *for dinner*. But add **a** when there is an adjective before the meal: *a big breakfast*, *a lovely dinner*. Also, **no article** before a noun + **number or letter**: *platform 5, room 214, page 30, size 42, gate B, vitamin C*.",
+      "heading": "Meals and numbers: have lunch, a big lunch, platform 5, room 214",
+      "en": "Meal names like **breakfast, lunch, dinner** usually have no article: *have breakfast*. If an adjective comes before the meal, add *a*: *a big breakfast*. A noun + a number or letter also has no article, for example *platform 5*, *room 214* or *gate B*.",
       "form": "have + **breakfast / lunch / dinner**  |  have **a** + adjective + meal  |  noun + number (no the)",
       "visual": {
         "type": "table",
-        "headers": ["no article", "with a / an"],
-        "rows": [
-          ["What did you have for breakfast?", "We had **a** quick breakfast."],
-          ["Let's have dinner at home.", "They cooked **a** delicious dinner."],
-          ["Lunch is at 12.", "It was **an** expensive lunch."],
-          ["The train leaves from platform 5.", "—"],
-          ["Open your books at page 30.", "—"]
+        "headers": [
+          "no article",
+          "with a / an"
         ],
-        "caption": "Adjective + meal → a. Noun + number → no article."
+        "rows": [
+          [
+            "What did you have for breakfast?",
+            "We had **a** quick breakfast."
+          ],
+          [
+            "Let's have dinner at home.",
+            "They cooked **a** delicious dinner."
+          ],
+          [
+            "Lunch is at 12.",
+            "It was **an** expensive lunch."
+          ],
+          [
+            "The train leaves from platform 5.",
+            "—"
+          ],
+          [
+            "Open your books at page 30.",
+            "—"
+          ]
+        ],
+        "caption": "An adjective before a meal takes a. A noun with a number takes no article."
       },
       "examples": [
-        { "en": "I usually skip breakfast.", "note": "no article" },
-        { "en": "We had a wonderful dinner at Rina's house.", "note": "adjective → a" },
-        { "en": "Our flight boards at gate 7.", "note": "not the gate 7" },
-        { "en": "Do you have these jeans in size 30?" }
+        {
+          "en": "I usually skip breakfast.",
+          "note": "The meal has no article."
+        },
+        {
+          "en": "We had a wonderful dinner at Rina's house.",
+          "note": "There is an adjective, so use a."
+        },
+        {
+          "en": "Our flight boards at gate 7.",
+          "note": "Do not say: the gate 7."
+        },
+        {
+          "en": "Do you have these jeans in size 30?"
+        }
       ],
-      "id": "Nama waktu makan (**breakfast, lunch, dinner**) biasanya **tanpa kata sandang**: *have lunch*. Kalau ada kata sifat, pakai **a**: *a big lunch* (makan siang besar). Benda + **angka atau huruf** juga **tanpa the**: *platform 5* (peron 5), *room 214* (kamar 214), *page 30*, *gate B*. Jangan tulis *the room 214*."
+      "id": "Nama waktu makan seperti **breakfast, lunch, dinner** biasanya tanpa kata sandang: *have lunch*. Kalau ada kata sifat di depannya, pakai *a*: *a big lunch* (makan siang besar). Benda yang diikuti angka atau huruf juga tanpa *the*, misalnya *platform 5* (peron 5), *room 214* atau *gate B*. Jadi jangan tulis *the room 214*."
     }
   ],
   "when": {
     "uses": [
-      { "en": "There is **only one** of it (in the world or in the situation) → **the**.", "example": "The moon is very bright tonight.", "id": "Hanya **ada satu** → **the**." },
-      { "en": "You use a **superlative** or **same** → **the**.", "example": "This is the best sambal I've ever had.", "id": "**Superlatif** atau *same* → **the**." },
-      { "en": "You talk about **nature words** like sky, sea, ground, country → **the**. Outer **space** → no *the*.", "example": "The children are playing on the ground.", "id": "Kata alam → **the**. Luar angkasa (*space*) → tanpa the." },
-      { "en": "You go to **the cinema / theatre**, listen to **the radio**, use **the internet**, but **watch TV**.", "example": "I heard the news on the radio.", "id": "*the cinema, the radio, the internet*; tetapi *watch TV*." },
-      { "en": "You name a **meal** or a **numbered thing** → no article (unless an adjective comes before the meal: *a big lunch*).", "example": "Meet me at gate 3 after lunch.", "id": "Waktu makan atau benda + angka → **tanpa kata sandang**." }
+      {
+        "en": "When there is only one of it, in the world or in the situation, use **the**.",
+        "example": "The moon is very bright tonight.",
+        "id": "Kalau bendanya cuma ada satu, pakai **the**."
+      },
+      {
+        "en": "When you use a superlative or *same*, use **the**.",
+        "example": "This is the best sambal I've ever had.",
+        "id": "Kalau ada kata \"paling\" atau *same*, pakai **the**."
+      },
+      {
+        "en": "When you name nature words like sky, sea, ground or country, use **the**, but outer space has no *the*.",
+        "example": "The children are playing on the ground.",
+        "id": "Kalau menyebut kata alam, pakai **the**, tapi luar angkasa (*space*) tanpa *the*."
+      },
+      {
+        "en": "When you talk about the cinema, the radio or the internet, use *the*, but say **watch TV**.",
+        "example": "I heard the news on the radio.",
+        "id": "Kalau bicara soal *the cinema, the radio, the internet*, pakai *the*, tapi \"nonton TV\" tetap *watch TV*."
+      },
+      {
+        "en": "When you name a meal or a numbered thing, use no article, unless an adjective comes before the meal: *a big lunch*.",
+        "example": "Meet me at gate 3 after lunch.",
+        "id": "Kalau menyebut waktu makan atau benda dengan nomor, tidak usah pakai kata sandang."
+      }
     ],
-    "signals": ["only one", "-est / the most", "same", "sky / sea / sun / moon / world", "cinema / theatre / radio / internet", "breakfast / lunch / dinner", "platform / room / page / size + number"],
+    "signals": [
+      "only one",
+      "-est / the most",
+      "same",
+      "sky / sea / sun / moon / world",
+      "cinema / theatre / radio / internet",
+      "breakfast / lunch / dinner",
+      "platform / room / page / size + number"
+    ],
     "pairs": [
-      { "a": "The sun is hot today.", "b": "The sun is a star.", "diff": "**the sun** = the only one. **a star** = one of many stars.", "diff_id": "*the sun* = satu-satunya. *a star* = salah satu dari banyak bintang." },
-      { "a": "I watch TV every night.", "b": "Please turn off the TV.", "diff": "Left: TV as an activity → no *the*. Right: **the** machine.", "diff_id": "Kiri: kegiatan menonton → tanpa the. Kanan: alat TV-nya → the." },
-      { "a": "We had lunch at noon.", "b": "We had a big lunch.", "diff": "Meal alone → no article. **Adjective + meal** → *a*.", "diff_id": "Waktu makan saja → tanpa kata sandang. Ada kata sifat → *a*." },
-      { "a": "There are millions of stars in space.", "b": "The space under the bed is full of boxes.", "diff": "Left: outer **space** → no *the*. Right: **the space** = a specific area.", "diff_id": "Kiri: luar angkasa. Kanan: ruang tertentu (di bawah kasur)." }
+      {
+        "a": "The sun is hot today.",
+        "b": "The sun is a star.",
+        "diff": "The first sentence is about the one and only sun. The second calls the sun one of many stars.",
+        "diff_id": "Kalimat pertama membahas matahari, yang cuma satu. Kalimat kedua bilang matahari adalah salah satu dari banyak bintang."
+      },
+      {
+        "a": "I watch TV every night.",
+        "b": "Please turn off the TV.",
+        "diff": "The first sentence is about TV as an activity, so it has no *the*. The second is about the machine.",
+        "diff_id": "Kalimat pertama soal kegiatan menonton, jadi tanpa *the*. Kalimat kedua soal alat TV-nya, jadi pakai *the*."
+      },
+      {
+        "a": "We had lunch at noon.",
+        "b": "We had a big lunch.",
+        "diff": "The meal alone has no article. With an adjective before it, the meal takes *a*.",
+        "diff_id": "Waktu makan saja tidak pakai kata sandang. Begitu ada kata sifat, pakai *a*."
+      },
+      {
+        "a": "There are millions of stars in space.",
+        "b": "The space under the bed is full of boxes.",
+        "diff": "The first sentence is about outer space, so there is no *the*. The second is about one specific area.",
+        "diff_id": "Kalimat pertama membahas luar angkasa. Kalimat kedua membahas satu ruang tertentu, yaitu kolong kasur."
+      }
     ]
   },
   "sim": {
     "title": "Simulation: a, the, or nothing?",
     "intro": "Rina is talking about her trip. Choose the situation and see which article she needs.",
     "controls": [
-      { "name": "sit", "label": "What kind of noun is it?", "options": [
-        { "value": "first", "label": "First mention, one of many" },
-        { "value": "known", "label": "Both people know which one" },
-        { "value": "only", "label": "Only one exists" },
-        { "value": "general", "label": "General idea (all of them)" },
-        { "value": "meal", "label": "A meal" },
-        { "value": "number", "label": "A noun + number" }
-      ] }
+      {
+        "name": "sit",
+        "label": "What kind of noun is it?",
+        "options": [
+          {
+            "value": "first",
+            "label": "First mention, one of many"
+          },
+          {
+            "value": "known",
+            "label": "Both people know which one"
+          },
+          {
+            "value": "only",
+            "label": "Only one exists"
+          },
+          {
+            "value": "general",
+            "label": "General idea (all of them)"
+          },
+          {
+            "value": "meal",
+            "label": "A meal"
+          },
+          {
+            "value": "number",
+            "label": "A noun + number"
+          }
+        ]
+      }
     ],
     "results": {
-      "first": { "en": "We found **a** small café near the beach.", "note": "new, one of many → a", "id": "Kami menemukan sebuah kafe kecil dekat pantai." },
-      "known": { "en": "**The** café had amazing coffee.", "note": "the listener knows which café (we just said it) → the", "id": "Kafe itu kopinya enak sekali." },
-      "only": { "en": "We watched **the** sun go down over **the** sea.", "note": "only one sun; the sea as a nature word → the", "id": "Kami melihat matahari terbenam di atas laut." },
-      "general": { "en": "I love **beaches** and **seafood**.", "note": "general idea, plural or uncountable → no article (unit 75)", "id": "Aku suka pantai dan makanan laut (secara umum)." },
-      "meal": { "en": "We had **dinner** at eight.", "note": "meal name → no article", "id": "Kami makan malam jam delapan." },
-      "number": { "en": "Our room was **room 12**, next to the pool.", "note": "noun + number → no article", "id": "Kamar kami nomor 12, di sebelah kolam renang." }
+      "first": {
+        "en": "We found **a** small café near the beach.",
+        "note": "The café is new to the listener and one of many, so use a.",
+        "id": "Kami menemukan sebuah kafe kecil dekat pantai."
+      },
+      "known": {
+        "en": "**The** café had amazing coffee.",
+        "note": "The listener knows which café, because we said it a moment ago. So use the.",
+        "id": "Kopi di kafe itu enak sekali."
+      },
+      "only": {
+        "en": "We watched **the** sun go down over **the** sea.",
+        "note": "There is only one sun, and the sea is a nature word. So use the.",
+        "id": "Kami melihat matahari terbenam di atas laut."
+      },
+      "general": {
+        "en": "I love **beaches** and **seafood**.",
+        "note": "This is a general idea with a plural and an uncountable noun, so use no article (unit 75).",
+        "id": "Aku suka pantai dan makanan laut."
+      },
+      "meal": {
+        "en": "We had **dinner** at eight.",
+        "note": "This is a meal name, so use no article.",
+        "id": "Kami makan malam jam delapan."
+      },
+      "number": {
+        "en": "Our room was **room 12**, next to the pool.",
+        "note": "A noun with a number takes no article.",
+        "id": "Kamar kami nomor 12, di sebelah kolam renang."
+      }
     }
   },
   "mistakes": [
-    { "wrong": "I love looking at stars in sky.", "right": "I love looking at the stars in **the** sky.", "why": "There is only one sky → **the sky**.", "why_id": "Langit hanya satu → *the sky*. Bahasa Indonesia tidak butuh kata sandang, tapi bahasa Inggris butuh." },
-    { "wrong": "My bag is same colour as yours.", "right": "My bag is **the same** colour as yours.", "why": "Always **the same**.", "why_id": "*sama* selalu **the same**." },
-    { "wrong": "The train leaves from the platform 5.", "right": "The train leaves from **platform 5**.", "why": "Noun + number → no article.", "why_id": "Benda + angka → tanpa *the*." },
-    { "wrong": "I watch the TV every evening.", "right": "I watch **TV** every evening.", "why": "*watch TV* has no article. *The TV* = the machine.", "why_id": "*menonton TV* → *watch TV*, tanpa the." },
-    { "wrong": "We had very nice lunch.", "right": "We had **a** very nice lunch.", "why": "Adjective + meal → **a**.", "why_id": "Kalau ada kata sifat sebelum waktu makan, pakai **a**." }
+    {
+      "wrong": "I love looking at stars in sky.",
+      "right": "I love looking at the stars in **the** sky.",
+      "why": "There is only one sky, so you say **the sky**.",
+      "why_id": "Langit cuma satu, jadi pakai *the sky*. Bahasa Indonesia tidak butuh kata sandang di sini, tapi bahasa Inggris butuh."
+    },
+    {
+      "wrong": "My bag is same colour as yours.",
+      "right": "My bag is **the same** colour as yours.",
+      "why": "*Same* never stands alone. You always say **the same**.",
+      "why_id": "Kata *sama* selalu jadi **the same**, tidak pernah *same* saja."
+    },
+    {
+      "wrong": "The train leaves from the platform 5.",
+      "right": "The train leaves from **platform 5**.",
+      "why": "A noun with a number after it takes no article.",
+      "why_id": "Benda yang diikuti angka tidak pakai *the*."
+    },
+    {
+      "wrong": "I watch the TV every evening.",
+      "right": "I watch **TV** every evening.",
+      "why": "*Watch TV* has no article. *The TV* means the machine.",
+      "why_id": "\"Nonton TV\" itu *watch TV*, tanpa *the*. *The TV* artinya alat TV-nya."
+    },
+    {
+      "wrong": "We had very nice lunch.",
+      "right": "We had **a** very nice lunch.",
+      "why": "The adjective *nice* comes before the meal, so you need **a**.",
+      "why_id": "Ada kata sifat sebelum waktu makan, jadi kamu perlu **a**."
+    }
   ],
   "vocab": [
-    { "word": "the equator", "meaning": "garis khatulistiwa", "example": "Indonesia lies on the equator." },
-    { "word": "the capital", "meaning": "ibu kota", "example": "What's the capital of Japan?" },
-    { "word": "the sky", "meaning": "langit", "example": "The sky is very blue today." },
-    { "word": "the ground", "meaning": "tanah, permukaan tanah", "example": "He fell to the ground." },
-    { "word": "the country", "meaning": "pedesaan", "example": "Life is quieter in the country." },
-    { "word": "space", "meaning": "luar angkasa", "example": "She wants to travel into space." },
-    { "word": "the universe", "meaning": "alam semesta", "example": "The universe is very old." },
-    { "word": "platform", "meaning": "peron", "example": "Go to platform 3." },
-    { "word": "the same", "meaning": "sama", "example": "We go to the same school." },
-    { "word": "planet", "meaning": "planet", "example": "Mars is the planet next to Earth." }
+    {
+      "word": "the equator",
+      "meaning": "garis khatulistiwa",
+      "example": "Indonesia lies on the equator."
+    },
+    {
+      "word": "the capital",
+      "meaning": "ibu kota",
+      "example": "What's the capital of Japan?"
+    },
+    {
+      "word": "the sky",
+      "meaning": "langit",
+      "example": "The sky is very blue today."
+    },
+    {
+      "word": "the ground",
+      "meaning": "tanah, permukaan tanah",
+      "example": "He fell to the ground."
+    },
+    {
+      "word": "the country",
+      "meaning": "pedesaan",
+      "example": "Life is quieter in the country."
+    },
+    {
+      "word": "space",
+      "meaning": "luar angkasa",
+      "example": "She wants to travel into space."
+    },
+    {
+      "word": "the universe",
+      "meaning": "alam semesta",
+      "example": "The universe is very old."
+    },
+    {
+      "word": "platform",
+      "meaning": "peron",
+      "example": "Go to platform 3."
+    },
+    {
+      "word": "the same",
+      "meaning": "sama",
+      "example": "We go to the same school."
+    },
+    {
+      "word": "planet",
+      "meaning": "planet",
+      "example": "Mars is the planet next to Earth."
+    }
   ],
   "listening": [
-    { "task": "type", "say": "The moon goes round the earth." },
-    { "task": "type", "say": "We had lunch at the airport." },
-    { "task": "mcq", "say": "Please turn off the TV.", "q": "What does *the TV* mean here?", "options": ["Television in general.", "The TV set, the machine.", "A TV programme."], "answer": 1, "explain": "*the TV* = the machine." },
-    { "task": "mcq", "say": "Our bus leaves from gate 9.", "q": "Where does the bus leave from?", "options": ["Gate nine.", "Gate five.", "The ninth bus."], "answer": 0 },
-    { "task": "mcq", "say": "It's the same price as last year.", "q": "Has the price changed?", "options": ["Yes, it's higher.", "No, it hasn't changed.", "Yes, it's lower."], "answer": 1, "explain": "*the same* = not different." }
+    {
+      "task": "type",
+      "say": "The moon goes round the earth."
+    },
+    {
+      "task": "type",
+      "say": "We had lunch at the airport."
+    },
+    {
+      "task": "mcq",
+      "say": "Please turn off the TV.",
+      "q": "What does *the TV* mean here?",
+      "options": [
+        "Television in general.",
+        "The TV set, the machine.",
+        "A TV programme."
+      ],
+      "answer": 1,
+      "explain": "*The TV* here means the machine."
+    },
+    {
+      "task": "mcq",
+      "say": "Our bus leaves from gate 9.",
+      "q": "Where does the bus leave from?",
+      "options": [
+        "Gate nine.",
+        "Gate five.",
+        "The ninth bus."
+      ],
+      "answer": 0
+    },
+    {
+      "task": "mcq",
+      "say": "It's the same price as last year.",
+      "q": "Has the price changed?",
+      "options": [
+        "Yes, it's higher.",
+        "No, it hasn't changed.",
+        "Yes, it's lower."
+      ],
+      "answer": 1,
+      "explain": "*The same* means not different."
+    }
   ],
   "practice": [
-    { "type": "mcq", "q": "Jakarta is ___ largest city in Indonesia.", "options": ["a", "the", "—"], "answer": 1, "explain": "Superlative → **the** largest.", "explain_id": "Superlatif → the." },
-    { "type": "mcq", "q": "The sun is ___ star.", "options": ["a", "the", "—"], "answer": 0, "explain": "One of many stars → **a** star.", "explain_id": "Salah satu dari banyak bintang → a." },
-    { "type": "mcq", "q": "I don't often watch ___.", "options": ["the TV", "TV", "a TV"], "answer": 1, "explain": "**watch TV**, no article.", "explain_id": "watch TV tanpa kata sandang." },
-    { "type": "mcq", "q": "What time is ___? I'm hungry.", "options": ["the dinner", "a dinner", "dinner"], "answer": 2, "explain": "Meal name → no article.", "explain_id": "Waktu makan → tanpa kata sandang." },
-    { "type": "gap", "q": "Look! There's a rainbow in ___ sky.", "answer": ["the"], "explain": "**the sky**.", "explain_id": "the sky." },
-    { "type": "gap", "q": "Is your shoe size ___ same as mine?", "answer": ["the"], "explain": "Always **the same**.", "explain_id": "Selalu *the same*." },
-    { "type": "gap", "q": "Let's go to ___ cinema tonight.", "answer": ["the"], "explain": "**go to the cinema**.", "explain_id": "go to the cinema." },
-    { "type": "gap", "q": "We had ___ amazing breakfast at the hotel.", "answer": ["an"], "explain": "Adjective + meal → **an** (amazing starts with a vowel sound).", "explain_id": "Ada kata sifat → a/an. *amazing* diawali bunyi vokal → an." },
-    { "type": "order", "words": ["moon", "the", "goes", "round", "the", "earth"], "answer": ["The moon goes round the earth."], "explain": "Only one moon, only one earth → **the**.", "explain_id": "Hanya satu → the." },
-    { "type": "order", "words": ["my", "room", "is", "on", "the", "floor", "top"], "answer": ["My room is on the top floor."], "explain": "Only one top floor → **the** top floor.", "explain_id": "Lantai paling atas hanya satu → the." },
-    { "type": "fix", "q": "Please open your books at the page 45.", "answer": ["Please open your books at page 45.", "Open your books at page 45."], "explain": "noun + number → no *the*.", "explain_id": "Benda + angka → tanpa the." },
-    { "type": "fix", "q": "My parents live in country, far from the city.", "answer": ["My parents live in the country, far from the city."], "explain": "**the country** = the countryside.", "explain_id": "*the country* = pedesaan." },
-    { "type": "mcq", "q": "Choose the correct sentence.", "options": ["There are billions of stars in the space.", "There are billions of stars in space.", "There are billions of stars in a space."], "answer": 1, "explain": "Outer space → **space**, no article.", "explain_id": "Luar angkasa → space, tanpa the." }
+    {
+      "type": "mcq",
+      "q": "Jakarta is ___ largest city in Indonesia.",
+      "options": [
+        "a",
+        "the",
+        "—"
+      ],
+      "answer": 1,
+      "explain": "*Largest* is a superlative, so use **the**.",
+      "explain_id": "*Largest* artinya \"paling besar\", jadi pakai **the**."
+    },
+    {
+      "type": "mcq",
+      "q": "The sun is ___ star.",
+      "options": [
+        "a",
+        "the",
+        "—"
+      ],
+      "answer": 0,
+      "explain": "The sun is one of many stars, so use **a**.",
+      "explain_id": "Matahari salah satu dari banyak bintang, jadi pakai **a**."
+    },
+    {
+      "type": "mcq",
+      "q": "I don't often watch ___.",
+      "options": [
+        "the TV",
+        "TV",
+        "a TV"
+      ],
+      "answer": 1,
+      "explain": "We say **watch TV**, with no article.",
+      "explain_id": "\"Nonton TV\" itu **watch TV**, tanpa kata sandang."
+    },
+    {
+      "type": "mcq",
+      "q": "What time is ___? I'm hungry.",
+      "options": [
+        "the dinner",
+        "a dinner",
+        "dinner"
+      ],
+      "answer": 2,
+      "explain": "This is a meal name, so use no article: **dinner**.",
+      "explain_id": "Ini nama waktu makan, jadi tanpa kata sandang: **dinner**."
+    },
+    {
+      "type": "gap",
+      "q": "Look! There's a rainbow in ___ sky.",
+      "answer": [
+        "the"
+      ],
+      "explain": "There is only one sky, so use **the**.",
+      "explain_id": "Langit cuma satu, jadi pakai **the**."
+    },
+    {
+      "type": "gap",
+      "q": "Is your shoe size ___ same as mine?",
+      "answer": [
+        "the"
+      ],
+      "explain": "*Same* always comes with **the**.",
+      "explain_id": "*Same* selalu didahului **the**."
+    },
+    {
+      "type": "gap",
+      "q": "Let's go to ___ cinema tonight.",
+      "answer": [
+        "the"
+      ],
+      "explain": "We say *go to* **the** *cinema*.",
+      "explain_id": "Ke bioskop dalam bahasa Inggris selalu *go to* **the** *cinema*."
+    },
+    {
+      "type": "gap",
+      "q": "We had ___ amazing breakfast at the hotel.",
+      "answer": [
+        "an"
+      ],
+      "explain": "There is an adjective before the meal, and *amazing* starts with a vowel sound. So use **an**.",
+      "explain_id": "Ada kata sifat sebelum waktu makan, dan *amazing* diawali bunyi vokal. Jadi pakai **an**."
+    },
+    {
+      "type": "order",
+      "words": [
+        "moon",
+        "the",
+        "goes",
+        "round",
+        "the",
+        "earth"
+      ],
+      "answer": [
+        "The moon goes round the earth."
+      ],
+      "explain": "There is only one moon and one earth, so both take **the**.",
+      "explain_id": "Bulan dan bumi cuma satu, jadi keduanya pakai **the**."
+    },
+    {
+      "type": "order",
+      "words": [
+        "my",
+        "room",
+        "is",
+        "on",
+        "the",
+        "floor",
+        "top"
+      ],
+      "answer": [
+        "My room is on the top floor."
+      ],
+      "explain": "A building has only one top floor, so use **the** top floor.",
+      "explain_id": "Lantai paling atas cuma satu, jadi pakai **the**."
+    },
+    {
+      "type": "fix",
+      "q": "Please open your books at the page 45.",
+      "answer": [
+        "Please open your books at page 45.",
+        "Open your books at page 45."
+      ],
+      "explain": "*Page* has a number after it, so drop *the*.",
+      "explain_id": "*Page* diikuti angka, jadi *the* dihapus."
+    },
+    {
+      "type": "fix",
+      "q": "My parents live in country, far from the city.",
+      "answer": [
+        "My parents live in the country, far from the city."
+      ],
+      "explain": "*The country* here means the countryside, so you need **the**.",
+      "explain_id": "*The country* di sini artinya pedesaan, jadi perlu **the**."
+    },
+    {
+      "type": "mcq",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "There are billions of stars in the space.",
+        "There are billions of stars in space.",
+        "There are billions of stars in a space."
+      ],
+      "answer": 1,
+      "explain": "This is outer space, so use **space** with no article.",
+      "explain_id": "Ini luar angkasa, jadi pakai **space** tanpa kata sandang."
+    }
   ],
   "test": [
-    { "type": "mcq", "q": "Medan is not ___ capital of Indonesia.", "options": ["a", "the", "—", "an"], "answer": 1, "explain": "A country has one capital → **the**." },
-    { "type": "mcq", "q": "I read about it on ___.", "options": ["internet", "the internet", "an internet", "internets"], "answer": 1, "explain": "**on the internet**." },
-    { "type": "gap", "q": "We sat on ___ ground and ate our sandwiches.", "answer": ["the"], "explain": "**the ground**." },
-    { "type": "gap", "q": "Can you tell me ___ best way to get to Kota Tua?", "answer": ["the"], "explain": "Superlative → **the best**." },
-    { "type": "mcq", "q": "Her flight leaves from ___.", "options": ["the gate 12", "gate 12", "a gate 12"], "answer": 1, "explain": "noun + number → **gate 12**, no article." },
-    { "type": "order", "words": ["is", "your", "hair", "the", "same", "colour", "as", "your", "mother's"], "answer": ["Is your hair the same colour as your mother's?", "Your hair is the same colour as your mother's."], "explain": "**the same** colour as." },
-    { "type": "fix", "q": "My grandfather listens to radio every morning.", "answer": ["My grandfather listens to the radio every morning."], "explain": "**listen to the radio**." },
-    { "type": "fix", "q": "We had very big dinner last night.", "answer": ["We had a very big dinner last night."], "explain": "Adjective + meal → **a**." },
-    { "type": "listen", "task": "type", "say": "There are no clouds in the sky.", "explain": "**the sky**." },
-    { "type": "mcq", "q": "Which sentence is correct?", "options": ["We live on same street.", "We live on the same street.", "We live on a same street."], "answer": 1, "explain": "Always **the same**." }
+    {
+      "type": "mcq",
+      "q": "Medan is not ___ capital of Indonesia.",
+      "options": [
+        "a",
+        "the",
+        "—",
+        "an"
+      ],
+      "answer": 1,
+      "explain": "A country has only one capital, so use **the**."
+    },
+    {
+      "type": "mcq",
+      "q": "I read about it on ___.",
+      "options": [
+        "internet",
+        "the internet",
+        "an internet",
+        "internets"
+      ],
+      "answer": 1,
+      "explain": "We always say *on* **the internet**."
+    },
+    {
+      "type": "gap",
+      "q": "We sat on ___ ground and ate our sandwiches.",
+      "answer": [
+        "the"
+      ],
+      "explain": "We always say **the ground**."
+    },
+    {
+      "type": "gap",
+      "q": "Can you tell me ___ best way to get to Kota Tua?",
+      "answer": [
+        "the"
+      ],
+      "explain": "*Best* is a superlative, so use **the best**."
+    },
+    {
+      "type": "mcq",
+      "q": "Her flight leaves from ___.",
+      "options": [
+        "the gate 12",
+        "gate 12",
+        "a gate 12"
+      ],
+      "answer": 1,
+      "explain": "*Gate* has a number after it, so use **gate 12** with no article."
+    },
+    {
+      "type": "order",
+      "words": [
+        "is",
+        "your",
+        "hair",
+        "the",
+        "same",
+        "colour",
+        "as",
+        "your",
+        "mother's"
+      ],
+      "answer": [
+        "Is your hair the same colour as your mother's?",
+        "Your hair is the same colour as your mother's."
+      ],
+      "explain": "We say **the same** colour *as*."
+    },
+    {
+      "type": "fix",
+      "q": "My grandfather listens to radio every morning.",
+      "answer": [
+        "My grandfather listens to the radio every morning."
+      ],
+      "explain": "We always say *listen to* **the radio**."
+    },
+    {
+      "type": "fix",
+      "q": "We had very big dinner last night.",
+      "answer": [
+        "We had a very big dinner last night."
+      ],
+      "explain": "There is an adjective before the meal, so use **a**."
+    },
+    {
+      "type": "listen",
+      "task": "type",
+      "say": "There are no clouds in the sky.",
+      "explain": "There is only one sky, so we say **the sky**."
+    },
+    {
+      "type": "mcq",
+      "q": "Which sentence is correct?",
+      "options": [
+        "We live on same street.",
+        "We live on the same street.",
+        "We live on a same street."
+      ],
+      "answer": 1,
+      "explain": "*Same* always comes with **the**."
+    }
   ],
   "summary": {
     "en": [
-      "**the** when there is only one: *the sun, the moon, the equator, the capital*.",
-      "**the** + superlative (*the best*), and always **the same**.",
-      "**the sky / sea / ground / world / country**; but **space** and planet names (*Earth, Mars*) without *the*.",
-      "**the cinema / theatre / radio / internet**, but **watch TV**.",
-      "No article: **breakfast / lunch / dinner** (but *a big lunch*), **platform 5, room 214, page 30**."
+      "Use **the** when there is only one: *the sun*, *the equator*.",
+      "Use *the* with a superlative (*the best*), and always say **the same**.",
+      "Say *the sky*, *the sea* and *the ground*, but *space* and *Earth* have no *the*.",
+      "Say *the cinema*, *the radio* and *the internet*, but **watch TV**.",
+      "Meals and numbered things have no article: *have lunch*, *platform 5*. But say *a big lunch*."
     ],
     "id": [
-      "Bahasa Indonesia tidak punya kata sandang; bahasa Inggris wajib memilih.",
-      "Hanya ada satu → **the**: *the moon, the sky*.",
-      "*sama* = **the same**; *paling* = **the** + -est.",
-      "*watch TV* tanpa the, tetapi *the radio, the cinema, the internet*.",
+      "Bahasa Indonesia tidak punya kata sandang, tapi bahasa Inggris wajib memilih.",
+      "Kalau bendanya cuma satu, pakai **the**: *the moon*, *the sky*.",
+      "*Sama* jadi **the same**, dan \"paling\" selalu pakai *the*.",
+      "*Watch TV* tanpa *the*, tapi *the radio*, *the cinema* dan *the internet* pakai *the*.",
       "Tanpa kata sandang: *have lunch*, *platform 5*, *room 214*."
     ]
   }

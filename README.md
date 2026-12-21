@@ -1,0 +1,41 @@
+# Jalur Grammar
+
+An interactive English grammar course for Indonesian learners, from absolute beginner (A1) to upper-intermediate (B2). It has 155 lessons in 25 modules over 3 levels. There are no accounts and nothing to install.
+
+Each lesson has eight steps:
+
+1. **Pahami**: the pattern and examples with audio
+2. **Kapan dipakai**: when to use it, signal words, minimal pairs, a simulation
+3. **Hindari salah**: the mistakes Indonesian speakers make most often
+4. **Kosakata**: vocabulary with audio
+5. **Dengar**: dictation and listening questions
+6. **Latihan**: practice; answers are checked one by one
+7. **Ringkasan**: a summary card to screenshot, copy or print
+8. **Tes unit**: 10 questions; you pass at 80%
+
+Every explanation has a "Jelaskan dalam Bahasa Indonesia" button. Each module also has a mixed module test, and there is a 30-question placement test that suggests where to start.
+
+Lessons u001–u145 follow the topic order of *English Grammar in Use* (Murphy, 5th edition). Each lesson page shows the matching unit and PDF page so you can study with the book. All explanations, examples and exercises on the site were written for it. Lessons s01–s10 are extra starter lessons that are not in the book.
+
+## Run it locally
+
+```bash
+python3 -m http.server 8765
+```
+
+Then open http://localhost:8765. You can also open `index.html` directly from disk.
+
+## Publish on GitHub Pages
+
+1. Create a new repository on GitHub and push this folder to it.
+2. In the repository, go to **Settings → Pages**. Set **Source** to *Deploy from a branch*, then choose `main` and `/ (root)`.
+3. After a minute the site is live at `https://<username>.github.io/<repository>/`.
+
+## Files
+
+- `index.html`, `unit.html?u=<id>`, `test.html`: the pages. All rendering is in `assets/app.js`.
+- `data/syllabus.js`: the course order.
+- `data/units/<id>.js`: one file per lesson. The format is in `CONTENT_GUIDE.md`.
+- `tools/validate.py`: checks every lesson file. Run it before you publish.
+
+Audio uses the browser's built-in text-to-speech. It works best in Chrome, Edge and Safari.

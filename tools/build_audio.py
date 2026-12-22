@@ -32,7 +32,7 @@ wijayas wɪdʒˈaɪəz|merdeka mədˈeɪkə|bunaken buːnˈɑːkən|yusuf jˈuː
 aceh ˈɑːtʃeɪ|maninjau mənˈɪndʒaʊ|gorengan ɡɔːɹˈɛŋən|kapuas kˈɑːpuːəs|uduk ˈuːdʊk|parangtritis pˌɑːɹɑːŋtɹˈiːtɪs|borobudur bˌɒɹəbʊdˈʊə|gili ɡˈiːli|delapan dəlˈɑːpɑːn
 gadjah ɡˈɑːdʒə|rian ɹˈiːən|rinca ɹˈɪntʃə|ngurah ŋˈʊəɹə|setengah sətˈɛŋə|labuan lˌɑːbuːˈɑːn|purwakarta pˌʊəwəkˈɑːtə|martapura mˌɑːtəpˈʊəɹə|merapi məɹˈɑːpi
 mochi mˈəʊtʃi|tini tˈiːni|chairil tʃˈaɪɹɪl|maldives mˈɔːldiːvz|dubai duːbˈaɪ|gobi ɡˈəʊbi|monas mˈəʊnɑːs|angklung ˈɑːŋklʊŋ|nasi nˈɑːsi|batik bətˈiːk|sate sˈɑːteɪ
-rupiah ɹuːpˈiːə|es ˈɛs|sambal sˈɑːmbəl|jogja dʒˈɒɡdʒə|jepara dʒəpˈɑːɹə|shh ʃˈː|hendra hˈɛndɹə|wulan wˈuːlɑːn|anwar ˈɑːnwɑː|raka ɹˈɑːkə|mall mˈɔːl|malls mˈɔːlz|ana ˈanə|pontianak pˌɒntiˈɑːnak|tari tˈɑːɹi
+rupiah ɹuːpˈiːə|es ˈɛs|sambal sˈɑːmbəl|jogja dʒˈɒɡdʒə|jepara dʒəpˈɑːɹə|shh ʃˈː|hendra hˈɛndɹə|wulan wˈuːlɑːn|anwar ˈɑːnwɑː|raka ɹˈɑːkə|durian dˈʊəɹiən|durians dˈʊəɹiənz|orangutan ɔːɹˈæŋʊtæn|orangutans ɔːɹˈæŋʊtænz|soggy sˈɒɡi|mall mˈɔːl|malls mˈɔːlz|ana ˈanə|pontianak pˌɒntiˈɑːnak|tari tˈɑːɹi
 """.strip().splitlines() for k, v in [e.split(" ", 1) for e in line.split("|")]}
 CLOSE_ADJ = re.compile(r"close (friends?|relationship)|(was|were|is|are|so|very|too|quite) close\b")
 READ_PAST = {"Rina read a novel while Bayu played games.", "I read a novel last night.", "I read about it in the newspaper.", "I read about it in the Jakarta Post.", "Rina read the whole book in one night.", "I read each of the reports."}
@@ -186,7 +186,7 @@ WORDS = None
 
 
 def plain_words(t):
-    t = t.lower().replace("’", "'").replace("é", "e").replace("licence", "license").replace("practise", "practice").replace("chillies", "chilies").replace("per cent", "%").replace("%", " percent ").replace("used to", "use to")
+    t = t.lower().replace("’", "'").replace("é", "e").replace("licence", "license").replace("practise", "practice").replace("chillies", "chilies").replace("per cent", "%").replace("%", " percent ").replace("used to", "use to").replace("learnt", "learned").replace("cosy", "cozy").replace("neighbour's", "neighbours").replace("neighbor's", "neighbors").replace("doctor's", "doctors").replace("queue", "q").replace("tailor", "taylor").replace("steal", "steel").replace("warn", "worn").replace("thousand and", "thousand")
     t = re.sub(r"(\d) ?km\b", r"\1 kilometers", re.sub(r"(\d) ?([ap])\.?m\b\.?", r"\1 \2m", t)); t = re.sub(r"[-–—/]", " ", t); t = re.sub(r"[^a-z0-9' ]", " ", re.sub(r"(?<=\d)[:.,](?=\d)", "", t)); t = " " + re.sub(r"\s+", " ", t) + " "
     for a, b in SAME: t = re.sub(rf"(?<= )({a})(?= )", b, t)
     t = re.sub(r"n't(?= )", " not", t); t = re.sub(r"'(s|d|ll|ve|re|m)(?= )", "", t.replace("'re ", " are ").replace("'ll ", " will ").replace("'ve ", " have "))
@@ -201,7 +201,7 @@ def matcher(text):
     names = {re.sub(r"'s$|'d$|'ll$", "", w).lower() for w in re.findall(r"[A-Z][a-z]+(?:'[a-z]+)?", text)}
     names = {w for w in names if w in SAY or w not in WORDS or w in NAMES or w in {"rose", "mark"}} | {w for w in re.findall(r"[a-z]+", text.lower()) if w in SAY}
     out = []
-    for w in plain_words(text): out.append(r"[a-z]{1,16}" if w in names else r"[a-z0-9]{1,30}" if w in NUMW or re.search(r"\d", w) else re.escape(w))
+    for w in plain_words(text): out.append(r"[a-z]{1,16}" if w in names else r"[a-z0-9']{1,30}" if w in NUMW or re.search(r"\d", w) else re.escape(w))
     return re.compile("".join(out))
 
 

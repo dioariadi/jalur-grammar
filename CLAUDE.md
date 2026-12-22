@@ -23,8 +23,9 @@ Static English-grammar course for Indonesian learners, published on GitHub Pages
 - Celebration on a pass: confetti, count-up and the line to the next station. Motion respects `prefers-reduced-motion` and the learner's own switch. Sound is off until the learner turns it on.
 - Typed answers: `words()` in app.js treats full and short forms as equal (we are / we're), but not in question tags (hasn't she). Dictation also ignores commas, hyphens and digits versus number words. `diffText()` names the missing or wrong word.
 - Default voice is British, because the course follows British English.
-- Audio: one file per sentence, `audio/<2 letters>/<key>.mp3`. The key comes from `audioKey()` in app.js, so any change to a spoken sentence needs a new recording: `list_speech.js`, then `build_audio.py make`, then `prune`. Run the Python tool with `~/lemo-opuscar/.venv/bin/python`.
-- `build_audio.py` holds the pronunciation of Indonesian names, *used to*, *read*, years and times, and the list of two-person conversations. Each recording is checked by a speech recogniser. Doubtful ones are in `_work/voice/doubt_*.jsonl`.
+- Audio: one file per sentence, `audio/<2 letters>/<key>.mp3`, two Google Cloud voices: E = `en-GB-Neural2-C` (main), G = `en-GB-Chirp3-HD-Algieba` (second speaker). The key comes from `audioKey()` in app.js, so any change to a spoken sentence needs a new recording: `list_speech.js`, `google_voice.py make`, `check_audio.py`, `google_voice.py install`. Use `~/lemo-opuscar/.venv/bin/python`.
+- Google Cloud: only through the gcloud profile `jalur-grammar` (the personal account), never the default work login. `google_voice.py` counts characters and stops at 900,000 a month, under the free 1,000,000. A full recording costs about 303,000.
+- `build_audio.py` decides how a sentence is read (names, *read*, years, times, who speaks). Its Kokoro voices were dropped on 2026-12-22 because final consonants got an extra vowel ("studen-te"). `check_audio.py` tests the words and the length of that tail.
 - A wrong example never has a sound button: use ✘ in a simulation, or `wrong: "b"` in a pair.
 - Prose follows `WRITING_STYLE.md`. Edit prose through `tools/prose.py`, which cannot touch questions or answers.
 - After changing app.js, style.css, syllabus.js or glossary.js, raise `?v=` in all four HTML files.

@@ -158,7 +158,7 @@
       const vs = this.voices.filter((v) => v.lang.replace("_", "-").toLowerCase().startsWith(want));
       return vs.find((v) => /natural|premium|enhanced|samantha|daniel|google/i.test(v.name)) || vs[0] || this.voices[0] || null;
     },
-    // British = the recordings in audio/ (voices Emma and George). American, or a missing file = the voice of this device.
+    // British = the recordings in audio/ (two Google Cloud voices). American, or a missing file = the voice of this device.
     player: null, turn: 0,
     say(text, btn) {
       const turn = ++this.turn, off = () => btn && btn.classList.remove("playing", "loading");
@@ -367,7 +367,7 @@
   }
 
   const footer = () => el("footer", { class: "site" }, el("div", { class: "wrap" },
-    "Materi, contoh, dan soal ditulis khusus untuk situs ini. Suaranya dibuat dengan AI (Kokoro), bukan rekaman orang."));
+    "Materi, contoh, dan soal ditulis khusus untuk situs ini. Suaranya dibuat dengan AI dari Google Cloud, bukan rekaman orang."));
 
   // ---------- visuals ----------
   function timeline(v) {

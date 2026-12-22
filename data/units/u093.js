@@ -187,13 +187,13 @@ registerUnit({
         "a": "The man who helped me was kind.",
         "b": "The man I helped was kind.",
         "diff": "On the left, *who* is the subject (the man helped), so you keep it. On the right, it is the object (I helped the man), so you can drop it.",
-        "diff_id": "Di kiri, *who* jadi subjek, jadi wajib ada. Di kanan, dia objek, jadi boleh dibuang."
+        "diff_id": "Di kalimat pertama, *who* jadi subjek, jadi harus ada. Di kalimat kedua, *who* jadi objek, jadi boleh dibuang."
       },
       {
         "a": "the photo I took",
         "b": "the photo I took it",
-        "diff": "The right sentence is wrong. Do not repeat the object with *it*.",
-        "diff_id": "Kalimat kanan salah. Objeknya jangan diulang dengan *it*."
+        "diff": "The second sentence is wrong. Do not repeat the object with *it*.",
+        "diff_id": "Kalimat kedua salah. Objeknya jangan diulang dengan *it*."
       },
       {
         "a": "the café we met at",

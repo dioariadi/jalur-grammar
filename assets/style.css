@@ -310,3 +310,11 @@ p.gloss{font-size:1.1rem;margin:-6px 0 14px}
 .row > :last-child{min-width:0}
 .voice-bar{margin-bottom:14px}
 main,.step,.block,.visual{min-width:0;overflow-wrap:break-word}
+@media (max-width:370px){ .brand-mark{display:none} .topbar .wrap{gap:4px} .topbar nav a{padding:6px 6px;font-size:.82rem} }
+.fb-id{margin-top:6px}
+.fb-en{margin-top:8px;padding-top:8px;border-top:1px solid rgba(26,34,56,.15);color:var(--ink-soft)}
+.sim .sim-how{opacity:.85;font-size:.95rem}
+/* with Indonesian on, the explanation sits right under the English text, before the table and examples */
+body.lang-id #pahami .block{display:flex;flex-direction:column}
+body.lang-id #pahami .block > .id-text{order:1;margin-bottom:6px}
+body.lang-id #pahami .block > .formula,body.lang-id #pahami .block > .visual,body.lang-id #pahami .block > .examples{order:2}

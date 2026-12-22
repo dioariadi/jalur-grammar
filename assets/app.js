@@ -71,7 +71,7 @@
     if (id[0] !== "u") return { short: "Pelajaran tambahan", long: "pelajaran tambahan untuk pemula, tidak ada di buku Murphy." };
     const n = +id.slice(1);
     return { n, short: `Murphy Unit ${n} · PDF hal. ${2 * n + 12}–${2 * n + 13}`,
-      long: `Murphy, English Grammar in Use (5th ed.), Unit ${n}, PDF hal. ${2 * n + 12}–${2 * n + 13} (halaman buku ${2 * n}–${2 * n + 1}).` };
+      long: `Murphy, English Grammar in Use (5th ed.), Unit ${n}. Halaman ${2 * n}–${2 * n + 1} di buku cetak, atau halaman ${2 * n + 12}–${2 * n + 13} kalau kamu membuka file PDF-nya.` };
   }
 
   // ---------- course index ----------
@@ -129,12 +129,13 @@
     return [b, box];
   }
   // One switch for every Indonesian explanation on the page. The choice is remembered on this device.
-  const Pref = { get() { try { return localStorage.getItem("jg-id") === "1"; } catch (e) { return false; } }, set(v) { try { localStorage.setItem("jg-id", v ? "1" : "0"); } catch (e) {} } };
-  function idAll() {
+  const Pref = { get() { try { return localStorage.getItem("jg-id"); } catch (e) { return null; } }, set(v) { try { localStorage.setItem("jg-id", v ? "1" : "0"); } catch (e) {} } };
+  // Until the learner chooses, Level 1 shows the Indonesian explanations and higher levels hide them.
+  function idAll(level) {
     const b = el("button", { class: "id-all", type: "button" });
     const draw = (on) => { document.body.classList.toggle("lang-id", on); b.setAttribute("aria-pressed", on); b.textContent = on ? "Sembunyikan penjelasan bahasa Indonesia" : "Tampilkan semua penjelasan bahasa Indonesia"; };
     b.onclick = () => { const on = !document.body.classList.contains("lang-id"); Pref.set(on); draw(on); };
-    draw(Pref.get());
+    draw(Pref.get() === null ? level === "L1" : Pref.get() === "1");
     return b;
   }
   function topbar() {
@@ -216,7 +217,8 @@
       return el("div", { class: "ctrl" }, el("div", { class: "ctrl-label" }, c.label), el("div", { class: "opts" }, btns));
     });
     draw();
-    return el("div", { class: "sim block" }, R("h3", "🎛️ " + (v.title || "Simulasi")), v.intro ? R("p", v.intro) : null, ctrls, out);
+    return el("div", { class: "sim block" }, R("h3", (v.title || "Simulasi").replace(/^Simulation:\s*/i, "").replace(/^./, (c) => c.toUpperCase())),
+      el("p", { class: "sim-how", lang: "id" }, "Simulasi: ganti pilihannya, lalu lihat kalimatnya berubah. Catatan di bawah kalimat menjelaskan alasannya."), v.intro ? R("p", v.intro) : null, ctrls, out);
   }
   function visual(v) {
     if (!v) return null;
@@ -285,8 +287,8 @@
       fb.className = "fb show " + (ok ? "ok" : "no"); fb.replaceChildren();
       fb.append(el("div", null, ok ? "✓ Benar. " : blank ? "Belum dijawab. " : "✗ Belum tepat. ", ok ? null : el("span", null, "Jawaban: ", R("span", item._right, { class: "ans" }))));
       if (item.type === "listen") fb.append(el("div", null, "Audio: ", el("i", null, plain(item.say))));
-      if (item.explain) fb.append(R("div", item.explain));
-      fb.append(...idToggle(item.explain_id, null, true)); // feedback opens in Indonesian: the learner needs it right now
+      if (item.explain_id) fb.append(R("div", item.explain_id, { class: "fb-id", lang: "id" })); // Indonesian first: the learner needs it right now
+      if (item.explain) fb.append(R("div", item.explain, { class: "fb-en", lang: "en" }));
       if (cb) cb(ok);
       return ok;
     }
@@ -360,7 +362,7 @@
       el("h1", null, el("span", { class: "tag" }, meta.level.cefr), meta.title),
       el("p", { class: "gloss", lang: "id" }, meta.gloss),
       d && d.hook ? R("p", d.hook, { class: "hook" }) : null, d ? idToggle(d.hook_id, "Situasinya dalam Bahasa Indonesia") : null,
-      el("div", { class: "hero-tools" }, idAll(), voiceBar()), termBox(id),
+      el("div", { class: "hero-tools" }, idAll(meta.level.id), voiceBar()), termBox(id),
       el("p", { class: "pdf-ref" }, "Referensi buku (opsional): " + pdfRef(id).long)));
     root.append(hero);
     if (!d) { root.append(el("div", { class: "wrap" }, el("p", { class: "notice" }, "Materi pelajaran ini belum tersedia."))); return; }
@@ -443,7 +445,7 @@
     root.append(el("section", { class: "wrap" }, searchBox(idx)));
     const map = el("div", { class: "wrap", id: "peta" }, el("div", { class: "map-intro" }, el("h2", null, "Peta belajar"),
       el("p", null, "Ada 3 level. Tiap level berisi beberapa modul, dan tiap modul berisi beberapa pelajaran. Kerjakan berurutan, atau langsung ke topik yang kamu butuhkan."),
-      el("p", { class: "fine" }, "A1 sampai B2 adalah skala kemampuan bahasa yang dipakai di seluruh dunia (CEFR). Label kecil seperti “Murphy 12” menunjuk nomor unit di buku English Grammar in Use, kalau kamu punya bukunya.")));
+      el("p", { class: "fine" }, "A1 sampai B2 adalah skala kemampuan bahasa yang dipakai di seluruh dunia (CEFR). Label kecil seperti “Murphy 12” menunjuk nomor unit di buku English Grammar in Use, kalau kamu punya bukunya. Urutan pelajaran di sini berbeda dari buku, jadi untuk mencari unit tertentu, ketik “murphy 12” di kotak Cari topik.")));
     S.levels.forEach((L) => {
       const sec = el("section", { class: "level", style: `--line:${L.color}` },
         el("div", { class: "level-head" }, el("h2", null, L.name), el("span", { class: "cefr" }, L.cefr), el("p", null, L.blurb)));
@@ -477,7 +479,7 @@
   }
   function search(raw, idx) {
     const q = low(raw).replace(/[?.!]+$/, ""), score = {};
-    if (!q) return { terms: [], lessons: [] };
+    if (!q) return { terms: [], strong: 0, lessons: [] };
     const add = (id, n) => (score[id] = Math.max(score[id] || 0, n));
     const num = q.match(/^(murphy|unit|pelajaran|lesson)? ?(\d{1,3})$/);
     if (num) idx.forEach((u) => { const book = u.id[0] === "u" && +u.id.slice(1) === +num[2];
@@ -490,7 +492,7 @@
     const words = q.split(" "), all = (t) => words.every((w) => hit(t, w));
     idx.forEach((u) => { const [head, body] = (window.SEARCH || {})[u.id] || ["", ""];
       if (all(low(u.title))) add(u.id, 60); if (all(low(u.gloss))) add(u.id, 55); if (all(head)) add(u.id, 40); if (hit(body, q)) add(u.id, q.includes(" ") && (" | " + body + " | ").includes(" | " + q + " | ") ? (u.module.id === "M24" ? 78 : 65) : 25); });
-    return { terms: terms.slice(0, 2), lessons: idx.filter((u) => score[u.id]).sort((a, b) => score[b.id] - score[a.id] || a.no - b.no) };
+    return { terms: terms.slice(0, 2), strong: idx.filter((u) => score[u.id] >= 40).length, lessons: idx.filter((u) => score[u.id]).sort((a, b) => score[b.id] - score[a.id] || a.no - b.no) };
   }
   const termCard = (g) => el("div", { class: "term-card" }, el("div", null, el("b", null, g.term), " · " + g.id), R("p", g.def, { lang: "id" }), R("p", g.ex, { class: "term-ex" }));
   function searchBox(idx) {
@@ -500,10 +502,10 @@
     let all = false;
     const draw = () => {
       const q = inp.value.trim(); out.replaceChildren(); if (!q) return;
-      const { terms, lessons } = search(q, idx), show = all ? lessons : lessons.slice(0, 8);
+      const { terms, lessons, strong } = search(q, idx), show = all ? lessons : lessons.slice(0, Math.min(8, strong || 8));
       if (!terms.length && !lessons.length) { out.append(el("p", { class: "none" }, `Tidak ada hasil untuk “${q}”. Coba kata lain, misalnya kata Indonesianya (sudah, kalau, paling), atau buka `, el("a", { href: "glossary.html" }, "daftar istilah"), ".")); return; }
-      out.append(...terms.map(termCard), el("p", { class: "count" }, `${lessons.length} pelajaran`), el("ul", null, show.map(link)));
-      if (show.length < lessons.length) out.append(el("button", { class: "btn small ghost", type: "button", onclick: () => { all = true; draw(); } }, `Tampilkan semua (${lessons.length})`));
+      out.append(...terms.map(termCard), el("p", { class: "count" }, show.length < lessons.length ? "Pelajaran yang paling cocok" : `${lessons.length} pelajaran`), el("ul", null, show.map(link)));
+      if (show.length < lessons.length) out.append(el("button", { class: "btn small ghost", type: "button", onclick: () => { all = true; draw(); } }, `Tampilkan juga yang kurang cocok (${lessons.length - show.length})`));
     };
     inp.addEventListener("input", () => { all = false; draw(); });
     inp.addEventListener("focus", () => { if (!window.SEARCH) loadScript("data/search.js").then(draw, () => {}); }, { once: true });
@@ -518,7 +520,7 @@
     const list = el("div", { class: "glossary" }), none = el("p", { class: "none", hidden: true }, "Istilah itu belum ada di daftar. Coba kata lain.");
     const cards = G.map((g) => { const us = g.units.map((id) => idx.find((u) => u.id === id));
       const c = termCard(g); c.id = g.term.replace(/ /g, "-");
-      c.append(el("div", { class: "term-links" }, "Pelajaran: ", us.slice(0, 8).map((u) => el("a", { href: "unit.html?u=" + u.id, title: u.title }, u.no)), us.length > 8 ? el("a", { href: "index.html?q=" + encodeURIComponent(g.term) }, `semua ${us.length}`) : null));
+      c.append(el("div", { class: "term-links" }, "Pelajaran: ", us.slice(0, 8).map((u) => el("a", { href: "unit.html?u=" + u.id, title: u.title }, u.no)), us.length > 8 ? el("a", { href: "index.html?q=" + encodeURIComponent(g.term) }, `lihat semua (${us.length})`) : null));
       list.append(c); return [g, c]; });
     const inp = el("input", { type: "search", id: "saring", placeholder: "Contoh: gerund, kata sifat", autocomplete: "off", autocapitalize: "off", spellcheck: "false" });
     inp.addEventListener("input", () => { const q = low(inp.value), ok = q ? findTerms(q) : G; cards.forEach(([g, c]) => (c.hidden = !ok.includes(g))); none.hidden = !!ok.length; });
@@ -543,10 +545,12 @@
       document.title = "Tes " + m.name + " · Jalur Grammar";
       wrap.append(el("div", { class: "crumbs" }, el("a", { href: "index.html#" + m.id }, "Peta belajar")), el("h1", null, "Tes " + m.name),
         el("p", { class: "lead" }, `Soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`), voiceBar());
+      const lead = wrap.querySelector(".lead");
       const units = await load(m.units.map((u) => u[0]));
       const per = Math.max(2, Math.ceil(12 / Math.max(1, units.length)));
       const items = units.flatMap((u) => shuffle(arr(u.test)).slice(0, per).map((it) => Object.assign({}, it, { _unit: u.id })));
       if (!items.length) { wrap.append(el("p", { class: "notice" }, "Soal modul ini belum tersedia.")); return; }
+      lead.textContent = `${items.length} soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`;
       wrap.append(test(items, {
         failMsg: "Lihat daftar pelajaran yang perlu diulang di bawah.",
         extra: (res) => { const weak = [...new Set(res.filter((r) => !r.ok).map((r) => r.item._unit))];

@@ -25,7 +25,7 @@ registerUnit({
             "**The** phone changed our lives."
           ]
         },
-        "caption": "Left: one real thing. Right: the type in general."
+        "caption": "The first group is one real thing. The second group is the type in general."
       },
       "examples": [
         {

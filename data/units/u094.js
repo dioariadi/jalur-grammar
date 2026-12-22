@@ -221,14 +221,14 @@ registerUnit({
       {
         "a": "the hotel where we stayed",
         "b": "the hotel which we stayed",
-        "diff": "The right sentence is wrong. Use **where**, or *the hotel (which) we stayed at*.",
-        "diff_id": "Kalimat kanan salah. Pakai *where*, atau *the hotel we stayed at*."
+        "diff": "The second sentence is wrong. Use **where**, or *the hotel (which) we stayed at*.",
+        "diff_id": "Kalimat kedua salah. Pakai *where*, atau *the hotel we stayed at*."
       },
       {
         "a": "the man whom I admire",
         "b": "the man I admire",
-        "diff": "The meaning is the same. The left sentence is formal, and the right one is everyday English.",
-        "diff_id": "Artinya sama. Kalimat kiri formal, kalimat kanan bahasa sehari-hari."
+        "diff": "The meaning is the same. The first sentence is formal, and the second one is everyday English.",
+        "diff_id": "Artinya sama. Kalimat pertama formal, kalimat kedua bahasa sehari-hari."
       }
     ]
   },

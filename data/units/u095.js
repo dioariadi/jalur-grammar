@@ -179,14 +179,14 @@ registerUnit({
       {
         "a": "Jakarta, which is very crowded, is the capital.",
         "b": "Jakarta, that is very crowded, is the capital.",
-        "diff": "The right sentence is wrong. Do not use *that* after a comma.",
-        "diff_id": "Kalimat kanan salah. Sesudah koma tidak boleh ada *that*."
+        "diff": "The second sentence is wrong. Do not use *that* after a comma.",
+        "diff_id": "Kalimat kedua salah. Sesudah koma tidak boleh ada *that*."
       },
       {
         "a": "The film we watched was long.",
         "b": "Dune, we watched, was long.",
-        "diff": "The right sentence is wrong. In Type 2, you cannot drop the word: **Dune, which we watched, was long.**",
-        "diff_id": "Kalimat kanan salah. Di Tipe 2, *which* tidak boleh dibuang."
+        "diff": "The second sentence is wrong. In Type 2, you cannot drop the word: **Dune, which we watched, was long.**",
+        "diff_id": "Kalimat kedua salah. Di Tipe 2, *which* tidak boleh dibuang."
       }
     ]
   },

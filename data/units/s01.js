@@ -234,20 +234,20 @@ registerUnit({
       {
         "a": "I'm hungry.",
         "b": "I have a sandwich.",
-        "diff": "The left sentence is about a feeling, so it uses **be**. The right sentence is about owning something, so it uses **have** (unit s06).",
-        "diff_id": "Kalimat kiri bicara soal perasaan, jadi pakai **be**. Kalimat kanan bicara soal punya sesuatu, jadi pakai **have**."
+        "diff": "The first sentence is about a feeling, so it uses **be**. The second sentence is about owning something, so it uses **have** (unit s06).",
+        "diff_id": "Kalimat pertama bicara soal perasaan, jadi pakai **be**. Kalimat kedua bicara soal punya sesuatu, jadi pakai **have**."
       },
       {
         "a": "She is a teacher.",
         "b": "She teaches English.",
-        "diff": "The left sentence uses be and a noun to say what she is. The right sentence uses a normal verb to say what she does. Do not mix them: *She is teach* is wrong.",
-        "diff_id": "Kalimat kiri pakai be dan kata benda: dia seorang guru. Kalimat kanan pakai kata kerja biasa: dia mengajar. Jangan digabung, karena *She is teach* salah."
+        "diff": "The first sentence uses be and a noun to say what she is. The second sentence uses a normal verb to say what she does. Do not mix them: *She is teach* is wrong.",
+        "diff_id": "Kalimat pertama pakai be dan kata benda: dia seorang guru. Kalimat kedua pakai kata kerja biasa: dia mengajar. Jangan digabung, karena *She is teach* salah."
       },
       {
         "a": "They're at home.",
         "b": "Are they at home?",
-        "diff": "The left sentence is a statement. The right sentence is a question, so **are** moves before the subject.",
-        "diff_id": "Kalimat kiri berupa pernyataan. Kalimat kanan berupa pertanyaan, jadi **are** pindah ke depan subjek."
+        "diff": "The first sentence is a statement. The second sentence is a question, so **are** moves before the subject.",
+        "diff_id": "Kalimat pertama berupa pernyataan. Kalimat kedua berupa pertanyaan, jadi **are** pindah ke depan subjek."
       }
     ]
   },

@@ -4,7 +4,7 @@ Live site: https://datawizart.co/jalur-grammar/
 
 An interactive English grammar course for Indonesian learners, from absolute beginner (A1) to upper-intermediate (B2). It has 155 lessons in 25 modules over 3 levels. There are no accounts and nothing to install.
 
-Test scores and the last opened lesson are saved in the learner's own browser. Nothing is sent to a server. A backup code moves the progress to another browser or phone. The home page shows a daily streak with one rest day a week.
+Test scores and the last opened lesson are saved in the learner's own browser. Nothing is sent to a server. A backup code moves the progress to another browser or phone. The home page shows a daily streak (Day 1, Day 2 and so on) with one rest day a week.
 
 Each lesson has eight steps:
 

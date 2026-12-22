@@ -366,7 +366,7 @@ a.badge{text-decoration:none}
 .week li{position:relative;color:var(--ink-soft)}
 .week .dot{display:grid;place-items:center;width:32px;height:32px;margin:0 auto 4px;border-radius:50%;border:2px solid var(--rule);background:#fff;font-weight:800}
 .week .on .dot{background:#D98A00;border-color:#D98A00;color:#1A2238}
-.week .rest .dot{border-style:dashed;border-color:var(--ink-soft)}
+.week b{display:block;font-size:1rem;font-variant-numeric:tabular-nums}
 .week .today{color:var(--ink);font-weight:700}
 .week .today .dot{outline:2px solid var(--ink);outline-offset:2px}
 .streak summary{cursor:pointer;font-weight:700;padding:6px 0}

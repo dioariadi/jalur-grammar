@@ -656,14 +656,14 @@
   // ---------- HOME ----------
   const scoreTag = (pr, id) => el("span", { class: "score-tag " + Progress.state(pr, id) }, Progress.label(pr, id));
   function streakBox(pr) {
-    const t = Streak.today(), k = Streak.calc(pr.days, t), monday = t - ((t + 3) % 7), left = Streak.GOAL - (pr.count[0] === t ? pr.count[1] : 0);
-    const names = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
-    const day = (i) => { const d = monday + i, on = pr.days.includes(d), rest = k.rests.includes(d);
-      return el("li", { class: (on ? "on" : rest ? "rest" : "") + (d === t ? " today" : "") }, el("span", { class: "dot", "aria-hidden": "true" }, on ? "✓" : rest ? "–" : ""), names[i], el("span", { class: "sr" }, on ? ", belajar" : rest ? ", libur" : ", belum")); };
+    const t = Streak.today(), k = Streak.calc(pr.days, t), left = Streak.GOAL - (pr.count[0] === t ? pr.count[1] : 0);
+    const now = k.done ? k.run : k.run + 1, first = Math.floor((now - 1) / 7) * 7 + 1; // seven days at a time: Day 1–7, then Day 8–14
+    const day = (n) => el("li", { class: (n <= k.run ? "on" : "") + (n === now ? " today" : "") }, el("span", { class: "dot", "aria-hidden": "true" }, n <= k.run ? "✓" : ""), el("span", null, "Day "), el("b", null, n), el("span", { class: "sr" }, n <= k.run ? ", selesai" : n === now ? ", hari ini" : ", belum"));
     const toggle = (key, text) => { const c = el("input", { type: "checkbox" }); c.checked = Fx.get(key); c.addEventListener("change", () => { Fx.set(key, c.checked); if (key === "snd" && c.checked) Fx.chime(); }); return el("label", { class: "check" }, c, text); };
     const best = Math.max(pr.record, k.best);
     return el("div", { class: "streak" }, el("p", { class: "streak-now" }, el("span", { class: k.run ? "flame" : "flame off", "aria-hidden": "true" }, "🔥"), el("b", null, k.run), k.run ? " hari streak" : " hari", best > k.run ? el("span", { class: "record" }, `Rekor ${best} hari`) : null),
-      el("ol", { class: "week", "aria-label": "Minggu ini" }, names.map((_, i) => day(i))),
+      el("ol", { class: "week", "aria-label": "Hari streak" }, Array.from({ length: 7 }, (_, i) => day(first + i))),
+      k.rests.includes(t - 1) ? el("p", null, "Kemarin dihitung libur, jadi streak-mu tetap aman.") : null,
       el("p", null, k.done ? "Hari ini sudah tercatat. Sampai ketemu besok!" : `Hari ini belum tercatat. Selesaikan satu tes, atau jawab ${left} soal latihan${left < Streak.GOAL ? " lagi" : ""}.`),
       el("details", null, el("summary", null, "Cara kerja streak"), el("p", { class: "fine" }, "Streak adalah jumlah hari kamu belajar tanpa putus. Satu hari dihitung kalau kamu menyelesaikan satu tes atau menjawab 10 soal latihan. Bolong satu hari tidak memutus streak, paling banyak sekali dalam 7 hari."),
         el("p", { class: "fine" }, k.restLeft ? "Jatah liburmu masih ada." : "Jatah liburmu sudah terpakai dalam 7 hari terakhir."), toggle("fx", "Tampilkan animasi waktu lulus"), toggle("snd", "Bunyikan suara waktu lulus")));

@@ -235,7 +235,7 @@
     document.body.dataset.level = level;
     document.body.classList.toggle("lang-id", Pref.get() === null ? level === "L1" : Pref.get() === "1");
     const b = el("button", { class: "pill", type: "button", onclick: () => setIndo(!document.body.classList.contains("lang-id")) });
-    const draw = () => { const on = document.body.classList.contains("lang-id"); b.setAttribute("aria-pressed", on); b.textContent = "Bahasa Indonesia: " + (on ? "nyala" : "mati"); };
+    const draw = () => { const on = document.body.classList.contains("lang-id"); b.setAttribute("aria-pressed", on); b.textContent = "Indonesia: " + (on ? "nyala" : "mati"); b.title = "Penjelasan bahasa Indonesia"; };
     document.addEventListener("jg-set", draw); draw();
     return b;
   }
@@ -765,11 +765,22 @@
     const testItems = arr(d.test).map((it, i) => Object.assign({}, it, { _ref: i }));
     sec.tes.append(test(testItems, { id, find: (ref) => testItems[ref], go: next ? () => el("a", { class: "btn", href: "unit.html?u=" + next.id }, `Lanjut ke pelajaran ${next.no}`) : null, save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
-    // The two reading steps are long, so they are read in parts: one idea on the screen, then "Lanjut".
+    // The two reading steps are long, so they fold into parts. Every title is visible, one part is open, and "Lanjut" opens the next.
     const parts = {};
-    const split = (k, groups) => { const count = el("p", { class: "part-count", "aria-live": "polite" }); parts[k] = groups.filter((g) => g.length).map((g) => el("div", { class: "part" }, g)); sec[k].children[1].after(count); sec[k].append(...parts[k]); parts[k].count = count; };
-    { const kids = [...sec.pahami.children].slice(2), groups = [[]]; // the story goes with the first idea, the notes with the last
-      kids.forEach((x) => { const g = groups[groups.length - 1]; if (x.classList.contains("block") && g.some((y) => y.classList.contains("block"))) groups.push([x]); else g.push(x); });
+    const split = (k, groups) => {
+      const list = groups.filter((g) => g.length).map((g, i) => {
+        const h = g.map((x) => (x.tagName === "H3" ? x : x.querySelector("h3"))).find(Boolean); // its title moves to the part's own bar
+        const sum = el("summary", null, el("span", { class: "part-no", "aria-hidden": "true" }, i + 1), h || el("h3", null, "Bagian " + (i + 1)));
+        sum.addEventListener("click", (e) => { e.preventDefault(); if (parts[k].all || box.open) { box.open = !box.open; parts[k].label(); } else if (location.hash === link(k, i + 1)) show([k, i + 1]); else location.hash = link(k, i + 1); });
+        const box = el("details", { class: "part" }, sum, el("div", { class: "part-in" }, g.filter((x) => x !== h)));
+        return box; });
+      const all = el("button", { class: "text-btn", type: "button", onclick: () => { const open = list.some((x) => !x.open); list.all = open; list.forEach((x) => (x.open = open)); if (!open) list[0].open = true; list.label(); list.foot(); } });
+      list.label = () => (all.textContent = list.some((x) => !x.open) ? "Buka semua" : "Lipat lagi");
+      parts[k] = list; sec[k].children[1].after(el("div", { class: "part-top" }, el("span", null, `${list.length} bagian`), all)); sec[k].append(...list);
+    };
+    const notes = [];
+    { const kids = [...sec.pahami.children].slice(2), groups = [[]]; // the story goes with the first idea
+      kids.forEach((x) => { const g = groups[groups.length - 1]; if (x.matches(".terms, .pdf-ref")) notes.push(x); else if (x.classList.contains("block") && g.some((y) => y.classList.contains("block"))) groups.push([x]); else g.push(x); });
       split("pahami", groups);
       const more = [...sec.kapan.children].slice(2), cutAt = more.findIndex((x) => x.tagName === "H3"), top = cutAt < 0 ? more : more.slice(0, cutAt);
       split("kapan", [...top.map((x) => [x]), cutAt < 0 ? [] : more.slice(cutAt)]); }
@@ -778,6 +789,7 @@
     STEPS.forEach(([k], i) => { const quiz = k === "dengar" || k === "latihan";
       backs[k] = el("a", { class: "btn ghost" }, "Kembali"); foot[k] = i < STEPS.length - 1 ? el("a", { class: "btn" + (quiz && !over[k] ? " ghost" : "") }) : null;
       sec[k].append(el("div", { class: "step-foot" }, backs[k], foot[k])); });
+    sec.pahami.append(el("div", { class: "notes" }, notes));
     const prev = idx[meta.no - 2];
     const pager = el("nav", { class: "pager", "aria-label": "Pelajaran lain" },
       prev ? el("a", { href: "unit.html?u=" + prev.id }, el("small", null, "Sebelumnya: pelajaran " + prev.no), el("b", null, prev.title)) : el("span"),
@@ -792,15 +804,19 @@
     const link = (k, n) => "#" + k + (n > 1 ? "-" + n : "");
     function show([k, n], first) {
       const at = keys.indexOf(k), last = parts[k] ? parts[k].length : 1; Speech.stop();
+      const list = parts[k], same = list && !sec[k].hidden && !first; // moving inside a step keeps the page in place
       if (n === last) seen.add(k);
       keys.forEach((x) => (sec[x].hidden = x !== k)); document.body.classList.toggle("later", at > 0 || n > 1);
-      if (parts[k]) { parts[k].forEach((x, i) => (x.hidden = i !== n - 1)); parts[k].count.textContent = `Bagian ${n} dari ${last}`; parts[k].count.hidden = last < 2; sec[k].classList.toggle("deeper", n > 1); }
+      if (list) { if (!list.all) list.forEach((x, i) => (x.open = i === n - 1)); list[n - 1].classList.add("read"); list.label(); }
       const a = STEPS[at - 1], b = STEPS[at + 1];
       backs[k].hidden = !a && n === 1; backs[k].href = n > 1 ? link(k, n - 1) : a ? "#" + a[0] : "#"; backs[k].setAttribute("aria-label", n > 1 ? "Kembali ke bagian sebelumnya" : a ? "Kembali ke " + a[1] : "Kembali");
-      if (foot[k]) { foot[k].href = n < last ? link(k, n + 1) : "#" + b[0]; foot[k].textContent = n < last ? "Lanjut" : "Lanjut: " + b[1]; }
+      const onward = () => { const more = n < last && !(list && list.all); if (foot[k]) { foot[k].href = more ? link(k, n + 1) : "#" + b[0]; foot[k].textContent = more ? "Lanjut" : "Lanjut: " + b[1]; } };
+      if (list) list.foot = onward;
+      onward();
       nav.querySelectorAll("a").forEach((x, i) => { x.classList.toggle("active", i === at); x.classList.toggle("seen", i !== at && seen.has(keys[i])); if (i === at) x.setAttribute("aria-current", "step"); else x.removeAttribute("aria-current"); });
       Answers.set(id, "s", link(k, n).slice(1)); Answers.set(id, "v", [...seen]);
-      if (!first) { scrollTo({ top: 0, behavior: "instant" }); sec[k].querySelector("h2").focus({ preventScroll: true }); }
+      if (same) { list[n - 1].scrollIntoView({ block: "start", behavior: "instant" }); list[n - 1].querySelector("summary").focus({ preventScroll: true }); }
+      else if (!first) { scrollTo({ top: 0, behavior: "instant" }); sec[k].querySelector("h2").focus({ preventScroll: true }); }
     }
     const asked = read(location.hash.slice(1)), left = Answers.get(id).s, resume = !Progress.passed(Progress.load(), id) && typeof left === "string" && read(left);
     show(asked || resume || ["pahami", 1], true);

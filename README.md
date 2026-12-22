@@ -1,5 +1,7 @@
 # Jalur Grammar
 
+Live site: https://datawizart.co/jalur-grammar/
+
 An interactive English grammar course for Indonesian learners, from absolute beginner (A1) to upper-intermediate (B2). It has 155 lessons in 25 modules over 3 levels. There are no accounts and nothing to install.
 
 Each lesson has eight steps:
@@ -27,9 +29,7 @@ Then open http://localhost:8765. You can also open `index.html` directly from di
 
 ## Publish on GitHub Pages
 
-1. Create a new repository on GitHub and push this folder to it.
-2. In the repository, go to **Settings → Pages**. Set **Source** to *Deploy from a branch*, then choose `main` and `/ (root)`.
-3. After a minute the site is live at `https://<username>.github.io/<repository>/`.
+The site is published from the `main` branch, folder `/ (root)`. Push to `main`, and the live site updates after a minute or two.
 
 ## Files
 

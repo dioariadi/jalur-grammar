@@ -1,7 +1,7 @@
 # Jalur Grammar: project rules
 Revised 2026-12-22 (search, glossary, lesson numbers, Indonesian feedback). Created 2026-12-21.
 
-Static English-grammar course for Indonesian learners, published on GitHub Pages. No build step.
+Static English-grammar course for Indonesian learners, published on GitHub Pages from `main` in `dioariadi/jalur-grammar`: https://datawizart.co/jalur-grammar/ (the account's custom domain). No build step, and every push to `main` goes live.
 
 ## Structure
 - `index.html`, `unit.html?u=<id>`, `test.html?m=<module>` / `?placement=1`: all rendering happens in `assets/app.js`.

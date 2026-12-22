@@ -145,8 +145,13 @@
     for (let i = 0; i < t.length; i++) { const c = t.charCodeAt(i); a = Math.imul(a ^ c, 0x01000193); b = Math.imul(b ^ c, 0x85ebca6b); b ^= b >>> 13; }
     return (a >>> 0).toString(16).padStart(8, "0") + (b >>> 0).toString(16).padStart(8, "0");
   }
+  // Choices kept on this device. The first allowed value is the default.
+  const Store = {
+    get(k, allowed) { try { const v = localStorage.getItem("jg-" + k); return allowed.includes(v) ? v : allowed[0]; } catch (e) { return allowed[0]; } },
+    set(k, v) { try { localStorage.setItem("jg-" + k, v); } catch (e) {} }
+  };
   const Speech = {
-    rate: 1, accent: "en-GB", voices: [],
+    rate: Store.get("rate", ["1", "0.75", "1.15"]) * 1, accent: Store.get("accent", ["en-GB", "en-US"]), voices: [],
     ok: "speechSynthesis" in window,
     init() {
       if (!this.ok) return;
@@ -174,6 +179,7 @@
       p.preservesPitch = true; p.defaultPlaybackRate = p.playbackRate = this.rate;
       const go = p.play(); if (go) go.catch((e) => { if (e.name !== "AbortError" && !p.error) fail(); });
     },
+    stop() { this.turn++; if (this.player) this.player.pause(); if (this.ok) speechSynthesis.cancel(); document.querySelectorAll(".say.playing, .say.loading").forEach((b) => b.classList.remove("playing", "loading")); },
     device(text, btn, off) {
       if (!this.ok) { alert("Suara tidak bisa diputar. Cek koneksi internetmu, lalu coba lagi."); return; }
       const u = new SpeechSynthesisUtterance(plain(text)), v = this.voice(); if (v) u.voice = v;
@@ -183,13 +189,32 @@
     }
   };
   Speech.init();
-  const sayBtn = (text, label) => { if (/✘/.test(text)) return null; /* never read a wrong example aloud */ const b = el("button", { class: "say", type: "button", "aria-label": label || "Dengarkan: " + plain(text), title: "Dengarkan" }, "🔊"); b.onclick = () => Speech.say(text, b); return b; };
-  function voiceBar() {
-    const rate = el("select", { "aria-label": "Kecepatan suara", onchange: (e) => (Speech.rate = +e.target.value) },
-      el("option", { value: "0.75" }, "Pelan"), el("option", { value: "1", selected: true }, "Normal"), el("option", { value: "1.15" }, "Cepat"));
-    const acc = el("select", { "aria-label": "Aksen", onchange: (e) => (Speech.accent = e.target.value) },
-      el("option", { value: "en-GB" }, "Inggris (British)"), el("option", { value: "en-US" }, "Amerika (suara HP)"));
-    return el("div", { class: "voice-bar" }, "🔊 Kecepatan:", rate, "Aksen:", acc);
+  const SPEAKER = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg>';
+  const sayBtn = (text, label) => { if (/✘/.test(text)) return null; /* never read a wrong example aloud */ const b = el("button", { class: "say", type: "button", "aria-label": label || "Dengarkan: " + plain(text), html: SPEAKER }); b.onclick = () => Speech.say(text, b); return b; };
+  // A row of choices. Every copy on the page follows when one of them changes.
+  function seg(label, options, get, set) {
+    const btns = options.map(([v, t]) => el("button", { type: "button", onclick: () => { set(v); document.dispatchEvent(new Event("jg-set")); } }, t));
+    const draw = () => btns.forEach((b, i) => b.setAttribute("aria-pressed", String(options[i][0] === get())));
+    document.addEventListener("jg-set", draw); draw();
+    return el("div", { class: "seg", role: "group", "aria-label": label }, el("span", { class: "seg-label" }, label), el("div", { class: "seg-opts" }, btns));
+  }
+  const speedRow = () => seg("Kecepatan suara", [["0.75", "Pelan"], ["1", "Normal"], ["1.15", "Cepat"]], () => String(Speech.rate), (v) => { Speech.rate = +v; Store.set("rate", v); });
+  function openSettings() {
+    let box = document.getElementById("setelan");
+    if (!box) {
+      const onOff = (label, get, set) => seg(label, [["1", "Nyala"], ["0", "Mati"]], () => (get() ? "1" : "0"), (v) => set(v === "1"));
+      box = el("dialog", { id: "setelan", "aria-labelledby": "setelan-judul" }, el("h2", { id: "setelan-judul" }, "Setelan"),
+        speedRow(),
+        seg("Aksen", [["en-GB", "Inggris (British)"], ["en-US", "Amerika (suara HP)"]], () => Speech.accent, (v) => { Speech.accent = v; Store.set("accent", v); }),
+        seg("Penjelasan bahasa Indonesia", [["auto", "Hanya di Level 1"], ["1", "Selalu"], ["0", "Lewat tombol"]], () => Pref.get() ?? "auto", (v) => (v === "auto" ? Pref.auto() : setIndo(v === "1"))),
+        onOff("Animasi waktu lulus", () => Fx.get("fx"), (v) => Fx.set("fx", v)),
+        onOff("Suara waktu lulus", () => Fx.get("snd"), (v) => { Fx.set("snd", v); if (v) Fx.chime(); }),
+        el("p", { class: "fine" }, "Pilihanmu disimpan di browser ini."),
+        el("button", { class: "btn", type: "button", onclick: () => box.close() }, "Selesai"));
+      box.addEventListener("click", (e) => { if (e.target === box) box.close(); }); // a tap outside closes it
+      document.body.append(box);
+    }
+    document.dispatchEvent(new Event("jg-set")); box.showModal();
   }
 
   // ---------- Indonesian toggle ----------
@@ -203,13 +228,15 @@
     return [b, box];
   }
   // One switch for every Indonesian explanation on the page. The choice is remembered on this device.
-  const Pref = { get() { try { return localStorage.getItem("jg-id"); } catch (e) { return null; } }, set(v) { try { localStorage.setItem("jg-id", v ? "1" : "0"); } catch (e) {} } };
+  const Pref = { get() { try { return localStorage.getItem("jg-id"); } catch (e) { return null; } }, set(v) { try { localStorage.setItem("jg-id", v ? "1" : "0"); } catch (e) {} }, auto() { try { localStorage.removeItem("jg-id"); } catch (e) {} document.body.classList.toggle("lang-id", document.body.dataset.level === "L1"); } };
   // Until the learner chooses, Level 1 shows the Indonesian explanations and higher levels hide them.
-  function idAll(level) {
-    const b = el("button", { class: "id-all", type: "button" });
-    const draw = (on) => { document.body.classList.toggle("lang-id", on); b.setAttribute("aria-pressed", on); b.textContent = on ? "Sembunyikan penjelasan bahasa Indonesia" : "Tampilkan semua penjelasan bahasa Indonesia"; };
-    b.onclick = () => { const on = !document.body.classList.contains("lang-id"); Pref.set(on); draw(on); };
-    draw(Pref.get() === null ? level === "L1" : Pref.get() === "1");
+  function setIndo(on) { Pref.set(on); document.body.classList.toggle("lang-id", on); document.dispatchEvent(new Event("jg-set")); }
+  function idPill(level) {
+    document.body.dataset.level = level;
+    document.body.classList.toggle("lang-id", Pref.get() === null ? level === "L1" : Pref.get() === "1");
+    const b = el("button", { class: "pill", type: "button", onclick: () => setIndo(!document.body.classList.contains("lang-id")) });
+    const draw = () => { const on = document.body.classList.contains("lang-id"); b.setAttribute("aria-pressed", on); b.textContent = "Bahasa Indonesia: " + (on ? "nyala" : "mati"); };
+    document.addEventListener("jg-set", draw); draw();
     return b;
   }
   function topbar() {
@@ -219,7 +246,8 @@
       el("nav", { "aria-label": "Menu utama" },
         el("a", { href: "index.html#peta" }, "Peta belajar"),
         el("a", { href: "glossary.html" }, "Istilah"),
-        el("a", { href: "test.html?placement=1" }, "Tes penempatan"))));
+        el("a", { href: "test.html?placement=1" }, "Tes penempatan"),
+        el("button", { class: "gear", type: "button", onclick: openSettings, "aria-label": "Setelan", html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg><span>Setelan</span>' }))));
   }
   // ---------- PROGRESS ----------
   // Best test score per lesson and module as [correct, questions], plus the last opened lesson. Kept in this browser only (localStorage), never sent anywhere.
@@ -448,7 +476,7 @@
   const KIND = { mcq: "Pilih jawaban", gap: "Isi bagian kosong", order: "Susun kata", fix: "Perbaiki kalimat", listen: "Dengarkan" };
   function makeItem(item, i, mode) {
     const q = el("div", { class: "q" });
-    let getAnswer, mark, raw, fill, answered = false; // raw / fill: the answer in a form that can be stored and put back
+    let getAnswer, mark, raw, fill, outcome = "", answered = false; // raw / fill: the answer in a form that can be stored and put back
     const fb = el("div", { class: "fb", "aria-live": "polite" });
     const head = el("div", { class: "q-head" }, el("span", { class: "q-no" }, i + 1 + "."),
       el("div", { class: "q-text" }, el("div", { class: "q-kind" }, item.type === "listen" ? (item.task === "mcq" ? "Dengarkan, lalu pilih jawaban" : "Dikte: tulis kalimat yang kamu dengar") : KIND[item.type] || ""), item.q ? R("div", item.q) : null));
@@ -522,7 +550,7 @@
       if (answered) return;
       if (mode === "practice" && (getAnswer() == null || getAnswer() === "")) { fb.className = "fb show no"; fb.textContent = "Jawab dulu, ya."; return; }
       const blank = getAnswer() == null || getAnswer() === "";
-      answered = true; const ok = isRight(); mark(ok);
+      answered = true; const ok = isRight(); mark(ok); outcome = ok ? "ok" : "no";
       fb.className = "fb show " + (ok ? "ok" : "no"); fb.replaceChildren();
       const h = ok ? null : hint();
       if (h) item._right = h.best;
@@ -539,73 +567,109 @@
     if (mode === "practice" && !(item.type === "mcq" || (item.type === "listen" && item.task === "mcq")))
       q.append((btn = el("button", { class: "btn small ghost check", type: "button", onclick: () => check() }, "Cek jawaban")));
     q.append(fb);
-    return { node: q, check, raw, fill, isAnswered: () => getAnswer() != null && getAnswer() !== "", onResult: (f) => (cb = f) };
+    return { node: q, check, raw, fill, state: () => outcome, isAnswered: () => getAnswer() != null && getAnswer() !== "", onResult: (f) => (cb = f) };
   }
 
-  function practice(items, id, part) {
+  // One question at a time. Numbered buttons jump to any question.
+  // o.test: no feedback until the end, the last button calls o.finish. Otherwise o.end() builds the closing card.
+  function deck(qs, o) {
+    const n = qs.length, count = el("p", { class: "deck-count", "aria-live": "polite" }), stage = el("div", { class: "stage" });
+    const back = el("button", { class: "btn ghost", type: "button", onclick: () => show(at - 1) }, "Sebelumnya"), next = el("button", { class: "btn", type: "button" });
+    const dots = qs.map((q, i) => el("button", { type: "button", onclick: () => show(i) }, i + 1)); let at = 0;
+    const label = (q) => (o.test ? (q.isAnswered() ? "sudah dijawab" : "belum dijawab") : { ok: "benar", no: "belum tepat" }[q.state()] || "belum dijawab");
+    function draw() {
+      dots.forEach((b, i) => { b.className = o.test ? (qs[i].isAnswered() ? "on" : "") : qs[i].state(); if (i === at) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); b.setAttribute("aria-label", `Soal ${i + 1}, ${label(qs[i])}`); });
+      const end = at === n, ready = !end && (o.test ? qs[at].isAnswered() : !!qs[at].state());
+      count.textContent = end ? "Semua soal sudah dilewati" : `Soal ${at + 1} dari ${n}`;
+      back.hidden = at === 0 || end; next.hidden = end;
+      next.textContent = at === n - 1 ? (o.test ? o.last : ready ? "Selesai" : "Lewati") : ready ? "Soal berikutnya" : "Lewati";
+      next.classList.toggle("ghost", !ready && !(o.test && at === n - 1));
+    }
+    function show(i, quiet) {
+      if (i > n || i < 0) return;
+      Speech.stop(); at = i; stage.replaceChildren(i === n ? o.end() : qs[i].node); draw();
+      if (o.moved) o.moved(i === n);
+      if (!quiet) { const top = node.getBoundingClientRect().top; if (top < 0 || top > innerHeight * 0.5) node.scrollIntoView({ block: "start" }); }
+    }
+    next.onclick = () => (o.test && at === n - 1 ? o.finish() : show(at + 1));
+    if (o.test) { stage.addEventListener("input", draw); stage.addEventListener("click", () => setTimeout(draw)); stage.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.tagName === "INPUT") next.click(); }); }
+    const node = el("div", { class: "deck" }, el("div", { class: "dots", role: "group", "aria-label": "Pilih soal", style: `--cols:${n <= 12 ? n : Math.ceil(n / Math.ceil(n / 12))}` }, dots), count, stage, el("div", { class: "deck-act" }, back, next));
+    return { node, show, draw, next, start: (i) => show(i, true) };
+  }
+  // Questions that went wrong come first and open. The right ones wait behind one button.
+  function review(list) {
+    const wrong = list.filter((x) => !x.ok), right = list.filter((x) => x.ok);
+    return el("div", { class: "review" }, wrong.length ? [el("h3", null, `Soal yang belum tepat (${wrong.length})`), ...wrong.map((x) => x.node)] : null,
+      right.length ? el("details", null, el("summary", null, `Lihat ${right.length} jawaban yang benar`), right.map((x) => x.node)) : null);
+  }
+
+  function practice(items, id, part, moved) {
     const holder = el("div");
-    function run() {
-      const saved = Answers.get(id)[part] || {}, box = el("div"); let right = 0, done = 0;
-      const tally = el("p", { class: "step-intro", "aria-live": "polite" });
-      const reset = el("button", { class: "btn small ghost", type: "button", onclick: () => { Answers.set(id, part, null); run(); holder.scrollIntoView({ block: "start" }); } }, "Kosongkan dan ulangi");
-      const draw = () => { tally.textContent = done ? `${done} dari ${items.length} soal dijawab, ${right} benar.` : `0 dari ${items.length} soal dijawab.`; reset.hidden = !done; };
-      items.forEach((it, i) => {
+    function run(fresh) {
+      const saved = Answers.get(id)[part] || {}; let right = 0, done = 0, d;
+      const qs = items.map((it, i) => {
         const q = makeItem(it, i, "practice"), old = saved[i], sign = Answers.print(it);
         if (old && old[0] === sign) { q.fill(old[1]); if (q.isAnswered()) { done++; if (q.check(true)) right++; } }
-        q.onResult((ok) => { done++; if (ok) right++; saved[i] = [sign, q.raw()]; Answers.set(id, part, saved); const n = Streak.add(1); if (n) toast(streakText(n)); draw(); });
-        box.append(q.node);
+        q.onResult((ok) => { done++; if (ok) right++; saved[i] = [sign, q.raw()]; Answers.set(id, part, saved); const n = Streak.add(1); if (n) toast(streakText(n)); d.draw(); d.next.focus({ preventScroll: true }); });
+        return q;
       });
-      draw(); holder.replaceChildren(el("div", { class: "tally" }, tally, reset), box);
+      const end = () => { const left = qs.findIndex((q) => !q.state());
+        return el("div", { class: "end-card" }, el("p", { class: "end-score" }, el("b", null, `${right} dari ${items.length} benar`)),
+          el("p", null, left < 0 ? (right === items.length ? "Semuanya tepat. Kamu siap lanjut." : "Tekan nomor yang merah di atas untuk membaca lagi penjelasannya.") : `Masih ada ${items.length - done} soal yang belum dijawab.`),
+          el("div", { class: "row wrap-row" }, left >= 0 ? el("button", { class: "btn", type: "button", onclick: () => d.show(left) }, "Jawab yang terlewat") : null,
+            done ? el("button", { class: "btn small ghost", type: "button", onclick: () => { Answers.set(id, part, null); run(true); } }, "Kosongkan dan ulangi") : null)); };
+      d = deck(qs, { end, moved }); holder.replaceChildren(d.node);
+      const first = qs.findIndex((q) => !q.state()); d.start(first < 0 ? qs.length : first);
+      if (fresh) holder.scrollIntoView({ block: "start" });
     }
     run();
     return holder;
   }
 
   function test(items, opts = {}) {
-    const pass = opts.pass ?? 0.8, holder = el("div"), redo = () => { run(); holder.scrollIntoView({ block: "start" }); };
+    const pass = opts.pass ?? 0.8, holder = el("div", { class: "test" }), redo = () => { run(); holder.scrollIntoView({ block: "start" }); };
     // A finished test opens as finished: the best score, the answers that earned it, and a button to start over.
     function finished() {
       const pr = Progress.load(), best = opts.id && pr.best[opts.id];
       if (!best) return false;
       const t = Answers.get(opts.id).t, ok = Progress.passed(pr, opts.id);
       const rows = t && Array.isArray(t.r) && t.s && t.s[0] / t.s[1] === best[0] / best[1] ? t.r.map(([ref, sign, v]) => { const it = opts.find(ref); return it && Answers.print(it) === sign ? { it, v } : null; }) : [];
-      const show = rows.length > 0 && rows.every(Boolean), again = () => el("button", { class: "btn", type: "button", onclick: redo }, "Ulangi tes");
+      const show = rows.length > 0 && rows.every(Boolean);
       holder.replaceChildren(el("div", { class: "done-bar " + (ok ? "ok" : "try") },
         el("p", null, el("b", null, `Tes ini sudah kamu kerjakan: ${best[0]}/${best[1]}, ${ok ? "lulus" : "belum lulus"}.`)),
         el("p", null, show ? "Di bawah ini jawabanmu yang nilainya paling tinggi." : "Jawabanmu waktu itu tidak tersimpan di browser ini, jadi hanya nilainya yang tampil."),
-        el("div", { class: "row wrap-row" }, again(), ok && opts.go ? opts.go() : null), el("p", { class: "fine" }, "Kalau kamu mengulang dan hasilnya lebih rendah, nilai terbaikmu tidak berubah.")));
-      if (show) { rows.forEach(({ it, v }, i) => { const q = makeItem(it, i, "test"); q.fill(v); q.check(true); holder.append(q.node); }); holder.append(el("div", { class: "row" }, again())); }
+        el("div", { class: "row wrap-row" }, ok && opts.go ? opts.go() : null, el("button", { class: "btn" + (ok && opts.go ? " ghost" : ""), type: "button", onclick: redo }, "Ulangi tes")), el("p", { class: "fine" }, "Kalau kamu mengulang dan hasilnya lebih rendah, nilai terbaikmu tidak berubah.")));
+      if (show) holder.append(review(rows.map(({ it, v }, i) => { const q = makeItem(it, i, "test"); q.fill(v); return { node: q.node, ok: !!q.check(true) }; })));
       return true;
     }
     function run() {
-      holder.replaceChildren();
       const from = typeof items === "function" ? items() : items, pick = opts.noShuffle ? from : shuffle(from);
       const qs = pick.map((it, i) => makeItem(it, i, "test"));
-      const result = el("div", { "aria-live": "polite" });
-      const submit = el("button", { class: "btn", type: "button" }, opts.submitLabel || "Selesai, lihat nilai");
-      submit.onclick = () => {
+      const d = deck(qs, { test: true, last: opts.submitLabel || "Selesai, lihat nilai", finish });
+      function finish() {
         const empty = qs.filter((q) => !q.isAnswered()).length;
-        if (empty && !opts.neutral && !confirm(`${empty} soal masih kosong. Kalau lanjut, soal itu dihitung salah. Lihat nilai sekarang?`)) return;
+        if (empty && !opts.neutral && !confirm(`${empty} soal masih kosong. Kalau lanjut, soal itu dihitung salah. Lihat nilai sekarang?`)) return d.show(qs.findIndex((q) => !q.isAnswered()));
+        Speech.stop();
         let ok = 0; const per = [];
         qs.forEach((q, i) => { const r = q.check(); if (r) ok++; per.push({ item: pick[i], ok: !!r }); });
-        submit.disabled = true;
         const pct = Math.round((ok / qs.length) * 100), passed = ok / qs.length >= pass;
         if (opts.id) { const b = Progress.load().best[opts.id]; if (!b || ok / qs.length >= b[0] / b[1]) Answers.set(opts.id, "t", { s: [ok, qs.length], r: pick.map((it, i) => [it._ref, Answers.print(it), qs[i].raw()]) }); }
         const saved = opts.save ? opts.save([ok, qs.length]) : null, perfect = ok === qs.length, need = Math.ceil(pass * qs.length - 1e-9) - ok;
         const streak = qs.length - empty >= qs.length / 2 ? Streak.add(Streak.GOAL) : null; // a mostly blank test does not count as a day
         const score = el("div", { class: "score", "aria-hidden": "true" }, pct + "%"), won = passed && !opts.neutral;
         const again = el("button", { class: "btn", type: "button", onclick: () => (opts.neutral ? location.reload() : redo()) }, opts.neutral ? "Coba lagi dengan soal baru" : "Ulangi tes");
-        result.replaceChildren(el("div", { class: "result " + (opts.neutral ? "info" : passed ? "pass" : "fail") },
+        const result = el("div", { class: "result " + (opts.neutral ? "info" : passed ? "pass" : "fail"), tabindex: "-1" },
           score,
           opts.neutral ? el("p", null, `${ok} dari ${qs.length} benar` + (empty ? `, ${empty} dikosongkan.` : ".")) : el("p", null, el("b", null, won ? (perfect ? "Sempurna, semua benar! " : "Lulus! ") : "Belum lulus. "), `${ok} dari ${qs.length} benar. `, won ? null : `Kurang ${need} soal lagi untuk lulus.`),
-          opts.neutral ? null : el("p", null, passed ? (opts.passMsg !== undefined ? opts.passMsg : "Kamu sudah menguasai modul ini.") : (opts.failMsg || "Baca penjelasan di bawah soal yang salah, lalu coba tes sekali lagi.")),
+          opts.neutral ? null : el("p", null, passed ? (opts.passMsg !== undefined ? opts.passMsg : "Kamu sudah menguasai modul ini.") : (opts.failMsg || "Baca penjelasan soal yang salah di bawah, lalu coba tes sekali lagi.")),
           won && opts.route ? opts.route() : null, streak ? el("p", { class: "streak-line" }, el("span", { "aria-hidden": "true" }, "🔥 "), streakText(streak)) : null,
-          opts.extra ? opts.extra(per) : null, saved ? el("p", { class: "saved" }, saved) : null, again));
-        result.scrollIntoView({ block: "center" });
+          opts.extra ? opts.extra(per) : null, saved ? el("p", { class: "saved" }, saved) : null, again);
+        holder.replaceChildren(result, review(qs.map((q, i) => ({ node: q.node, ok: per[i].ok }))));
+        holder.scrollIntoView({ block: "start" }); result.focus({ preventScroll: true });
         if (won) { Fx.countUp(score, pct); Fx.confetti(perfect); Fx.chime(perfect); }
         if (opts.onDone) opts.onDone({ ok, total: qs.length, passed, per });
-      };
-      holder.append(...qs.map((q) => q.node), el("div", { class: "row" }, submit), result);
+      }
+      holder.replaceChildren(d.node); d.start(0);
     }
     if (!finished()) run();
     return holder;
@@ -640,26 +704,26 @@
     const hero = el("section", { class: "unit-hero" }, el("div", { class: "wrap" },
       el("div", { class: "crumbs" }, el("a", { href: "index.html#" + meta.module.id }, meta.module.name), "  /  Pelajaran " + meta.no + " dari " + idx.length),
       el("h1", null, el("span", { class: "tag" }, meta.level.cefr), meta.title),
-      el("p", { class: "gloss", lang: "id" }, meta.gloss), el("p", null, el("a", { class: "badge", href: "#tes" })),
-      d && d.hook ? R("p", d.hook, { class: "hook" }) : null, d ? idToggle(d.hook_id, "Situasinya dalam Bahasa Indonesia") : null,
-      el("div", { class: "hero-tools" }, idAll(meta.level.id), voiceBar()), termBox(id),
-      el("p", { class: "pdf-ref" }, "Referensi buku (opsional): " + pdfRef(id).long)));
+      el("p", { class: "gloss", lang: "id" }, meta.gloss),
+      d ? el("div", { class: "hero-tools" }, el("a", { class: "badge", href: "#tes" }), idPill(meta.level.id)) : null));
     root.append(hero);
     const drawBadge = () => { const pr = Progress.load(); document.querySelectorAll(".badge").forEach((b) => { b.className = "badge " + Progress.state(pr, id); b.textContent = "Nilai tes: " + Progress.label(pr, id); }); };
     if (d) Progress.open(id);
     if (!d) { root.append(el("div", { class: "wrap" }, el("p", { class: "notice" }, "Materi pelajaran ini belum tersedia."))); return; }
 
-    const sec = {};
-    const S = (key, title, intro) => (sec[key] = el("section", { class: "step", id: key }, el("h2", null, title), intro ? el("p", { class: "step-intro" }, intro) : null));
+    const sec = {}, foot = {}, over = {}, ready = (k, end) => { over[k] = end; if (foot[k]) foot[k].classList.toggle("ghost", !end); }; // the way on stands out once all questions are done
+    const S = (key, title, intro) => (sec[key] = el("section", { class: "step", id: key }, el("h2", { tabindex: "-1" }, title), intro ? el("p", { class: "step-intro" }, intro) : null));
 
     // 1 explain
     S("pahami", "Pahami", "Baca polanya, dengarkan contohnya.");
+    if (d.hook) sec.pahami.append(el("div", { class: "story" }, R("p", d.hook), ...idToggle(d.hook_id, "Situasinya dalam Bahasa Indonesia")));
     arr(d.explain).forEach((b) => {
       sec.pahami.append(el("div", { class: "block" }, b.heading ? R("h3", b.heading) : null, R("div", b.en || ""),
         b.form ? R("div", b.form, { class: "formula" }) : null, visual(b.visual),
         b.examples ? el("ul", { class: "examples" }, arr(b.examples).map((x) => { const ex = typeof x === "string" ? { en: x } : x; return el("li", null, sayBtn(ex.en), el("div", null, R("span", ex.en), ex.note ? R("span", ex.note, { class: "ex-note" }) : null)); })) : null,
         ...idToggle(b.id)));
     });
+    sec.pahami.append(termBox(id) || "", el("p", { class: "pdf-ref" }, "Referensi buku (opsional): " + pdfRef(id).long));
     // 2 when to use
     S("kapan", "Kapan dipakai", "Kenali situasinya, lalu pilih bentuk yang tepat.");
     const w = d.when || {};
@@ -676,14 +740,14 @@
       el("div", { class: "wrong" }, "✗ ", el("s", null, plain(m.wrong))), el("div", { class: "right" }, "✓ ", R("span", m.right)),
       el("div", { class: "why" }, R("div", m.why || ""), ...idToggle(m.why_id)))));
     // 4 vocab
-    S("kosakata", "Kosakata", "Kata yang sering muncul dengan pola ini. Ketuk 🔊 untuk mendengar kata dan contohnya.");
+    S("kosakata", "Kosakata", "Kata yang sering muncul dengan pola ini. Ketuk tombol suaranya untuk mendengar kata dan contohnya.");
     sec.kosakata.append(el("div", { class: "vocab" }, arr(d.vocab).map((v) => el("div", { class: "v" }, el("b", null, v.word), sayBtn(v.example ? v.word + ". " + v.example : v.word), el("span", { class: "vm", lang: "id" }, v.meaning), v.example ? R("span", v.example, { class: "ve" }) : null))));
     // 5 listening
-    S("dengar", "Dengar", "Dengarkan dulu, lalu jawab. Pakai kecepatan “Pelan” kalau perlu.");
-    sec.dengar.append(practice(arr(d.listening).map((x) => Object.assign({ type: "listen" }, x)), id, "d"));
+    S("dengar", "Dengar", "Dengarkan dulu, lalu jawab. Kalau terlalu cepat, pilih Pelan.");
+    sec.dengar.append(speedRow(), practice(arr(d.listening).map((x) => Object.assign({ type: "listen" }, x)), id, "d", (end) => ready("dengar", end)));
     // 6 practice
     S("latihan", "Latihan", "Jawab satu per satu. Penjelasannya muncul begitu kamu menjawab.");
-    sec.latihan.append(practice(arr(d.practice), id, "l"));
+    sec.latihan.append(practice(arr(d.practice), id, "l", (end) => ready("latihan", end)));
     // 7 summary
     S("ringkasan", "Ringkasan", "Kartu ringkas buat diingat. Kamu bisa screenshot, salin, atau cetak.");
     const sm = d.summary || {};
@@ -699,19 +763,49 @@
     const next = idx[meta.no] || null;
     sec.tes.append(el("p", null, el("span", { class: "badge" })));
     const testItems = arr(d.test).map((it, i) => Object.assign({}, it, { _ref: i }));
-    sec.tes.append(test(testItems, { id, find: (ref) => testItems[ref], go: next ? () => el("a", { class: "btn ghost", href: "unit.html?u=" + next.id }, `Lanjut ke pelajaran ${next.no}`) : null, save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
+    sec.tes.append(test(testItems, { id, find: (ref) => testItems[ref], go: next ? () => el("a", { class: "btn", href: "unit.html?u=" + next.id }, `Lanjut ke pelajaran ${next.no}`) : null, save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
-    const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, t))));
+    // The two reading steps are long, so they are read in parts: one idea on the screen, then "Lanjut".
+    const parts = {};
+    const split = (k, groups) => { const count = el("p", { class: "part-count", "aria-live": "polite" }); parts[k] = groups.filter((g) => g.length).map((g) => el("div", { class: "part" }, g)); sec[k].children[1].after(count); sec[k].append(...parts[k]); parts[k].count = count; };
+    { const kids = [...sec.pahami.children].slice(2), groups = [[]]; // the story goes with the first idea, the notes with the last
+      kids.forEach((x) => { const g = groups[groups.length - 1]; if (x.classList.contains("block") && g.some((y) => y.classList.contains("block"))) groups.push([x]); else g.push(x); });
+      split("pahami", groups);
+      const more = [...sec.kapan.children].slice(2), cutAt = more.findIndex((x) => x.tagName === "H3"), top = cutAt < 0 ? more : more.slice(0, cutAt);
+      split("kapan", [...top.map((x) => [x]), cutAt < 0 ? [] : more.slice(cutAt)]); }
+    const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, el("span", null, t)))));
+    const backs = {};
+    STEPS.forEach(([k], i) => { const quiz = k === "dengar" || k === "latihan";
+      backs[k] = el("a", { class: "btn ghost" }, "Kembali"); foot[k] = i < STEPS.length - 1 ? el("a", { class: "btn" + (quiz && !over[k] ? " ghost" : "") }) : null;
+      sec[k].append(el("div", { class: "step-foot" }, backs[k], foot[k])); });
     const prev = idx[meta.no - 2];
     const pager = el("nav", { class: "pager", "aria-label": "Pelajaran lain" },
       prev ? el("a", { href: "unit.html?u=" + prev.id }, el("small", null, "Sebelumnya: pelajaran " + prev.no), el("b", null, prev.title)) : el("span"),
       next ? el("a", { href: "unit.html?u=" + next.id, style: "text-align:right" }, el("small", null, "Berikutnya: pelajaran " + next.no), el("b", null, next.title)) : el("span"));
-    root.append(el("div", { class: "wrap unit-layout" }, nav, el("main", null, STEPS.map(([k]) => sec[k]), pager)));
+    sec.tes.append(pager);
+    root.append(el("div", { class: "wrap unit-layout" }, nav, el("main", null, STEPS.map(([k]) => sec[k]))));
     root.append(footer());
     drawBadge();
-    const links = nav.querySelectorAll("a");
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => { const on = a.dataset.k === e.target.id; a.classList.toggle("active", on); if (on) nav.scrollLeft = a.offsetLeft - 60; }); }), { rootMargin: "-30% 0px -60% 0px" });
-    STEPS.forEach(([k]) => io.observe(sec[k]));
+    // One step on the screen at a time. The address holds the step, so the back button works and a step can be shared.
+    const keys = STEPS.map(([k]) => k), seen = new Set(arr(Answers.get(id).v));
+    const read = (h) => { const [k, n] = h.split("-"); return keys.includes(k) ? [k, Math.min(Math.max(1, +n || 1), parts[k] ? parts[k].length : 1)] : null; }; // "pahami-2" = step, part
+    const link = (k, n) => "#" + k + (n > 1 ? "-" + n : "");
+    function show([k, n], first) {
+      const at = keys.indexOf(k), last = parts[k] ? parts[k].length : 1; Speech.stop();
+      if (n === last) seen.add(k);
+      keys.forEach((x) => (sec[x].hidden = x !== k)); document.body.classList.toggle("later", at > 0 || n > 1);
+      if (parts[k]) { parts[k].forEach((x, i) => (x.hidden = i !== n - 1)); parts[k].count.textContent = `Bagian ${n} dari ${last}`; parts[k].count.hidden = last < 2; sec[k].classList.toggle("deeper", n > 1); }
+      const a = STEPS[at - 1], b = STEPS[at + 1];
+      backs[k].hidden = !a && n === 1; backs[k].href = n > 1 ? link(k, n - 1) : a ? "#" + a[0] : "#"; backs[k].setAttribute("aria-label", n > 1 ? "Kembali ke bagian sebelumnya" : a ? "Kembali ke " + a[1] : "Kembali");
+      if (foot[k]) { foot[k].href = n < last ? link(k, n + 1) : "#" + b[0]; foot[k].textContent = n < last ? "Lanjut" : "Lanjut: " + b[1]; }
+      nav.querySelectorAll("a").forEach((x, i) => { x.classList.toggle("active", i === at); x.classList.toggle("seen", i !== at && seen.has(keys[i])); if (i === at) x.setAttribute("aria-current", "step"); else x.removeAttribute("aria-current"); });
+      Answers.set(id, "s", link(k, n).slice(1)); Answers.set(id, "v", [...seen]);
+      if (!first) { scrollTo({ top: 0, behavior: "instant" }); sec[k].querySelector("h2").focus({ preventScroll: true }); }
+    }
+    const asked = read(location.hash.slice(1)), left = Answers.get(id).s, resume = !Progress.passed(Progress.load(), id) && typeof left === "string" && read(left);
+    show(asked || resume || ["pahami", 1], true);
+    if (asked) { history.scrollRestoration = "manual"; requestAnimationFrame(() => scrollTo({ top: 0, behavior: "instant" })); } // the browser would jump past the title
+    addEventListener("hashchange", () => show(read(location.hash.slice(1)) || ["pahami", 1]));
   }
 
   // ---------- STAMPS ----------
@@ -730,7 +824,7 @@
   }
   function stampBook(pr) {
     const S = window.SYLLABUS, have = S.modules.filter((m) => Progress.passed(pr, m.id)).length;
-    return el("div", { class: "stamps", id: "stempel" }, el("h2", null, "Buku stempel"),
+    return el("details", { class: "stamps", id: "stempel" }, el("summary", null, "Buku stempel", el("span", { class: "sum-n" }, `${have} dari ${S.modules.length}`)),
       el("p", null, have === S.modules.length ? "Semua stempel sudah kamu kumpulkan. Selamat, kamu menamatkan semua modul!" : have ? `${have} dari ${S.modules.length} stempel terkumpul. Lulus tes modul untuk dapat stempel berikutnya.` : "Belum ada stempel. Lulus tes modul untuk dapat stempel pertamamu."),
       S.levels.flatMap((L) => [el("h3", null, L.name), el("ul", null, S.modules.filter((m) => m.level === L.id).map((m) =>
         el("li", null, el("a", { href: "test.html?m=" + m.id, "aria-label": `Tes ${m.name}: ${Progress.passed(pr, m.id) ? "stempel sudah didapat, " : "stempel belum didapat, "}${Progress.label(pr, m.id)}` }, stamp(m, pr)))))]));
@@ -742,14 +836,13 @@
     const t = Streak.today(), k = Streak.calc(pr.days, t), left = Streak.GOAL - (pr.count[0] === t ? pr.count[1] : 0);
     const now = k.done ? k.run : k.run + 1, first = Math.floor((now - 1) / 7) * 7 + 1; // seven days at a time: Day 1–7, then Day 8–14
     const day = (n) => el("li", { class: (n <= k.run ? "on" : "") + (n === now ? " today" : "") }, el("span", { class: "dot", "aria-hidden": "true" }, n <= k.run ? "✓" : ""), el("span", null, "Day "), el("b", null, n), el("span", { class: "sr" }, n <= k.run ? ", selesai" : n === now ? ", hari ini" : ", belum"));
-    const toggle = (key, text) => { const c = el("input", { type: "checkbox" }); c.checked = Fx.get(key); c.addEventListener("change", () => { Fx.set(key, c.checked); if (key === "snd" && c.checked) Fx.chime(); }); return el("label", { class: "check" }, c, text); };
     const best = Math.max(pr.record, k.best);
     return el("div", { class: "streak" }, el("p", { class: "streak-now" }, el("span", { class: k.run ? "flame" : "flame off", "aria-hidden": "true" }, "🔥"), el("b", null, k.run), k.run ? " hari streak" : " hari", best > k.run ? el("span", { class: "record" }, `Rekor ${best} hari`) : null),
       el("ol", { class: "week", "aria-label": "Hari streak" }, Array.from({ length: 7 }, (_, i) => day(first + i))),
       k.rests.includes(t - 1) ? el("p", null, "Kemarin dihitung libur, jadi streak-mu tetap aman.") : null,
       el("p", null, k.done ? "Hari ini sudah tercatat. Sampai ketemu besok!" : `Hari ini belum tercatat. Selesaikan satu tes, atau jawab ${left} soal latihan${left < Streak.GOAL ? " lagi" : ""}.`),
       el("details", null, el("summary", null, "Cara kerja streak"), el("p", { class: "fine" }, "Streak adalah jumlah hari kamu belajar tanpa putus. Satu hari dihitung kalau kamu menyelesaikan satu tes atau menjawab 10 soal latihan. Bolong satu hari tidak memutus streak, paling banyak sekali dalam 7 hari."),
-        el("p", { class: "fine" }, k.restLeft ? "Jatah liburmu masih ada." : "Jatah liburmu sudah terpakai dalam 7 hari terakhir."), toggle("fx", "Tampilkan animasi waktu lulus"), toggle("snd", "Bunyikan suara waktu lulus")));
+        el("p", { class: "fine" }, k.restLeft ? "Jatah liburmu masih ada." : "Jatah liburmu sudah terpakai dalam 7 hari terakhir.")));
   }
   function progressBox(pr, idx) {
     const S = window.SYLLABUS, count = (l) => l.filter((u) => Progress.passed(pr, u.id)).length;
@@ -766,9 +859,9 @@
     const wipe = () => { if (confirm("Hapus semua nilai dan progres di browser ini? Ini tidak bisa dibatalkan, kecuali kamu sudah menyalin kode progresnya.")) { Progress.clear(); Answers.clear(); location.reload(); } };
     const started = Progress.any(pr);
     return el("div", { class: "progress" + (started ? "" : " empty") },
-      started ? [el("h2", null, "Progresmu"), el("p", { class: "total" }, el("b", null, count(idx)), ` dari ${idx.length} pelajaran lulus`),
+      started ? [streakBox(pr), el("h2", null, "Progresmu"), el("p", { class: "total" }, el("b", null, count(idx)), ` dari ${idx.length} pelajaran lulus`),
         el("div", { class: "bars" }, S.levels.map((L) => { const l = idx.filter((u) => u.level.id === L.id), n = count(l);
-          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); })), streakBox(pr), stampBook(pr)] : null,
+          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); })), stampBook(pr)] : null,
       Progress.works() ? null : el("p", { class: "notice" }, "Browser ini tidak mengizinkan penyimpanan, jadi progresmu tidak akan tersimpan. Coba buka tanpa mode penyamaran."),
       el("details", { class: "backup" }, el("summary", null, started ? "Pindahkan progres ke HP atau browser lain" : "Sudah pernah belajar di HP atau browser lain?"),
         el("p", { class: "fine" }, "Progresmu hanya tersimpan di browser ini. Kalau kamu cuma belajar di sini, bagian ini boleh dilewati. Kodenya berguna kalau kamu ganti HP, pindah ke laptop, atau mau berjaga-jaga kalau data browser terhapus."),
@@ -783,34 +876,41 @@
     const pr = Progress.load(), nextUp = Progress.next(pr, idx), started = Progress.any(pr);
     // coming back with the back button: show the new score, not the cached page
     window.addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
-    root.append(el("section", { class: "hero" }, el("div", { class: "wrap" },
-      el("h1", null, "Belajar grammar Inggris dari nol, satu pelajaran demi satu pelajaran."),
-      el("p", { class: "lead" }, `${idx.length} pelajaran, dari nol sampai level menengah-atas. Di tiap pelajaran kamu belajar polanya dan kapan dipakai, latihan sambil mendengar, lalu ikut tes untuk tahu sudah lulus atau belum.`),
-      el("div", { class: "hero-actions" },
-        started && nextUp ? el("a", { class: "btn", href: "unit.html?u=" + nextUp.id }, `Lanjutkan pelajaran ${nextUp.no}: ${nextUp.title}`)
-          : started ? null : el("a", { class: "btn", href: "unit.html?u=" + idx[0].id }, "Mulai dari pelajaran 1"),
-        el("a", { class: "btn ghost", href: "test.html?placement=1" }, "Tes penempatan: cari tahu mulai dari mana")),
-      el("div", { class: "method", "aria-label": "Cara belajar di tiap pelajaran" },
-        [["Pahami", "pola + contoh bersuara"], ["Kapan dipakai", "situasi, simulasi, perbandingan"], ["Latihan", "jawaban langsung dicek"], ["Dengar", "tulis dan jawab yang kamu dengar"], ["Tes", "lulus kalau ≥ 80%"]]
-          .map(([a, b]) => el("div", null, el("b", null, a), el("span", null, b)))))));
+    if (started && nextUp) root.append(el("section", { class: "hero back" }, el("div", { class: "wrap" },
+      el("p", { class: "crumbs" }, `Pelajaran ${nextUp.no} dari ${idx.length}, ${nextUp.module.name}`), el("h1", null, nextUp.title), el("p", { class: "gloss", lang: "id" }, nextUp.gloss),
+      el("div", { class: "hero-actions" }, el("a", { class: "btn big", href: "unit.html?u=" + nextUp.id }, "Lanjutkan belajar"), Object.keys(pr.best).length ? null : el("a", { class: "btn ghost", href: "test.html?placement=1" }, "Tes penempatan")))));
+    else root.append(el("section", { class: "hero" }, el("div", { class: "wrap" },
+      el("h1", null, started ? "Semua pelajaran sudah kamu lulusi." : "Belajar grammar Inggris dari nol, satu pelajaran demi satu pelajaran."),
+      el("p", { class: "lead" }, started ? "Ulangi modul yang paling membuatmu ragu, atau kumpulkan stempel yang belum kamu punya." : `${idx.length} pelajaran, dari nol sampai level menengah-atas. Tiap pelajaran punya 8 langkah pendek: belajar polanya, latihan, mendengar, lalu tes.`),
+      el("div", { class: "hero-actions" }, started ? null : el("a", { class: "btn big", href: "unit.html?u=" + idx[0].id }, "Mulai dari pelajaran 1"),
+        el("a", { class: "btn ghost", href: "test.html?placement=1" }, "Tes penempatan: cari tahu mulai dari mana")))));
     root.append(el("section", { class: "wrap" }, progressBox(pr, idx), searchBox(idx)));
     const map = el("div", { class: "wrap", id: "peta" }, el("div", { class: "map-intro" }, el("h2", null, "Peta belajar"),
-      el("p", null, "Ada 3 level. Tiap level berisi beberapa modul, dan tiap modul berisi beberapa pelajaran. Kerjakan berurutan, atau langsung ke topik yang kamu butuhkan."),
-      el("p", { class: "fine" }, "A1 sampai B2 adalah skala kemampuan bahasa yang dipakai di seluruh dunia (CEFR). Label kecil seperti “Murphy 12” menunjuk nomor unit di buku English Grammar in Use, kalau kamu punya bukunya. Urutan pelajaran di sini berbeda dari buku, jadi untuk mencari unit tertentu, ketik “murphy 12” di kotak Cari topik.")));
+      el("p", null, "Tekan nama modul untuk melihat pelajarannya. Kerjakan berurutan, atau langsung ke topik yang kamu butuhkan."),
+      el("details", { class: "about" }, el("summary", null, "Arti A1, B2, dan Murphy"), el("p", { class: "fine" }, "A1 sampai B2 adalah skala kemampuan bahasa yang dipakai di seluruh dunia (CEFR). Label kecil seperti “Murphy 12” menunjuk nomor unit di buku English Grammar in Use, kalau kamu punya bukunya. Urutan pelajaran di sini berbeda dari buku, jadi untuk mencari unit tertentu, ketik “murphy 12” di kotak Cari topik."))));
+    // Modules fold. The one you are working on is open, or the one the address asks for.
+    const asked = location.hash.slice(1), current = S.modules.some((m) => m.id === asked) ? asked : nextUp ? nextUp.module.id : null, boxes = [];
     S.levels.forEach((L) => {
       const sec = el("section", { class: "level", style: `--line:${L.color}` },
         el("div", { class: "level-head" }, el("h2", null, L.name), el("span", { class: "cefr" }, L.cefr), el("p", null, L.blurb)));
       S.modules.filter((m) => m.level === L.id).forEach((m) => {
-        sec.append(el("div", { class: "module", id: m.id },
-          el("div", null, el("h3", null, m.name), el("p", { class: "goal" }, m.goal),
-            started ? el("p", { class: "mod-count" }, `${m.units.filter((u) => Progress.passed(pr, u[0])).length} dari ${m.units.length} pelajaran lulus`) : null,
-            el("a", { class: "btn small ghost mod-test", href: "test.html?m=" + m.id }, "Tes modul"), scoreTag(pr, m.id), Progress.passed(pr, m.id) ? el("div", { class: "mod-stamp" }, stamp(m, pr)) : null),
+        const [num, ...rest] = m.name.split(" · "), done = m.units.filter((u) => Progress.passed(pr, u[0])).length;
+        const box = el("details", { class: "module", id: m.id, open: m.id === current },
+          el("summary", null, el("span", { class: "mod-name" }, el("small", null, num), el("b", null, rest.join(" · "))), el("span", { class: "sum-n" + (done === m.units.length ? " all" : "") }, `${done}/${m.units.length}`)),
+          el("p", { class: "goal" }, m.goal),
           el("ol", { class: "stations" }, m.units.map(([id, t, g]) => { const u = idx.find((x) => x.id === id);
-            return el("li", Progress.passed(pr, id) ? { class: "done" } : null, el("a", { href: "unit.html?u=" + id }, el("span", { class: "no" }, u.no), el("span", null, t, el("small", { class: "gloss", lang: "id" }, g), scoreTag(pr, id)), id[0] === "u" ? el("span", { class: "ref" }, "Murphy " + +id.slice(1)) : null)); }))));
+            return el("li", Progress.passed(pr, id) ? { class: "done" } : null, el("a", { href: "unit.html?u=" + id }, el("span", { class: "no" }, u.no), el("span", null, t, el("small", { class: "gloss", lang: "id" }, g), pr.best[id] ? scoreTag(pr, id) : null), id[0] === "u" ? el("span", { class: "ref" }, "Murphy " + +id.slice(1)) : null)); })),
+          el("div", { class: "mod-foot" }, Progress.passed(pr, m.id) ? el("div", { class: "mod-stamp" }, stamp(m, pr)) : null, el("a", { class: "btn small ghost mod-test", href: "test.html?m=" + m.id }, "Tes modul"), scoreTag(pr, m.id)));
+        boxes.push(box); sec.append(box);
       });
       map.append(sec);
     });
+    const all = el("button", { class: "btn small ghost", type: "button", onclick: () => { const open = boxes.some((b) => !b.open); boxes.forEach((b) => (b.open = open)); label(); } });
+    const label = () => (all.textContent = boxes.some((b) => !b.open) ? "Buka semua modul" : "Tutup semua modul");
+    boxes.forEach((b) => b.addEventListener("toggle", label)); label(); map.querySelector(".map-intro").append(all);
     root.append(map, footer());
+    const jump = () => { const t = location.hash.length > 1 && document.getElementById(location.hash.slice(1)); if (t) { if (t.tagName === "DETAILS") t.open = true; t.scrollIntoView({ block: "start", behavior: "instant" }); } };
+    jump(); addEventListener("hashchange", jump);
   }
 
   // ---------- SEARCH ----------
@@ -896,8 +996,8 @@
       const L = S.levels.find((l) => l.id === m.level);
       document.documentElement.style.setProperty("--line", L.color);
       document.title = "Tes " + m.name + " · Jalur Grammar";
-      wrap.append(el("div", { class: "crumbs" }, el("a", { href: "index.html#" + m.id }, "Peta belajar")), el("h1", null, "Tes " + m.name),
-        el("p", { class: "lead" }, `Soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`), voiceBar());
+      wrap.append(el("div", { class: "crumbs" }, el("a", { href: "index.html#" + m.id }, "Peta belajar")), el("h1", { class: "mid" }, "Tes " + m.name),
+        el("p", { class: "lead" }, `Soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`));
       const lead = wrap.querySelector(".lead");
       let tag = scoreTag(Progress.load(), m.id);
       lead.after(el("p", { class: "mod-score" }, "Nilai terbaikmu: ", tag));
@@ -911,7 +1011,7 @@
         id: m.id, find: (ref) => { const [u, i] = String(ref).split("."), x = units.find((y) => y.id === u); return x && tagged(x)[+i]; },
         route: () => el("div", { class: "won-stamp" + (Fx.moving() ? " hit" : "") }, stamp(m, Progress.load()), el("div", null, el("b", null, "Stempel " + m.name.split(" · ")[0].toLowerCase() + " jadi milikmu."), el("a", { href: "index.html#stempel" }, "Lihat buku stempel"))),
         save: (now) => { const t = Progress.record(m.id, now), pr = Progress.load(); tag.replaceWith((tag = scoreTag(pr, m.id))); return t; },
-        failMsg: "Lihat daftar pelajaran yang perlu diulang di bawah.",
+        failMsg: "Baca lagi soal yang salah di bawah, lalu ulangi pelajarannya.",
         extra: (res) => { const weak = [...new Set(res.filter((r) => !r.ok).map((r) => r.item._unit))];
           if (!weak.length) return null;
           return el("p", null, "Pelajaran yang soalnya masih salah: ", ...weak.map((id, k) => { const u = idx.find((x) => x.id === id); return [k ? ", " : "", el("a", { href: "unit.html?u=" + id, style: "color:#fff" }, u ? u.title : id)]; }).flat()); }
@@ -920,8 +1020,8 @@
     }
     // placement
     document.title = "Tes penempatan · Jalur Grammar";
-    wrap.append(el("h1", null, "Tes penempatan"),
-      el("p", { class: "lead" }, "30 soal: 10 dari Level 1, 10 dari Level 2, lalu 10 dari Level 3. Kalau tidak tahu jawabannya, kosongkan saja, jangan menebak. Soal kosong berarti materinya belum kamu kuasai, jadi sarannya lebih tepat."), voiceBar());
+    wrap.append(el("h1", { class: "mid" }, "Tes penempatan"),
+      el("p", { class: "lead" }, "30 soal: 10 dari Level 1, 10 dari Level 2, lalu 10 dari Level 3. Kalau tidak tahu jawabannya, kosongkan saja, jangan menebak. Soal kosong berarti materinya belum kamu kuasai, jadi sarannya lebih tepat."));
     const pick = [];
     for (const L of S.levels) {
       const all = idx.filter((u) => u.level.id === L.id).map((u) => u.id); // one random lesson from each tenth of the level, in course order

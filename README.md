@@ -17,7 +17,7 @@ Each lesson has eight steps:
 7. **Ringkasan**: a summary card to screenshot, copy or print
 8. **Tes**: 10 questions; you pass at 80%
 
-Every explanation has a "Jelaskan dalam Bahasa Indonesia" button, and one switch shows them all. In Level 1 they are open from the start. After each answer, the feedback appears in English and Indonesian. The home page has a search box that accepts grammar terms and Indonesian words (gerund, passive, sudah, yang), and a glossary explains the terms in Indonesian. Each module also has a mixed module test, and there is a 30-question placement test that suggests where to start.
+A lesson shows one step, one idea and one question at a time. Every explanation has a "Jelaskan dalam Bahasa Indonesia" button, and one switch shows them all. In Level 1 they are open from the start. After each answer, the feedback appears in English and Indonesian. The home page has a search box that accepts grammar terms and Indonesian words (gerund, passive, sudah, yang), and a glossary explains the terms in Indonesian. Each module also has a mixed module test, and there is a 30-question placement test that suggests where to start.
 
 Lessons u001–u145 cover the same 145 topics as *English Grammar in Use* (Murphy, 5th edition), in an order that suits beginners. Each lesson page shows the matching unit and PDF page so you can study with the book. All explanations, examples and exercises on the site were written for it. Lessons s01–s10 are extra starter lessons that are not in the book.
 

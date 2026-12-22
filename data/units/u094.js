@@ -222,7 +222,8 @@ registerUnit({
         "a": "the hotel where we stayed",
         "b": "the hotel which we stayed",
         "diff": "The second sentence is wrong. Use **where**, or *the hotel (which) we stayed at*.",
-        "diff_id": "Kalimat kedua salah. Pakai *where*, atau *the hotel we stayed at*."
+        "diff_id": "Kalimat kedua salah. Pakai *where*, atau *the hotel we stayed at*.",
+        "wrong": "b"
       },
       {
         "a": "the man whom I admire",

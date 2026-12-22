@@ -225,13 +225,15 @@ registerUnit({
         "a": "There's a train every hour.",
         "b": "There's a train each hour.",
         "diff": "To say how often, use **every**. So the second sentence is wrong.",
-        "diff_id": "Untuk seberapa sering, pakai *every*. Jadi kalimat kedua salah."
+        "diff_id": "Untuk seberapa sering, pakai *every*. Jadi kalimat kedua salah.",
+        "wrong": "b"
       },
       {
         "a": "I read each of the reports.",
         "b": "I read every of the reports.",
         "diff": "The second sentence is wrong. Say **every one of** the reports.",
-        "diff_id": "Kalimat kedua salah. Yang benar *every one of the reports*."
+        "diff_id": "Kalimat kedua salah. Yang benar *every one of the reports*.",
+        "wrong": "b"
       },
       {
         "a": "Everyone liked the cake.",

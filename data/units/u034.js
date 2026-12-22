@@ -217,7 +217,8 @@ registerUnit({
         "a": "I suggested that she take a break.",
         "b": "I suggested her to take a break.",
         "diff": "The first sentence is correct, and the second is wrong. *Suggest* never takes a person + *to*.",
-        "diff_id": "Kalimat pertama benar, kalimat kedua salah. *Suggest* tidak memakai orang + *to*."
+        "diff_id": "Kalimat pertama benar, kalimat kedua salah. *Suggest* tidak memakai orang + *to*.",
+        "wrong": "b"
       },
       {
         "a": "If it rains, we'll stay inside.",

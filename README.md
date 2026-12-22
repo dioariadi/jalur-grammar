@@ -42,4 +42,8 @@ The site is published from the `main` branch, folder `/ (root)`. Push to `main`,
 - `data/units/<id>.js`: one file per lesson. The format is in `CONTENT_GUIDE.md`.
 - `tools/validate.py`: checks every lesson file. Run it before you publish.
 
-Audio uses the browser's built-in text-to-speech. It works best in Chrome, Edge and Safari.
+## Audio
+
+The sentences are recorded with two British voices, Emma and George, from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). They are AI voices. The files are in `audio/`. For the American accent, or if a file does not load, the site uses the voice of the device.
+
+After a sentence changes, run `node tools/list_speech.js > _work/voice/list.json` and then `tools/build_audio.py make`. It records only what is missing.

@@ -254,7 +254,8 @@ registerUnit({
         "a": "a mango tree",
         "b": "a tree mango",
         "diff": "The second phrase is wrong. In English, the main noun, *tree*, goes last.",
-        "diff_id": "Frasa kedua salah. Kata utamanya, *tree*, harus di belakang, kebalikan dari \"pohon mangga\"."
+        "diff_id": "Frasa kedua salah. Kata utamanya, *tree*, harus di belakang, kebalikan dari \"pohon mangga\".",
+        "wrong": "b"
       },
       {
         "a": "a tea cup",

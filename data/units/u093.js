@@ -193,7 +193,8 @@ registerUnit({
         "a": "the photo I took",
         "b": "the photo I took it",
         "diff": "The second sentence is wrong. Do not repeat the object with *it*.",
-        "diff_id": "Kalimat kedua salah. Objeknya jangan diulang dengan *it*."
+        "diff_id": "Kalimat kedua salah. Objeknya jangan diulang dengan *it*.",
+        "wrong": "b"
       },
       {
         "a": "the café we met at",

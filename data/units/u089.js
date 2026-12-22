@@ -225,13 +225,15 @@ registerUnit({
         "a": "Both restaurants are good.",
         "b": "The both restaurants are good.",
         "diff": "The second sentence is wrong. Do not put *the* before *both*.",
-        "diff_id": "Kalimat kedua salah. Jangan taruh *the* sebelum *both*."
+        "diff_id": "Kalimat kedua salah. Jangan taruh *the* sebelum *both*.",
+        "wrong": "b"
       },
       {
         "a": "Both of us were tired.",
         "b": "Both us were tired.",
         "diff": "The second sentence is wrong. Before *us*, *you* or *them*, you need **of**.",
-        "diff_id": "Kalimat kedua salah. Sebelum *us*, *you* atau *them* harus ada *of*."
+        "diff_id": "Kalimat kedua salah. Sebelum *us*, *you* atau *them* harus ada *of*.",
+        "wrong": "b"
       },
       {
         "a": "I can't come on Monday or Tuesday.",

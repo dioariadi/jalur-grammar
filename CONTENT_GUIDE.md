@@ -24,7 +24,7 @@ Indonesian learners, from beginner up. They read English slowly. They press "Jel
 | `explain[]` | 2–5 blocks. Each: `heading`, `en`, optional `form` (formula), optional `visual`, `examples[]` (2–4, `{en, note?}`), `id` (Indonesian explanation). Cover EVERY lettered point of the source unit in the map. |
 | `when.uses[]` | 2–5 situations: `{en, example, id}`. This is the heart of the lesson: WHEN to use it. |
 | `when.signals[]` | signal words or contexts (optional when none exist) |
-| `when.pairs[]` | 2–4 minimal pairs vs the form it is confused with: `{a, b, diff, diff_id}` |
+| `when.pairs[]` | 2–4 minimal pairs vs the form it is confused with: `{a, b, diff, diff_id, wrong?}` (`wrong: "b"` marks a sentence that is a mistake: it shows ✗ and has no sound) |
 | `sim` | optional interactive simulation (see below). Use it for every unit where the learner must CHOOSE between forms (tenses, modals, if, articles, prepositions, -ing/to). |
 | `mistakes[]` | 3–5: `{wrong, right, why, why_id}`. Prefer mistakes Indonesian speakers make. |
 | `vocab[]` | 6–10: `{word, meaning (Indonesian), example}` |

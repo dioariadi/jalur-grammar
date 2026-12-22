@@ -17,10 +17,14 @@ Static English-grammar course for Indonesian learners, published on GitHub Pages
 - Every quiz item has `explain_id`. Every title in `data/syllabus.js` has an Indonesian gloss.
 - Indonesian explanations show by default in Level 1 and stay hidden in Levels 2 and 3 until the learner presses the switch. The choice is stored in `localStorage` (`jg-id`). Quiz feedback always shows Indonesian first.
 - Progress lives only in `localStorage` (`jg-progress`): best score per lesson and module as `[correct, questions]`, plus the last opened lesson. 80% or more counts as passed. The map, module test and lesson page show "Belum ambil", "Belum lulus 9/20" or "✓ Lulus 16/20". The backup code (`JG1-…`) stores one byte per lesson in sorted id order plus 366 days of streak, so adding or removing a lesson or module breaks old codes: raise the code version and keep reading the old one.
+- Stamps: one per module, earned by passing its module test. Key words are `stamp` in `data/syllabus.js`; shape and ink follow the level (`stamp()` in app.js).
 - Streak: a day counts after one finished test (at least half answered) or 10 practice answers. One missed day is forgiven, at most once in any 7 days. Rules and tests live in `Streak.calc()`. The site cannot send reminders.
 - Celebration on a pass: confetti, count-up and the line to the next station. Motion respects `prefers-reduced-motion` and the learner's own switch. Sound is off until the learner turns it on.
 - Typed answers: `words()` in app.js treats full and short forms as equal (we are / we're), but not in question tags (hasn't she). Dictation also ignores commas, hyphens and digits versus number words. `diffText()` names the missing or wrong word.
 - Default voice is British, because the course follows British English.
+- Audio: one file per sentence, `audio/<2 letters>/<key>.mp3`. The key comes from `audioKey()` in app.js, so any change to a spoken sentence needs a new recording: `list_speech.js`, then `build_audio.py make`, then `prune`. Run the Python tool with `~/lemo-opuscar/.venv/bin/python`.
+- `build_audio.py` holds the pronunciation of Indonesian names, *used to*, *read*, years and times, and the list of two-person conversations. Each recording is checked by a speech recogniser. Doubtful ones are in `_work/voice/doubt_*.jsonl`.
+- A wrong example never has a sound button: use ✘ in a simulation, or `wrong: "b"` in a pair.
 - Prose follows `WRITING_STYLE.md`. Edit prose through `tools/prose.py`, which cannot touch questions or answers.
 - After changing app.js, style.css, syllabus.js or glossary.js, raise `?v=` in all four HTML files.
 - Every unit file passes `python3 tools/validate.py` before it ships.

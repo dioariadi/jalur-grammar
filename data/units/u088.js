@@ -185,7 +185,8 @@ registerUnit({
         "a": "Most of the time I work from home.",
         "b": "Most of time I work from home.",
         "diff": "The second sentence is wrong. After *of* you need *the*: **most of the time**.",
-        "diff_id": "Kalimat kedua salah. Sesudah *of* harus ada *the*."
+        "diff_id": "Kalimat kedua salah. Sesudah *of* harus ada *the*.",
+        "wrong": "b"
       },
       {
         "a": "All my friends came.",

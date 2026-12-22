@@ -189,7 +189,8 @@ registerUnit({
         "a": "The house was built in 1990.",
         "b": "The house built in 1990.",
         "diff": "The first sentence is correct. The second is wrong, because a house cannot build anything. You need *was*.",
-        "diff_id": "Kalimat pertama benar. Kalimat kedua salah, karena rumah tidak bisa membangun. Kamu butuh *was*."
+        "diff_id": "Kalimat pertama benar. Kalimat kedua salah, karena rumah tidak bisa membangun. Kamu butuh *was*.",
+        "wrong": "b"
       },
       {
         "a": "The window was broken.",

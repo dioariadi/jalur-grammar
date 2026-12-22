@@ -180,7 +180,8 @@ registerUnit({
         "a": "If we went by bus, it would be cheaper.",
         "b": "If we would go by bus, it would be cheaper.",
         "diff": "The first sentence is correct. The second is wrong, because there is no *would* in the if-part.",
-        "diff_id": "Kalimat pertama benar. Kalimat kedua salah, karena *would* tidak boleh ada di bagian *if*."
+        "diff_id": "Kalimat pertama benar. Kalimat kedua salah, karena *would* tidak boleh ada di bagian *if*.",
+        "wrong": "b"
       }
     ]
   },

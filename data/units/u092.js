@@ -212,7 +212,8 @@ registerUnit({
         "a": "I met a man who works at the airport.",
         "b": "I met a man who he works at the airport.",
         "diff": "The second sentence is wrong. *Who* already stands for *he*.",
-        "diff_id": "Kalimat kedua salah, karena *who* sudah menggantikan *he*."
+        "diff_id": "Kalimat kedua salah, karena *who* sudah menggantikan *he*.",
+        "wrong": "b"
       },
       {
         "a": "What she cooked was delicious.",

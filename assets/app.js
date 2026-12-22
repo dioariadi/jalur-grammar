@@ -139,8 +139,14 @@
   }
 
   // ---------- speech ----------
+  // Name of the recording for a sentence. tools/build_audio.py gets the same key through tools/list_speech.js.
+  function audioKey(text) {
+    const t = plain(text).trim(); let a = 0x811c9dc5, b = 0x9e3779b9;
+    for (let i = 0; i < t.length; i++) { const c = t.charCodeAt(i); a = Math.imul(a ^ c, 0x01000193); b = Math.imul(b ^ c, 0x85ebca6b); b ^= b >>> 13; }
+    return (a >>> 0).toString(16).padStart(8, "0") + (b >>> 0).toString(16).padStart(8, "0");
+  }
   const Speech = {
-    rate: 0.9, accent: "en-GB", voices: [],
+    rate: 1, accent: "en-GB", voices: [],
     ok: "speechSynthesis" in window,
     init() {
       if (!this.ok) return;
@@ -152,26 +158,38 @@
       const vs = this.voices.filter((v) => v.lang.replace("_", "-").toLowerCase().startsWith(want));
       return vs.find((v) => /natural|premium|enhanced|samantha|daniel|google/i.test(v.name)) || vs[0] || this.voices[0] || null;
     },
-    say(text, btn, rate) {
-      if (!this.ok) { alert("Browser ini tidak mendukung suara. Coba Chrome, Edge, atau Safari."); return; }
-      speechSynthesis.cancel();
-      document.querySelectorAll(".say.playing").forEach((b) => b.classList.remove("playing"));
-      const u = new SpeechSynthesisUtterance(plain(text));
-      const v = this.voice(); if (v) u.voice = v;
-      u.lang = v ? v.lang : this.accent; u.rate = rate || this.rate;
-      if (btn) { btn.classList.add("playing"); u.onend = u.onerror = () => btn.classList.remove("playing"); }
+    // British = the recordings in audio/ (voices Emma and George). American, or a missing file = the voice of this device.
+    player: null, turn: 0,
+    say(text, btn) {
+      const turn = ++this.turn, off = () => btn && btn.classList.remove("playing", "loading");
+      if (this.player) this.player.pause();
+      if (this.ok) speechSynthesis.cancel();
+      document.querySelectorAll(".say.playing, .say.loading").forEach((b) => b.classList.remove("playing", "loading"));
+      if (this.accent !== "en-GB") return this.device(text, btn, off);
+      const key = audioKey(text), p = (this.player = this.player || new Audio()), fail = () => { if (turn === this.turn) { off(); this.device(text, btn, off); } };
+      if (btn) btn.classList.add("loading");
+      p.onplaying = () => { if (btn && turn === this.turn) { btn.classList.remove("loading"); btn.classList.add("playing"); } };
+      p.onended = () => { if (turn === this.turn) off(); }; p.onerror = fail;
+      p.src = `audio/${key.slice(0, 2)}/${key}.mp3`;
+      p.preservesPitch = true; p.defaultPlaybackRate = p.playbackRate = this.rate;
+      const go = p.play(); if (go) go.catch((e) => { if (e.name !== "AbortError" && !p.error) fail(); });
+    },
+    device(text, btn, off) {
+      if (!this.ok) { alert("Suara tidak bisa diputar. Cek koneksi internetmu, lalu coba lagi."); return; }
+      const u = new SpeechSynthesisUtterance(plain(text)), v = this.voice(); if (v) u.voice = v;
+      u.lang = v ? v.lang : this.accent; u.rate = this.rate * 0.9;
+      if (btn) { btn.classList.add("playing"); u.onend = u.onerror = off; }
       speechSynthesis.speak(u);
     }
   };
   Speech.init();
-  const sayBtn = (text, label) => { const b = el("button", { class: "say", type: "button", "aria-label": label || "Dengarkan: " + plain(text), title: "Dengarkan" }, "🔊"); b.onclick = () => Speech.say(text, b); return b; };
+  const sayBtn = (text, label) => { if (/✘/.test(text)) return null; /* never read a wrong example aloud */ const b = el("button", { class: "say", type: "button", "aria-label": label || "Dengarkan: " + plain(text), title: "Dengarkan" }, "🔊"); b.onclick = () => Speech.say(text, b); return b; };
   function voiceBar() {
     const rate = el("select", { "aria-label": "Kecepatan suara", onchange: (e) => (Speech.rate = +e.target.value) },
-      el("option", { value: "0.7" }, "Pelan"), el("option", { value: "0.9", selected: true }, "Normal"), el("option", { value: "1.05" }, "Cepat"));
+      el("option", { value: "0.75" }, "Pelan"), el("option", { value: "1", selected: true }, "Normal"), el("option", { value: "1.15" }, "Cepat"));
     const acc = el("select", { "aria-label": "Aksen", onchange: (e) => (Speech.accent = e.target.value) },
-      el("option", { value: "en-GB" }, "Inggris (British)"), el("option", { value: "en-US" }, "Amerika"));
-    return el("div", { class: "voice-bar" }, "🔊 Suara:", rate, "Aksen:", acc,
-      Speech.ok ? null : el("span", null, "Browser ini tidak mendukung suara. Coba Chrome, Edge, atau Safari."));
+      el("option", { value: "en-GB" }, "Inggris (British)"), el("option", { value: "en-US" }, "Amerika (suara HP)"));
+    return el("div", { class: "voice-bar" }, "🔊 Kecepatan:", rate, "Aksen:", acc);
   }
 
   // ---------- Indonesian toggle ----------
@@ -338,7 +356,7 @@
   }
 
   const footer = () => el("footer", { class: "site" }, el("div", { class: "wrap" },
-    "Materi, contoh, dan soal ditulis khusus untuk situs ini. Suara memakai text-to-speech bawaan browser."));
+    "Materi, contoh, dan soal ditulis khusus untuk situs ini. Suaranya dibuat dengan AI (Kokoro), bukan rekaman orang."));
 
   // ---------- visuals ----------
   function timeline(v) {
@@ -399,7 +417,7 @@
       const key = v.controls.map((c) => state[c.name]).join("|"), r = v.results[key];
       out.replaceChildren();
       if (!r) { out.append(el("div", null, "—")); return; }
-      out.append(sayBtn(r.en), el("div", null, R("div", r.en, { class: "sent" }), r.note ? R("div", r.note, { class: "note" }) : null, r.id ? R("div", "🇮🇩 " + r.id, { class: "note", lang: "id" }) : null));
+      out.append(sayBtn(r.en) || "", el("div", null, R("div", r.en, { class: "sent" }), r.note ? R("div", r.note, { class: "note" }) : null, r.id ? R("div", "🇮🇩 " + r.id, { class: "note", lang: "id" }) : null));
     };
     const ctrls = v.controls.map((c) => {
       const btns = c.options.map((o) => { const b = el("button", { type: "button", "aria-pressed": String(o.value === state[c.name]) }, o.label);
@@ -608,7 +626,7 @@
       w.signals ? el("div", null, el("p", { style: "margin:14px 0 0;font-weight:700" }, "Kata petunjuk"), el("p", { class: "step-intro", style: "margin:0" }, "Kata atau situasi yang sering muncul bersama pola ini."), el("div", { class: "signals" }, arr(w.signals).map((s) => R("span", s)))) : null));
     if (d.sim) sec.kapan.append(sim(d.sim));
     if (w.pairs) sec.kapan.append(el("h3", null, "Bandingkan"), el("div", { class: "pairs" }, arr(w.pairs).map((p) => el("div", { class: "pair" },
-      el("div", { class: "row", style: "margin:0" }, sayBtn(p.a), R("span", p.a)), el("div", { class: "row", style: "margin:0" }, sayBtn(p.b), R("span", p.b)),
+      ...["a", "b"].map((k) => p.wrong === k ? el("div", { class: "row bad", style: "margin:0" }, el("span", { class: "x", "aria-label": "Salah:" }, "✗"), el("s", null, plain(p[k]))) : el("div", { class: "row", style: "margin:0" }, sayBtn(p[k]), R("span", p[k]))),
       el("div", { class: "pair-diff" }, R("div", p.diff), ...idToggle(p.diff_id))))));
     // 3 mistakes
     S("hindari", "Hindari salah", "Kesalahan yang paling sering muncul kalau kita berpikir dalam bahasa Indonesia.");
@@ -653,6 +671,28 @@
     STEPS.forEach(([k]) => io.observe(sec[k]));
   }
 
+  // ---------- STAMPS ----------
+  // One stamp per module, earned by passing the module test. The shape and ink follow the level: circle, scalloped edge, octagon.
+  const INK = { L1: "#2E6BE6", L2: "#A86500", L3: "#B8306F" };
+  function stamp(m, pr) {
+    const got = Progress.passed(pr, m.id), n = +m.id.slice(1), c = got ? INK[m.level] : "#8A93A8", text = got ? c : "#5B6478";
+    const edge = (r, w, extra) => { const a = `fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" ${extra || ""}`;
+      if (m.level === "L1") return `<circle cx="50" cy="50" r="${r}" ${a}/>`;
+      const k = m.level === "L2" ? 40 : 8, pts = Array.from({ length: k }, (_, i) => { const t = (i / k) * 2 * Math.PI + Math.PI / 8, q = k === 40 && i % 2 ? r - 3.5 : r; return (50 + q * Math.cos(t)).toFixed(1) + "," + (50 + q * Math.sin(t)).toFixed(1); });
+      return `<polygon points="${pts.join(" ")}" ${a}/>`; };
+    const line = (y, size, weight, t) => `<text x="50" y="${y}" text-anchor="middle" font-size="${size}" font-weight="${weight}" fill="${text}">${esc(t)}</text>`;
+    const turn = [-7, 5, -3, 8, -5, 3][n % 6], b = pr.best[m.id];
+    const art = got ? edge(46, 3) + edge(39.5, 1.2) + `<path d="M26 36H74M26 62H74" stroke="${c}"/>` : edge(46, 1.5, 'stroke-dasharray="4 4"');
+    return el("span", { class: "stamp" + (got ? " got" : ""), "aria-hidden": "true", html: `<svg viewBox="0 0 100 100"><g ${got ? `transform="rotate(${turn} 50 50)"` : ""}>${art}${line(31, 11, 400, "Modul " + n)}${line(55, m.stamp.length > 8 ? 14 : 17, 700, m.stamp)}${line(74, 11, 400, got ? b[0] + "/" + b[1] : "kosong")}</g></svg>` });
+  }
+  function stampBook(pr) {
+    const S = window.SYLLABUS, have = S.modules.filter((m) => Progress.passed(pr, m.id)).length;
+    return el("div", { class: "stamps", id: "stempel" }, el("h2", null, "Buku stempel"),
+      el("p", null, have === S.modules.length ? "Semua stempel sudah kamu kumpulkan. Selamat, kamu menamatkan semua modul!" : have ? `${have} dari ${S.modules.length} stempel terkumpul. Lulus tes modul untuk dapat stempel berikutnya.` : "Belum ada stempel. Lulus tes modul untuk dapat stempel pertamamu."),
+      S.levels.flatMap((L) => [el("h3", null, L.name), el("ul", null, S.modules.filter((m) => m.level === L.id).map((m) =>
+        el("li", null, el("a", { href: "test.html?m=" + m.id, "aria-label": `Tes ${m.name}: ${Progress.passed(pr, m.id) ? "stempel sudah didapat, " : "stempel belum didapat, "}${Progress.label(pr, m.id)}` }, stamp(m, pr)))))]));
+  }
+
   // ---------- HOME ----------
   const scoreTag = (pr, id) => el("span", { class: "score-tag " + Progress.state(pr, id) }, Progress.label(pr, id));
   function streakBox(pr) {
@@ -671,26 +711,27 @@
   function progressBox(pr, idx) {
     const S = window.SYLLABUS, count = (l) => l.filter((u) => Progress.passed(pr, u.id)).length;
     const msg = el("p", { class: "backup-msg", role: "status" });
-    const code = el("textarea", { class: "code", readonly: true, rows: 3, "aria-label": "Kode cadangan", hidden: true });
+    const code = el("textarea", { class: "code", readonly: true, rows: 3, "aria-label": "Kode progres", hidden: true });
     const inp = el("textarea", { class: "code", rows: 3, id: "kode", placeholder: "Tempel kode yang diawali JG1-", autocapitalize: "off", spellcheck: "false" });
     const btn = (t, f, c = "") => el("button", { class: "btn small ghost " + c, type: "button", onclick: f }, t);
     const make = async () => { const t = Progress.toCode(Progress.load()); code.value = t; code.hidden = false;
-      try { await navigator.clipboard.writeText(t); msg.textContent = "Kode sudah disalin. Simpan di tempat aman, misalnya kirim ke chat dirimu sendiri."; } catch (e) { code.focus(); code.select(); msg.textContent = "Salin kode di atas, lalu simpan di tempat aman."; } };
+      try { await navigator.clipboard.writeText(t); msg.textContent = "Kode sudah disalin. Sekarang kirim ke dirimu sendiri."; } catch (e) { code.focus(); code.select(); msg.textContent = "Salin kode di atas, lalu kirim ke dirimu sendiri."; } };
     const restore = () => { const d = Progress.fromCode(inp.value);
       if (!d) { msg.textContent = "Kode ini tidak bisa dibaca. Pastikan kodenya disalin lengkap, dari JG1- sampai akhir."; return; }
       if (!Progress.save(Progress.merge(Progress.load(), d))) { msg.textContent = "Browser ini tidak mengizinkan penyimpanan, jadi progres tidak bisa dipulihkan di sini."; return; }
       location.reload(); };
-    const wipe = () => { if (confirm("Hapus semua nilai dan progres di browser ini? Ini tidak bisa dibatalkan, kecuali kamu punya kode cadangan.")) { Progress.clear(); location.reload(); } };
+    const wipe = () => { if (confirm("Hapus semua nilai dan progres di browser ini? Ini tidak bisa dibatalkan, kecuali kamu sudah menyalin kode progresnya.")) { Progress.clear(); location.reload(); } };
     const started = Progress.any(pr);
     return el("div", { class: "progress" + (started ? "" : " empty") },
       started ? [el("h2", null, "Progresmu"), el("p", { class: "total" }, el("b", null, count(idx)), ` dari ${idx.length} pelajaran lulus`),
         el("div", { class: "bars" }, S.levels.map((L) => { const l = idx.filter((u) => u.level.id === L.id), n = count(l);
-          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); })), streakBox(pr)] : null,
+          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); })), streakBox(pr), stampBook(pr)] : null,
       Progress.works() ? null : el("p", { class: "notice" }, "Browser ini tidak mengizinkan penyimpanan, jadi progresmu tidak akan tersimpan. Coba buka tanpa mode penyamaran."),
-      el("details", { class: "backup" }, el("summary", null, started ? "Cadangkan atau pindahkan progres" : "Punya kode cadangan? Pulihkan progres"),
-        el("p", { class: "fine" }, "Progres disimpan di browser ini saja dan tidak dikirim ke mana pun. Kalau data browser dihapus, progresnya ikut hilang. Di iPhone, Safari juga bisa menghapusnya kalau situs ini lama tidak dibuka. Karena itu, simpan kodenya sesekali."),
-        started ? el("div", { class: "backup-part" }, btn("Salin kode cadangan", make), code) : null,
-        el("div", { class: "backup-part" }, el("label", { for: "kode" }, "Pulihkan dari kode"), inp, btn("Pulihkan progres", restore)),
+      el("details", { class: "backup" }, el("summary", null, started ? "Pindahkan progres ke HP atau browser lain" : "Sudah pernah belajar di HP atau browser lain?"),
+        el("p", { class: "fine" }, "Progresmu hanya tersimpan di browser ini. Kalau kamu cuma belajar di sini, bagian ini boleh dilewati. Kodenya berguna kalau kamu ganti HP, pindah ke laptop, atau mau berjaga-jaga kalau data browser terhapus."),
+        started ? el("div", { class: "backup-part" }, el("b", null, "1. Di sini: ambil kodenya"), el("p", { class: "fine" }, "Tekan tombol ini, lalu kirim kodenya ke dirimu sendiri, misalnya lewat WhatsApp."), btn("Salin kode progres", make), code) : null,
+        el("div", { class: "backup-part" }, el("label", { for: "kode" }, started ? "2. Di HP atau browser lain: tempel kodenya" : "Tempel kode progresmu di sini"),
+          el("p", { class: "fine" }, started ? "Buka situs ini di sana, cari bagian yang sama, tempel kodenya, lalu tekan Pulihkan." : "Kodenya ada di HP atau browser yang lama: buka beranda situs ini di sana, lalu tekan “Pindahkan progres ke HP atau browser lain”."), inp, btn("Pulihkan", restore)),
         msg, started ? el("div", { class: "backup-part" }, btn("Hapus semua progres", wipe, "danger")) : null));
   }
   function homePage(root) {
@@ -720,7 +761,7 @@
         sec.append(el("div", { class: "module", id: m.id },
           el("div", null, el("h3", null, m.name), el("p", { class: "goal" }, m.goal),
             started ? el("p", { class: "mod-count" }, `${m.units.filter((u) => Progress.passed(pr, u[0])).length} dari ${m.units.length} pelajaran lulus`) : null,
-            el("a", { class: "btn small ghost mod-test", href: "test.html?m=" + m.id }, "Tes modul"), scoreTag(pr, m.id)),
+            el("a", { class: "btn small ghost mod-test", href: "test.html?m=" + m.id }, "Tes modul"), scoreTag(pr, m.id), Progress.passed(pr, m.id) ? el("div", { class: "mod-stamp" }, stamp(m, pr)) : null),
           el("ol", { class: "stations" }, m.units.map(([id, t, g]) => { const u = idx.find((x) => x.id === id);
             return el("li", Progress.passed(pr, id) ? { class: "done" } : null, el("a", { href: "unit.html?u=" + id }, el("span", { class: "no" }, u.no), el("span", null, t, el("small", { class: "gloss", lang: "id" }, g), scoreTag(pr, id)), id[0] === "u" ? el("span", { class: "ref" }, "Murphy " + +id.slice(1)) : null)); }))));
       });
@@ -823,11 +864,12 @@
       if (!items.length) { wrap.append(el("p", { class: "notice" }, "Soal modul ini belum tersedia.")); return; }
       lead.textContent = `${items.length} soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`;
       wrap.append(test(items, {
+        route: () => el("div", { class: "won-stamp" + (Fx.moving() ? " hit" : "") }, stamp(m, Progress.load()), el("div", null, el("b", null, "Stempel " + m.name.split(" · ")[0].toLowerCase() + " jadi milikmu."), el("a", { href: "index.html#stempel" }, "Lihat buku stempel"))),
         save: (now) => { const t = Progress.record(m.id, now), pr = Progress.load(); tag.replaceWith((tag = scoreTag(pr, m.id))); return t; },
         failMsg: "Lihat daftar pelajaran yang perlu diulang di bawah.",
         extra: (res) => { const weak = [...new Set(res.filter((r) => !r.ok).map((r) => r.item._unit))];
           if (!weak.length) return null;
-          return el("p", null, "Ulangi: ", ...weak.map((id, k) => { const u = idx.find((x) => x.id === id); return [k ? ", " : "", el("a", { href: "unit.html?u=" + id, style: "color:#fff" }, u ? u.title : id)]; }).flat()); }
+          return el("p", null, "Pelajaran yang soalnya masih salah: ", ...weak.map((id, k) => { const u = idx.find((x) => x.id === id); return [k ? ", " : "", el("a", { href: "unit.html?u=" + id, style: "color:#fff" }, u ? u.title : id)]; }).flat()); }
       }));
       return;
     }
@@ -858,5 +900,5 @@
     }));
   }
 
-  window.JG = { Progress, Streak, Fx, words, diffText, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
+  window.JG = { audioKey, Progress, Streak, Fx, words, diffText, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
 })();

@@ -225,7 +225,8 @@ registerUnit({
         "a": "Walking home, the rain started.",
         "b": "Walking home, I got caught in the rain.",
         "diff": "The first sentence is wrong, because the rain was not walking. In the second, *I* walked and *I* got wet.",
-        "diff_id": "Kalimat pertama salah, karena subjeknya jadi *rain*. Kalimat kedua benar, subjek kedua bagiannya sama-sama *I*."
+        "diff_id": "Kalimat pertama salah, karena subjeknya jadi *rain*. Kalimat kedua benar, subjek kedua bagiannya sama-sama *I*.",
+        "wrong": "a"
       }
     ]
   },

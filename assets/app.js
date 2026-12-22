@@ -570,6 +570,12 @@
     return { node: q, check, raw, fill, state: () => outcome, isAnswered: () => getAnswer() != null && getAnswer() !== "", onResult: (f) => (cb = f) };
   }
 
+  // A number that fills like a pie: white = not opened, light blue = opened, dark = how far the learner is, tick = done.
+  function pie(n) {
+    const lo = el("span", { class: "lo" }, n), hi = el("span", { class: "hi" }, n), node = el("span", { class: "pie new", "aria-hidden": "true" }, lo, hi);
+    node.fill = (p, opened) => { p = Math.max(0, Math.min(100, Math.round(p))); node.classList.toggle("new", !opened && !p); node.style.setProperty("--p", p); lo.textContent = hi.textContent = p === 100 ? "✓" : n; };
+    return node;
+  }
   // One question at a time. Numbered buttons jump to any question.
   // o.test: no feedback until the end, the last button calls o.finish. Otherwise o.end() builds the closing card.
   function deck(qs, o) {
@@ -578,6 +584,7 @@
     const dots = qs.map((q, i) => el("button", { type: "button", onclick: () => show(i) }, i + 1)); let at = 0;
     const label = (q) => (o.test ? (q.isAnswered() ? "sudah dijawab" : "belum dijawab") : { ok: "benar", no: "belum tepat" }[q.state()] || "belum dijawab");
     function draw() {
+      if (o.tick) o.tick(qs.filter((q) => q.isAnswered()).length, n);
       dots.forEach((b, i) => { b.className = o.test ? (qs[i].isAnswered() ? "on" : "") : qs[i].state(); if (i === at) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); b.setAttribute("aria-label", `Soal ${i + 1}, ${label(qs[i])}`); });
       const end = at === n, ready = !end && (o.test ? qs[at].isAnswered() : !!qs[at].state());
       count.textContent = end ? "Semua soal sudah dilewati" : `Soal ${at + 1} dari ${n}`;
@@ -603,7 +610,7 @@
       right.length ? el("details", null, el("summary", null, `Lihat ${right.length} jawaban yang benar`), right.map((x) => x.node)) : null);
   }
 
-  function practice(items, id, part, moved) {
+  function practice(items, id, part, moved, tick) {
     const holder = el("div");
     function run(fresh) {
       const saved = Answers.get(id)[part] || {}; let right = 0, done = 0, d;
@@ -618,7 +625,7 @@
           el("p", null, left < 0 ? (right === items.length ? "Semuanya tepat. Kamu siap lanjut." : "Tekan nomor yang merah di atas untuk membaca lagi penjelasannya.") : `Masih ada ${items.length - done} soal yang belum dijawab.`),
           el("div", { class: "row wrap-row" }, left >= 0 ? el("button", { class: "btn", type: "button", onclick: () => d.show(left) }, "Jawab yang terlewat") : null,
             done ? el("button", { class: "btn small ghost", type: "button", onclick: () => { Answers.set(id, part, null); run(true); } }, "Kosongkan dan ulangi") : null)); };
-      d = deck(qs, { end, moved }); holder.replaceChildren(d.node);
+      d = deck(qs, { end, moved, tick: tick && (() => tick(done, items.length)) }); holder.replaceChildren(d.node);
       const first = qs.findIndex((q) => !q.state()); d.start(first < 0 ? qs.length : first);
       if (fresh) holder.scrollIntoView({ block: "start" });
     }
@@ -634,7 +641,7 @@
       if (!best) return false;
       const t = Answers.get(opts.id).t, ok = Progress.passed(pr, opts.id);
       const rows = t && Array.isArray(t.r) && t.s && t.s[0] / t.s[1] === best[0] / best[1] ? t.r.map(([ref, sign, v]) => { const it = opts.find(ref); return it && Answers.print(it) === sign ? { it, v } : null; }) : [];
-      const show = rows.length > 0 && rows.every(Boolean);
+      const show = rows.length > 0 && rows.every(Boolean); if (opts.tick) opts.tick(1, 1);
       holder.replaceChildren(el("div", { class: "done-bar " + (ok ? "ok" : "try") },
         el("p", null, el("b", null, `Tes ini sudah kamu kerjakan: ${best[0]}/${best[1]}, ${ok ? "lulus" : "belum lulus"}.`)),
         el("p", null, show ? "Di bawah ini jawabanmu yang nilainya paling tinggi." : "Jawabanmu waktu itu tidak tersimpan di browser ini, jadi hanya nilainya yang tampil."),
@@ -645,11 +652,11 @@
     function run() {
       const from = typeof items === "function" ? items() : items, pick = opts.noShuffle ? from : shuffle(from);
       const qs = pick.map((it, i) => makeItem(it, i, "test"));
-      const d = deck(qs, { test: true, last: opts.submitLabel || "Selesai, lihat nilai", finish });
+      const d = deck(qs, { test: true, last: opts.submitLabel || "Selesai, lihat nilai", finish, tick: opts.tick });
       function finish() {
         const empty = qs.filter((q) => !q.isAnswered()).length;
         if (empty && !opts.neutral && !confirm(`${empty} soal masih kosong. Kalau lanjut, soal itu dihitung salah. Lihat nilai sekarang?`)) return d.show(qs.findIndex((q) => !q.isAnswered()));
-        Speech.stop();
+        Speech.stop(); if (opts.tick) opts.tick(1, 1);
         let ok = 0; const per = [];
         qs.forEach((q, i) => { const r = q.check(); if (r) ok++; per.push({ item: pick[i], ok: !!r }); });
         const pct = Math.round((ok / qs.length) * 100), passed = ok / qs.length >= pass;
@@ -698,11 +705,13 @@
     document.body.prepend(topbar());
     if (!meta) { root.append(el("div", { class: "wrap" }, el("p", { class: "notice" }, "Pelajaran tidak ditemukan. "), el("a", { href: "index.html" }, "Kembali ke peta belajar"))); return; }
     document.documentElement.style.setProperty("--line", meta.level.color);
+    document.documentElement.style.setProperty("--deep", INK[meta.level.id]); // dark enough for white numbers
     let d;
     try { d = await loadUnit(id); } catch (e) { d = null; }
     document.title = `${meta.title} · Jalur Grammar`;
     const hero = el("section", { class: "unit-hero" }, el("div", { class: "wrap" },
-      el("div", { class: "crumbs" }, el("a", { href: "index.html#" + meta.module.id }, meta.module.name), "  /  Pelajaran " + meta.no + " dari " + idx.length),
+      el("div", { class: "hero-top" }, el("a", { class: "to-map", href: "index.html#" + meta.module.id, "aria-label": "Kembali ke peta belajar" }, el("span", { "aria-hidden": "true" }), "Peta"),
+      el("div", { class: "crumbs" }, meta.module.name + "  /  Pelajaran " + meta.no + " dari " + idx.length)),
       el("h1", null, el("span", { class: "tag" }, meta.level.cefr), meta.title),
       el("p", { class: "gloss", lang: "id" }, meta.gloss),
       d ? el("div", { class: "hero-tools" }, el("a", { class: "badge", href: "#tes" }), idPill(meta.level.id)) : null));
@@ -711,6 +720,21 @@
     if (d) Progress.open(id);
     if (!d) { root.append(el("div", { class: "wrap" }, el("p", { class: "notice" }, "Materi pelajaran ini belum tersedia."))); return; }
 
+    // How far the learner is, in percent: one number per part. Reading only goes up. Questions follow the answers exactly.
+    const saved = Answers.get(id).p, prog = {}, pies = {}, size = {}; let saving; // size: how many parts a step has
+    STEPS.forEach(([k]) => (prog[k] = arr(saved && saved[k]).map((x) => (Number.isFinite(x) ? Math.max(0, Math.min(100, x)) : null))));
+    const total = (k) => { const n = size[k] || 1; return Array.from({ length: n }, (_, i) => prog[k][i] || 0).reduce((a, b) => a + b, 0) / n; };
+    const keep = () => Answers.set(id, "p", prog);
+    function paint(k) {
+      const t = total(k), opened = sec[k] && !sec[k].hidden;
+      if (pies[k]) { pies[k].fill(t, opened || prog[k].some((x) => x != null)); pies[k].parentElement.setAttribute("aria-label", `${STEPS.find((x) => x[0] === k)[1]}, ${Math.round(t)}% selesai`); }
+    }
+    function mark(k, i, p, exact) {
+      const old = prog[k][i], now = exact ? p : Math.max(old || 0, p >= 98 ? 100 : p);
+      if (old == null ? exact && !p : Math.abs(old - now) < 0.5) return;
+      for (let j = 0; j < i; j++) if (prog[k][j] === undefined) prog[k][j] = null; // a part that was skipped stays "not opened"
+      prog[k][i] = now; paint(k); clearTimeout(saving); saving = setTimeout(keep, 400);
+    }
     const sec = {}, foot = {}, over = {}, ready = (k, end) => { over[k] = end; if (foot[k]) foot[k].classList.toggle("ghost", !end); }; // the way on stands out once all questions are done
     const S = (key, title, intro) => (sec[key] = el("section", { class: "step", id: key }, el("h2", { tabindex: "-1" }, title), intro ? el("p", { class: "step-intro" }, intro) : null));
 
@@ -744,10 +768,10 @@
     sec.kosakata.append(el("div", { class: "vocab" }, arr(d.vocab).map((v) => el("div", { class: "v" }, el("b", null, v.word), sayBtn(v.example ? v.word + ". " + v.example : v.word), el("span", { class: "vm", lang: "id" }, v.meaning), v.example ? R("span", v.example, { class: "ve" }) : null))));
     // 5 listening
     S("dengar", "Dengar", "Dengarkan dulu, lalu jawab. Kalau terlalu cepat, pilih Pelan.");
-    sec.dengar.append(speedRow(), practice(arr(d.listening).map((x) => Object.assign({ type: "listen" }, x)), id, "d", (end) => ready("dengar", end)));
+    sec.dengar.append(speedRow(), practice(arr(d.listening).map((x) => Object.assign({ type: "listen" }, x)), id, "d", (end) => ready("dengar", end), (a, b) => mark("dengar", 0, (a / b) * 100, true)));
     // 6 practice
     S("latihan", "Latihan", "Jawab satu per satu. Penjelasannya muncul begitu kamu menjawab.");
-    sec.latihan.append(practice(arr(d.practice), id, "l", (end) => ready("latihan", end)));
+    sec.latihan.append(practice(arr(d.practice), id, "l", (end) => ready("latihan", end), (a, b) => mark("latihan", 0, (a / b) * 100, true)));
     // 7 summary
     S("ringkasan", "Ringkasan", "Kartu ringkas buat diingat. Kamu bisa screenshot, salin, atau cetak.");
     const sm = d.summary || {};
@@ -763,18 +787,19 @@
     const next = idx[meta.no] || null;
     sec.tes.append(el("p", null, el("span", { class: "badge" })));
     const testItems = arr(d.test).map((it, i) => Object.assign({}, it, { _ref: i }));
-    sec.tes.append(test(testItems, { id, find: (ref) => testItems[ref], go: next ? () => el("a", { class: "btn", href: "unit.html?u=" + next.id }, `Lanjut ke pelajaran ${next.no}`) : null, save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
+    sec.tes.append(test(testItems, { id, tick: (a, b) => mark("tes", 0, (a / b) * 100, true), find: (ref) => testItems[ref], go: next ? () => el("a", { class: "btn", href: "unit.html?u=" + next.id }, `Lanjut ke pelajaran ${next.no}`) : null, save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
     // The two reading steps are long, so they fold into parts. Every title is visible, one part is open, and "Lanjut" opens the next.
     const parts = {};
     const split = (k, groups) => {
+      size[k] = groups.filter((g) => g.length).length;
       const list = groups.filter((g) => g.length).map((g, i) => {
         const h = g.map((x) => (x.tagName === "H3" ? x : x.querySelector("h3"))).find(Boolean); // its title moves to the part's own bar
         const sum = el("summary", null, el("span", { class: "part-no", "aria-hidden": "true" }, i + 1), h || el("h3", null, "Bagian " + (i + 1)));
-        sum.addEventListener("click", (e) => { e.preventDefault(); if (parts[k].all || box.open) { box.open = !box.open; parts[k].label(); } else if (location.hash === link(k, i + 1)) show([k, i + 1]); else location.hash = link(k, i + 1); });
+        sum.addEventListener("click", (e) => { e.preventDefault(); if (parts[k].all || box.open) { box.open = !box.open; parts[k].label(); forget(); measure(); } else if (location.hash === link(k, i + 1)) show([k, i + 1]); else location.hash = link(k, i + 1); });
         const box = el("details", { class: "part" }, sum, el("div", { class: "part-in" }, g.filter((x) => x !== h)));
         return box; });
-      const all = el("button", { class: "text-btn", type: "button", onclick: () => { const open = list.some((x) => !x.open); list.all = open; list.forEach((x) => (x.open = open)); if (!open) list[0].open = true; list.label(); list.foot(); } });
+      const all = el("button", { class: "text-btn", type: "button", onclick: () => { const open = list.some((x) => !x.open); list.all = open; list.forEach((x) => (x.open = open)); if (!open) list[0].open = true; list.label(); list.foot(); forget(); measure(); } });
       list.label = () => (all.textContent = list.some((x) => !x.open) ? "Buka semua" : "Lipat lagi");
       parts[k] = list; sec[k].children[1].after(el("div", { class: "part-top" }, el("span", null, `${list.length} bagian`), all)); sec[k].append(...list);
     };
@@ -784,7 +809,7 @@
       split("pahami", groups);
       const more = [...sec.kapan.children].slice(2), cutAt = more.findIndex((x) => x.tagName === "H3"), top = cutAt < 0 ? more : more.slice(0, cutAt);
       split("kapan", [...top.map((x) => [x]), cutAt < 0 ? [] : more.slice(cutAt)]); }
-    const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, el("span", null, t)))));
+    const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t], i) => el("li", null, el("a", { href: "#" + k, "data-k": k }, (pies[k] = pie(i + 1)), el("span", { class: "name" }, t)))));
     const backs = {};
     STEPS.forEach(([k], i) => { const quiz = k === "dengar" || k === "latihan";
       backs[k] = el("a", { class: "btn ghost" }, "Kembali"); foot[k] = i < STEPS.length - 1 ? el("a", { class: "btn" + (quiz && !over[k] ? " ghost" : "") }) : null;
@@ -799,25 +824,37 @@
     root.append(footer());
     drawBadge();
     // One step on the screen at a time. The address holds the step, so the back button works and a step can be shared.
-    const keys = STEPS.map(([k]) => k), seen = new Set(arr(Answers.get(id).v));
+    const keys = STEPS.map(([k]) => k);
     const read = (h) => { const [k, n] = h.split("-"); return keys.includes(k) ? [k, Math.min(Math.max(1, +n || 1), parts[k] ? parts[k].length : 1)] : null; }; // "pahami-2" = step, part
     const link = (k, n) => "#" + k + (n > 1 ? "-" + n : "");
     function show([k, n], first) {
       const at = keys.indexOf(k), last = parts[k] ? parts[k].length : 1; Speech.stop();
       const list = parts[k], same = list && !sec[k].hidden && !first; // moving inside a step keeps the page in place
-      if (n === last) seen.add(k);
       keys.forEach((x) => (sec[x].hidden = x !== k)); document.body.classList.toggle("later", at > 0 || n > 1);
-      if (list) { if (!list.all) list.forEach((x, i) => (x.open = i === n - 1)); list[n - 1].classList.add("read"); list.label(); }
+      if (list) { if (!list.all) list.forEach((x, i) => (x.open = i === n - 1)); list.label(); }
       const a = STEPS[at - 1], b = STEPS[at + 1];
       backs[k].hidden = !a && n === 1; backs[k].href = n > 1 ? link(k, n - 1) : a ? "#" + a[0] : "#"; backs[k].setAttribute("aria-label", n > 1 ? "Kembali ke bagian sebelumnya" : a ? "Kembali ke " + a[1] : "Kembali");
       const onward = () => { const more = n < last && !(list && list.all); if (foot[k]) { foot[k].href = more ? link(k, n + 1) : "#" + b[0]; foot[k].textContent = more ? "Lanjut" : "Lanjut: " + b[1]; } };
       if (list) list.foot = onward;
       onward();
-      nav.querySelectorAll("a").forEach((x, i) => { x.classList.toggle("active", i === at); x.classList.toggle("seen", i !== at && seen.has(keys[i])); if (i === at) x.setAttribute("aria-current", "step"); else x.removeAttribute("aria-current"); });
-      Answers.set(id, "s", link(k, n).slice(1)); Answers.set(id, "v", [...seen]);
+      nav.querySelectorAll("a").forEach((x, i) => { x.classList.toggle("active", i === at); if (i === at) x.setAttribute("aria-current", "step"); else x.removeAttribute("aria-current"); });
+      Answers.set(id, "s", link(k, n).slice(1)); forget();
       if (same) { list[n - 1].scrollIntoView({ block: "start", behavior: "instant" }); list[n - 1].querySelector("summary").focus({ preventScroll: true }); }
       else if (!first) { scrollTo({ top: 0, behavior: "instant" }); sec[k].querySelector("h2").focus({ preventScroll: true }); }
+      requestAnimationFrame(measure); keys.forEach(paint);
     }
+    // Filling follows the way down: 0% where the part opened, 100% once its end is on the screen.
+    // A part that fits on the screen has nothing to scroll: it starts light and fills after a moment, if it is still open.
+    const base = new Map(), waits = new Map(), forget = () => { base.clear(); waits.forEach(clearTimeout); waits.clear(); };
+    function measure() {
+      const k = keys.find((x) => !sec[x].hidden), list = parts[k];
+      const follow = (box, end, i) => { const left = Math.max(0, end - innerHeight), tall = box.offsetHeight; base.set(box, Math.max(base.get(box) || 0, left)); const way = Math.min(base.get(box), tall); if (way >= 24) return mark(k, i, Math.max(0, (1 - left / way) * 100));
+        mark(k, i, 0); if (left < 24 && !waits.has(box)) waits.set(box, setTimeout(() => mark(k, i, 100), 1500)); };
+      if (list) list.forEach((x, i) => { if (x.open) { const r = x.getBoundingClientRect(); if (list.all && r.top > innerHeight) return; follow(x, r.bottom, i); } });
+      else if (["hindari", "kosakata", "ringkasan"].includes(k)) follow(sec[k], sec[k].querySelector(".step-foot").getBoundingClientRect().top, 0);
+    }
+    let due = false; const soon = () => { if (!due) { due = true; requestAnimationFrame(() => { due = false; measure(); }); } };
+    addEventListener("scroll", soon, { passive: true }); addEventListener("resize", soon); addEventListener("pagehide", keep);
     const asked = read(location.hash.slice(1)), left = Answers.get(id).s, resume = !Progress.passed(Progress.load(), id) && typeof left === "string" && read(left);
     show(asked || resume || ["pahami", 1], true);
     if (asked) { history.scrollRestoration = "manual"; requestAnimationFrame(() => scrollTo({ top: 0, behavior: "instant" })); } // the browser would jump past the title

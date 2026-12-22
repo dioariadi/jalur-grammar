@@ -410,3 +410,14 @@ a.badge{text-decoration:none}
 .won-stamp b{display:block}
 @media (prefers-reduced-motion:no-preference){ .won-stamp.hit svg{animation:stamp .4s .7s cubic-bezier(.2,.9,.3,1) both} }
 @keyframes stamp{0%{transform:scale(2) rotate(10deg);opacity:0}60%{transform:scale(.93)}100%{transform:none;opacity:1}}
+
+/* ---------- finished tests and practice ---------- */
+.done-bar{border-radius:var(--radius-m);padding:18px 20px;margin-bottom:16px;border:2px solid var(--rule);background:#fff}
+.done-bar.ok{border-color:var(--ok);background:var(--ok-bg)}
+.done-bar.try{border-color:#D98A00;background:#FFF7E8}
+.done-bar p{margin:0 0 8px}
+.done-bar .fine{margin:10px 0 0}
+.wrap-row{flex-wrap:wrap}
+.tally{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-bottom:12px}
+.tally .step-intro{margin:0}
+.q input[readonly]{cursor:default}

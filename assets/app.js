@@ -315,6 +315,17 @@
       return this.clean({ best, last: b.last || a.last, days: a.days.concat(b.days), record: Math.max(a.record, b.record), count: a.count }); }
   };
 
+  // ---------- SAVED ANSWERS ----------
+  // One entry per lesson or module: t = the best test attempt, d = Dengar, l = Latihan. Each answer carries a fingerprint
+  // of its question, so an answer is never shown under a question that was changed later. Not part of the backup code.
+  const Answers = {
+    KEY: "jg-a:",
+    print: (it) => audioKey([it.type || "listen", it.q, it.say, arr(it.words).join(" "), arr(it.options).join("|")].join("~")).slice(0, 8),
+    get(id) { try { const d = JSON.parse(localStorage.getItem(this.KEY + id)); return d && typeof d === "object" ? d : {}; } catch (e) { return {}; } },
+    set(id, part, v) { const d = this.get(id); if (v == null) delete d[part]; else d[part] = v; try { localStorage.setItem(this.KEY + id, JSON.stringify(d)); } catch (e) {} },
+    clear() { try { Object.keys(localStorage).filter((k) => k.startsWith(this.KEY)).forEach((k) => localStorage.removeItem(k)); } catch (e) {} }
+  };
+
   // ---------- CELEBRATION ----------
   // Learner's choice, kept on this device: fx = moving effects (on), snd = sound (off). The system setting for less motion always wins.
   const Fx = {
@@ -437,7 +448,7 @@
   const KIND = { mcq: "Pilih jawaban", gap: "Isi bagian kosong", order: "Susun kata", fix: "Perbaiki kalimat", listen: "Dengarkan" };
   function makeItem(item, i, mode) {
     const q = el("div", { class: "q" });
-    let getAnswer, mark, answered = false;
+    let getAnswer, mark, raw, fill, answered = false; // raw / fill: the answer in a form that can be stored and put back
     const fb = el("div", { class: "fb", "aria-live": "polite" });
     const head = el("div", { class: "q-head" }, el("span", { class: "q-no" }, i + 1 + "."),
       el("div", { class: "q-text" }, el("div", { class: "q-kind" }, item.type === "listen" ? (item.task === "mcq" ? "Dengarkan, lalu pilih jawaban" : "Dikte: tulis kalimat yang kamu dengar") : KIND[item.type] || ""), item.q ? R("div", item.q) : null));
@@ -453,7 +464,8 @@
         b.onclick = () => { if (answered) return; picked = k; btns.forEach((x) => x.setAttribute("aria-pressed", "false")); b.setAttribute("aria-pressed", "true"); if (mode === "practice") check(); };
         b._k = k; return b; });
       body.append(el("div", { class: "opts" }, btns));
-      getAnswer = () => picked;
+      getAnswer = raw = () => picked;
+      fill = (v) => { if (item.options[v] == null) return; picked = v; btns.forEach((b) => b.setAttribute("aria-pressed", String(b._k === v))); };
       mark = (ok) => btns.forEach((b) => { if (b._k === item.answer) b.classList.add("is-ok"); else if (b._k === picked && !ok) b.classList.add("is-no"); });
       item._right = item.options[item.answer];
     } else if (item.type === "order") {
@@ -465,6 +477,8 @@
       src.forEach((s) => { const c = el("button", { class: "chip", type: "button" }, s.w); c._k = s.k; c.onclick = () => { if (answered || picked.some((p) => p.k === s.k)) return; picked.push(s); redraw(); }; chips.append(c); });
       body.append(built, chips);
       getAnswer = () => picked.map((p) => p.w).join(" ");
+      raw = () => picked.map((p) => p.k);
+      fill = (v) => { arr(v).forEach((k) => { const x = src.find((y) => y.k === k); if (x && !picked.includes(x)) picked.push(x); }); redraw(); };
       mark = (ok) => built.classList.add(ok ? "is-ok" : "is-no");
       item._right = arr(item.answer)[0];
     } else { // gap, fix, listen-type
@@ -473,8 +487,9 @@
       if (item.type === "fix" && item.prefill !== false) inp.value = "";
       inp.addEventListener("keydown", (e) => { if (e.key === "Enter" && mode === "practice") check(); });
       body.append(inp);
-      getAnswer = () => inp.value;
-      mark = (ok) => inp.classList.add(ok ? "is-ok" : "is-no");
+      getAnswer = raw = () => inp.value;
+      fill = (v) => (inp.value = String(v ?? "").slice(0, 300));
+      mark = (ok) => { inp.readOnly = true; inp.classList.add(ok ? "is-ok" : "is-no"); };
       const acc = arr(arr(item.answer).length ? item.answer : item.say);
       item._right = acc.find((a) => !/^['’]/.test(a.trim())) || acc[0];
       if (/^___/.test(item.q || "")) item._right = item._right[0].toUpperCase() + item._right.slice(1); // the gap starts the sentence
@@ -503,7 +518,7 @@
       if (keep && norm(a) === norm(item.q)) return { best, text: "Kalimatnya masih sama dengan soal." };
       return { best, text: diffText(a, best, keep) };
     };
-    function check() {
+    function check(silent) {
       if (answered) return;
       if (mode === "practice" && (getAnswer() == null || getAnswer() === "")) { fb.className = "fb show no"; fb.textContent = "Jawab dulu, ya."; return; }
       const blank = getAnswer() == null || getAnswer() === "";
@@ -516,29 +531,55 @@
       if (item.type === "listen" && (ok || item.task === "mcq")) fb.append(el("div", null, "Audio: ", el("i", null, plain(item.say))));
       if (item.explain_id) fb.append(R("div", item.explain_id, { class: "fb-id", lang: "id" })); // Indonesian first: the learner needs it right now
       if (item.explain) fb.append(R("div", item.explain, { class: "fb-en", lang: "en" }));
-      if (cb) cb(ok);
+      if (btn) btn.hidden = true;
+      if (cb && silent !== true) cb(ok);
       return ok;
     }
-    let cb = null;
+    let cb = null, btn = null;
     if (mode === "practice" && !(item.type === "mcq" || (item.type === "listen" && item.task === "mcq")))
-      q.append(el("button", { class: "btn small ghost check", type: "button", onclick: check }, "Cek jawaban"));
+      q.append((btn = el("button", { class: "btn small ghost check", type: "button", onclick: () => check() }, "Cek jawaban")));
     q.append(fb);
-    return { node: q, check, isAnswered: () => getAnswer() != null && getAnswer() !== "", onResult: (f) => (cb = f) };
+    return { node: q, check, raw, fill, isAnswered: () => getAnswer() != null && getAnswer() !== "", onResult: (f) => (cb = f) };
   }
 
-  function practice(items) {
-    const box = el("div");
-    let right = 0, done = 0;
-    const tally = el("p", { class: "step-intro", "aria-live": "polite" }, `0 dari ${items.length} soal dijawab.`);
-    items.forEach((it, i) => { const q = makeItem(it, i, "practice"); q.onResult((ok) => { done++; if (ok) right++; const n = Streak.add(1); if (n) toast(streakText(n)); tally.textContent = `${done} dari ${items.length} soal dijawab · ${right} benar.`; }); box.append(q.node); });
-    return el("div", null, tally, box);
+  function practice(items, id, part) {
+    const holder = el("div");
+    function run() {
+      const saved = Answers.get(id)[part] || {}, box = el("div"); let right = 0, done = 0;
+      const tally = el("p", { class: "step-intro", "aria-live": "polite" });
+      const reset = el("button", { class: "btn small ghost", type: "button", onclick: () => { Answers.set(id, part, null); run(); holder.scrollIntoView({ block: "start" }); } }, "Kosongkan dan ulangi");
+      const draw = () => { tally.textContent = done ? `${done} dari ${items.length} soal dijawab, ${right} benar.` : `0 dari ${items.length} soal dijawab.`; reset.hidden = !done; };
+      items.forEach((it, i) => {
+        const q = makeItem(it, i, "practice"), old = saved[i], sign = Answers.print(it);
+        if (old && old[0] === sign) { q.fill(old[1]); if (q.isAnswered()) { done++; if (q.check(true)) right++; } }
+        q.onResult((ok) => { done++; if (ok) right++; saved[i] = [sign, q.raw()]; Answers.set(id, part, saved); const n = Streak.add(1); if (n) toast(streakText(n)); draw(); });
+        box.append(q.node);
+      });
+      draw(); holder.replaceChildren(el("div", { class: "tally" }, tally, reset), box);
+    }
+    run();
+    return holder;
   }
 
   function test(items, opts = {}) {
-    const pass = opts.pass ?? 0.8, holder = el("div");
+    const pass = opts.pass ?? 0.8, holder = el("div"), redo = () => { run(); holder.scrollIntoView({ block: "start" }); };
+    // A finished test opens as finished: the best score, the answers that earned it, and a button to start over.
+    function finished() {
+      const pr = Progress.load(), best = opts.id && pr.best[opts.id];
+      if (!best) return false;
+      const t = Answers.get(opts.id).t, ok = Progress.passed(pr, opts.id);
+      const rows = t && Array.isArray(t.r) && t.s && t.s[0] / t.s[1] === best[0] / best[1] ? t.r.map(([ref, sign, v]) => { const it = opts.find(ref); return it && Answers.print(it) === sign ? { it, v } : null; }) : [];
+      const show = rows.length > 0 && rows.every(Boolean), again = () => el("button", { class: "btn", type: "button", onclick: redo }, "Ulangi tes");
+      holder.replaceChildren(el("div", { class: "done-bar " + (ok ? "ok" : "try") },
+        el("p", null, el("b", null, `Tes ini sudah kamu kerjakan: ${best[0]}/${best[1]}, ${ok ? "lulus" : "belum lulus"}.`)),
+        el("p", null, show ? "Di bawah ini jawabanmu yang nilainya paling tinggi." : "Jawabanmu waktu itu tidak tersimpan di browser ini, jadi hanya nilainya yang tampil."),
+        el("div", { class: "row wrap-row" }, again(), ok && opts.go ? opts.go() : null), el("p", { class: "fine" }, "Kalau kamu mengulang dan hasilnya lebih rendah, nilai terbaikmu tidak berubah.")));
+      if (show) { rows.forEach(({ it, v }, i) => { const q = makeItem(it, i, "test"); q.fill(v); q.check(true); holder.append(q.node); }); holder.append(el("div", { class: "row" }, again())); }
+      return true;
+    }
     function run() {
       holder.replaceChildren();
-      const pick = opts.noShuffle ? items : shuffle(items);
+      const from = typeof items === "function" ? items() : items, pick = opts.noShuffle ? from : shuffle(from);
       const qs = pick.map((it, i) => makeItem(it, i, "test"));
       const result = el("div", { "aria-live": "polite" });
       const submit = el("button", { class: "btn", type: "button" }, opts.submitLabel || "Selesai, lihat nilai");
@@ -549,10 +590,11 @@
         qs.forEach((q, i) => { const r = q.check(); if (r) ok++; per.push({ item: pick[i], ok: !!r }); });
         submit.disabled = true;
         const pct = Math.round((ok / qs.length) * 100), passed = ok / qs.length >= pass;
+        if (opts.id) { const b = Progress.load().best[opts.id]; if (!b || ok / qs.length >= b[0] / b[1]) Answers.set(opts.id, "t", { s: [ok, qs.length], r: pick.map((it, i) => [it._ref, Answers.print(it), qs[i].raw()]) }); }
         const saved = opts.save ? opts.save([ok, qs.length]) : null, perfect = ok === qs.length, need = Math.ceil(pass * qs.length - 1e-9) - ok;
         const streak = qs.length - empty >= qs.length / 2 ? Streak.add(Streak.GOAL) : null; // a mostly blank test does not count as a day
         const score = el("div", { class: "score", "aria-hidden": "true" }, pct + "%"), won = passed && !opts.neutral;
-        const again = el("button", { class: "btn", type: "button", onclick: () => { if (opts.neutral) return location.reload(); run(); holder.scrollIntoView(); } }, opts.neutral ? "Coba lagi dengan soal baru" : "Ulangi tes");
+        const again = el("button", { class: "btn", type: "button", onclick: () => (opts.neutral ? location.reload() : redo()) }, opts.neutral ? "Coba lagi dengan soal baru" : "Ulangi tes");
         result.replaceChildren(el("div", { class: "result " + (opts.neutral ? "info" : passed ? "pass" : "fail") },
           score,
           opts.neutral ? el("p", null, `${ok} dari ${qs.length} benar` + (empty ? `, ${empty} dikosongkan.` : ".")) : el("p", null, el("b", null, won ? (perfect ? "Sempurna, semua benar! " : "Lulus! ") : "Belum lulus. "), `${ok} dari ${qs.length} benar. `, won ? null : `Kurang ${need} soal lagi untuk lulus.`),
@@ -565,7 +607,7 @@
       };
       holder.append(...qs.map((q) => q.node), el("div", { class: "row" }, submit), result);
     }
-    run();
+    if (!finished()) run();
     return holder;
   }
 
@@ -638,10 +680,10 @@
     sec.kosakata.append(el("div", { class: "vocab" }, arr(d.vocab).map((v) => el("div", { class: "v" }, el("b", null, v.word), sayBtn(v.example ? v.word + ". " + v.example : v.word), el("span", { class: "vm", lang: "id" }, v.meaning), v.example ? R("span", v.example, { class: "ve" }) : null))));
     // 5 listening
     S("dengar", "Dengar", "Dengarkan dulu, lalu jawab. Pakai kecepatan “Pelan” kalau perlu.");
-    sec.dengar.append(practice(arr(d.listening).map((x) => Object.assign({ type: "listen" }, x))));
+    sec.dengar.append(practice(arr(d.listening).map((x) => Object.assign({ type: "listen" }, x)), id, "d"));
     // 6 practice
     S("latihan", "Latihan", "Jawab satu per satu. Penjelasannya muncul begitu kamu menjawab.");
-    sec.latihan.append(practice(arr(d.practice)));
+    sec.latihan.append(practice(arr(d.practice), id, "l"));
     // 7 summary
     S("ringkasan", "Ringkasan", "Kartu ringkas buat diingat. Kamu bisa screenshot, salin, atau cetak.");
     const sm = d.summary || {};
@@ -656,7 +698,8 @@
     S("tes", "Tes pelajaran", `${arr(d.test).length} soal tanpa petunjuk. Lulus kalau benar minimal 80%.`);
     const next = idx[meta.no] || null;
     sec.tes.append(el("p", null, el("span", { class: "badge" })));
-    sec.tes.append(test(arr(d.test), { save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
+    const testItems = arr(d.test).map((it, i) => Object.assign({}, it, { _ref: i }));
+    sec.tes.append(test(testItems, { id, find: (ref) => testItems[ref], go: next ? () => el("a", { class: "btn ghost", href: "unit.html?u=" + next.id }, `Lanjut ke pelajaran ${next.no}`) : null, save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
     const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, t))));
     const prev = idx[meta.no - 2];
@@ -720,7 +763,7 @@
       if (!d) { msg.textContent = "Kode ini tidak bisa dibaca. Pastikan kodenya disalin lengkap, dari JG1- sampai akhir."; return; }
       if (!Progress.save(Progress.merge(Progress.load(), d))) { msg.textContent = "Browser ini tidak mengizinkan penyimpanan, jadi progres tidak bisa dipulihkan di sini."; return; }
       location.reload(); };
-    const wipe = () => { if (confirm("Hapus semua nilai dan progres di browser ini? Ini tidak bisa dibatalkan, kecuali kamu sudah menyalin kode progresnya.")) { Progress.clear(); location.reload(); } };
+    const wipe = () => { if (confirm("Hapus semua nilai dan progres di browser ini? Ini tidak bisa dibatalkan, kecuali kamu sudah menyalin kode progresnya.")) { Progress.clear(); Answers.clear(); location.reload(); } };
     const started = Progress.any(pr);
     return el("div", { class: "progress" + (started ? "" : " empty") },
       started ? [el("h2", null, "Progresmu"), el("p", { class: "total" }, el("b", null, count(idx)), ` dari ${idx.length} pelajaran lulus`),
@@ -860,10 +903,12 @@
       lead.after(el("p", { class: "mod-score" }, "Nilai terbaikmu: ", tag));
       const units = await load(m.units.map((u) => u[0]));
       const per = moduleSize(m) / m.units.length;
-      const items = units.flatMap((u) => shuffle(arr(u.test)).slice(0, per).map((it) => Object.assign({}, it, { _unit: u.id })));
+      const tagged = (u) => arr(u.test).map((it, i) => Object.assign({}, it, { _unit: u.id, _ref: u.id + "." + i }));
+      const draw = () => units.flatMap((u) => shuffle(tagged(u)).slice(0, per)), items = draw(); // new questions on every attempt
       if (!items.length) { wrap.append(el("p", { class: "notice" }, "Soal modul ini belum tersedia.")); return; }
       lead.textContent = `${items.length} soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`;
-      wrap.append(test(items, {
+      wrap.append(test(draw, {
+        id: m.id, find: (ref) => { const [u, i] = String(ref).split("."), x = units.find((y) => y.id === u); return x && tagged(x)[+i]; },
         route: () => el("div", { class: "won-stamp" + (Fx.moving() ? " hit" : "") }, stamp(m, Progress.load()), el("div", null, el("b", null, "Stempel " + m.name.split(" · ")[0].toLowerCase() + " jadi milikmu."), el("a", { href: "index.html#stempel" }, "Lihat buku stempel"))),
         save: (now) => { const t = Progress.record(m.id, now), pr = Progress.load(); tag.replaceWith((tag = scoreTag(pr, m.id))); return t; },
         failMsg: "Lihat daftar pelajaran yang perlu diulang di bawah.",

@@ -148,14 +148,14 @@
         el("a", { href: "test.html?placement=1" }, "Tes penempatan"))));
   }
   // ---------- PROGRESS ----------
-  // Best test score per lesson and module, plus the last opened lesson. Kept in this browser only (localStorage), never sent anywhere.
-  const PASS = 80;
+  // Best test score per lesson and module as [correct, questions], plus the last opened lesson. Kept in this browser only (localStorage), never sent anywhere.
+  const moduleSize = (m) => m.units.length * Math.max(2, Math.ceil(12 / m.units.length)); // questions in a module test
   const Progress = {
     KEY: "jg-progress",
     slots() { const S = window.SYLLABUS; return S.modules.flatMap((m) => m.units.map((u) => u[0])).sort().concat(S.modules.map((m) => m.id).sort()); },
     clean(d) { // trust nothing that comes from storage or a pasted code
       const best = {}, ok = this.slots();
-      if (d && typeof d.best === "object" && d.best) ok.forEach((id) => { const v = d.best[id]; if (Number.isInteger(v) && v >= 0 && v <= 100) best[id] = v; });
+      if (d && typeof d.best === "object" && d.best) ok.forEach((id) => { const v = d.best[id]; if (Array.isArray(v) && v.length === 2 && v.every(Number.isInteger) && v[0] >= 0 && v[1] > 0 && v[1] <= 250 && v[0] <= v[1]) best[id] = [v[0], v[1]]; });
       return { best, last: d && ok.includes(d.last) && d.last[0] !== "M" ? d.last : null };
     },
     load() { try { return this.clean(JSON.parse(localStorage.getItem(this.KEY))); } catch (e) { return this.clean(null); } },
@@ -164,22 +164,26 @@
     works() { try { localStorage.setItem("jg-test", "1"); localStorage.removeItem("jg-test"); return true; } catch (e) { return false; } },
     open(id) { const d = this.load(); d.last = id; this.save(d); },
     // returns the line shown under a test result
-    record(id, pct) {
-      const d = this.load(), old = d.best[id];
-      d.best[id] = Math.max(pct, old ?? 0);
+    better(a, b) { return !b || a[0] / a[1] > b[0] / b[1]; },
+    record(id, now) {
+      const d = this.load(), old = d.best[id], up = this.better(now, old);
+      if (up) d.best[id] = now;
       if (!this.save(d)) return "Browser ini tidak mengizinkan penyimpanan, jadi nilai ini tidak tersimpan.";
-      return (old == null || pct > old ? "Nilai ini tersimpan di browser ini." : `Nilai terbaikmu tetap ${old}%.`);
+      return up ? "Nilai ini tersimpan di browser ini." : `Nilai terbaikmu tetap ${old[0]}/${old[1]}.`;
     },
     any(d) { return !!d.last || Object.keys(d.best).length > 0; },
-    passed(d, id) { return (d.best[id] ?? -1) >= PASS; },
+    passed(d, id) { const b = d.best[id]; return !!b && b[0] / b[1] >= 0.8; },
+    label(d, id) { const b = d.best[id]; return !b ? "Belum ambil" : (this.passed(d, id) ? "✓ Lulus " : "Belum lulus ") + b[0] + "/" + b[1]; },
+    state(d, id) { return !d.best[id] ? "none" : this.passed(d, id) ? "ok" : "try"; },
     // the last opened lesson, or the next one that is not passed yet
     next(d, idx) {
       const at = idx.findIndex((u) => u.id === d.last), from = at < 0 ? 0 : at;
       return idx.slice(from).concat(idx.slice(0, from)).find((u) => !this.passed(d, u.id)) || null;
     },
-    // backup code: version, last lesson, one byte per slot (0 = no score, otherwise score + 1), checksum
+    // backup code: version, last lesson, one byte per slot (0 = not taken, otherwise correct answers + 1), checksum.
+    // The number of questions is not in the code: a lesson test has 10, a module test has moduleSize(m).
     toCode(d) {
-      const ids = this.slots(), b = [1, d.last ? ids.indexOf(d.last) + 1 : 0, ...ids.map((id) => (d.best[id] == null ? 0 : d.best[id] + 1))];
+      const ids = this.slots(), b = [1, d.last ? ids.indexOf(d.last) + 1 : 0, ...ids.map((id) => (d.best[id] ? d.best[id][0] + 1 : 0))];
       b.push(b.reduce((a, x, i) => (a + x * (i + 1)) % 251, 0));
       return "JG1-" + btoa(String.fromCharCode(...b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
     },
@@ -189,10 +193,11 @@
       let b; try { b = [...atob(t.slice(4).replace(/-/g, "+").replace(/_/g, "/"))].map((c) => c.charCodeAt(0)); } catch (e) { return null; }
       if (b.length !== ids.length + 3 || b[0] !== 1) return null;
       const sum = b.pop(); if (b.reduce((a, x, i) => (a + x * (i + 1)) % 251, 0) !== sum) return null;
-      const best = {}; ids.forEach((id, i) => { if (b[i + 2]) best[id] = b[i + 2] - 1; });
+      const best = {}; const size = (id) => (id[0] === "M" ? moduleSize(window.SYLLABUS.modules.find((m) => m.id === id)) : 10);
+      ids.forEach((id, i) => { if (b[i + 2]) best[id] = [Math.min(b[i + 2] - 1, size(id)), size(id)]; });
       return this.clean({ best, last: ids[b[1] - 1] });
     },
-    merge(a, b) { const best = Object.assign({}, a.best); for (const id in b.best) best[id] = Math.max(best[id] ?? 0, b.best[id]); return { best, last: b.last || a.last }; }
+    merge(a, b) { const best = Object.assign({}, a.best); for (const id in b.best) if (this.better(b.best[id], best[id])) best[id] = b.best[id]; return { best, last: b.last || a.last }; }
   };
 
   const footer = () => el("footer", { class: "site" }, el("div", { class: "wrap" },
@@ -370,7 +375,7 @@
         qs.forEach((q, i) => { const r = q.check(); if (r) ok++; per.push({ item: pick[i], ok: !!r }); });
         submit.disabled = true;
         const pct = Math.round((ok / qs.length) * 100), passed = ok / qs.length >= pass;
-        const saved = opts.save ? opts.save(Math.floor((ok / qs.length) * 100)) : null;
+        const saved = opts.save ? opts.save([ok, qs.length]) : null;
         const again = el("button", { class: "btn", type: "button", onclick: () => { if (opts.neutral) return location.reload(); run(); holder.scrollIntoView(); } }, opts.neutral ? "Coba lagi dengan soal baru" : "Ulangi tes");
         result.replaceChildren(el("div", { class: "result " + (opts.neutral ? "info" : passed ? "pass" : "fail") },
           el("div", { class: "score" }, pct + "%"),
@@ -409,14 +414,13 @@
     const hero = el("section", { class: "unit-hero" }, el("div", { class: "wrap" },
       el("div", { class: "crumbs" }, el("a", { href: "index.html#" + meta.module.id }, meta.module.name), "  /  Pelajaran " + meta.no + " dari " + idx.length),
       el("h1", null, el("span", { class: "tag" }, meta.level.cefr), meta.title),
-      el("p", { class: "gloss", lang: "id" }, meta.gloss), el("p", { class: "badge", hidden: true }),
+      el("p", { class: "gloss", lang: "id" }, meta.gloss), el("p", null, el("a", { class: "badge", href: "#tes" })),
       d && d.hook ? R("p", d.hook, { class: "hook" }) : null, d ? idToggle(d.hook_id, "Situasinya dalam Bahasa Indonesia") : null,
       el("div", { class: "hero-tools" }, idAll(meta.level.id), voiceBar()), termBox(id),
       el("p", { class: "pdf-ref" }, "Referensi buku (opsional): " + pdfRef(id).long)));
     root.append(hero);
-    const badge = hero.querySelector(".badge");
-    const drawBadge = () => { const b = Progress.load().best[id]; badge.hidden = b == null; badge.className = "badge " + (b >= PASS ? "ok" : "try"); badge.textContent = b >= PASS ? `✓ Lulus, nilai terbaik ${b}%` : `Belum lulus, nilai terbaik ${b}%`; };
-    drawBadge(); if (d) Progress.open(id);
+    const drawBadge = () => { const pr = Progress.load(); document.querySelectorAll(".badge").forEach((b) => { b.className = "badge " + Progress.state(pr, id); b.textContent = "Nilai tes: " + Progress.label(pr, id); }); };
+    if (d) Progress.open(id);
     if (!d) { root.append(el("div", { class: "wrap" }, el("p", { class: "notice" }, "Materi pelajaran ini belum tersedia."))); return; }
 
     const sec = {};
@@ -467,7 +471,8 @@
     // 8 test
     S("tes", "Tes pelajaran", `${arr(d.test).length} soal tanpa petunjuk. Lulus kalau benar minimal 80%.`);
     const next = idx[meta.no] || null;
-    sec.tes.append(test(arr(d.test), { save: (pct) => { const t = Progress.record(id, pct); drawBadge(); return t; }, passMsg: next ? `Lanjut ke pelajaran berikutnya: ${next.title}.` : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
+    sec.tes.append(el("p", null, el("span", { class: "badge" })));
+    sec.tes.append(test(arr(d.test), { save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, passMsg: next ? `Lanjut ke pelajaran berikutnya: ${next.title}.` : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
     const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, t))));
     const prev = idx[meta.no - 2];
@@ -476,13 +481,14 @@
       next ? el("a", { href: "unit.html?u=" + next.id, style: "text-align:right" }, el("small", null, "Berikutnya: pelajaran " + next.no), el("b", null, next.title)) : el("span"));
     root.append(el("div", { class: "wrap unit-layout" }, nav, el("main", null, STEPS.map(([k]) => sec[k]), pager)));
     root.append(footer());
+    drawBadge();
     const links = nav.querySelectorAll("a");
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => { const on = a.dataset.k === e.target.id; a.classList.toggle("active", on); if (on) nav.scrollLeft = a.offsetLeft - 60; }); }), { rootMargin: "-30% 0px -60% 0px" });
     STEPS.forEach(([k]) => io.observe(sec[k]));
   }
 
   // ---------- HOME ----------
-  const scoreTag = (pr, id) => { const b = pr.best[id]; return b == null ? null : el("span", { class: "score-tag " + (b >= PASS ? "ok" : "try") }, b >= PASS ? `✓ Lulus ${b}%` : `Belum lulus ${b}%`); };
+  const scoreTag = (pr, id) => el("span", { class: "score-tag " + Progress.state(pr, id) }, Progress.label(pr, id));
   function progressBox(pr, idx) {
     const S = window.SYLLABUS, count = (l) => l.filter((u) => Progress.passed(pr, u.id)).length;
     const msg = el("p", { class: "backup-msg", role: "status" });
@@ -630,13 +636,15 @@
       wrap.append(el("div", { class: "crumbs" }, el("a", { href: "index.html#" + m.id }, "Peta belajar")), el("h1", null, "Tes " + m.name),
         el("p", { class: "lead" }, `Soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`), voiceBar());
       const lead = wrap.querySelector(".lead");
+      let tag = scoreTag(Progress.load(), m.id);
+      lead.after(el("p", { class: "mod-score" }, "Nilai terbaikmu: ", tag));
       const units = await load(m.units.map((u) => u[0]));
-      const per = Math.max(2, Math.ceil(12 / Math.max(1, units.length)));
+      const per = moduleSize(m) / m.units.length;
       const items = units.flatMap((u) => shuffle(arr(u.test)).slice(0, per).map((it) => Object.assign({}, it, { _unit: u.id })));
       if (!items.length) { wrap.append(el("p", { class: "notice" }, "Soal modul ini belum tersedia.")); return; }
       lead.textContent = `${items.length} soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`;
       wrap.append(test(items, {
-        save: (pct) => Progress.record(m.id, pct),
+        save: (now) => { const t = Progress.record(m.id, now), pr = Progress.load(); tag.replaceWith((tag = scoreTag(pr, m.id))); return t; },
         failMsg: "Lihat daftar pelajaran yang perlu diulang di bawah.",
         extra: (res) => { const weak = [...new Set(res.filter((r) => !r.ok).map((r) => r.item._unit))];
           if (!weak.length) return null;

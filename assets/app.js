@@ -147,6 +147,54 @@
         el("a", { href: "glossary.html" }, "Istilah"),
         el("a", { href: "test.html?placement=1" }, "Tes penempatan"))));
   }
+  // ---------- PROGRESS ----------
+  // Best test score per lesson and module, plus the last opened lesson. Kept in this browser only (localStorage), never sent anywhere.
+  const PASS = 80;
+  const Progress = {
+    KEY: "jg-progress",
+    slots() { const S = window.SYLLABUS; return S.modules.flatMap((m) => m.units.map((u) => u[0])).sort().concat(S.modules.map((m) => m.id).sort()); },
+    clean(d) { // trust nothing that comes from storage or a pasted code
+      const best = {}, ok = this.slots();
+      if (d && typeof d.best === "object" && d.best) ok.forEach((id) => { const v = d.best[id]; if (Number.isInteger(v) && v >= 0 && v <= 100) best[id] = v; });
+      return { best, last: d && ok.includes(d.last) && d.last[0] !== "M" ? d.last : null };
+    },
+    load() { try { return this.clean(JSON.parse(localStorage.getItem(this.KEY))); } catch (e) { return this.clean(null); } },
+    save(d) { try { localStorage.setItem(this.KEY, JSON.stringify(d)); return true; } catch (e) { return false; } },
+    clear() { try { localStorage.removeItem(this.KEY); } catch (e) {} },
+    works() { try { localStorage.setItem("jg-test", "1"); localStorage.removeItem("jg-test"); return true; } catch (e) { return false; } },
+    open(id) { const d = this.load(); d.last = id; this.save(d); },
+    // returns the line shown under a test result
+    record(id, pct) {
+      const d = this.load(), old = d.best[id];
+      d.best[id] = Math.max(pct, old ?? 0);
+      if (!this.save(d)) return "Browser ini tidak mengizinkan penyimpanan, jadi nilai ini tidak tersimpan.";
+      return (old == null || pct > old ? "Nilai ini tersimpan di browser ini." : `Nilai terbaikmu tetap ${old}%.`);
+    },
+    any(d) { return !!d.last || Object.keys(d.best).length > 0; },
+    passed(d, id) { return (d.best[id] ?? -1) >= PASS; },
+    // the last opened lesson, or the next one that is not passed yet
+    next(d, idx) {
+      const at = idx.findIndex((u) => u.id === d.last), from = at < 0 ? 0 : at;
+      return idx.slice(from).concat(idx.slice(0, from)).find((u) => !this.passed(d, u.id)) || null;
+    },
+    // backup code: version, last lesson, one byte per slot (0 = no score, otherwise score + 1), checksum
+    toCode(d) {
+      const ids = this.slots(), b = [1, d.last ? ids.indexOf(d.last) + 1 : 0, ...ids.map((id) => (d.best[id] == null ? 0 : d.best[id] + 1))];
+      b.push(b.reduce((a, x, i) => (a + x * (i + 1)) % 251, 0));
+      return "JG1-" + btoa(String.fromCharCode(...b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    },
+    fromCode(code) {
+      const t = String(code).replace(/\s+/g, ""), ids = this.slots();
+      if (!/^JG1-[\w-]+$/.test(t)) return null;
+      let b; try { b = [...atob(t.slice(4).replace(/-/g, "+").replace(/_/g, "/"))].map((c) => c.charCodeAt(0)); } catch (e) { return null; }
+      if (b.length !== ids.length + 3 || b[0] !== 1) return null;
+      const sum = b.pop(); if (b.reduce((a, x, i) => (a + x * (i + 1)) % 251, 0) !== sum) return null;
+      const best = {}; ids.forEach((id, i) => { if (b[i + 2]) best[id] = b[i + 2] - 1; });
+      return this.clean({ best, last: ids[b[1] - 1] });
+    },
+    merge(a, b) { const best = Object.assign({}, a.best); for (const id in b.best) best[id] = Math.max(best[id] ?? 0, b.best[id]); return { best, last: b.last || a.last }; }
+  };
+
   const footer = () => el("footer", { class: "site" }, el("div", { class: "wrap" },
     "Materi, contoh, dan soal ditulis khusus untuk situs ini. Suara memakai text-to-speech bawaan browser."));
 
@@ -322,12 +370,13 @@
         qs.forEach((q, i) => { const r = q.check(); if (r) ok++; per.push({ item: pick[i], ok: !!r }); });
         submit.disabled = true;
         const pct = Math.round((ok / qs.length) * 100), passed = ok / qs.length >= pass;
+        const saved = opts.save ? opts.save(Math.floor((ok / qs.length) * 100)) : null;
         const again = el("button", { class: "btn", type: "button", onclick: () => { if (opts.neutral) return location.reload(); run(); holder.scrollIntoView(); } }, opts.neutral ? "Coba lagi dengan soal baru" : "Ulangi tes");
         result.replaceChildren(el("div", { class: "result " + (opts.neutral ? "info" : passed ? "pass" : "fail") },
           el("div", { class: "score" }, pct + "%"),
           opts.neutral ? el("p", null, `${ok} dari ${qs.length} benar` + (empty ? `, ${empty} dikosongkan.` : ".")) : el("p", null, el("b", null, passed ? "Lulus! " : "Belum lulus. "), `${ok} dari ${qs.length} benar. Batas lulus ${Math.round(pass * 100)}%.`),
           opts.neutral ? null : el("p", null, passed ? (opts.passMsg || "Lanjut ke materi berikutnya.") : (opts.failMsg || "Baca penjelasan di bawah soal yang salah, lalu coba tes sekali lagi.")),
-          opts.extra ? opts.extra(per) : null, again));
+          opts.extra ? opts.extra(per) : null, saved ? el("p", { class: "saved" }, saved) : null, again));
         result.scrollIntoView({ block: "center" });
         if (opts.onDone) opts.onDone({ ok, total: qs.length, passed, per });
       };
@@ -360,11 +409,14 @@
     const hero = el("section", { class: "unit-hero" }, el("div", { class: "wrap" },
       el("div", { class: "crumbs" }, el("a", { href: "index.html#" + meta.module.id }, meta.module.name), "  /  Pelajaran " + meta.no + " dari " + idx.length),
       el("h1", null, el("span", { class: "tag" }, meta.level.cefr), meta.title),
-      el("p", { class: "gloss", lang: "id" }, meta.gloss),
+      el("p", { class: "gloss", lang: "id" }, meta.gloss), el("p", { class: "badge", hidden: true }),
       d && d.hook ? R("p", d.hook, { class: "hook" }) : null, d ? idToggle(d.hook_id, "Situasinya dalam Bahasa Indonesia") : null,
       el("div", { class: "hero-tools" }, idAll(meta.level.id), voiceBar()), termBox(id),
       el("p", { class: "pdf-ref" }, "Referensi buku (opsional): " + pdfRef(id).long)));
     root.append(hero);
+    const badge = hero.querySelector(".badge");
+    const drawBadge = () => { const b = Progress.load().best[id]; badge.hidden = b == null; badge.className = "badge " + (b >= PASS ? "ok" : "try"); badge.textContent = b >= PASS ? `✓ Lulus, nilai terbaik ${b}%` : `Belum lulus, nilai terbaik ${b}%`; };
+    drawBadge(); if (d) Progress.open(id);
     if (!d) { root.append(el("div", { class: "wrap" }, el("p", { class: "notice" }, "Materi pelajaran ini belum tersedia."))); return; }
 
     const sec = {};
@@ -415,7 +467,7 @@
     // 8 test
     S("tes", "Tes pelajaran", `${arr(d.test).length} soal tanpa petunjuk. Lulus kalau benar minimal 80%.`);
     const next = idx[meta.no] || null;
-    sec.tes.append(test(arr(d.test), { passMsg: next ? `Lanjut ke pelajaran berikutnya: ${next.title}.` : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
+    sec.tes.append(test(arr(d.test), { save: (pct) => { const t = Progress.record(id, pct); drawBadge(); return t; }, passMsg: next ? `Lanjut ke pelajaran berikutnya: ${next.title}.` : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
     const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, t))));
     const prev = idx[meta.no - 2];
@@ -430,19 +482,49 @@
   }
 
   // ---------- HOME ----------
+  const scoreTag = (pr, id) => { const b = pr.best[id]; return b == null ? null : el("span", { class: "score-tag " + (b >= PASS ? "ok" : "try") }, b >= PASS ? `✓ Lulus ${b}%` : `Belum lulus ${b}%`); };
+  function progressBox(pr, idx) {
+    const S = window.SYLLABUS, count = (l) => l.filter((u) => Progress.passed(pr, u.id)).length;
+    const msg = el("p", { class: "backup-msg", role: "status" });
+    const code = el("textarea", { class: "code", readonly: true, rows: 3, "aria-label": "Kode cadangan", hidden: true });
+    const inp = el("textarea", { class: "code", rows: 3, id: "kode", placeholder: "Tempel kode yang diawali JG1-", autocapitalize: "off", spellcheck: "false" });
+    const btn = (t, f, c = "") => el("button", { class: "btn small ghost " + c, type: "button", onclick: f }, t);
+    const make = async () => { const t = Progress.toCode(Progress.load()); code.value = t; code.hidden = false;
+      try { await navigator.clipboard.writeText(t); msg.textContent = "Kode sudah disalin. Simpan di tempat aman, misalnya kirim ke chat dirimu sendiri."; } catch (e) { code.focus(); code.select(); msg.textContent = "Salin kode di atas, lalu simpan di tempat aman."; } };
+    const restore = () => { const d = Progress.fromCode(inp.value);
+      if (!d) { msg.textContent = "Kode ini tidak bisa dibaca. Pastikan kodenya disalin lengkap, dari JG1- sampai akhir."; return; }
+      if (!Progress.save(Progress.merge(Progress.load(), d))) { msg.textContent = "Browser ini tidak mengizinkan penyimpanan, jadi progres tidak bisa dipulihkan di sini."; return; }
+      location.reload(); };
+    const wipe = () => { if (confirm("Hapus semua nilai dan progres di browser ini? Ini tidak bisa dibatalkan, kecuali kamu punya kode cadangan.")) { Progress.clear(); location.reload(); } };
+    const started = Progress.any(pr);
+    return el("div", { class: "progress" + (started ? "" : " empty") },
+      started ? [el("h2", null, "Progresmu"), el("p", { class: "total" }, el("b", null, count(idx)), ` dari ${idx.length} pelajaran lulus`),
+        el("div", { class: "bars" }, S.levels.map((L) => { const l = idx.filter((u) => u.level.id === L.id), n = count(l);
+          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); }))] : null,
+      Progress.works() ? null : el("p", { class: "notice" }, "Browser ini tidak mengizinkan penyimpanan, jadi progresmu tidak akan tersimpan. Coba buka tanpa mode penyamaran."),
+      el("details", { class: "backup" }, el("summary", null, started ? "Cadangkan atau pindahkan progres" : "Punya kode cadangan? Pulihkan progres"),
+        el("p", { class: "fine" }, "Progres disimpan di browser ini saja dan tidak dikirim ke mana pun. Kalau data browser dihapus, progresnya ikut hilang. Di iPhone, Safari juga bisa menghapusnya kalau situs ini lama tidak dibuka. Karena itu, simpan kodenya sesekali."),
+        started ? el("div", { class: "backup-part" }, btn("Salin kode cadangan", make), code) : null,
+        el("div", { class: "backup-part" }, el("label", { for: "kode" }, "Pulihkan dari kode"), inp, btn("Pulihkan progres", restore)),
+        msg, started ? el("div", { class: "backup-part" }, btn("Hapus semua progres", wipe, "danger")) : null));
+  }
   function homePage(root) {
     const S = window.SYLLABUS, idx = courseIndex();
     document.body.prepend(topbar());
+    const pr = Progress.load(), nextUp = Progress.next(pr, idx), started = Progress.any(pr);
+    // coming back with the back button: show the new score, not the cached page
+    window.addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
     root.append(el("section", { class: "hero" }, el("div", { class: "wrap" },
       el("h1", null, "Belajar grammar Inggris dari nol, satu pelajaran demi satu pelajaran."),
       el("p", { class: "lead" }, `${idx.length} pelajaran, dari nol sampai level menengah-atas. Di tiap pelajaran kamu belajar polanya dan kapan dipakai, latihan sambil mendengar, lalu ikut tes untuk tahu sudah lulus atau belum.`),
       el("div", { class: "hero-actions" },
-        el("a", { class: "btn", href: "unit.html?u=" + idx[0].id }, "Mulai dari pelajaran 1"),
+        started && nextUp ? el("a", { class: "btn", href: "unit.html?u=" + nextUp.id }, `Lanjutkan pelajaran ${nextUp.no}: ${nextUp.title}`)
+          : started ? null : el("a", { class: "btn", href: "unit.html?u=" + idx[0].id }, "Mulai dari pelajaran 1"),
         el("a", { class: "btn ghost", href: "test.html?placement=1" }, "Tes penempatan: cari tahu mulai dari mana")),
       el("div", { class: "method", "aria-label": "Cara belajar di tiap pelajaran" },
         [["Pahami", "pola + contoh bersuara"], ["Kapan dipakai", "situasi, simulasi, perbandingan"], ["Latihan", "jawaban langsung dicek"], ["Dengar", "tulis dan jawab yang kamu dengar"], ["Tes", "lulus kalau ≥ 80%"]]
           .map(([a, b]) => el("div", null, el("b", null, a), el("span", null, b)))))));
-    root.append(el("section", { class: "wrap" }, searchBox(idx)));
+    root.append(el("section", { class: "wrap" }, progressBox(pr, idx), searchBox(idx)));
     const map = el("div", { class: "wrap", id: "peta" }, el("div", { class: "map-intro" }, el("h2", null, "Peta belajar"),
       el("p", null, "Ada 3 level. Tiap level berisi beberapa modul, dan tiap modul berisi beberapa pelajaran. Kerjakan berurutan, atau langsung ke topik yang kamu butuhkan."),
       el("p", { class: "fine" }, "A1 sampai B2 adalah skala kemampuan bahasa yang dipakai di seluruh dunia (CEFR). Label kecil seperti “Murphy 12” menunjuk nomor unit di buku English Grammar in Use, kalau kamu punya bukunya. Urutan pelajaran di sini berbeda dari buku, jadi untuk mencari unit tertentu, ketik “murphy 12” di kotak Cari topik.")));
@@ -451,9 +533,11 @@
         el("div", { class: "level-head" }, el("h2", null, L.name), el("span", { class: "cefr" }, L.cefr), el("p", null, L.blurb)));
       S.modules.filter((m) => m.level === L.id).forEach((m) => {
         sec.append(el("div", { class: "module", id: m.id },
-          el("div", null, el("h3", null, m.name), el("p", { class: "goal" }, m.goal), el("a", { class: "btn small ghost mod-test", href: "test.html?m=" + m.id }, "Tes modul")),
+          el("div", null, el("h3", null, m.name), el("p", { class: "goal" }, m.goal),
+            started ? el("p", { class: "mod-count" }, `${m.units.filter((u) => Progress.passed(pr, u[0])).length} dari ${m.units.length} pelajaran lulus`) : null,
+            el("a", { class: "btn small ghost mod-test", href: "test.html?m=" + m.id }, "Tes modul"), scoreTag(pr, m.id)),
           el("ol", { class: "stations" }, m.units.map(([id, t, g]) => { const u = idx.find((x) => x.id === id);
-            return el("li", null, el("a", { href: "unit.html?u=" + id }, el("span", { class: "no" }, u.no), el("span", null, t, el("small", { class: "gloss", lang: "id" }, g)), id[0] === "u" ? el("span", { class: "ref" }, "Murphy " + +id.slice(1)) : null)); }))));
+            return el("li", Progress.passed(pr, id) ? { class: "done" } : null, el("a", { href: "unit.html?u=" + id }, el("span", { class: "no" }, u.no), el("span", null, t, el("small", { class: "gloss", lang: "id" }, g), scoreTag(pr, id)), id[0] === "u" ? el("span", { class: "ref" }, "Murphy " + +id.slice(1)) : null)); }))));
       });
       map.append(sec);
     });
@@ -552,6 +636,7 @@
       if (!items.length) { wrap.append(el("p", { class: "notice" }, "Soal modul ini belum tersedia.")); return; }
       lead.textContent = `${items.length} soal campuran dari ${m.units.length} pelajaran di modul ini. Lulus kalau benar minimal 80%.`;
       wrap.append(test(items, {
+        save: (pct) => Progress.record(m.id, pct),
         failMsg: "Lihat daftar pelajaran yang perlu diulang di bawah.",
         extra: (res) => { const weak = [...new Set(res.filter((r) => !r.ok).map((r) => r.item._unit))];
           if (!weak.length) return null;
@@ -577,6 +662,8 @@
         const start = rows.find((r) => r.pct < 0.75);
         const mod = start ? S.modules.find((m) => m.level === start.L.id) : null;
         const first = mod ? idx.find((u) => u.id === mod.units[0][0]) : null;
+        const pr = Progress.load(); // a new learner continues from the suggested lesson
+        if (first && !Object.keys(pr.best).length) Progress.open(first.id);
         return el("div", null, el("p", null, rows.map((r) => `${r.L.name}: ${r.ok}/${r.n}`).join("  ·  ")),
           start ? el("p", null, el("b", null, "Saran: "), `mulai dari ${start.L.name}. `, el("a", { href: "unit.html?u=" + first.id, style: "color:#fff" }, "Buka " + first.title))
                 : el("p", null, el("b", null, "Saran: "), "semua levelmu sudah 75% ke atas. Pilih modul yang paling membuatmu ragu, lalu kerjakan tes modulnya."));
@@ -584,5 +671,5 @@
     }));
   }
 
-  window.JG = { unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
+  window.JG = { Progress, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
 })();

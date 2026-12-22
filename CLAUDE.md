@@ -16,6 +16,7 @@ Static English-grammar course for Indonesian learners, published on GitHub Pages
 - Lesson text refers to other lessons as "unit 21" (book number). `lessonRefs()` in app.js turns that into a link with the lesson number on screen. Learners see "pelajaran", never "unit", except in the book reference.
 - Every quiz item has `explain_id`. Every title in `data/syllabus.js` has an Indonesian gloss.
 - Indonesian explanations show by default in Level 1 and stay hidden in Levels 2 and 3 until the learner presses the switch. The choice is stored in `localStorage` (`jg-id`). Quiz feedback always shows Indonesian first.
+- Progress lives only in `localStorage` (`jg-progress`): best score per lesson and module, plus the last opened lesson. 80 or more counts as passed. The backup code (`JG1-…`) stores one byte per lesson in sorted id order, so adding or removing a lesson or module breaks old codes: raise the code version and keep reading `JG1`.
 - Default voice is British, because the course follows British English.
 - Prose follows `WRITING_STYLE.md`. Edit prose through `tools/prose.py`, which cannot touch questions or answers.
 - After changing app.js, style.css, syllabus.js or glossary.js, raise `?v=` in all four HTML files.

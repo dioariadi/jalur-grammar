@@ -505,11 +505,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She's very proud of her son."
+      "say": "She's very proud of her son.",
+      "explain_id": "Artinya: \"Dia bangga sekali pada anak laki-lakinya.\" *Proud of her* diucapkan menyambung, jadi *of* pendek sekali."
     },
     {
       "task": "type",
-      "say": "Who is responsible for this?"
+      "say": "Who is responsible for this?",
+      "explain_id": "Artinya: \"Siapa yang bertanggung jawab atas ini?\" Tekanan di *responsible* ada di suku kata kedua: \"ris-PON-sibel\"."
     },
     {
       "task": "mcq",
@@ -521,7 +523,8 @@ registerUnit({
         "Louise looks after two kids at work."
       ],
       "answer": 1,
-      "explain": "*Married with* + children means married and has children."
+      "explain": "*Married with* + children means married and has children.",
+      "explain_id": "*Married with two kids* artinya sudah menikah dan punya dua anak. Kalau menyebut suami atau istri, pakai *married to*."
     },
     {
       "task": "mcq",
@@ -533,7 +536,8 @@ registerUnit({
         "They are short."
       ],
       "answer": 0,
-      "explain": "*Short of* means not having enough."
+      "explain": "*Short of* means not having enough.",
+      "explain_id": "*Short of time* artinya kekurangan waktu. *Short* di sini bukan soal tinggi badan."
     },
     {
       "task": "mcq",
@@ -544,7 +548,8 @@ registerUnit({
         "Not really.",
         "He's already out."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Keen on* artinya berminat, tapi kamu dengar *isn't*. Jadi Chris agak malas keluar malam ini."
     }
   ],
   "practice": [
@@ -710,7 +715,8 @@ registerUnit({
         "at"
       ],
       "answer": 0,
-      "explain": "*Full* takes **of**."
+      "explain": "*Full* takes **of**.",
+      "explain_id": "\"Penuh dengan energi\" bikin kita ingin pakai *with*. Tapi *full* berpasangan dengan **of**: *full of energy*."
     },
     {
       "type": "mcq",
@@ -722,7 +728,8 @@ registerUnit({
         "to"
       ],
       "answer": 0,
-      "explain": "*Dependent* takes **on**. But *independent* takes *of*."
+      "explain": "*Dependent* takes **on**. But *independent* takes *of*.",
+      "explain_id": "Anak kecil bergantung pada orang tuanya, dan *dependent* berpasangan dengan **on**. *Of* dipakai untuk lawannya, *independent*."
     },
     {
       "type": "gap",
@@ -730,7 +737,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "Use *capable* **of** + the -ing form."
+      "explain": "Use *capable* **of** + the -ing form.",
+      "explain_id": "*Capable* artinya mampu, dan pasangannya **of**. Lihat juga *doing*: setelah kata depan, kata kerjanya pakai -ing."
     },
     {
       "type": "gap",
@@ -740,7 +748,8 @@ registerUnit({
         "to",
         "than"
       ],
-      "explain": "*Different* takes **from**, or *to*."
+      "explain": "*Different* takes **from**, or *to*.",
+      "explain_id": "Kita bilang \"beda dengan\", tapi *different* tidak pakai *with*. Pasangannya **from**, dan *to* juga bisa."
     },
     {
       "type": "gap",
@@ -748,7 +757,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "*Hopeless* means very bad at something. It takes **at**."
+      "explain": "*Hopeless* means very bad at something. It takes **at**.",
+      "explain_id": "*Hopeless* di sini artinya payah sekali. Pintar atau payah di suatu bidang pakai **at**, sama seperti *good at*."
     },
     {
       "type": "gap",
@@ -756,7 +766,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "*Jealous* takes **of**."
+      "explain": "*Jealous* takes **of**.",
+      "explain_id": "Iri pada teman itu *jealous* **of** *your friends*. Jangan terjemahkan \"pada\" jadi *to*."
     },
     {
       "type": "gap",
@@ -765,7 +776,8 @@ registerUnit({
         "of",
         "about"
       ],
-      "explain": "*Sure* takes **of** or *about*."
+      "explain": "*Sure* takes **of** or *about*.",
+      "explain_id": "Dia belum yakin soal jam rapatnya. *Sure* bisa pakai **of** atau *about* sebelum hal yang belum pasti."
     },
     {
       "type": "order",
@@ -781,7 +793,8 @@ registerUnit({
       "answer": [
         "My aunt is married with three children."
       ],
-      "explain": "*Married with* + children means married and has children."
+      "explain": "*Married with* + children means married and has children.",
+      "explain_id": "Tiga anak itu bukan suaminya, jadi pakai **with**. *Married to* cuma untuk pasangan."
     },
     {
       "type": "fix",
@@ -790,13 +803,15 @@ registerUnit({
         "My brother is good at fixing computers.",
         "My brother's good at fixing computers."
       ],
-      "explain": "Use *good* **at** + the -ing form."
+      "explain": "Use *good* **at** + the -ing form.",
+      "explain_id": "Kemampuan pakai *good* **at**, bukan *in*. Kata kerja setelahnya tetap pakai -ing: *fixing*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Are you afraid of the dark?",
-      "explain": "*Afraid* takes **of**."
+      "explain": "*Afraid* takes **of**.",
+      "explain_id": "Artinya: \"Kamu takut gelap?\" *Afraid of* diucapkan menyambung, jadi *of* mudah terlewat."
     }
   ],
   "summary": {

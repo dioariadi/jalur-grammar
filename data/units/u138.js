@@ -22,7 +22,7 @@ registerUnit({
           {
             "emoji": "📦🏠",
             "en": "We're moving in on Saturday.",
-            "id": "Kami pindah masuk (ke rumah baru) hari Sabtu."
+            "id": "Kami mulai menempati rumah baru hari Sabtu."
           },
           {
             "emoji": "🔒🚶",
@@ -126,7 +126,7 @@ registerUnit({
           [
             "plug in 🔌",
             "connect to the electricity",
-            "mencolokkan",
+            "memasang ke stopkontak",
             "The kettle isn't working. Is it plugged in?"
           ],
           [
@@ -157,7 +157,7 @@ registerUnit({
           "note": "Fill in means the same as fill out."
         }
       ],
-      "id": "*Drop in* artinya mampir tanpa janjian. *Join in* artinya ikut dalam kegiatan yang sedang berlangsung. *Plug in* artinya mencolokkan ke listrik, dan *be taken in* artinya tertipu. Untuk mengisi formulir, kamu bisa pakai **fill in** atau **fill out**. Dua-duanya benar."
+      "id": "*Drop in* artinya mampir tanpa janjian. *Join in* artinya ikut dalam kegiatan yang sedang berlangsung. *Plug in* artinya memasang kabelnya ke stopkontak, dan *be taken in* artinya tertipu. Untuk mengisi formulir, kamu bisa pakai **fill in** atau **fill out**. Dua-duanya benar."
     },
     {
       "heading": "Other verbs + out",
@@ -365,7 +365,7 @@ registerUnit({
     },
     {
       "word": "move in / move out",
-      "meaning": "pindah masuk / pindah keluar",
+      "meaning": "pindah ke rumah baru / pindah dari rumah lama",
       "example": "They moved out last month."
     },
     {
@@ -380,7 +380,7 @@ registerUnit({
     },
     {
       "word": "plug in",
-      "meaning": "mencolokkan (listrik)",
+      "meaning": "memasang ke stopkontak",
       "example": "Plug in the charger."
     },
     {
@@ -407,11 +407,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Please fill in this form."
+      "say": "Please fill in this form.",
+      "explain_id": "Artinya: \"Tolong isi formulir ini.\" *Fill in* diucapkan menyambung, jadi kedengarannya seperti satu kata."
     },
     {
       "task": "type",
-      "say": "We're eating out tonight."
+      "say": "We're eating out tonight.",
+      "explain_id": "Artinya: \"Malam ini kami makan di luar.\" *We're* singkatan dari *we are* dan terdengar pendek sekali."
     },
     {
       "task": "mcq",
@@ -423,7 +425,8 @@ registerUnit({
         "Visited a college"
       ],
       "answer": 1,
-      "explain": "*Drop out of* means stop before you finish."
+      "explain": "*Drop out of* means stop before you finish.",
+      "explain_id": "*Dropped out of college* artinya putus kuliah. Dia berhenti sebelum lulus."
     },
     {
       "task": "mcq",
@@ -435,7 +438,8 @@ registerUnit({
         "You must phone first."
       ],
       "answer": 0,
-      "explain": "*Drop in* means visit without a plan."
+      "explain": "*Drop in* means visit without a plan.",
+      "explain_id": "*Drop in any time* artinya mampir kapan saja. Jadi tidak perlu janji atau telepon dulu."
     },
     {
       "task": "mcq",
@@ -447,7 +451,8 @@ registerUnit({
         "In the car"
       ],
       "answer": 1,
-      "explain": "If you are locked out, you cannot get in."
+      "explain": "If you are locked out, you cannot get in.",
+      "explain_id": "*I was locked out* artinya terkunci di luar. Kuncinya ketinggalan, jadi dia tidak bisa masuk."
     }
   ],
   "practice": [
@@ -529,7 +534,7 @@ registerUnit({
       "answer": [
         "out"
       ],
-      "explain": "She stopped before she finished, so use **drop out**.",
+      "explain": "Dimas stopped before the end of university, so use **drop out**.",
       "explain_id": "Berhenti kuliah itu **drop out**."
     },
     {
@@ -605,7 +610,8 @@ registerUnit({
         "in to"
       ],
       "answer": 0,
-      "explain": "No place is named, so use **out**."
+      "explain": "No place is named, so use **out**.",
+      "explain_id": "Setelah titik-titik cuma ada *an hour ago*, tidak ada nama tempat. Jadi cukup **out**. *Out of* harus diikuti tempatnya."
     },
     {
       "type": "mcq",
@@ -617,7 +623,8 @@ registerUnit({
         "check out"
       ],
       "answer": 1,
-      "explain": "You eat at a restaurant, so use **eat out**."
+      "explain": "You eat at a restaurant, so use **eat out**.",
+      "explain_id": "Kulkasnya kosong, jadi mereka makan di restoran: **eat out**. *Eat in* malah artinya makan di rumah."
     },
     {
       "type": "mcq",
@@ -629,7 +636,8 @@ registerUnit({
         "Get of the lift here."
       ],
       "answer": 1,
-      "explain": "The place is named, so use **out of**."
+      "explain": "The place is named, so use **out of**.",
+      "explain_id": "Tempatnya disebut, yaitu *the lift*, jadi pakai **out of**. \"Keluar dari\" bikin kita ingin pakai *from*, tapi pasangan *get out* itu *of*."
     },
     {
       "type": "gap",
@@ -638,7 +646,8 @@ registerUnit({
         "in",
         "by"
       ],
-      "explain": "You visit without a plan, so use **drop in**. People also say drop by."
+      "explain": "You visit without a plan, so use **drop in**. People also say drop by.",
+      "explain_id": "Kamu diajak mampir kalau sedang di Malang. Mampir tanpa janji itu *drop* **in**, dan *drop by* juga bisa."
     },
     {
       "type": "gap",
@@ -646,7 +655,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "You avoid something, so use **get out of**."
+      "explain": "You avoid something, so use **get out of**.",
+      "explain_id": "Dia ingin lolos dari rapat itu. Menghindari kewajiban itu *get out* **of**, lalu sebut kewajibannya, di sini *it*."
     },
     {
       "type": "gap",
@@ -654,7 +664,8 @@ registerUnit({
       "answer": [
         "out"
       ],
-      "explain": "You leave a home, so use **move out**."
+      "explain": "You leave a home, so use **move out**.",
+      "explain_id": "Rumah lamanya terlalu kecil, jadi mereka pergi dari situ. Meninggalkan rumah lama itu *move* **out**, sedangkan *move in* untuk rumah baru."
     },
     {
       "type": "gap",
@@ -663,7 +674,8 @@ registerUnit({
         "in",
         "out"
       ],
-      "explain": "You **fill in** or **fill out** a form."
+      "explain": "You **fill in** or **fill out** a form.",
+      "explain_id": "Kuesioner itu diisi jawaban, sama seperti formulir. Mengisinya itu *fill* **in**, dan *fill out* juga bisa."
     },
     {
       "type": "order",
@@ -678,7 +690,8 @@ registerUnit({
         "She left my name out.",
         "She left out my name."
       ],
-      "explain": "A noun in the middle is fine: **left my name out**."
+      "explain": "A noun in the middle is fine: **left my name out**.",
+      "explain_id": "*Leave out* artinya tidak memasukkan sesuatu. Karena *my name* kata benda, **left my name out** dan *left out my name* sama-sama benar."
     },
     {
       "type": "fix",
@@ -686,13 +699,15 @@ registerUnit({
       "answer": [
         "We were laughing and singing, and then everybody joined in."
       ],
-      "explain": "You take part, so use **join in**."
+      "explain": "You take part, so use **join in**.",
+      "explain_id": "Semua orang ikut bernyanyi dan tertawa. Kalau kegiatannya tidak disebut lagi, \"ikut\" itu **join in**, bukan *join* saja."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Get into the car, quick!",
-      "explain": "The place is named, so use **into**."
+      "explain": "The place is named, so use **into**.",
+      "explain_id": "Artinya: \"Cepat masuk ke mobil!\" *Get into* diucapkan menyambung, jadi kedengarannya seperti satu kata."
     }
   ],
   "summary": {
@@ -706,7 +721,7 @@ registerUnit({
     "id": [
       "*In* artinya masuk, *out* artinya keluar.",
       "Kalau tempatnya tidak disebut, pakai *in* atau *out*. Kalau disebut, pakai *into* atau *out of*.",
-      "*Drop in* artinya mampir, *join in* ikut, *plug in* mencolokkan, *taken in* tertipu, *fill in* mengisi formulir.",
+      "*Drop in* artinya mampir, *join in* ikut, *plug in* memasang ke stopkontak, *taken in* tertipu, *fill in* mengisi formulir.",
       "*Eat out* artinya makan di restoran, *drop out of* berhenti kuliah, *get out of* menghindar, *leave out* melewatkan, *cross out* mencoret.",
       "Kata ganti harus di tengah: *plug it in*."
     ]

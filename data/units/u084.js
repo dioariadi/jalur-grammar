@@ -366,11 +366,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "There's a new mall in our town."
+      "say": "There's a new mall in our town.",
+      "explain_id": "Artinya: \"Di kota kita ada mal baru.\" *There's a* diucapkan cepat, hampir seperti satu kata."
     },
     {
       "task": "type",
-      "say": "It's a long way to the beach."
+      "say": "It's a long way to the beach.",
+      "explain_id": "Artinya: \"Pantainya jauh dari sini.\" Untuk jarak, bahasa Inggris mulai dengan *It's*. Bunyinya pendek, jadi gampang terlewat."
     },
     {
       "task": "mcq",
@@ -382,7 +384,8 @@ registerUnit({
         "We don't know."
       ],
       "answer": 1,
-      "explain": "*There used to be* means it existed before, but not now."
+      "explain": "*There used to be* means it existed before, but not now.",
+      "explain_id": "*There used to be* artinya \"dulu ada\". Jadi pohonnya sekarang sudah tidak ada."
     },
     {
       "task": "mcq",
@@ -393,7 +396,8 @@ registerUnit({
         "An accident happened on the highway.",
         "The speaker had an accident at home."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*There was an accident on the highway* artinya ada kecelakaan di jalan raya. Itu sebabnya dia telat."
     },
     {
       "task": "mcq",
@@ -404,7 +408,8 @@ registerUnit({
         "It's not worth waiting.",
         "Is not worth waiting."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*It's not worth waiting* artinya tidak ada gunanya menunggu. *It's* di awal terdengar pendek, tapi kalimat Inggris tetap perlu subjek itu."
     }
   ],
   "practice": [
@@ -553,7 +558,8 @@ registerUnit({
         "It had"
       ],
       "answer": 1,
-      "explain": "An accident happened, so use **There was**."
+      "explain": "An accident happened, so use **There was**.",
+      "explain_id": "Kamu memberi tahu bahwa ada kecelakaan, jadi pakai **There was**. *It was* dipakai untuk menjelaskan sesuatu yang sudah disebut."
     },
     {
       "type": "mcq",
@@ -565,7 +571,8 @@ registerUnit({
         "Was"
       ],
       "answer": 1,
-      "explain": "We already know the homestay, so use **It was**."
+      "explain": "We already know the homestay, so use **It was**.",
+      "explain_id": "Homestay-nya sudah disebut, dan sekarang kamu menggambarkannya. Jadi pakai **It was**. *There was* untuk memberi tahu bahwa sesuatu ada."
     },
     {
       "type": "mcq",
@@ -577,7 +584,8 @@ registerUnit({
         "There bound"
       ],
       "answer": 1,
-      "explain": "You are sure something exists on this road, so use **There's bound to be**."
+      "explain": "You are sure something exists on this road, so use **There's bound to be**.",
+      "explain_id": "Maksudnya \"pasti ada pom bensin di jalan ini\". Karena artinya \"ada\", mulai dengan **There's bound**, bukan *It's bound*."
     },
     {
       "type": "gap",
@@ -585,7 +593,8 @@ registerUnit({
       "answer": [
         "It"
       ],
-      "explain": "This is about time, so say **It's** a long time since …"
+      "explain": "This is about time, so say **It's** a long time since …",
+      "explain_id": "Kalimat ini tentang lamanya waktu: sudah lama sejak terakhir ketemu kamu. Untuk waktu, pakai **It**."
     },
     {
       "type": "gap",
@@ -593,7 +602,8 @@ registerUnit({
       "answer": [
         "there"
       ],
-      "explain": "The sentence is about accidents existing, so use **there** wouldn't be."
+      "explain": "The sentence is about accidents existing, so use **there** wouldn't be.",
+      "explain_id": "Maksudnya, tidak akan ada kecelakaan sebanyak itu. Karena artinya \"ada\", pakai **there**."
     },
     {
       "type": "gap",
@@ -601,7 +611,8 @@ registerUnit({
       "answer": [
         "There"
       ],
-      "explain": "Indonesian *tidak ada* is **There** is no signal."
+      "explain": "Indonesian *tidak ada* is **There** is no signal.",
+      "explain_id": "\"Tidak ada sinyal\" jadi **There** *is no signal*. Untuk arti \"ada\" atau \"tidak ada\", pakai *there*, bukan *it*."
     },
     {
       "type": "fix",
@@ -610,7 +621,8 @@ registerUnit({
         "It's very cold in the mountains at night.",
         "It is very cold in the mountains at night."
       ],
-      "explain": "This is about weather, so start with **It's** cold."
+      "explain": "This is about weather, so start with **It's** cold.",
+      "explain_id": "Bahasa Indonesia boleh langsung bilang \"dingin sekali\". Kalimat Inggris harus punya subjek, dan untuk cuaca subjeknya *it*, jadi **It's**."
     },
     {
       "type": "fix",
@@ -619,7 +631,8 @@ registerUnit({
         "There's a big park in the middle of the city. Let's go there.",
         "There is a big park in the middle of the city. Let's go there."
       ],
-      "explain": "The park is new information, so use **There's** a big park."
+      "explain": "The park is new information, so use **There's** a big park.",
+      "explain_id": "Tamannya baru disebut pertama kali: \"ada taman besar di tengah kota\". Karena artinya \"ada\", mulai dengan **There's**."
     },
     {
       "type": "order",
@@ -635,7 +648,8 @@ registerUnit({
         "It is dangerous to swim here.",
         "Is it dangerous to swim here?"
       ],
-      "explain": "Use the pattern **It is + adjective + to …**."
+      "explain": "Use the pattern **It is + adjective + to …**.",
+      "explain_id": "Untuk bilang \"berbahaya berenang di sini\", mulai dengan **It is**, lalu kata sifat *dangerous*, baru *to swim here*."
     },
     {
       "type": "listen",
@@ -648,7 +662,8 @@ registerUnit({
         "the music"
       ],
       "answer": 1,
-      "explain": "*It* means living next to the market, the known situation."
+      "explain": "*It* means living next to the market, the known situation.",
+      "explain_id": "*They live next to the market* menjelaskan keadaannya, lalu *It* menunjuk ke keadaan itu. Jadi yang pasti berisik adalah tinggal di sebelah pasar."
     }
   ],
   "summary": {

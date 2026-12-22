@@ -386,23 +386,26 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "What were you doing at ten?"
+      "say": "What were you doing at ten?",
+      "explain_id": "Artinya: \"Jam sepuluh tadi kamu sedang apa?\" *Were you* diucapkan cepat dan lemah, jadi *were* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "It was snowing in the mountains."
+      "say": "It was snowing in the mountains.",
+      "explain_id": "Artinya: \"Waktu itu di pegunungan sedang turun salju.\" *Was* diucapkan lemah, hampir seperti \"wez\"."
     },
     {
       "task": "mcq",
       "say": "I was taking a shower when you called.",
       "q": "Why didn't the speaker answer the phone?",
       "options": [
-        "She was in the shower.",
-        "She didn't hear the phone.",
-        "She was asleep."
+        "The speaker was in the shower.",
+        "The speaker didn't hear the phone.",
+        "The speaker was asleep."
       ],
       "answer": 0,
-      "explain": "*was taking a shower* means she was in the middle of a shower."
+      "explain": "*was taking a shower* means the shower was in progress at that moment.",
+      "explain_id": "*I was taking a shower* artinya waktu itu dia sedang mandi. Teleponnya masuk di tengah-tengah mandi."
     },
     {
       "task": "mcq",
@@ -414,7 +417,8 @@ registerUnit({
         "Both at the same time."
       ],
       "answer": 1,
-      "explain": "Both verbs are past simple, so the actions happen one after another. The teacher came in first."
+      "explain": "Both verbs are past simple, so the actions happen one after another. The teacher came in first.",
+      "explain_id": "*When the teacher came in* artinya waktu gurunya masuk. Itu terjadi duluan. Sesudah itu murid-murid berhenti mengobrol (*stopped talking*)."
     }
   ],
   "practice": [
@@ -428,7 +432,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "The action was in progress at 6 am, and the subject is *I*. Use **was sleeping**.",
-      "explain_id": "Jam 6 pagi dia sedang tidur, jadi pakai bentuk -ing."
+      "explain_id": "Jam 6 pagi aku sedang tidur, jadi pakai bentuk -ing."
     },
     {
       "type": "mcq",
@@ -570,7 +574,8 @@ registerUnit({
         "are lying"
       ],
       "answer": 1,
-      "explain": "*This time last week* is a time in the past, and the subject is *we*. Use **were lying**."
+      "explain": "*This time last week* is a time in the past, and the subject is *we*. Use **were lying**.",
+      "explain_id": "*This time last week* menunjuk satu saat di masa lalu, dan waktu itu kami sedang berbaring. Untuk *we*, pakai **were lying**."
     },
     {
       "type": "mcq",
@@ -582,7 +587,8 @@ registerUnit({
         "were losing"
       ],
       "answer": 1,
-      "explain": "Losing the keys is a short action in the middle of a long one. Use **lost**."
+      "explain": "Losing the keys is a short action in the middle of a long one. Use **lost**.",
+      "explain_id": "Kuncinya hilang sekejap di tengah lari yang lebih lama. Kejadian singkat pakai **lost**. Yang panjang sudah pakai *was running*."
     },
     {
       "type": "mcq",
@@ -594,7 +600,8 @@ registerUnit({
         "weren't knowing"
       ],
       "answer": 1,
-      "explain": "The verb *know* is a state verb, so use **didn't know**."
+      "explain": "The verb *know* is a state verb, so use **didn't know**.",
+      "explain_id": "\"Tahu\" itu keadaan, bukan kegiatan, jadi *know* tidak pakai -ing. Untuk masa lalu, pakai **didn't know**."
     },
     {
       "type": "gap",
@@ -604,7 +611,8 @@ registerUnit({
         "The children were playing",
         "They were playing"
       ],
-      "explain": "The storm began in the middle of the long action. Use **were playing**."
+      "explain": "The storm began in the middle of the long action. Use **were playing**.",
+      "explain_id": "Badai mulai saat anak-anak sedang bermain. Kegiatan yang sedang berlangsung itu pakai **were playing**, karena *children* jamak."
     },
     {
       "type": "gap",
@@ -612,7 +620,8 @@ registerUnit({
       "answer": [
         "Was it raining"
       ],
-      "explain": "In a question, put *was* first: **Was** it **raining**?"
+      "explain": "In a question, put *was* first: **Was** it **raining**?",
+      "explain_id": "Yang ditanyakan: waktu kamu pulang, sedang hujan atau tidak? *It* berpasangan dengan *was*, dan dalam pertanyaan **Was** pindah ke depan."
     },
     {
       "type": "gap",
@@ -621,7 +630,8 @@ registerUnit({
         "answered",
         "I answered"
       ],
-      "explain": "The phone rang, then I answered. One action came after another, so use **answered**."
+      "explain": "The phone rang, then I answered. One action came after another, so use **answered**.",
+      "explain_id": "Telepon berbunyi dulu, baru langsung diangkat (*immediately*). Dua kejadian berurutan pakai bentuk lampau biasa, jadi **answered**."
     },
     {
       "type": "order",
@@ -639,7 +649,8 @@ registerUnit({
         "While he was driving he fell asleep.",
         "While he was driving, he fell asleep."
       ],
-      "explain": "The short action is *fell asleep*. Then comes **while** + the long action *was driving*."
+      "explain": "The short action is *fell asleep*. Then comes **while** + the long action *was driving*.",
+      "explain_id": "Yang singkat *fell asleep*, artinya ketiduran. Yang sedang berlangsung *was driving*, dan itu yang ikut **while**."
     },
     {
       "type": "fix",
@@ -647,7 +658,8 @@ registerUnit({
       "answer": [
         "While we were walking in the park, we saw a snake."
       ],
-      "explain": "After *were*, the verb needs **-ing**: *walking*."
+      "explain": "After *were*, the verb needs **-ing**: *walking*.",
+      "explain_id": "\"Sedang berjalan\" di masa lalu butuh dua bagian: *were* dan kata kerja -ing. Jadi *walk* harus jadi **walking**."
     },
     {
       "type": "listen",
@@ -660,13 +672,15 @@ registerUnit({
         "It didn't start"
       ],
       "answer": 0,
-      "explain": "*was dancing* means the dancing was already in progress when the speaker arrived."
+      "explain": "*was dancing* means the dancing was already in progress when the speaker arrived.",
+      "explain_id": "*Everyone was dancing* artinya semua orang sedang menari waktu dia datang. Berarti mereka sudah mulai sebelum itu."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We weren't sleeping when you knocked.",
-      "explain": "The negative is **weren't** + -ing."
+      "explain": "The negative is **weren't** + -ing.",
+      "explain_id": "Artinya: \"Kami sedang tidak tidur waktu kamu mengetuk pintu.\" Huruf *k* di *knocked* tidak dibaca, dan akhiran -ed bunyinya \"t\"."
     }
   ],
   "summary": {

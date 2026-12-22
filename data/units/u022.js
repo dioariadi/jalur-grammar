@@ -398,11 +398,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm sure you'll find a job."
+      "say": "I'm sure you'll find a job.",
+      "explain_id": "Artinya: \"Aku yakin kamu bakal dapat kerja.\" *You'll* cuma satu suku kata, jadi bunyi *'ll*-nya gampang terlewat."
     },
     {
       "task": "type",
-      "say": "It probably won't take long."
+      "say": "It probably won't take long.",
+      "explain_id": "Artinya: \"Kemungkinan besar tidak akan lama.\" Di kalimat negatif, *probably* muncul sebelum *won't*."
     },
     {
       "task": "mcq",
@@ -414,7 +416,8 @@ registerUnit({
         "Bayu never sleeps."
       ],
       "answer": 0,
-      "explain": "*He'll be asleep* is a guess about now."
+      "explain": "*He'll be asleep* is a guess about now.",
+      "explain_id": "*He'll be asleep* di sini tebakan tentang sekarang: \"dia pasti sedang tidur\". Petunjuknya *Don't call Bayu now*."
     },
     {
       "task": "mcq",
@@ -425,7 +428,8 @@ registerUnit({
         "I hope the traffic isn't bad tonight.",
         "I think the traffic isn't bad tonight."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *hope* dan *isn't*. Setelah *I hope*, bentuk sekarang memang biasa dipakai, walaupun maksudnya nanti malam."
     }
   ],
   "practice": [
@@ -593,7 +597,8 @@ registerUnit({
         "lives"
       ],
       "answer": 2,
-      "explain": "*I think* shows a prediction, so use **will live**."
+      "explain": "*I think* shows a prediction, so use **will live**.",
+      "explain_id": "*One day* (suatu hari nanti) dan *I think* menunjukkan ini tebakan tentang masa depan, jadi pakai **will live**."
     },
     {
       "type": "mcq",
@@ -605,7 +610,8 @@ registerUnit({
         "shan't"
       ],
       "answer": 1,
-      "explain": "The pattern is **I don't think** + *will*."
+      "explain": "The pattern is **I don't think** + *will*.",
+      "explain_id": "Dalam bahasa Inggris, \"tidak\"-nya masuk ke *think*, jadi **don't** *think*. Ini pendapat sekarang, makanya bukan *won't think*."
     },
     {
       "type": "mcq",
@@ -617,7 +623,8 @@ registerUnit({
         "We'll be fine."
       ],
       "answer": 1,
-      "explain": "You cannot use *shall* with *they*."
+      "explain": "In modern English, *shall* goes with *I* and *we*. With *they*, use *will*.",
+      "explain_id": "*Shall* berpasangan dengan *I* dan *we*. Di kalimat ini subjeknya *they*, jadi yang benar *They'll be late*."
     },
     {
       "type": "gap",
@@ -628,7 +635,8 @@ registerUnit({
         "It will probably be",
         "It'll probably be"
       ],
-      "explain": "In a positive sentence, use **will probably** + base verb."
+      "explain": "In a positive sentence, use **will probably** + base verb.",
+      "explain_id": "Di kalimat positif, *probably* muncul setelah *will*, jadi **will probably be**. Posisinya beda dengan \"mungkin\", yang biasanya ada di depan."
     },
     {
       "type": "gap",
@@ -639,18 +647,20 @@ registerUnit({
         "will arrive",
         "'ll arrive"
       ],
-      "explain": "After *I hope*, use the present simple: **arrives**."
+      "explain": "After *I hope*, use the present simple: **arrives**.",
+      "explain_id": "Setelah *I hope*, pakai present simple (bentuk sekarang), walaupun pesawatnya belum tiba. Subjeknya *the plane*, jadi **arrives** pakai -s."
     },
     {
       "type": "gap",
-      "q": "Ask Mr Lee about the tax form. He ___ (know).",
+      "q": "Ask Mr Lee about the tax form. I'm sure he ___ (will / know).",
       "answer": [
         "'ll know",
         "will know",
-        "He'll know",
-        "He will know"
+        "he'll know",
+        "he will know"
       ],
-      "explain": "This is my belief about him, so use **'ll know**."
+      "explain": "This is my belief about him, so use **'ll know**.",
+      "explain_id": "Aku yakin Mr Lee tahu jawabannya kalau ditanya. Untuk dugaan yang yakin seperti ini, pakai **'ll know**."
     },
     {
       "type": "order",
@@ -664,7 +674,8 @@ registerUnit({
       "answer": [
         "I'm sure you'll love it."
       ],
-      "explain": "The order is *I'm sure* + *you***'ll** + verb."
+      "explain": "The order is *I'm sure* + *you***'ll** + verb.",
+      "explain_id": "*I'm sure* membuka dugaan, artinya \"aku yakin\". Setelah itu *you'll*, lalu kata kerja dasar *love*."
     },
     {
       "type": "fix",
@@ -675,7 +686,8 @@ registerUnit({
         "Do you think she is going to pass the test next week?",
         "Do you think she's going to pass the test next week?"
       ],
-      "explain": "*next week* shows a prediction, so use **will pass**."
+      "explain": "*next week* shows a prediction, so use **will pass**.",
+      "explain_id": "*Next week* dan *Do you think* menunjukkan kamu minta tebakan tentang masa depan, jadi pakai **will pass**."
     },
     {
       "type": "listen",
@@ -688,13 +700,15 @@ registerUnit({
         "Mum promised to call."
       ],
       "answer": 1,
-      "explain": "*That'll be* is a guess about now."
+      "explain": "*That'll be* is a guess about now.",
+      "explain_id": "Teleponnya sedang berdering, dan pembicara menebak siapa yang menelepon. *That'll be my mum* artinya \"itu pasti ibuku\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I don't think he'll come.",
-      "explain": "The pattern is **I don't think** + *he'll*."
+      "explain": "The pattern is **I don't think** + *he'll*.",
+      "explain_id": "Artinya: \"Menurutku dia tidak akan datang.\" *He'll* terdengar sangat pendek, hampir seperti *hill*."
     }
   ],
   "summary": {

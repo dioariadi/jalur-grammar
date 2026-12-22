@@ -348,11 +348,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We watched TV for two hours."
+      "say": "We watched TV for two hours.",
+      "explain_id": "Artinya: kami nonton TV selama dua jam. *For* diucapkan pendek dan lemah di depan *two hours*, jadi gampang terlewat."
     },
     {
       "task": "type",
-      "say": "Somebody called while you were out."
+      "say": "Somebody called while you were out.",
+      "explain_id": "Artinya: ada yang menelepon waktu kamu keluar. *Were* diucapkan pendek sekali, dan akhiran -ed di *called* cuma bunyi /d/ pelan."
     },
     {
       "task": "mcq",
@@ -364,7 +366,8 @@ registerUnit({
         "Only in the morning."
       ],
       "answer": 0,
-      "explain": "*During the night* means at some time between evening and morning."
+      "explain": "*During the night* means at some time between evening and morning.",
+      "explain_id": "*During the night* artinya pada malam itu, entah jam berapa. *During* menjawab \"kapan\", bukan \"berapa lama\"."
     },
     {
       "task": "mcq",
@@ -376,7 +379,8 @@ registerUnit({
         "After you finish shopping."
       ],
       "answer": 1,
-      "explain": "*While you're shopping* means at the same time as you shop."
+      "explain": "*While you're shopping* means at the same time as you shop.",
+      "explain_id": "*While you're shopping* artinya sambil menunggu kamu belanja. Dua kegiatan itu berjalan di waktu yang sama."
     },
     {
       "task": "mcq",
@@ -387,7 +391,8 @@ registerUnit({
         "How long the waiting lasted.",
         "Why they waited."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*For about an hour* artinya selama sekitar satu jam. Itu jawaban untuk *How long ...?* (berapa lama)."
     }
   ],
   "practice": [
@@ -557,7 +562,8 @@ registerUnit({
         "since"
       ],
       "answer": 0,
-      "explain": "*The meeting* is a noun, so use **during**."
+      "explain": "*The meeting* is a noun, so use **during**.",
+      "explain_id": "*The meeting* itu kata benda, jadi pakai **during**. *While* baru dipakai kalau sesudahnya ada subjek dan kata kerja."
     },
     {
       "type": "mcq",
@@ -569,7 +575,8 @@ registerUnit({
         "in"
       ],
       "answer": 1,
-      "explain": "*A week* says how long, so use **for**."
+      "explain": "*A week* says how long, so use **for**.",
+      "explain_id": "*A week* itu lamanya waktu, jadi pakai **for**. *During* juga berarti \"selama\", tapi pasangannya acara atau masa, misalnya *during the holiday*."
     },
     {
       "type": "gap",
@@ -578,7 +585,8 @@ registerUnit({
         "while",
         "when"
       ],
-      "explain": "A subject + verb comes next, so use **while**. *When* is also fine."
+      "explain": "A subject + verb comes next, so use **while**. *When* is also fine.",
+      "explain_id": "Sesudahnya ada subjek dan kata kerja, *you are driving*, jadi pakai **while**. *During* cuma untuk kata benda. *When* juga boleh."
     },
     {
       "type": "gap",
@@ -586,7 +594,8 @@ registerUnit({
       "answer": [
         "during"
       ],
-      "explain": "*The speech* is a noun, so use **during**."
+      "explain": "*The speech* is a noun, so use **during**.",
+      "explain_id": "*The speech* (pidato) itu kata benda, jadi pakai **during**. Maksudnya, beberapa orang pergi waktu pidatonya masih berjalan."
     },
     {
       "type": "gap",
@@ -597,7 +606,8 @@ registerUnit({
         "we're",
         "we are"
       ],
-      "explain": "The meaning is future, so use the present after *while*: *while we're at the beach*."
+      "explain": "The meaning is future, so use the present after *while*: *while we're at the beach*.",
+      "explain_id": "Kejadiannya memang besok, tapi sesudah *while* kamu tidak pakai *will*. Pakai bentuk sekarang, jadi *we* + **are**."
     },
     {
       "type": "gap",
@@ -605,7 +615,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "*Almost four hours* says how long, so use **for**."
+      "explain": "*Almost four hours* says how long, so use **for**.",
+      "explain_id": "*Almost four hours* menunjukkan berapa lama konsernya, hampir empat jam. Untuk lamanya waktu, pakai **for**."
     },
     {
       "type": "order",
@@ -617,9 +628,11 @@ registerUnit({
         "exam"
       ],
       "answer": [
-        "Nobody spoke during the exam."
+        "Nobody spoke during the exam.",
+        "During the exam nobody spoke."
       ],
-      "explain": "Use **during** + a noun."
+      "explain": "Use **during** + a noun.",
+      "explain_id": "Artinya: tidak ada yang bicara selama ujian. *Nobody* sudah negatif, jadi langsung *spoke*, tanpa *didn't*. Sesudah **during** ada kata benda *the exam*."
     },
     {
       "type": "fix",
@@ -628,13 +641,15 @@ registerUnit({
         "While we were waiting, it started to rain.",
         "When we were waiting, it started to rain."
       ],
-      "explain": "A subject + verb comes next, so use **while**, not *during*."
+      "explain": "A subject + verb comes next, so use **while**, not *during*.",
+      "explain_id": "*We were waiting* punya subjek dan kata kerja, jadi pakai **while**. Sesudah *during* harus kata benda, misalnya *during the film*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I fell asleep during the lesson.",
-      "explain": "*During the lesson* means at some point inside the lesson."
+      "explain": "*During the lesson* means at some point inside the lesson.",
+      "explain_id": "Artinya: aku ketiduran waktu pelajaran. *Fell* itu bentuk lampau dari *fall*, dan bunyinya mirip *feel* tapi lebih pendek."
     },
     {
       "type": "mcq",
@@ -646,7 +661,8 @@ registerUnit({
         "since three hours"
       ],
       "answer": 0,
-      "explain": "Three hours is a length of time, so use **for**."
+      "explain": "Three hours is a length of time, so use **for**.",
+      "explain_id": "Tiga jam itu lamanya waktu, jadi \"selama\" di sini **for**. *During* juga berarti \"selama\", tapi pasangannya acara, misalnya *during the exam*."
     }
   ],
   "summary": {

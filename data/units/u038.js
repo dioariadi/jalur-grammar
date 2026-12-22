@@ -350,11 +350,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "If I had more time, I would travel."
+      "say": "If I had more time, I would travel.",
+      "explain_id": "Artinya: \"Kalau aku punya lebih banyak waktu, aku bakal jalan-jalan.\" *Had* bentuk lampau, tapi maksudnya keadaan sekarang."
     },
     {
       "task": "type",
-      "say": "What would you do if you won?"
+      "say": "What would you do if you won?",
+      "explain_id": "Artinya: \"Apa yang bakal kamu lakukan kalau menang?\" *Would you* sering menyatu, terdengar seperti \"wudyu\"."
     },
     {
       "task": "mcq",
@@ -366,7 +368,8 @@ registerUnit({
         "It rained yesterday."
       ],
       "answer": 0,
-      "explain": "*If* + the present, then *will*, shows a real possibility."
+      "explain": "*If* + the present, then *will*, shows a real possibility.",
+      "explain_id": "*If it rains tomorrow, we'll stay inside* memakai *rains* dan *will*, jadi hujannya memang mungkin terjadi. Kalau cuma khayalan, bentuknya *rained* dan *would*."
     },
     {
       "task": "mcq",
@@ -378,7 +381,8 @@ registerUnit({
         "They will move soon."
       ],
       "answer": 1,
-      "explain": "*If we lived closer* is imagined. In reality, they do not live close."
+      "explain": "*If we lived closer* is imagined. In reality, they do not live close.",
+      "explain_id": "*If we lived closer* artinya \"kalau saja rumah kami lebih dekat\". Itu pengandaian, jadi kenyataannya rumah mereka jauh."
     }
   ],
   "practice": [
@@ -453,7 +457,7 @@ registerUnit({
         "I would not enjoy"
       ],
       "explain": "*I'm not hungry* shows it is imagined, so use **wouldn't enjoy**.",
-      "explain_id": "Kamu tidak lapar, jadi ini khayalan. Pakai *wouldn't enjoy*."
+      "explain_id": "Aku tidak lapar, jadi ini khayalan. Pakai *wouldn't enjoy*."
     },
     {
       "type": "gap",
@@ -548,19 +552,21 @@ registerUnit({
         "will be"
       ],
       "answer": 1,
-      "explain": "I am not you, so it is imagined. Use the past **were**. *Was* is also used."
+      "explain": "I am not you, so it is imagined. Use the past **were**. *Was* is also used.",
+      "explain_id": "Aku tidak mungkin jadi kamu, jadi ini pengandaian. Setelah *if* pakai bentuk lampau **were**. *Would* cukup di bagian *I'd take*."
     },
     {
       "type": "mcq",
-      "q": "I'd be very happy if you ___ to my wedding.",
+      "q": "If Bayu ___ closer, we would see him more often.",
       "options": [
-        "come",
-        "came",
-        "would come",
-        "will come"
+        "lives",
+        "lived",
+        "would live",
+        "will live"
       ],
       "answer": 1,
-      "explain": "*Would* cannot go in the if-part, so use **came**."
+      "explain": "This is imagined: he lives far away. After *if*, use the past form **lived**.",
+      "explain_id": "Kenyataannya Bayu tinggal jauh, jadi ini cuma dibayangkan. Setelah *if* pakai bentuk lampau **lived**. *Would* dipakai di bagian satunya."
     },
     {
       "type": "mcq",
@@ -572,7 +578,8 @@ registerUnit({
         "are able"
       ],
       "answer": 1,
-      "explain": "It is imagined ability, so use **could**."
+      "explain": "It is imagined ability, so use **could**.",
+      "explain_id": "*Opened* setelah *if* menandakan pengandaian. \"Bisa beli\" di bagian satunya ikut berubah dari *can* menjadi **could**."
     },
     {
       "type": "gap",
@@ -581,7 +588,8 @@ registerUnit({
         "lived",
         "I lived"
       ],
-      "explain": "*I'd walk* shows it is imagined, so use the past **lived**."
+      "explain": "*I'd walk* shows it is imagined, so use the past **lived**.",
+      "explain_id": "*I'd walk* menandakan ini cuma pengandaian, karena rumahku jauh dari kantor. Setelah *if*, pakai bentuk lampau **lived**."
     },
     {
       "type": "gap",
@@ -590,7 +598,8 @@ registerUnit({
         "ask",
         "you ask"
       ],
-      "explain": "*It's possible* and *will* show a real possibility, so use the present **ask**."
+      "explain": "*It's possible* and *will* show a real possibility, so use the present **ask**.",
+      "explain_id": "*It's possible* dan *she'll help* menunjukkan kemungkinan yang nyata. Jadi setelah *if* pakai present simple (V1) **ask**, bukan *asked*."
     },
     {
       "type": "gap",
@@ -603,7 +612,8 @@ registerUnit({
         "might go",
         "I might go"
       ],
-      "explain": "A free ticket is imagined, so use **would go**. *Might go* is also fine."
+      "explain": "A free ticket is imagined, so use **would go**. *Might go* is also fine.",
+      "explain_id": "*Gave* setelah *if* menandakan tiketnya cuma khayalan. Bagian hasilnya memakai *would* dan kata kerja dasar: **would go**."
     },
     {
       "type": "order",
@@ -620,7 +630,8 @@ registerUnit({
         "If I were you, I wouldn't go.",
         "I wouldn't go if I were you."
       ],
-      "explain": "The pattern is *If I were you*, then *wouldn't* + the base verb."
+      "explain": "The pattern is *If I were you*, then *wouldn't* + the base verb.",
+      "explain_id": "*If I were you* artinya \"kalau aku jadi kamu\". Setelah koma baru sarannya, *I wouldn't go*."
     },
     {
       "type": "fix",
@@ -628,7 +639,8 @@ registerUnit({
       "answer": [
         "What would you do if you lost your phone?"
       ],
-      "explain": "The if-part has a past verb (*lost*), so use **would**."
+      "explain": "The if-part has a past verb (*lost*), so use **would**.",
+      "explain_id": "*Lost* setelah *if* menandakan pengandaian, HP-nya tidak benar-benar hilang. Pasangannya **would**, bukan *will*."
     },
     {
       "type": "listen",
@@ -638,10 +650,11 @@ registerUnit({
       "options": [
         "Yes.",
         "No.",
-        "He will buy one tomorrow."
+        "Not now, but tomorrow."
       ],
       "answer": 1,
-      "explain": "*If I had* is imagined, so he does not have a car."
+      "explain": "*If I had* is imagined, so the speaker does not have a car.",
+      "explain_id": "*If I had a car* artinya \"kalau saja aku punya mobil\". Dia berandai-andai, jadi sekarang tidak punya."
     },
     {
       "type": "mcq",
@@ -653,7 +666,8 @@ registerUnit({
         "If it stopped raining, we can went out."
       ],
       "answer": 1,
-      "explain": "The pattern is *If* + the past, then **could** + the base verb."
+      "explain": "The pattern is *If* + the past, then **could** + the base verb.",
+      "explain_id": "Dalam pengandaian, *would* tidak masuk ke bagian *if*, jadi pakai *stopped*. Bagian satunya memakai **could** dan kata kerja dasar *go*."
     }
   ],
   "summary": {

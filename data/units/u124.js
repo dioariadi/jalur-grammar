@@ -489,11 +489,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The toilets are on the right."
+      "say": "The toilets are on the right.",
+      "explain_id": "Artinya: Toiletnya ada di sebelah kanan. Dengarkan akhiran *-s* di *toilets*, karena itu yang membuat kata kerjanya *are*."
     },
     {
       "task": "type",
-      "say": "Write your name at the top of the page."
+      "say": "Write your name at the top of the page.",
+      "explain_id": "Artinya: Tulis namamu di bagian atas halaman. *At the top of the* diucapkan menyambung, jadi *of* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -504,7 +506,8 @@ registerUnit({
         "In the back seat of a car",
         "Outside the class"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*At the back of the class* artinya di bagian belakang kelas, jadi di barisan paling belakang. Orangnya tetap di dalam kelas."
     },
     {
       "task": "mcq",
@@ -515,7 +518,8 @@ registerUnit({
         "In the corner of a room",
         "At the end of a list"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*On the corner of our street* artinya di tikungan jalan, tempat dua jalan bertemu. Kalau pojok ruangan, bunyinya *in the corner*."
     },
     {
       "task": "mcq",
@@ -526,7 +530,8 @@ registerUnit({
         "Fourteen",
         "Forty"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang disebut *fourth*, artinya keempat. *Fourteen* dan *forty* bunyinya mirip di depan, tapi di sini akhirannya *-th*."
     }
   ],
   "practice": [
@@ -658,8 +663,8 @@ registerUnit({
       "answer": [
         "We stopped at a petrol station on the way to Bandung."
       ],
-      "explain": "They stopped during the trip, so use **on the way**.",
-      "explain_id": "Mereka berhenti dalam perjalanan, jadi pakai **on the way**."
+      "explain": "We stopped during the trip, so use **on the way**.",
+      "explain_id": "Kami berhenti dalam perjalanan, jadi pakai **on the way**."
     },
     {
       "type": "fix",
@@ -682,7 +687,8 @@ registerUnit({
         "to"
       ],
       "answer": 0,
-      "explain": "A row takes in, so say **in** the front row."
+      "explain": "A row takes in, so say **in** the front row.",
+      "explain_id": "Barisan kursi pakai **in**, karena kamu duduk di dalam barisan itu, di antara penonton lain. Jadi *in the front row*."
     },
     {
       "type": "mcq",
@@ -694,7 +700,8 @@ registerUnit({
         "into"
       ],
       "answer": 2,
-      "explain": "A website takes **on**."
+      "explain": "A website takes **on**.",
+      "explain_id": "Situs web pasangannya **on**: *on our website*. Bayangkan tulisannya tampil di layar, bukan di dalam sebuah ruangan."
     },
     {
       "type": "mcq",
@@ -706,7 +713,8 @@ registerUnit({
         "to"
       ],
       "answer": 1,
-      "explain": "This is a street corner, so use **on** the corner. At is also correct."
+      "explain": "This is a street corner, so use **on** the corner. At is also correct.",
+      "explain_id": "*Jalan Sudirman* menunjukkan ini tikungan jalan, jadi pakai **on**. *In the corner* dipakai untuk pojok ruangan."
     },
     {
       "type": "gap",
@@ -714,7 +722,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "A place by the sea is **on the coast**."
+      "explain": "A place by the sea is **on the coast**.",
+      "explain_id": "Desanya di tepi laut, makanya sering makan ikan. \"Di pesisir\" dalam bahasa Inggris selalu pakai **on**: *on the coast*."
     },
     {
       "type": "gap",
@@ -722,7 +731,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "The end of something takes at, so say **at the end**."
+      "explain": "The end of something takes at, so say **at the end**.",
+      "explain_id": "Yang dimaksud bagian paling akhir dari buku itu. Untuk ujung atau akhir sesuatu, pakai **at**: *at the end of*."
     },
     {
       "type": "gap",
@@ -730,7 +740,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "A magazine takes **in**."
+      "explain": "A magazine takes **in**.",
+      "explain_id": "Artikelnya dimuat di dalam majalah, jadi pakai **in**. Buku dan koran juga begitu."
     },
     {
       "type": "gap",
@@ -738,7 +749,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "Mum is inside the car, so use **in** the front."
+      "explain": "Mum is inside the car, so use **in** the front.",
+      "explain_id": "Ibu duduk di dalam mobil, di kursi depan, jadi pakai **in**. Kalau *at the front of*, itu untuk gedung atau antrean."
     },
     {
       "type": "fix",
@@ -746,7 +758,8 @@ registerUnit({
       "answer": [
         "The toilets are on the ground floor."
       ],
-      "explain": "A floor of a building takes **on**."
+      "explain": "A floor of a building takes **on**.",
+      "explain_id": "*Ground floor* itu lantai gedung, dan lantai pasangannya **on**. Bahasa Indonesianya cuma \"di lantai\", jadi *in* sering terasa benar."
     },
     {
       "type": "listen",
@@ -758,13 +771,15 @@ registerUnit({
         "in",
         "on"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *at the front of the building*, artinya di bagian depan gedung. *In the front* dipakai untuk kursi depan mobil."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We live in the country, not in the city.",
-      "explain": "**in the country** means not in a town."
+      "explain": "**in the country** means not in a town.",
+      "explain_id": "Artinya: Kami tinggal di pedesaan, bukan di kota. *Country* di sini bukan \"negara\", dan petunjuknya *not in the city*."
     }
   ],
   "summary": {

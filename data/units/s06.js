@@ -400,11 +400,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I have a sore throat."
+      "say": "I have a sore throat.",
+      "explain_id": "Artinya: \"Tenggorokanku sakit.\" *Sore throat* artinya sakit tenggorokan, dan bahasa Inggris memakai *have a* untuk menyebutnya."
     },
     {
       "task": "type",
-      "say": "She doesn't have a car."
+      "say": "She doesn't have a car.",
+      "explain_id": "Artinya: \"Dia tidak punya mobil.\" Bunyi -s sudah ada di *doesn't*, jadi sesudahnya *have*, bukan *has*."
     },
     {
       "task": "mcq",
@@ -415,7 +417,8 @@ registerUnit({
         "No, he doesn't.",
         "We don't know."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Jawabannya jelas di *No, he doesn't*. Artinya, kakak atau adiknya tidak punya pekerjaan."
     },
     {
       "task": "mcq",
@@ -426,7 +429,8 @@ registerUnit({
         "My grandmother have twelve grandchildren.",
         "My grandmother has twenty grandchildren."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Dengarkan *has* sesudah *grandmother*, lalu *twelve* (dua belas). *Twenty* artinya dua puluh dan berakhir dengan bunyi \"ti\"."
     },
     {
       "task": "mcq",
@@ -438,7 +442,8 @@ registerUnit({
         "The speaker has no class."
       ],
       "answer": 1,
-      "explain": "*I have a fever* means I am sick."
+      "explain": "*I have a fever* means I am sick.",
+      "explain_id": "*I have a fever* artinya \"Aku demam\". Itu alasannya tidak bisa masuk kelas."
     }
   ],
   "practice": [
@@ -619,7 +624,8 @@ registerUnit({
         "is"
       ],
       "answer": 1,
-      "explain": "After they, use **have**."
+      "explain": "After they, use **have**.",
+      "explain_id": "*They* berpasangan dengan **have**. *Has* hanya untuk *he*, *she* dan *it*. \"Punya anak\" juga bukan *are*."
     },
     {
       "type": "mcq",
@@ -631,7 +637,8 @@ registerUnit({
         "My dad not have a car."
       ],
       "answer": 2,
-      "explain": "After he, use **doesn't have**."
+      "explain": "After he, use **doesn't have**.",
+      "explain_id": "*My dad* itu *he*, jadi pakai *doesn't*. Tanda -s sudah pindah ke situ, jadi sesudahnya kembali ke **have**."
     },
     {
       "type": "mcq",
@@ -643,7 +650,8 @@ registerUnit({
         "My head is sick."
       ],
       "answer": 1,
-      "explain": "For pain, say **have a headache**."
+      "explain": "For pain, say **have a headache**.",
+      "explain_id": "Bahasa Inggris bilang \"punya sakit kepala\": **have a headache**. *I am headache* salah, karena artinya jadi \"aku adalah sakit kepala\"."
     },
     {
       "type": "gap",
@@ -654,7 +662,8 @@ registerUnit({
         "has got",
         "The hotel has got"
       ],
-      "explain": "The hotel is it, so use **has**."
+      "explain": "The hotel is it, so use **has**.",
+      "explain_id": "*The hotel* cuma satu, sama seperti *it*. Jadi *have* berubah jadi **has**."
     },
     {
       "type": "gap",
@@ -669,7 +678,8 @@ registerUnit({
         "I haven't got",
         "I have not got"
       ],
-      "explain": "After I, use **don't have**."
+      "explain": "After I, use **don't have**.",
+      "explain_id": "\"Tidak punya\" untuk *I* dibentuk dengan *don't*. Jadi pakai **don't have**, bukan *haven't* atau *not have*."
     },
     {
       "type": "gap",
@@ -678,7 +688,8 @@ registerUnit({
         "don't",
         "do not"
       ],
-      "explain": "The short answer is **No, I don't.**"
+      "explain": "The short answer is **No, I don't.**",
+      "explain_id": "Pertanyaannya dimulai dengan *Do*, jadi jawaban pendeknya juga pakai *do*. Karena jawabannya *No*, pakai **don't**."
     },
     {
       "type": "order",
@@ -693,7 +704,8 @@ registerUnit({
       "answer": [
         "Does your sister have a job?"
       ],
-      "explain": "The order is **Does**, your sister, **have**, a job."
+      "explain": "The order is **Does**, your sister, **have**, a job.",
+      "explain_id": "*Your sister* itu *she*, jadi pertanyaannya dibuka dengan **Does**. Sesudah itu orangnya, lalu **have**, bukan *has*."
     },
     {
       "type": "fix",
@@ -703,7 +715,8 @@ registerUnit({
         "Maya has got brown eyes.",
         "Maya's got brown eyes."
       ],
-      "explain": "Maya is she, so use **has**."
+      "explain": "Maya is she, so use **has**.",
+      "explain_id": "Maya itu satu orang (*she*), jadi pakai **has**. *Have* untuk *I*, *you*, *we* dan *they*."
     },
     {
       "type": "fix",
@@ -712,13 +725,15 @@ registerUnit({
         "Do you have a car?",
         "Have you got a car?"
       ],
-      "explain": "The modern question is **Do you have** a car?"
+      "explain": "The modern question is **Do you have** a car?",
+      "explain_id": "Untuk bertanya \"Kamu punya…?\", *have* butuh bantuan *do* di depan: **Do you have**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Does he have any brothers?",
-      "explain": "The order is *Does*, then he, then *have*."
+      "explain": "The order is *Does*, then he, then *have*.",
+      "explain_id": "Artinya: \"Dia punya saudara laki-laki?\" *Does he have* terdengar cepat, dan huruf *h* di *he* sering hampir hilang."
     }
   ],
   "summary": {

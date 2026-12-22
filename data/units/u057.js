@@ -348,11 +348,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Try restarting your laptop."
+      "say": "Try restarting your laptop.",
+      "explain_id": "Artinya: Coba nyalakan ulang laptopmu. Dengarkan -ing di *restarting*. Setelah *try*, bentuk itu menandakan saran untuk dicoba."
     },
     {
       "task": "type",
-      "say": "This room needs cleaning."
+      "say": "This room needs cleaning.",
+      "explain_id": "Artinya: Kamar ini perlu dibersihkan. Akhiran -s di *needs* menyambung ke *cleaning*, jadi gampang terlewat."
     },
     {
       "task": "mcq",
@@ -364,7 +366,8 @@ registerUnit({
         "It opened later."
       ],
       "answer": 1,
-      "explain": "*tried to + but …* tells us about an effort that failed."
+      "explain": "*tried to + but …* tells us about an effort that failed.",
+      "explain_id": "*I tried to open* artinya \"aku berusaha membuka\", lalu *but it was stuck*, \"tapi macet\". Berarti jendelanya tidak terbuka."
     },
     {
       "task": "mcq",
@@ -376,7 +379,8 @@ registerUnit({
         "She didn't want to help."
       ],
       "answer": 1,
-      "explain": "*can't help + -ing* means you cannot stop yourself."
+      "explain": "*can't help + -ing* means you cannot stop yourself.",
+      "explain_id": "*Couldn't help crying* artinya \"tidak bisa menahan tangis\". *Help* di sini tidak ada hubungannya dengan menolong."
     },
     {
       "task": "mcq",
@@ -388,7 +392,8 @@ registerUnit({
         "Someone cut the grass."
       ],
       "answer": 0,
-      "explain": "*needs + -ing* means it needs to be done."
+      "explain": "*needs + -ing* means it needs to be done.",
+      "explain_id": "*Needs cutting* artinya \"perlu dipotong\". Jadi rumputnya belum dipotong, dan bukan rumputnya yang memotong."
     }
   ],
   "practice": [
@@ -462,8 +467,8 @@ registerUnit({
       "answer": [
         "laughing"
       ],
-      "explain": "She cannot stop herself, so use *can't help* + the -ing form.",
-      "explain_id": "Dia tidak bisa menahan diri, jadi pakai **can't help laughing**."
+      "explain": "I cannot stop myself, so use *can't help* + the -ing form.",
+      "explain_id": "Aku tidak bisa menahan diri, jadi pakai **can't help laughing**."
     },
     {
       "type": "order",
@@ -511,8 +516,8 @@ registerUnit({
         "I couldn't help feeling sorry for him.",
         "I could not help feeling sorry for him."
       ],
-      "explain": "He could not stop himself, so use *can't help* + the -ing form.",
-      "explain_id": "Dia tidak bisa menahan perasaannya, jadi pakai **couldn't help feeling**."
+      "explain": "I could not stop myself, so use *can't help* + the -ing form.",
+      "explain_id": "Aku tidak bisa menahan rasa kasihan, jadi pakai **couldn't help feeling**."
     },
     {
       "type": "mcq",
@@ -539,7 +544,8 @@ registerUnit({
         "reached"
       ],
       "answer": 1,
-      "explain": "It was an effort that failed, so use **try to reach**."
+      "explain": "It was an effort that failed, so use **try to reach**.",
+      "explain_id": "*But I'm too short* menunjukkan usahanya gagal. \"Berusaha melakukan\" pakai *tried* dan **to reach**. *Tried reaching* lebih cocok untuk mencoba suatu cara."
     },
     {
       "type": "mcq",
@@ -551,7 +557,8 @@ registerUnit({
         "cleaned"
       ],
       "answer": 1,
-      "explain": "The subject is a thing, so use **needs cleaning**."
+      "explain": "The subject is a thing, so use **needs cleaning**.",
+      "explain_id": "Jaketnya perlu dicuci orang. Kalau subjeknya barang, *needs* diikuti bentuk -ing: **cleaning**. *Needs to clean* berarti jaketnya yang mencuci."
     },
     {
       "type": "gap",
@@ -559,7 +566,8 @@ registerUnit({
       "answer": [
         "heating"
       ],
-      "explain": "This is a solution to test, so use **try heating**."
+      "explain": "This is a solution to test, so use **try heating**.",
+      "explain_id": "Memanaskan sup di microwave itu cara yang bisa dicoba. Untuk menyarankan suatu cara, *try* diikuti bentuk -ing: **heating**."
     },
     {
       "type": "gap",
@@ -568,7 +576,8 @@ registerUnit({
         "need to see",
         "You need to see"
       ],
-      "explain": "The subject is a person, so use **need to**."
+      "explain": "The subject is a person, so use **need to**.",
+      "explain_id": "Subjeknya orang, *you*, dan dia sendiri yang harus pergi ke dokter. Untuk itu *need* diikuti *to*: **need to see**."
     },
     {
       "type": "gap",
@@ -576,7 +585,8 @@ registerUnit({
       "answer": [
         "smiling"
       ],
-      "explain": "She cannot stop herself, so use **can't help smiling**."
+      "explain": "I cannot stop myself, so use **can't help smiling**.",
+      "explain_id": "*Can't help* artinya \"tidak bisa menahan diri\". Hal yang tidak bisa ditahan pakai bentuk -ing: **smiling**."
     },
     {
       "type": "gap",
@@ -585,7 +595,8 @@ registerUnit({
         "watering",
         "to be watered"
       ],
-      "explain": "The subject is a thing, so use **need watering**."
+      "explain": "The subject is a thing, so use **need watering**.",
+      "explain_id": "Tanamannya perlu disiram, bukan menyiram. Setelah *need*, bentuk -ing punya arti \"di-\": **watering**."
     },
     {
       "type": "order",
@@ -603,7 +614,8 @@ registerUnit({
         "I tried to fix it but I couldn't.",
         "I couldn't fix it but I tried to."
       ],
-      "explain": "It was an effort that failed, so use **tried to**."
+      "explain": "It was an effort that failed, so use **tried to**.",
+      "explain_id": "*But I couldn't* berarti usahanya tidak berhasil. \"Berusaha memperbaiki\" itu *tried to fix*, dengan *to* dan kata kerja dasar."
     },
     {
       "type": "fix",
@@ -612,23 +624,27 @@ registerUnit({
         "The printer doesn't work. Try checking the cable.",
         "Try checking the cable."
       ],
-      "explain": "This is a solution to test, so use **try checking**."
+      "explain": "This is a solution to test, so use **try checking**.",
+      "explain_id": "Mengecek kabel itu salah satu cara yang bisa dicoba. Saran seperti ini pakai *try* dan bentuk -ing: **checking**."
     },
     {
       "type": "fix",
-      "q": "My bike needs repair.",
+      "q": "My bike needs repair it.",
       "answer": [
         "My bike needs repairing.",
         "My bike needs to be repaired.",
-        "My bike needs a repair."
+        "My bike needs a repair.",
+        "My bike needs repair."
       ],
-      "explain": "The subject is a thing, so use **needs repairing** or **needs to be repaired**."
+      "explain": "The subject is a thing, so use **needs repairing** or **needs to be repaired**.",
+      "explain_id": "Sepedanya perlu diperbaiki orang. Untuk pola *need* dan kata kerja, pakai bentuk -ing: **repairing**. Artinya sama dengan *needs to be repaired*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Can you help me carry this?",
-      "explain": "*help me carry* is correct. *to* is optional."
+      "explain": "*help me carry* is correct. *to* is optional.",
+      "explain_id": "Artinya: Bisa bantu aku bawa ini? Setelah *help me* langsung *carry*. *To carry* juga benar, tapi di audio ini tidak ada *to*."
     }
   ],
   "summary": {

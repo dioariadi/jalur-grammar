@@ -319,11 +319,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm waiting for the bus."
+      "say": "I'm waiting for the bus.",
+      "explain_id": "Artinya: \"Aku sedang menunggu bus.\" *I'm* terdengar pendek sekali. *For* juga diucapkan lemah, hampir seperti \"fe\"."
     },
     {
       "task": "type",
-      "say": "They aren't watching TV."
+      "say": "They aren't watching TV.",
+      "explain_id": "Artinya: \"Mereka sedang tidak menonton TV.\" Dengarkan *aren't* sebelum *watching*. Bunyi -t di akhirnya sering lemah."
     },
     {
       "task": "mcq",
@@ -334,7 +336,8 @@ registerUnit({
         "Does your sister work today?",
         "Is your sister walking today?"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Audio dimulai dengan *Is*, lalu ada *working*, artinya sedang bekerja. *Walking* artinya berjalan, dan vokalnya terdengar beda."
     },
     {
       "task": "mcq",
@@ -346,7 +349,8 @@ registerUnit({
         "The baby wants to sleep."
       ],
       "answer": 1,
-      "explain": "*The baby's sleeping* means the baby is sleeping now."
+      "explain": "*The baby's sleeping* means the baby is sleeping now.",
+      "explain_id": "*The baby's sleeping* artinya bayinya sedang tidur. Bunyi -s di *baby's* itu singkatan dari *is*. *Shh!* juga tanda kejadiannya sekarang."
     }
   ],
   "practice": [
@@ -407,7 +411,8 @@ registerUnit({
         "It's snowing",
         "It is snowing"
       ],
-      "explain": "The weather is happening now, so use **is snowing**."
+      "explain": "The weather is happening now, so use **is snowing**.",
+      "explain_id": "*Look!* tandanya kejadiannya sedang kamu lihat. \"Sedang\" di sini jadi *is* ditambah -ing: **is snowing**, atau disingkat *It's snowing*."
     },
     {
       "type": "gap",
@@ -450,7 +455,8 @@ registerUnit({
         "The weather is getting colder.",
         "Is the weather getting colder?"
       ],
-      "explain": "This is a change in progress, so use **is getting**."
+      "explain": "This is a change in progress, so use **is getting**.",
+      "explain_id": "Cuacanya sedang berubah, \"makin dingin\". Untuk perubahan yang sedang berjalan, pakai **is getting**, lalu *colder*."
     },
     {
       "type": "fix",
@@ -459,7 +465,8 @@ registerUnit({
         "My brother is playing football right now.",
         "My brother's playing football right now."
       ],
-      "explain": "*right now* means at this moment, so use **is playing**."
+      "explain": "*right now* means at this moment, so use **is playing**.",
+      "explain_id": "*Right now* artinya sekarang juga, jadi mainnya sedang berlangsung. Pakai **is playing**. Kata *play* saja belum menunjukkan arti \"sedang\"."
     },
     {
       "type": "fix",
@@ -468,7 +475,8 @@ registerUnit({
         "They are building a new bridge.",
         "They're building a new bridge."
       ],
-      "explain": "*They* goes with **are**, not is."
+      "explain": "*They* goes with **are**, not is.",
+      "explain_id": "*They* berpasangan dengan **are**. *Is* hanya untuk *he*, *she* dan *it*. Bagian *building* sudah benar."
     },
     {
       "type": "mcq",
@@ -494,7 +502,8 @@ registerUnit({
         "are coming"
       ],
       "answer": 1,
-      "explain": "It is happening now, and *a car* is one thing, so use **is coming**."
+      "explain": "It is happening now, and *a car* is one thing, so use **is coming**.",
+      "explain_id": "*Be careful!* itu peringatan, jadi mobilnya sedang mendekat sekarang. Mobilnya satu, jadi **is coming**. *Comes* dipakai untuk kebiasaan atau jadwal."
     },
     {
       "type": "mcq",
@@ -506,7 +515,8 @@ registerUnit({
         "doing"
       ],
       "answer": 1,
-      "explain": "*at the moment* and the subject I give **am doing**."
+      "explain": "*at the moment* and the subject I give **am doing**.",
+      "explain_id": "*At the moment* artinya saat ini, jadi pakai bentuk -ing. Pasangan *I* adalah *am*, jadi **am doing**."
     },
     {
       "type": "gap",
@@ -516,7 +526,8 @@ registerUnit({
         "'re playing",
         "The children are playing"
       ],
-      "explain": "The subject is plural, so use **are playing**."
+      "explain": "The subject is plural, so use **are playing**.",
+      "explain_id": "*Now* menunjukkan sedang terjadi. *Children* artinya anak-anak, sudah jamak walaupun tanpa -s, jadi pakai **are playing**."
     },
     {
       "type": "gap",
@@ -527,7 +538,8 @@ registerUnit({
         "I'm working",
         "I am working"
       ],
-      "explain": "The answer is **am working** (I'm working)."
+      "explain": "The answer is **am working** (I'm working).",
+      "explain_id": "Aku tidak bisa bantu karena sedang kerja sekarang. Untuk *I*, \"sedang bekerja\" jadi **am working**, disingkat *I'm working*."
     },
     {
       "type": "gap",
@@ -537,7 +549,8 @@ registerUnit({
         "'re rising",
         "Prices are rising"
       ],
-      "explain": "This is a change in progress, so use **are rising**."
+      "explain": "This is a change in progress, so use **are rising**.",
+      "explain_id": "Harga-harga terus naik sepanjang tahun ini, dan perubahannya masih berjalan. *Prices* jamak, jadi **are rising**."
     },
     {
       "type": "gap",
@@ -550,7 +563,8 @@ registerUnit({
         "She's not sleeping",
         "She is not sleeping"
       ],
-      "explain": "The negative is **isn't sleeping**."
+      "explain": "The negative is **isn't sleeping**.",
+      "explain_id": "Kalimat berikutnya bilang dia sedang membaca, jadi dia sedang tidak tidur. Taruh *not* sesudah *is*: **isn't sleeping**."
     },
     {
       "type": "order",
@@ -563,7 +577,8 @@ registerUnit({
       "answer": [
         "Why is she crying?"
       ],
-      "explain": "The order is question word, **is**, she, then crying."
+      "explain": "The order is question word, **is**, she, then crying.",
+      "explain_id": "Kata tanya *Why* paling depan, lalu **is** maju ke depan *she*. Kata kerja -ing menyusul di akhir."
     },
     {
       "type": "fix",
@@ -573,13 +588,15 @@ registerUnit({
         "Listen! Somebody's singing outside.",
         "Somebody is singing outside."
       ],
-      "explain": "*Listen!* means it is happening now, so use **is singing**."
+      "explain": "*Listen!* means it is happening now, so use **is singing**.",
+      "explain_id": "*Listen!* menunjukkan nyanyiannya terdengar sekarang. *Somebody* dihitung satu orang, jadi pakai **is singing**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We're looking for a cheap hotel.",
-      "explain": "*We're looking for* means we are looking for."
+      "explain": "*We're looking for* means we are looking for.",
+      "explain_id": "Artinya: \"Kami sedang mencari hotel murah.\" *We're* terdengar pendek dan gampang terlewat. *Looking for* artinya mencari."
     },
     {
       "type": "mcq",
@@ -591,7 +608,8 @@ registerUnit({
         "I'm learn English this year."
       ],
       "answer": 1,
-      "explain": "Use am and the **-ing** form: I'm learning."
+      "explain": "Use am and the **-ing** form: I'm learning.",
+      "explain_id": "\"Aku sedang belajar\" butuh dua bagian: *am* dan kata kerja -ing. *I learning* kurang *am*, sedangkan *I'm learn* kurang -ing."
     }
   ],
   "summary": {

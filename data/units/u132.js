@@ -401,11 +401,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I like to listen to the radio."
+      "say": "I like to listen to the radio.",
+      "explain_id": "Artinya: \"Aku suka mendengarkan radio.\" Huruf t di *listen* tidak dibunyikan, dan setelahnya ada *to* yang pendek."
     },
     {
       "task": "type",
-      "say": "Can you explain this to me?"
+      "say": "Can you explain this to me?",
+      "explain_id": "Artinya: \"Bisa jelaskan ini ke aku?\" *To* sebelum *me* diucapkan pendek, jadi mudah terlewat."
     },
     {
       "task": "mcq",
@@ -417,7 +419,8 @@ registerUnit({
         "Because she was angry."
       ],
       "answer": 1,
-      "explain": "*Throw to* means for someone to catch."
+      "explain": "*Throw to* means for someone to catch.",
+      "explain_id": "Kamu dengar *threw the ball to*, artinya dilempar supaya ditangkap. Kalau mau mengenai orangnya, pakai *throw at*."
     },
     {
       "task": "mcq",
@@ -429,7 +432,8 @@ registerUnit({
         "phoned at the hotel"
       ],
       "answer": 1,
-      "explain": "*Phone* goes straight to the place or person, with no preposition."
+      "explain": "*Phone* goes straight to the place or person, with no preposition.",
+      "explain_id": "Kamu dengar *I phoned the hotel*, tanpa kata depan. Kita bilang \"menelepon ke hotel\", tapi setelah *phone* langsung tempatnya."
     },
     {
       "task": "mcq",
@@ -441,7 +445,8 @@ registerUnit({
         "He wanted me to hear him from far away."
       ],
       "answer": 0,
-      "explain": "*Shout at* means he was angry."
+      "explain": "*Shout at* means he was angry.",
+      "explain_id": "*Shouted at me* artinya membentak karena marah. Berteriak supaya terdengar dari jauh itu *shouted to me*."
     }
   ],
   "practice": [
@@ -600,7 +605,8 @@ registerUnit({
         "reply at"
       ],
       "answer": 0,
-      "explain": "*Answer* goes straight to the thing, with no *to*. *Reply* would need *to*: *reply to it*."
+      "explain": "*Answer* goes straight to the thing, with no *to*. *Reply* would need *to*: *reply to it*.",
+      "explain_id": "Setelah titik-titik langsung ada *it*. **Answer** tidak perlu *to*, sedangkan *reply* harus pakai *to*: *reply to it*."
     },
     {
       "type": "mcq",
@@ -612,7 +618,8 @@ registerUnit({
         "for"
       ],
       "answer": 0,
-      "explain": "Somebody wanted to hit him, so use *throw* **at**."
+      "explain": "Somebody wanted to hit him, so use *throw* **at**.",
+      "explain_id": "Telurnya dilempar supaya kena politisi itu, bukan supaya dia tangkap. Jadi pakai *throw* **at**, bukan *to*."
     },
     {
       "type": "gap",
@@ -620,7 +627,8 @@ registerUnit({
       "answer": [
         "to"
       ],
-      "explain": "Use *describe* **to** + person + *what …*."
+      "explain": "Use *describe* **to** + person + *what …*.",
+      "explain_id": "*Describe* tidak bisa langsung diikuti orang. Sebelum *you* harus ada **to**, lalu baru hal yang diceritakan."
     },
     {
       "type": "gap",
@@ -628,7 +636,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "Use *stare* **at**."
+      "explain": "Use *stare* **at**.",
+      "explain_id": "Menatap itu punya arah, sama seperti *look at*. Jadi orang yang ditatap disebut setelah *stare* **at**."
     },
     {
       "type": "gap",
@@ -636,7 +645,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "Use *have a look* **at**."
+      "explain": "Use *have a look* **at**.",
+      "explain_id": "*Have a look* artinya sama dengan *look*. Kata depannya juga tetap **at**: *have a look at this photo*."
     },
     {
       "type": "gap",
@@ -644,7 +654,8 @@ registerUnit({
       "answer": [
         "to"
       ],
-      "explain": "Use *write* **to** + a person."
+      "explain": "Use *write* **to** + a person.",
+      "explain_id": "Manajer itu orang yang menerima suratnya. Menulis kepada seseorang itu *write* **to**."
     },
     {
       "type": "order",
@@ -660,7 +671,8 @@ registerUnit({
       "answer": [
         "Can you explain this rule to me?"
       ],
-      "explain": "Use *explain* + thing + **to** + person."
+      "explain": "Use *explain* + thing + **to** + person.",
+      "explain_id": "Setelah *explain*, sebut dulu hal yang dijelaskan: *this rule*. Orangnya menyusul dengan **to**. *Explain me* tidak ada."
     },
     {
       "type": "fix",
@@ -668,7 +680,8 @@ registerUnit({
       "answer": [
         "My friend texted me last night."
       ],
-      "explain": "*Text* goes straight to the person, with no *to*."
+      "explain": "*Text* goes straight to the person, with no *to*.",
+      "explain_id": "Kita bilang \"kirim pesan ke aku\", jadi *to* terasa wajar. Tapi setelah *text* langsung orangnya: **texted me**."
     },
     {
       "type": "fix",
@@ -677,7 +690,8 @@ registerUnit({
         "I explained to them why I was late.",
         "I explained why I was late to them."
       ],
-      "explain": "Use *explain* **to** + person + *why*."
+      "explain": "Use *explain* **to** + person + *why*.",
+      "explain_id": "*Tell* langsung diikuti orang: *told them*. *Explain* tidak begitu. Sebelum *them* harus ada **to**."
     },
     {
       "type": "listen",
@@ -690,7 +704,8 @@ registerUnit({
         "To laugh at me."
       ],
       "answer": 0,
-      "explain": "*Shout to* means so someone can hear you."
+      "explain": "*Shout to* means so someone can hear you.",
+      "explain_id": "Kamu dengar *shouted to me from the other side of the road*. Jaraknya jauh, jadi dia berteriak supaya terdengar. Kalau marah, *shouted at*."
     }
   ],
   "summary": {

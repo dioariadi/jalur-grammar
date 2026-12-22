@@ -454,11 +454,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We met by chance at the airport."
+      "say": "We met by chance at the airport.",
+      "explain_id": "Artinya: \"Kami bertemu secara kebetulan di bandara.\" Setelah *by* langsung *chance*, tanpa *a*."
     },
     {
       "task": "type",
-      "say": "Can I pay by card?"
+      "say": "Can I pay by card?",
+      "explain_id": "Artinya: \"Boleh bayar pakai kartu?\" *Can I* diucapkan menyambung, kira-kira \"kenai\"."
     },
     {
       "task": "mcq",
@@ -469,7 +471,8 @@ registerUnit({
         "In a car.",
         "On foot."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Kamu dengar *in my sister's car*, artinya naik mobil saudara perempuannya."
     },
     {
       "task": "mcq",
@@ -481,7 +484,8 @@ registerUnit({
         "How she was paid."
       ],
       "answer": 1,
-      "explain": "*By* + a number gives the size of the change."
+      "explain": "*By* + a number gives the size of the change.",
+      "explain_id": "*Went up by fifteen per cent* artinya naik sebesar 15 persen. *By* + angka menunjukkan besarnya kenaikan, bukan pelakunya."
     },
     {
       "task": "mcq",
@@ -492,7 +496,8 @@ registerUnit({
         "made by / the work of",
         "not later than"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*This painting is by a young artist* artinya lukisan ini karya seorang seniman muda. *By* di sini menunjukkan siapa yang membuatnya."
     }
   ],
   "practice": [
@@ -652,7 +657,8 @@ registerUnit({
         "in accident"
       ],
       "answer": 0,
-      "explain": "The phrase is **by accident**, with no article."
+      "explain": "The phrase is **by accident**, with no article.",
+      "explain_id": "*I didn't hurt you on purpose* artinya tidak sengaja. Frasa untuk itu **by accident**, tanpa *the* di tengahnya."
     },
     {
       "type": "mcq",
@@ -664,7 +670,8 @@ registerUnit({
         "with a"
       ],
       "answer": 0,
-      "explain": "*A taxi* takes **in**: *in a taxi*. Or say *by taxi*, with no article."
+      "explain": "*A taxi* takes **in**: *in a taxi*. Or say *by taxi*, with no article.",
+      "explain_id": "*By taxi* tidak pakai *a*, jadi *by a taxi* salah. Kalau ada *a*, naik taksi pakai **in**: *in a taxi*."
     },
     {
       "type": "gap",
@@ -672,7 +679,8 @@ registerUnit({
       "answer": [
         "by"
       ],
-      "explain": "This is passive, and the snake is the doer. Use **by**."
+      "explain": "This is passive, and the snake is the doer. Use **by**.",
+      "explain_id": "*Been bitten* itu passive (kalimat pasif), artinya \"digigit\". Ular adalah pelakunya, jadi pakai **by**."
     },
     {
       "type": "gap",
@@ -680,7 +688,8 @@ registerUnit({
       "answer": [
         "with"
       ],
-      "explain": "A knife is a tool, so use **with**."
+      "explain": "A knife is a tool, so use **with**.",
+      "explain_id": "Yang memotong itu *he*, sedangkan pisau cuma alatnya. Untuk alat, pakai **with**."
     },
     {
       "type": "gap",
@@ -688,7 +697,8 @@ registerUnit({
       "answer": [
         "by"
       ],
-      "explain": "Two seconds is the size of the difference, so use **by**."
+      "explain": "Two seconds is the size of the difference, so use **by**.",
+      "explain_id": "Dua detik itu selisih waktunya dengan juara dua. Untuk besarnya selisih, pakai **by**."
     },
     {
       "type": "gap",
@@ -696,7 +706,8 @@ registerUnit({
       "answer": [
         "by"
       ],
-      "explain": "This is the general way, with no article, so use **by** motorbike."
+      "explain": "This is the general way, with no article, so use **by** motorbike.",
+      "explain_id": "Tidak ada *a* atau *the* sebelum *motorbike*, jadi ini cara bepergian secara umum. Pakai **by**, sama seperti *by bus*."
     },
     {
       "type": "gap",
@@ -707,7 +718,8 @@ registerUnit({
         "beside",
         "near"
       ],
-      "explain": "Here **by** means \"next to\"."
+      "explain": "Here **by** means \"next to\".",
+      "explain_id": "Petunjuknya *next to*, artinya di sebelah pintu. *By* tidak cuma berarti \"oleh\", tapi juga \"di dekat\" atau \"di sebelah\"."
     },
     {
       "type": "order",
@@ -722,7 +734,8 @@ registerUnit({
       "answer": [
         "We travelled on the 6.30 train."
       ],
-      "explain": "This is a specific train, so use **on** the train."
+      "explain": "This is a specific train, so use **on** the train.",
+      "explain_id": "Ini kereta tertentu, yaitu yang jam 6.30. Karena ada *the*, pakai **on**: *on the 6.30 train*, bukan *by*."
     },
     {
       "type": "fix",
@@ -731,7 +744,8 @@ registerUnit({
         "He goes to school on foot.",
         "He walks to school."
       ],
-      "explain": "For walking, say **on foot**."
+      "explain": "For walking, say **on foot**.",
+      "explain_id": "Kendaraan memang pakai *by*, misalnya *by bus*. Tapi kaki bukan kendaraan, jadi jalan kaki itu **on foot**."
     },
     {
       "type": "listen",
@@ -744,7 +758,8 @@ registerUnit({
         "Where the window was."
       ],
       "answer": 1,
-      "explain": "*With* shows the thing someone used. *By* would show the doer."
+      "explain": "*With* shows the thing someone used. *By* would show the doer.",
+      "explain_id": "*With a ball* artinya kacanya pecah kena bola, jadi bola adalah benda yang dipakai. Pelakunya disebut dengan *by*."
     }
   ],
   "summary": {

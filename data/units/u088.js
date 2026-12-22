@@ -380,11 +380,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Most of my friends live in Jakarta."
+      "say": "Most of my friends live in Jakarta.",
+      "explain_id": "Artinya: \"Kebanyakan temanku tinggal di Jakarta.\" *Most of my* diucapkan menyambung, dan *of*-nya pendek sekali."
     },
     {
       "task": "type",
-      "say": "None of us were ready."
+      "say": "None of us were ready.",
+      "explain_id": "Artinya: \"Tidak ada satu pun dari kami yang siap.\" *None of us* terdengar menyambung. *None* dibaca kira-kira \"nan\", bukan \"non\"."
     },
     {
       "task": "mcq",
@@ -396,7 +398,8 @@ registerUnit({
         "Part of a specific group of shops"
       ],
       "answer": 2,
-      "explain": "*Some of the shops in our street* means part of a known group."
+      "explain": "*Some of the shops in our street* means part of a known group.",
+      "explain_id": "*Some of the shops in our street* artinya sebagian toko di jalan kami. Kelompok tokonya jelas, bukan toko pada umumnya."
     },
     {
       "task": "mcq",
@@ -407,7 +410,8 @@ registerUnit({
         "I've only read half of it.",
         "I've only read the half of it."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Ada *of* pendek di antara *half* dan *it*: *half of it*. Sebelum *it*, *of* memang wajib ada."
     },
     {
       "task": "mcq",
@@ -419,7 +423,8 @@ registerUnit({
         "None of them"
       ],
       "answer": 1,
-      "explain": "*Most* alone here means most of the students."
+      "explain": "*Most* alone here means most of the students.",
+      "explain_id": "*Most failed* artinya kebanyakan tidak lulus. *A few* itu yang lulus, bukan yang gagal."
     }
   ],
   "practice": [
@@ -571,7 +576,8 @@ registerUnit({
         "Most of the all"
       ],
       "answer": 1,
-      "explain": "This is about birds in general, so use **Most** with no *of*."
+      "explain": "This is about birds in general, so use **Most** with no *of*.",
+      "explain_id": "Ini tentang burung pada umumnya, dan sesudahnya langsung *birds*. Jadi pakai **Most** saja. *Most of* baru dipakai kalau ada *the*, *my* atau *these*."
     },
     {
       "type": "mcq",
@@ -583,7 +589,8 @@ registerUnit({
         "of any"
       ],
       "answer": 1,
-      "explain": "*The food at the wedding* is specific, so use **any of**."
+      "explain": "*The food at the wedding* is specific, so use **any of**.",
+      "explain_id": "Makanannya jelas, yaitu yang ada di pesta pernikahan itu. Sebelum *the*, perlu *of*, jadi **any of** *the food*."
     },
     {
       "type": "mcq",
@@ -595,7 +602,8 @@ registerUnit({
         "Nothing of"
       ],
       "answer": 1,
-      "explain": "There is no noun after it, so use **None** alone."
+      "explain": "There is no noun after it, so use **None** alone.",
+      "explain_id": "Kuenya habis, dan jawabannya berdiri sendiri tanpa kata benda. Untuk itu pakai **None**. *No* harus diikuti kata benda, misalnya *no cake*."
     },
     {
       "type": "mcq",
@@ -607,7 +615,8 @@ registerUnit({
         "Some the them are very old."
       ],
       "answer": 0,
-      "explain": "*Them* comes after *of*: **Some of them**."
+      "explain": "*Them* comes after *of*: **Some of them**.",
+      "explain_id": "Sebelum *them* harus ada *of*, jadi **Some of them**. Bentuknya juga harus *them*, bukan *they*, karena letaknya setelah *of*."
     },
     {
       "type": "gap",
@@ -615,7 +624,8 @@ registerUnit({
       "answer": [
         "some of"
       ],
-      "explain": "*These books* is a specific group, so use **some of**."
+      "explain": "*These books* is a specific group, so use **some of**.",
+      "explain_id": "*These books* itu kelompok buku tertentu. \"Sebagian dari buku-buku ini\" jadi **some of** *these books*."
     },
     {
       "type": "gap",
@@ -623,7 +633,8 @@ registerUnit({
       "answer": [
         "all of"
       ],
-      "explain": "*Us* comes next, so use **all of**."
+      "explain": "*Us* comes next, so use **all of**.",
+      "explain_id": "Sesudahnya ada *us*. Sebelum kata seperti *us*, *them* atau *you*, *all* butuh *of*: **all of** *us*."
     },
     {
       "type": "order",
@@ -638,7 +649,8 @@ registerUnit({
       "answer": [
         "None of my cousins can swim."
       ],
-      "explain": "*My cousins* is a specific group, so use **none of my** + noun."
+      "explain": "*My cousins* is a specific group, so use **none of my** + noun.",
+      "explain_id": "\"Tidak ada sepupuku yang bisa berenang.\" *None* sudah berarti \"tidak ada\", jadi kata kerjanya tetap positif: *can*, bukan *can't*."
     },
     {
       "type": "fix",
@@ -647,7 +659,8 @@ registerUnit({
         "Most of the time I take the train to work.",
         "Most of the time, I take the train to work."
       ],
-      "explain": "After *of* you need *the*: **most of the time**."
+      "explain": "After *of* you need *the*: **most of the time**.",
+      "explain_id": "Setelah *most of* harus ada penunjuk seperti *the* atau *my*. \"Seringnya\" atau \"biasanya\" jadi **most of the time**."
     },
     {
       "type": "fix",
@@ -655,13 +668,15 @@ registerUnit({
       "answer": [
         "Some people are afraid of flying."
       ],
-      "explain": "This is about people in general, so use **some people** with no *of*."
+      "explain": "This is about people in general, so use **some people** with no *of*.",
+      "explain_id": "Ini tentang sebagian orang pada umumnya, tidak ada kelompok tertentu. Jadi *of* dibuang: **some people**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Half of them were late.",
-      "explain": "*Them* comes next, so you need *of*: *half of them*."
+      "explain": "*Them* comes next, so you need *of*: *half of them*.",
+      "explain_id": "Artinya: \"Setengah dari mereka terlambat.\" Huruf *l* di *half* tidak dibunyikan, dan *of them* terdengar menyambung."
     }
   ],
   "summary": {

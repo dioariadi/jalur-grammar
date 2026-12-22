@@ -442,11 +442,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I need a bowl of rice."
+      "say": "I need a bowl of rice.",
+      "explain_id": "Artinya: \"Aku butuh semangkuk nasi.\" *Bowl of* terdengar menyambung, dan bunyi *of*-nya lemah."
     },
     {
       "task": "type",
-      "say": "We don't have much money."
+      "say": "We don't have much money.",
+      "explain_id": "Artinya: \"Uang kami tidak banyak.\" Bunyi *t* di *don't* hampir hilang, jadi dengarkan baik-baik supaya tidak terdengar seperti *do*."
     },
     {
       "task": "mcq",
@@ -458,7 +460,8 @@ registerUnit({
         "waters"
       ],
       "answer": 0,
-      "explain": "*There isn't any water* means the water is missing."
+      "explain": "*There isn't any water* means the water is missing.",
+      "explain_id": "*There isn't any water* artinya airnya tidak ada sama sekali. Botolnya ada. *Water* tidak pakai -s karena air tidak dihitung langsung."
     },
     {
       "task": "mcq",
@@ -469,7 +472,8 @@ registerUnit({
         "She has a friend in Bandung.",
         "She has few friend in Bandung."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*A few friends* artinya beberapa teman. Dengarkan -s di *friends*, karena setelah *a few* bendanya selalu jamak."
     },
     {
       "task": "mcq",
@@ -480,7 +484,8 @@ registerUnit({
         "two",
         "three"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Two cups of coffee* artinya dua cangkir kopi. Yang dihitung cangkirnya, makanya *cups* pakai -s."
     }
   ],
   "practice": [
@@ -637,7 +642,8 @@ registerUnit({
         "electricity"
       ],
       "answer": 2,
-      "explain": "You can say *one battery, two batteries*, so **battery** is countable."
+      "explain": "You can say *one battery, two batteries*, so **battery** is countable.",
+      "explain_id": "Baterai bisa dihitung satu-satu: *one battery, two batteries*. Pasir, keberuntungan, dan listrik tidak bisa."
     },
     {
       "type": "mcq",
@@ -649,7 +655,8 @@ registerUnit({
         "-"
       ],
       "answer": 0,
-      "explain": "The noun is singular and countable, with a consonant sound. Use **a** new phone."
+      "explain": "The noun is singular and countable, with a consonant sound. Use **a** new phone.",
+      "explain_id": "Ponselnya satu dan bisa dihitung, jadi perlu **a**. Kata setelahnya *new*, bunyi awalnya konsonan, makanya bukan *an*."
     },
     {
       "type": "mcq",
@@ -661,7 +668,8 @@ registerUnit({
         "a few"
       ],
       "answer": 1,
-      "explain": "*Sugar* is uncountable, so use **much**."
+      "explain": "*Sugar* is uncountable, so use **much**.",
+      "explain_id": "Gula itu uncountable (tidak bisa dihitung), jadi pakai **much**. *Many* hanya untuk benda yang bisa dihitung, misalnya *many spoons*."
     },
     {
       "type": "gap",
@@ -669,7 +677,8 @@ registerUnit({
       "answer": [
         "an"
       ],
-      "explain": "*Accident* is singular and countable, with a vowel sound. Use **an**."
+      "explain": "*Accident* is singular and countable, with a vowel sound. Use **an**.",
+      "explain_id": "Kecelakaannya satu, jadi perlu *a* atau *an*. *Accident* mulai dengan bunyi vokal, makanya **an**."
     },
     {
       "type": "gap",
@@ -677,7 +686,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "The pattern is *a bowl* **of** *soup*."
+      "explain": "The pattern is *a bowl* **of** *soup*.",
+      "explain_id": "Bahasa Indonesia cukup bilang \"semangkuk sup\". Bahasa Inggris perlu penghubung **of** di antara mangkuk dan isinya."
     },
     {
       "type": "gap",
@@ -685,7 +695,8 @@ registerUnit({
       "answer": [
         "few"
       ],
-      "explain": "*Things* is a plural countable noun, so use **a few**."
+      "explain": "*Things* is a plural countable noun, so use **a few**.",
+      "explain_id": "*Things* bisa dihitung dan jamak, jadi pakai *a* **few**. *A little* untuk yang tidak bisa dihitung, misalnya *a little time*."
     },
     {
       "type": "fix",
@@ -694,7 +705,8 @@ registerUnit({
         "She gave me a good luck card and some money.",
         "She gave me a good luck card and money."
       ],
-      "explain": "*Money* is uncountable, so it takes no *a*. Use **some money**."
+      "explain": "*Money* is uncountable, so it takes no *a*. Use **some money**.",
+      "explain_id": "Dalam bahasa Inggris, *money* tidak bisa dihitung, jadi tidak cocok dengan *a*. Ganti dengan **some money**."
     },
     {
       "type": "order",
@@ -708,13 +720,15 @@ registerUnit({
       "answer": [
         "Is there any milk left?"
       ],
-      "explain": "In a question, use *any* with an uncountable noun."
+      "explain": "In a question, use *any* with an uncountable noun.",
+      "explain_id": "Untuk bertanya apakah sesuatu masih ada, mulai dengan *Is there*, lalu **any** *milk*. *Left* di akhir artinya \"tersisa\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Do you want a cup of tea?",
-      "explain": "In *a cup of tea*, you count the cup, not the tea."
+      "explain": "In *a cup of tea*, you count the cup, not the tea.",
+      "explain_id": "Artinya: \"Kamu mau secangkir teh?\" *Cup of* sering terdengar seperti *cuppa*, jadi *of*-nya gampang terlewat."
     },
     {
       "type": "mcq",
@@ -726,7 +740,8 @@ registerUnit({
         "The dog are friendly animals."
       ],
       "answer": 0,
-      "explain": "For animals in general, use the **plural** alone: *Dogs are friendly animals.*"
+      "explain": "For animals in general, use the **plural** alone: *Dogs are friendly animals.*",
+      "explain_id": "Kalau bicara tentang anjing pada umumnya, pakai bentuk jamak tanpa *a* atau *the*: **Dogs**. Bahasa Indonesia cukup \"anjing\", tapi bahasa Inggris perlu -s."
     }
   ],
   "summary": {

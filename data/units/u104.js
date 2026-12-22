@@ -377,11 +377,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The food was pretty good."
+      "say": "The food was pretty good.",
+      "explain_id": "Artinya: makanannya lumayan enak. *Pretty* di depan kata sifat bukan \"cantik\", tapi \"lumayan\" atau \"cukup\"."
     },
     {
       "task": "type",
-      "say": "It was quite a surprise."
+      "say": "It was quite a surprise.",
+      "explain_id": "Artinya: itu cukup mengejutkan. *Quite a* diucapkan menyambung. Jangan tertukar dengan *quiet* (sepi), yang punya dua suku kata."
     },
     {
       "task": "mcq",
@@ -393,7 +395,8 @@ registerUnit({
         "It's perfect."
       ],
       "answer": 1,
-      "explain": "*fairly small, but it's OK* means it is acceptable."
+      "explain": "*fairly small, but it's OK* means it is acceptable.",
+      "explain_id": "*Fairly small, but it's OK* artinya agak kecil, tapi tidak apa-apa. Jadi kamarnya masih bisa dia terima."
     },
     {
       "task": "mcq",
@@ -405,7 +408,8 @@ registerUnit({
         "You are wrong."
       ],
       "answer": 1,
-      "explain": "*quite right* means completely right."
+      "explain": "*quite right* means completely right.",
+      "explain_id": "*Quite right* artinya benar sekali. Biasanya *quite* berarti \"cukup\", tapi di depan kata seperti *right* artinya jadi \"sepenuhnya\"."
     },
     {
       "task": "mcq",
@@ -416,7 +420,8 @@ registerUnit({
         "quite an old house",
         "quite old houses"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Dengar urutannya: *quite an old house*. *Quite* ada di depan *an*. Beda dengan *very*, yang letaknya sesudah *a*: *a very old house*."
     }
   ],
   "practice": [
@@ -669,7 +674,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "The street is rather noisy at night.",
-      "explain": "Use *rather* + a negative idea."
+      "explain": "Use *rather* + a negative idea.",
+      "explain_id": "Artinya: jalannya agak bising kalau malam. *Rather* sering dipakai untuk hal yang kurang enak, seperti *noisy* di sini."
     },
     {
       "type": "listen",
@@ -682,7 +688,8 @@ registerUnit({
         "Nobody"
       ],
       "answer": 1,
-      "explain": "*quite a lot of* means a fairly large number."
+      "explain": "*quite a lot of* means a fairly large number.",
+      "explain_id": "*Quite a lot of guests* artinya tamunya cukup banyak. *A lot of* berarti banyak, dan *quite* menambahkan arti \"cukup\"."
     }
   ],
   "summary": {

@@ -360,11 +360,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We're going to miss the train."
+      "say": "We're going to miss the train.",
+      "explain_id": "Artinya: \"Kita bakal ketinggalan kereta.\" *We're* terdengar pendek, mirip *were*, dan *going to* sering diucapkan cepat."
     },
     {
       "task": "type",
-      "say": "I was going to tell you."
+      "say": "I was going to tell you.",
+      "explain_id": "Artinya: \"Tadinya aku mau bilang ke kamu.\" *Was* di sini pendek dan lemah, tapi kata itulah yang membuat artinya jadi \"tadinya mau\"."
     },
     {
       "task": "mcq",
@@ -376,7 +378,8 @@ registerUnit({
         "We don't know"
       ],
       "answer": 1,
-      "explain": "*was going to* + *but* means the plan did not happen."
+      "explain": "*was going to* + *but* means the plan did not happen.",
+      "explain_id": "*I was going to buy a cake* artinya tadinya mau beli. Lalu ada *but the shop was closed*, tokonya tutup, jadi kuenya tidak jadi dibeli."
     },
     {
       "task": "mcq",
@@ -384,11 +387,12 @@ registerUnit({
       "q": "Why does the speaker say this?",
       "options": [
         "The glass fell yesterday.",
-        "She can see the glass is about to fall.",
-        "She wants to drop the glass."
+        "The glass is about to fall.",
+        "The speaker wants to drop the glass."
       ],
       "answer": 1,
-      "explain": "She can see evidence now, so she uses *going to*."
+      "explain": "You can see the evidence now, so the speaker uses *going to*.",
+      "explain_id": "*Careful!* artinya \"awas!\". Dia melihat gelasnya sudah hampir jatuh, makanya dia bilang *is going to fall*."
     }
   ],
   "practice": [
@@ -555,7 +559,8 @@ registerUnit({
         "going to apply"
       ],
       "answer": 1,
-      "explain": "*I've decided* shows an intention, so use **'m going to apply**."
+      "explain": "*I've decided* shows an intention, so use **'m going to apply**.",
+      "explain_id": "*I've decided* artinya keputusannya sudah dibuat, jadi pakai **'m going to apply**. *Going to apply* saja belum lengkap karena kurang *am*."
     },
     {
       "type": "mcq",
@@ -567,7 +572,8 @@ registerUnit({
         "fell"
       ],
       "answer": 1,
-      "explain": "He is too high on the ladder. That is evidence now, so use **is going to fall**."
+      "explain": "He is too high on the ladder. That is evidence now, so use **is going to fall**.",
+      "explain_id": "Dia memanjat terlalu tinggi, dan bahayanya kelihatan sekarang. Kalau tandanya sudah ada seperti itu, pakai **is going to fall**."
     },
     {
       "type": "mcq",
@@ -579,7 +585,8 @@ registerUnit({
         "will"
       ],
       "answer": 2,
-      "explain": "The plan changed, and the subject is *we*. Use **were** going to."
+      "explain": "The plan changed, and the subject is *we*. Use **were** going to.",
+      "explain_id": "Rencananya seminggu, tapi ternyata pulang setelah tiga hari. Rencana yang berubah pakai *was* atau *were going to*, dan *we* berpasangan dengan **were**."
     },
     {
       "type": "gap",
@@ -598,7 +605,8 @@ registerUnit({
         "She is learning",
         "She's learning"
       ],
-      "explain": "This is an intention, so use **is going to learn**."
+      "explain": "This is an intention, so use **is going to learn**.",
+      "explain_id": "Sari sudah punya niat untuk musim panas ini, jadi pakai **is going to learn**. Sari cuma satu orang, makanya *is*."
     },
     {
       "type": "gap",
@@ -607,7 +615,8 @@ registerUnit({
         "Are you going to take",
         "Are you taking"
       ],
-      "explain": "The question asks about an intention, so use **Are you going to take**."
+      "explain": "The question asks about an intention, so use **Are you going to take**.",
+      "explain_id": "Kamu menanyakan niat seseorang. Di kalimat tanya, *are* pindah ke depan *you*, jadi **Are you going to take**."
     },
     {
       "type": "gap",
@@ -622,7 +631,8 @@ registerUnit({
         "I won't tell",
         "I will not tell"
       ],
-      "explain": "This is a decided intention, so use **'m not going to tell**. A promise with *won't tell* is also fine (unit 21)."
+      "explain": "This is a decided intention, so use **'m not going to tell**. A promise with *won't tell* is also fine (unit 21).",
+      "explain_id": "Aku sudah berniat menjaga rahasiamu, jadi pakai **'m not going to tell**. *Won't tell* juga boleh kalau maksudnya janji."
     },
     {
       "type": "order",
@@ -638,7 +648,8 @@ registerUnit({
       "answer": [
         "It's going to be a hot day."
       ],
-      "explain": "This is a prediction from evidence, so use **It's going to be**."
+      "explain": "This is a prediction from evidence, so use **It's going to be**.",
+      "explain_id": "Kalimat ini menebak cuaca hari ini. Kalimat tentang cuaca mulai dengan *It's*, lalu **going to be**, baru *a hot day*."
     },
     {
       "type": "fix",
@@ -646,7 +657,8 @@ registerUnit({
       "answer": [
         "I was going to buy a ticket, but they were sold out."
       ],
-      "explain": "After *going to*, use the base verb **buy**."
+      "explain": "After *going to*, use the base verb **buy**.",
+      "explain_id": "Setelah *going to*, kata kerjanya selalu bentuk dasar, jadi **buy**. Waktu lampaunya sudah ditunjukkan oleh *was*."
     },
     {
       "type": "listen",
@@ -659,13 +671,15 @@ registerUnit({
         "A habit every weekend"
       ],
       "answer": 1,
-      "explain": "*We're going to paint* is an intention."
+      "explain": "*We're going to paint* is an intention.",
+      "explain_id": "*We're going to paint* artinya mereka berniat mengecat, dan waktunya *this weekend*. Kalau kebiasaan tiap akhir pekan, bunyinya *every weekend*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Are you going to cook tonight?",
-      "explain": "The question form is **Are** you **going to** + base verb."
+      "explain": "The question form is **Are** you **going to** + base verb.",
+      "explain_id": "Artinya: \"Kamu mau masak nanti malam?\" *Are* di awal pertanyaan terdengar pendek, jadi gampang terlewat."
     }
   ],
   "summary": {

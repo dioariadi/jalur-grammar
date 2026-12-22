@@ -492,11 +492,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She's at work until six."
+      "say": "She's at work until six.",
+      "explain_id": "Artinya: Dia di tempat kerja sampai jam enam. *She's* terdengar pendek, jadi bunyi \"s\" di akhirnya gampang terlewat."
     },
     {
       "task": "type",
-      "say": "I left my bag on the train."
+      "say": "I left my bag on the train.",
+      "explain_id": "Artinya: Tasku ketinggalan di kereta. *Left* di sini bentuk lampau dari *leave*, bukan \"kiri\"."
     },
     {
       "task": "mcq",
@@ -507,7 +509,8 @@ registerUnit({
         "He works at a hospital.",
         "He is visiting a friend."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*In hospital* tanpa *the* artinya sedang dirawat. Apalagi disambung *he's getting better*, keadaannya makin membaik."
     },
     {
       "task": "mcq",
@@ -519,7 +522,8 @@ registerUnit({
         "In Dani's car"
       ],
       "answer": 0,
-      "explain": "*at Dani's* means at Dani's house."
+      "explain": "*at Dani's* means at Dani's house.",
+      "explain_id": "Bunyi \"s\" di *at Dani's* itu penting. Artinya di rumah Dani, walaupun kata *house* tidak disebut."
     },
     {
       "task": "mcq",
@@ -530,7 +534,8 @@ registerUnit({
         "At work",
         "On a train"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*At a concert* artinya di sebuah konser, jadi mereka bertemu di acara musik. *In Jakarta* cuma menyebut kotanya."
     }
   ],
   "practice": [
@@ -556,7 +561,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "He is working, so say **at work**.",
-      "explain_id": "Ayahnya sedang bekerja, jadi pakai **at work**."
+      "explain_id": "Ayahku sedang bekerja, jadi pakai **at work**."
     },
     {
       "type": "mcq",
@@ -655,8 +660,8 @@ registerUnit({
       "answer": [
         "I had a fever, so I stayed in bed all day."
       ],
-      "explain": "He was resting because of the fever, so say **in bed**, with no *the*.",
-      "explain_id": "Karena demam, dia istirahat. Jadi pakai **in bed**."
+      "explain": "I was resting because of the fever, so say **in bed**, with no *the*.",
+      "explain_id": "Karena demam, aku istirahat. Jadi pakai **in bed**."
     },
     {
       "type": "fix",
@@ -679,7 +684,8 @@ registerUnit({
         "to"
       ],
       "answer": 0,
-      "explain": "She is a patient, so say **in hospital**."
+      "explain": "She is a patient, so say **in hospital**.",
+      "explain_id": "Rina tidak bisa datang karena sedang dirawat. Untuk pasien, bahasa Inggrisnya **in** *hospital*, tanpa *the*."
     },
     {
       "type": "mcq",
@@ -691,7 +697,8 @@ registerUnit({
         "into"
       ],
       "answer": 1,
-      "explain": "A football match is an event, so use **at**."
+      "explain": "A football match is an event, so use **at**.",
+      "explain_id": "Pertandingan bola itu acara, dan untuk acara kita pakai **at**. Sama seperti *at a party* atau *at a concert*."
     },
     {
       "type": "mcq",
@@ -703,7 +710,8 @@ registerUnit({
         "by"
       ],
       "answer": 0,
-      "explain": "A car takes **in**."
+      "explain": "A car takes **in**.",
+      "explain_id": "Untuk mobil pakai **in**. *By* dipakai tanpa *my* atau *the*, misalnya *by car*."
     },
     {
       "type": "gap",
@@ -711,7 +719,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "This is the dentist's clinic, so say **at the dentist's**."
+      "explain": "This is the dentist's clinic, so say **at the dentist's**.",
+      "explain_id": "Akhiran *'s* di *the dentist's* menunjukkan tempat praktiknya. Tempat seperti ini pakai **at**, sama seperti *at Dani's*."
     },
     {
       "type": "gap",
@@ -719,7 +728,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "A town is an area, so use **in**."
+      "explain": "A town is an area, so use **in**.",
+      "explain_id": "Kota kecil itu sebuah wilayah, dan keluarganya tinggal di dalamnya. Jadi pakai **in**."
     },
     {
       "type": "gap",
@@ -727,7 +737,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "A train is big public transport, so use **on**."
+      "explain": "A train is big public transport, so use **on**.",
+      "explain_id": "Kereta itu angkutan umum yang besar dan kamu bisa berdiri di dalamnya, jadi pakai **on**. Mobil dan taksi baru pakai *in*."
     },
     {
       "type": "gap",
@@ -735,7 +746,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "You do something at home, so use **at home**."
+      "explain": "You do something at home, so use **at home**.",
+      "explain_id": "\"Di rumah\" sebagai tempat kamu melakukan sesuatu itu **at** *home*. Tidak perlu *the* atau *my*."
     },
     {
       "type": "fix",
@@ -743,7 +755,8 @@ registerUnit({
       "answer": [
         "We met at a conference in Batam."
       ],
-      "explain": "A conference is an event, so use **at**."
+      "explain": "A conference is an event, so use **at**.",
+      "explain_id": "Konferensi itu acara, jadi pakai **at**. *In* tetap benar untuk kotanya: *in Batam*."
     },
     {
       "type": "listen",
@@ -756,13 +769,15 @@ registerUnit({
         "A trip to Bayu's house"
       ],
       "answer": 0,
-      "explain": "Here *in* is about the building itself, so the speaker means the house."
+      "explain": "Here *in* is about the building itself, so the speaker means the house.",
+      "explain_id": "*In Bayu's house* membicarakan bagian dalam rumahnya, dan yang panas memang ruangannya. Pestanya sendiri tidak pernah disebut."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She came to the office in a taxi.",
-      "explain": "A taxi takes **in**."
+      "explain": "A taxi takes **in**.",
+      "explain_id": "Artinya: Dia datang ke kantor naik taksi. Taksi pasangannya *in*, dan *in a* terdengar menyambung seperti satu kata."
     }
   ],
   "summary": {

@@ -377,11 +377,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I came here to see you."
+      "say": "I came here to see you.",
+      "explain_id": "Artinya: \"Aku ke sini untuk ketemu kamu.\" *To* diucapkan pendek dan lemah, hampir seperti \"te\"."
     },
     {
       "task": "type",
-      "say": "We stopped for lunch."
+      "say": "We stopped for lunch.",
+      "explain_id": "Artinya: \"Kami berhenti untuk makan siang.\" Akhiran -ed di *stopped* bunyinya *t*, jadi mudah terlewat."
     },
     {
       "task": "mcq",
@@ -393,7 +395,8 @@ registerUnit({
         "When to make ice."
       ],
       "answer": 1,
-      "explain": "A thing + *for -ing* tells you its use."
+      "explain": "A thing + *for -ing* tells you its use.",
+      "explain_id": "*For making ice* artinya untuk membuat es. Benda + *for* + bentuk -ing menjelaskan fungsi benda itu, bukan alasan seseorang."
     },
     {
       "task": "mcq",
@@ -405,7 +408,8 @@ registerUnit({
         "The bus was early."
       ],
       "answer": 1,
-      "explain": "*so that she wouldn't miss* means she did not want to miss it."
+      "explain": "*so that she wouldn't miss* means she did not want to miss it.",
+      "explain_id": "*So that she wouldn't miss the bus* artinya supaya dia tidak ketinggalan bus. Perhatikan *wouldn't*, karena di situ letak kata \"tidak\"-nya."
     },
     {
       "task": "mcq",
@@ -416,7 +420,8 @@ registerUnit({
         "To learn to read.",
         "A reason to read."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Anything to read* artinya sesuatu untuk dibaca, misalnya buku atau majalah. Dia bukan sedang mau belajar membaca."
     }
   ],
   "practice": [
@@ -581,7 +586,8 @@ registerUnit({
         "so that wish"
       ],
       "answer": 1,
-      "explain": "It is a person's reason, so use **to wish**."
+      "explain": "It is a person's reason, so use **to wish**.",
+      "explain_id": "Kenapa menelepon Mira? Untuk mengucapkan selamat. Tujuan orang melakukan sesuatu ditulis dengan *to* + kata kerja dasar: **to wish**."
     },
     {
       "type": "mcq",
@@ -593,7 +599,8 @@ registerUnit({
         "for that"
       ],
       "answer": 2,
-      "explain": "A clause with *can* follows, so use **so that**."
+      "explain": "A clause with *can* follows, so use **so that**.",
+      "explain_id": "Sesudah titik-titik ada *she can visit*, lengkap dengan subjek dan kata kerja. Artinya \"supaya dia bisa\", jadi pakai **so that**. *To* cuma cocok kalau langsung diikuti kata kerja."
     },
     {
       "type": "gap",
@@ -601,7 +608,8 @@ registerUnit({
       "answer": [
         "to catch"
       ],
-      "explain": "It is a purpose, so use **to catch**."
+      "explain": "It is a purpose, so use **to catch**.",
+      "explain_id": "Kami lari untuk mengejar bus terakhir. \"Untuk\" + kata kerja di sini jadi **to catch**, bukan *for catch*."
     },
     {
       "type": "gap",
@@ -609,7 +617,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "A noun follows, so use **for** a walk."
+      "explain": "A noun follows, so use **for** a walk.",
+      "explain_id": "*A walk* di sini kata benda karena ada *a* di depannya. \"Untuk\" sebelum kata benda jadi **for**, sedangkan *to* dipakai sebelum kata kerja."
     },
     {
       "type": "gap",
@@ -618,7 +627,8 @@ registerUnit({
         "for protecting",
         "to protect"
       ],
-      "explain": "It is the use of a thing, so use **for protecting**. *to protect* is also fine here."
+      "explain": "It is the use of a thing, so use **for protecting**. *to protect* is also fine here.",
+      "explain_id": "Kalimat ini menjelaskan fungsi krim, jadi **for protecting** cocok. *To protect* juga boleh di sini. Yang salah itu *for protect*."
     },
     {
       "type": "order",
@@ -632,7 +642,8 @@ registerUnit({
       "answer": [
         "Is there anything to eat?"
       ],
-      "explain": "Use the noun + **to eat**."
+      "explain": "Use the noun + **to eat**.",
+      "explain_id": "Ini kalimat tanya, jadi *is* pindah ke depan *there*. \"Sesuatu untuk dimakan\" jadi *anything* **to eat**."
     },
     {
       "type": "fix",
@@ -640,7 +651,8 @@ registerUnit({
       "answer": [
         "I went to the bank to get some cash."
       ],
-      "explain": "It is a person's reason, so use **to get**."
+      "explain": "It is a person's reason, so use **to get**.",
+      "explain_id": "\"Untuk mengambil uang\" itu tujuan seseorang, jadi pakai **to get**. *For* tidak bisa langsung diikuti kata kerja dasar."
     },
     {
       "type": "fix",
@@ -649,13 +661,15 @@ registerUnit({
         "I wore a coat so that I wouldn't get cold.",
         "I wore a coat so I wouldn't get cold."
       ],
-      "explain": "A clause follows, so use **so that** (or *so*)."
+      "explain": "A clause follows, so use **so that** (or *so*).",
+      "explain_id": "Sesudahnya ada subjek dan kata kerja, *I wouldn't get cold*. \"Supaya\" di posisi ini jadi **so that** atau *so*, bukan *so as*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I need some time to think.",
-      "explain": "Use the noun + **to think**."
+      "explain": "Use the noun + **to think**.",
+      "explain_id": "Artinya: \"Aku butuh waktu untuk berpikir.\" Bunyi *th* di *think* bukan *t* atau *s*. Ujung lidah menyentuh gigi atas."
     },
     {
       "type": "listen",
@@ -668,7 +682,8 @@ registerUnit({
         "So he could get in."
       ],
       "answer": 0,
-      "explain": "*so that she could get in* means the purpose was to let her enter."
+      "explain": "*so that she could get in* means the purpose was to let her enter.",
+      "explain_id": "*So that she could get in* artinya supaya dia bisa masuk. *Get in* berarti masuk, bukan mengunci. Yang menerima kunci juga *she*, bukan *he*."
     }
   ],
   "summary": {

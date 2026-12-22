@@ -398,11 +398,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "You did that job very well."
+      "say": "You did that job very well.",
+      "explain_id": "Artinya: Kamu mengerjakannya dengan bagus sekali. *Did that* diucapkan menyambung, jadi bunyi \"d\" di akhir *did* hampir tidak terdengar."
     },
     {
       "task": "type",
-      "say": "I hardly ever watch TV."
+      "say": "I hardly ever watch TV.",
+      "explain_id": "Artinya: Aku hampir tidak pernah menonton TV. \"Hampir tidak pernah\" itu *hardly ever*, dan dua kata ini terdengar menyambung."
     },
     {
       "task": "mcq",
@@ -414,7 +416,8 @@ registerUnit({
         "He talked late"
       ],
       "answer": 1,
-      "explain": "*hardly … anything* means almost nothing."
+      "explain": "*hardly … anything* means almost nothing.",
+      "explain_id": "*Hardly said anything* artinya hampir tidak bicara apa-apa. *Hardly* bukan \"dengan keras\", tapi \"hampir tidak\"."
     },
     {
       "task": "mcq",
@@ -426,7 +429,8 @@ registerUnit({
         "After the class"
       ],
       "answer": 1,
-      "explain": "*lately* means recently."
+      "explain": "*lately* means recently.",
+      "explain_id": "*Lately* artinya akhir-akhir ini. Kelihatannya mirip *late*, tapi tidak ada hubungannya dengan terlambat atau larut malam."
     }
   ],
   "practice": [
@@ -485,7 +489,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "*I'm tired* is the clue. I almost did not sleep, so use **hardly**.",
-      "explain_id": "Dia capek karena hampir tidak tidur, jadi pakai **hardly**."
+      "explain_id": "Aku capek karena hampir tidak tidur, jadi pakai **hardly**."
     },
     {
       "type": "gap",
@@ -586,7 +590,8 @@ registerUnit({
         "goodly"
       ],
       "answer": 1,
-      "explain": "The word describes *went*, so use **well**."
+      "explain": "The word describes *went*, so use **well**.",
+      "explain_id": "Yang dijelaskan bagaimana rapatnya berjalan (*went*). Untuk kata kerja biasa pakai **well**, sedangkan *good* untuk kata benda."
     },
     {
       "type": "mcq",
@@ -598,7 +603,8 @@ registerUnit({
         "lately"
       ],
       "answer": 1,
-      "explain": "The camera is easy, so there is almost nothing to learn. Use **hardly anything**."
+      "explain": "The camera is easy, so there is almost nothing to learn. Use **hardly anything**.",
+      "explain_id": "Kameranya gampang dipakai, jadi hampir tidak ada yang perlu dipelajari. Itu **hardly**. Jangan ditambah *no*, karena *hardly* sudah bermakna negatif."
     },
     {
       "type": "mcq",
@@ -610,7 +616,8 @@ registerUnit({
         "She works hardy every day."
       ],
       "answer": 1,
-      "explain": "This is about effort, so say **works hard**."
+      "explain": "This is about effort, so say **works hard**.",
+      "explain_id": "Maksudnya dia bekerja keras, jadi **hard** ditaruh setelah *works*, tanpa -ly. *Hardly* artinya \"hampir tidak\"."
     },
     {
       "type": "gap",
@@ -618,7 +625,8 @@ registerUnit({
       "answer": [
         "well"
       ],
-      "explain": "Before a V3, use well: **well-behaved**."
+      "explain": "Before a V3, use well: **well-behaved**.",
+      "explain_id": "*Behaved* di sini berfungsi seperti past participle (V3), dan sebelum V3 kita pakai **well**. *Well-behaved* artinya \"bersikap baik\"."
     },
     {
       "type": "gap",
@@ -626,7 +634,8 @@ registerUnit({
       "answer": [
         "lately"
       ],
-      "explain": "The meaning is recently, so use **lately**."
+      "explain": "The meaning is recently, so use **lately**.",
+      "explain_id": "*I've been feeling* menunjukkan rasa capeknya belakangan ini. \"Akhir-akhir ini\" itu **lately**, sedangkan *late* artinya terlambat."
     },
     {
       "type": "gap",
@@ -634,7 +643,8 @@ registerUnit({
       "answer": [
         "hardly"
       ],
-      "explain": "It was dark, so seeing was almost impossible. Use **could hardly see**."
+      "explain": "It was dark, so seeing was almost impossible. Use **could hardly see**.",
+      "explain_id": "Karena gelap sekali, jalannya hampir tidak kelihatan. \"Hampir tidak bisa\" itu *could* **hardly**, sedangkan *hard* artinya \"keras\" atau \"sulit\"."
     },
     {
       "type": "order",
@@ -649,7 +659,8 @@ registerUnit({
       "answer": [
         "Hardly anybody came to the concert."
       ],
-      "explain": "**Hardly anybody** means almost nobody."
+      "explain": "**Hardly anybody** means almost nobody.",
+      "explain_id": "\"Hampir tidak ada orang\" itu **Hardly anybody**, dan di sini jadi subjek di awal kalimat. Kata kerjanya tetap positif: *came*."
     },
     {
       "type": "fix",
@@ -657,13 +668,15 @@ registerUnit({
       "answer": [
         "He plays the guitar very well."
       ],
-      "explain": "The word describes *plays*, so use **well**."
+      "explain": "The word describes *plays*, so use **well**.",
+      "explain_id": "Yang dijelaskan cara dia bermain (*plays*), jadi pakai **well**. *Good* cocok kalau diikuti kata benda, misalnya *a good player*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We hardly ever see each other.",
-      "explain": "*hardly ever* means almost never."
+      "explain": "*hardly ever* means almost never.",
+      "explain_id": "Artinya: Kami hampir tidak pernah ketemu. *Each other* artinya \"satu sama lain\", dan terdengar menyambung seperti satu kata."
     },
     {
       "type": "listen",
@@ -676,7 +689,8 @@ registerUnit({
         "Not at all"
       ],
       "answer": 0,
-      "explain": "*studied hard* means with a lot of effort."
+      "explain": "*studied hard* means with a lot of effort.",
+      "explain_id": "*Studied hard* artinya belajar dengan giat, dan hasilnya *passed easily*, lulus dengan mudah. Kalau *hardly studied*, baru artinya hampir tidak belajar."
     }
   ],
   "summary": {

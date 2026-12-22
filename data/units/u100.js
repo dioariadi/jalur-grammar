@@ -391,11 +391,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Please drive carefully."
+      "say": "Please drive carefully.",
+      "explain_id": "Artinya: Hati-hati menyetirnya, ya. Akhiran *-ly* di *carefully* pendek, jadi jangan sampai cuma tertulis *careful*."
     },
     {
       "task": "type",
-      "say": "The food smells delicious."
+      "say": "The food smells delicious.",
+      "explain_id": "Artinya: Makanannya wangi sekali. Akhiran *-s* di *smells* gampang terlewat, padahal wajib karena *the food* tunggal."
     },
     {
       "task": "mcq",
@@ -407,7 +409,8 @@ registerUnit({
         "perfection"
       ],
       "answer": 1,
-      "explain": "The word describes *speaks*, so you hear the adverb *perfectly*."
+      "explain": "The word describes *speaks*, so you hear the adverb *perfectly*.",
+      "explain_id": "*Speaks Japanese perfectly* artinya lancar sekali berbahasa Jepang. Yang dijelaskan cara bicaranya, jadi yang terdengar bentuk dengan *-ly*."
     },
     {
       "task": "mcq",
@@ -419,7 +422,8 @@ registerUnit({
         "It rained badly."
       ],
       "answer": 1,
-      "explain": "*badly organised* means organised in a bad way."
+      "explain": "*badly organised* means organised in a bad way.",
+      "explain_id": "*Badly organised* artinya diatur dengan buruk. Yang bermasalah pengaturan acaranya, sedangkan musik dan hujan tidak disebut."
     }
   ],
   "practice": [
@@ -566,7 +570,8 @@ registerUnit({
         "nerve"
       ],
       "answer": 1,
-      "explain": "The word describes *walked*, so use **nervously**."
+      "explain": "The word describes *walked*, so use **nervously**.",
+      "explain_id": "Yang dijelaskan cara Dani berjalan, jadi perlu adverb (kata keterangan). *Nervous* tinggal ditambah -ly: **nervously**, tanpa \"e\" di tengah."
     },
     {
       "type": "mcq",
@@ -578,7 +583,8 @@ registerUnit({
         "stronger than"
       ],
       "answer": 0,
-      "explain": "The word comes after **smell**, so use an adjective."
+      "explain": "The word comes after **smell**, so use an adjective.",
+      "explain_id": "*Smells* di sini artinya \"baunya\", jadi yang digambarkan duriannya. Pakai adjective (kata sifat) **strong**, bukan *strongly*."
     },
     {
       "type": "mcq",
@@ -590,7 +596,8 @@ registerUnit({
         "She speaks good English very."
       ],
       "answer": 0,
-      "explain": "The adjective **good** goes before the noun *English*. *She speaks English very well* is also correct."
+      "explain": "The adjective **good** goes before the noun *English*. *She speaks English very well* is also correct.",
+      "explain_id": "Kata sifat **good** ditaruh sebelum kata benda *English*. *Well* juga bisa, tapi tempatnya di akhir: *She speaks English very well*."
     },
     {
       "type": "gap",
@@ -598,7 +605,8 @@ registerUnit({
       "answer": [
         "happily"
       ],
-      "explain": "The -y ending becomes -ily: **happily**."
+      "explain": "The -y ending becomes -ily: **happily**.",
+      "explain_id": "Yang dijelaskan cara mereka bermain, jadi pakai kata keterangan. *Happy* berakhiran -y, jadi berubah menjadi **happily**."
     },
     {
       "type": "gap",
@@ -606,7 +614,8 @@ registerUnit({
       "answer": [
         "careful"
       ],
-      "explain": "The word comes after **be**, so use an adjective."
+      "explain": "The word comes after **be**, so use an adjective.",
+      "explain_id": "Setelah *be* pakai kata sifat, jadi **careful**. *Carefully* baru dipakai kalau ada kegiatannya, misalnya *drive carefully*."
     },
     {
       "type": "gap",
@@ -614,7 +623,8 @@ registerUnit({
       "answer": [
         "surprisingly"
       ],
-      "explain": "The word comes before the adjective *empty*, so use **surprisingly**."
+      "explain": "The word comes before the adjective *empty*, so use **surprisingly**.",
+      "explain_id": "Kata ini menjelaskan *empty*, yang sudah kata sifat. Untuk menjelaskan kata sifat, perlu akhiran -ly: **surprisingly**."
     },
     {
       "type": "order",
@@ -629,7 +639,8 @@ registerUnit({
       "answer": [
         "My dad is a slow driver."
       ],
-      "explain": "The adjective **slow** goes before the noun *driver*."
+      "explain": "The adjective **slow** goes before the noun *driver*.",
+      "explain_id": "*Driver* itu kata benda, jadi pakai kata sifat **slow** di depannya. *Slowly* baru cocok kalau kata kerjanya *drives*."
     },
     {
       "type": "fix",
@@ -637,13 +648,15 @@ registerUnit({
       "answer": [
         "The road was seriously damaged by the flood."
       ],
-      "explain": "The word comes before the V3 *damaged*, so use **seriously**."
+      "explain": "The word comes before the V3 *damaged*, so use **seriously**.",
+      "explain_id": "Yang dijelaskan *damaged*, yaitu separah apa rusaknya. Sebelum past participle (V3) seperti ini pakai akhiran -ly: **seriously**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He closed the door quietly.",
-      "explain": "*quietly* describes *closed*."
+      "explain": "*quietly* describes *closed*.",
+      "explain_id": "Artinya: Dia menutup pintunya pelan-pelan. Jangan tertukar antara *quietly* (tanpa suara) dan *quite* (cukup), karena bunyi awalnya mirip."
     },
     {
       "type": "listen",
@@ -656,7 +669,8 @@ registerUnit({
         "lovely only"
       ],
       "answer": 0,
-      "explain": "*lovely* describes *day*, and *happy* comes after *looks*. Both are adjectives."
+      "explain": "*lovely* describes *day*, and *happy* comes after *looks*. Both are adjectives.",
+      "explain_id": "Ada dua: *lovely day* (hari yang indah) dan *looks happy* (kelihatan senang). *Lovely* berakhiran -ly, tapi tetap kata sifat."
     }
   ],
   "summary": {

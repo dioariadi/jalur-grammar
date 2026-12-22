@@ -371,23 +371,26 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I've been cleaning the kitchen all morning."
+      "say": "I've been cleaning the kitchen all morning.",
+      "explain_id": "Artinya: \"Dari tadi pagi aku membersihkan dapur.\" Setelah *I've*, ada *been* yang pendek sekali sebelum *cleaning*."
     },
     {
       "task": "type",
-      "say": "She's sent twenty messages today."
+      "say": "She's sent twenty messages today.",
+      "explain_id": "Artinya: \"Dia sudah mengirim dua puluh pesan hari ini.\" *She's sent* punya dua bunyi s yang menempel, jadi *'s* mudah hilang."
     },
     {
       "task": "mcq",
       "say": "I've been reading your book. It's really good so far.",
       "q": "Has the speaker finished the book?",
       "options": [
-        "Yes, she has finished it.",
-        "No, she is still reading it.",
-        "She hasn't started it."
+        "Yes, the speaker has finished it.",
+        "No, the speaker is still reading it.",
+        "The speaker hasn't started it."
       ],
       "answer": 1,
-      "explain": "*I've been reading* with *so far* means the book is not finished."
+      "explain": "*I've been reading* with *so far* means the book is not finished.",
+      "explain_id": "Ada *so far*, artinya \"sejauh ini\". Bersama *I've been reading*, itu tandanya bukunya masih dibaca. Kalau sudah tamat, dia bilang *I've read*."
     },
     {
       "task": "mcq",
@@ -399,7 +402,8 @@ registerUnit({
         "They will paint it tomorrow."
       ],
       "answer": 0,
-      "explain": "*We've painted* means the job is done."
+      "explain": "*We've painted* means the job is done.",
+      "explain_id": "*We've painted the fence* artinya pagarnya sudah selesai dicat. *Come and look!* juga mengajak melihat hasilnya."
     },
     {
       "task": "mcq",
@@ -410,7 +414,8 @@ registerUnit({
         "How many cakes have you made?",
         "How many cakes did you make?"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *have you made*, tanpa *been*. *How many* menanyakan jumlah kue yang sudah jadi, jadi bentuk selesai yang dipakai."
     }
   ],
   "practice": [
@@ -582,7 +587,8 @@ registerUnit({
         "Are you sit"
       ],
       "answer": 1,
-      "explain": "This explains a situation now, so use **Have you been sitting**."
+      "explain": "This explains a situation now, so use **Have you been sitting**.",
+      "explain_id": "Wajahnya merah sekarang, dan kamu menebak kegiatan penyebabnya. Untuk kegiatan yang baru berlangsung, pakai **Have you been sitting**."
     },
     {
       "type": "mcq",
@@ -594,7 +600,8 @@ registerUnit({
         "cycles"
       ],
       "answer": 1,
-      "explain": "A distance is a number, so use **has cycled**."
+      "explain": "A distance is a number, so use **has cycled**.",
+      "explain_id": "*30 kilometres* adalah jumlah yang sudah ditempuh, jadi pakai **has cycled**. *Has been cycling* menekankan kegiatannya atau lamanya, bukan jumlahnya."
     },
     {
       "type": "mcq",
@@ -606,7 +613,8 @@ registerUnit({
         "am reading since"
       ],
       "answer": 1,
-      "explain": "It is not finished and the sentence says how long. Use **have been reading**."
+      "explain": "It is not finished and the sentence says how long. Use **have been reading**.",
+      "explain_id": "Bacaannya baru sampai bab dua, jadi bukunya belum selesai. *For a month* menunjukkan lamanya, maka pakai **have been reading**. *Have read* terdengar seperti sudah tamat."
     },
     {
       "type": "gap",
@@ -617,7 +625,8 @@ registerUnit({
         "They have been building",
         "They've been building"
       ],
-      "explain": "It says how long and it is not finished. Use **have been building**."
+      "explain": "It says how long and it is not finished. Use **have been building**.",
+      "explain_id": "*For two years* memberi tahu lamanya, dan jembatannya belum jadi. Untuk kegiatan yang masih berjalan, pakai **have been building**."
     },
     {
       "type": "gap",
@@ -630,7 +639,8 @@ registerUnit({
         "found",
         "I found"
       ],
-      "explain": "This is a finished result, so use **have found**. American English also says *I found*."
+      "explain": "This is a finished result, so use **have found**. American English also says *I found*.",
+      "explain_id": "Dompetnya sudah ketemu, dan menemukan itu terjadi sekali saja. Pakai **have found**, bukan bentuk -ing."
     },
     {
       "type": "gap",
@@ -638,7 +648,8 @@ registerUnit({
       "answer": [
         "have you spent"
       ],
-      "explain": "*How much* takes the simple: **have you spent**."
+      "explain": "*How much* takes the simple: **have you spent**.",
+      "explain_id": "*How much money* menanyakan jumlah uangnya, bukan lamanya belanja. Karena itu pakai **have you spent**."
     },
     {
       "type": "order",
@@ -656,7 +667,8 @@ registerUnit({
         "Has she been teaching for twenty years?",
         "For twenty years she has been teaching."
       ],
-      "explain": "This says how long, so use **has been teaching**."
+      "explain": "This says how long, so use **has been teaching**.",
+      "explain_id": "*For twenty years* menunjukkan lamanya mengajar sampai sekarang. Susunannya *has*, *been*, lalu *teaching*, dan keterangan waktunya di akhir."
     },
     {
       "type": "fix",
@@ -665,7 +677,8 @@ registerUnit({
         "I've written three songs this year.",
         "I have written three songs this year."
       ],
-      "explain": "This is a number of finished songs, so use **have written**."
+      "explain": "This is a number of finished songs, so use **have written**.",
+      "explain_id": "Ada angka, *three songs*, dan lagunya sudah jadi. Kalau menghitung hasil, pakai **have written**, bukan *have been writing*."
     },
     {
       "type": "listen",
@@ -678,13 +691,15 @@ registerUnit({
         "Nobody has decorated."
       ],
       "answer": 1,
-      "explain": "*I've been decorating* shows the activity, not finished, with a result now: a mess."
+      "explain": "*I've been decorating* shows the activity, not finished, with a result now: a mess.",
+      "explain_id": "*I've been decorating the living room* menunjukkan pekerjaannya masih berjalan. Makanya rumahnya masih *a mess*, alias berantakan."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "How long have you been living here?",
-      "explain": "This says how long, so use the continuous."
+      "explain": "This says how long, so use the continuous.",
+      "explain_id": "Artinya: \"Sudah berapa lama kamu tinggal di sini?\" *Have you been* diucapkan cepat, jadi *been* sering tidak tertangkap."
     }
   ],
   "summary": {

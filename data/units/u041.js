@@ -403,11 +403,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I hope you feel better soon."
+      "say": "I hope you feel better soon.",
+      "explain_id": "Artinya: Semoga kamu cepat sembuh. Setelah *hope*, kata kerjanya bentuk biasa, jadi yang terdengar *feel*, bukan *felt*."
     },
     {
       "task": "type",
-      "say": "I wish it would stop raining."
+      "say": "I wish it would stop raining.",
+      "explain_id": "Artinya: Andai hujannya cepat berhenti. *Stop* di sini tidak pakai -s, karena ada *would* di depannya."
     },
     {
       "task": "mcq",
@@ -419,7 +421,8 @@ registerUnit({
         "The speaker wants a new phone."
       ],
       "answer": 1,
-      "explain": "*I wish you wouldn't keep …* means please stop doing this."
+      "explain": "*I wish you wouldn't keep …* means please stop doing this.",
+      "explain_id": "*I wish you wouldn't keep using my phone* artinya \"aku maunya kamu jangan pakai HP-ku terus\". Ini keluhan supaya lawan bicaranya berhenti."
     },
     {
       "task": "mcq",
@@ -431,7 +434,8 @@ registerUnit({
         "The fireworks are tomorrow."
       ],
       "answer": 1,
-      "explain": "*could have seen* is a past ability that did not happen."
+      "explain": "*could have seen* is a past ability that did not happen.",
+      "explain_id": "*I wish I could have seen* artinya \"andai waktu itu aku bisa lihat\". Berarti kembang apinya sudah lewat dan dia tidak sempat melihatnya."
     }
   ],
   "practice": [
@@ -591,7 +595,8 @@ registerUnit({
         "wish that it would"
       ],
       "answer": 1,
-      "explain": "The new job is a real future event, so use **hope**."
+      "explain": "The new job is a real future event, so use **hope**.",
+      "explain_id": "Kerja barunya mulai besok dan bisa saja lancar. Untuk harapan yang mungkin terjadi, pakai **hope**. *Wish* biasanya untuk hal yang berlawanan dengan kenyataan."
     },
     {
       "type": "mcq",
@@ -603,7 +608,8 @@ registerUnit({
         "not make"
       ],
       "answer": 1,
-      "explain": "*every night* shows a complaint about a repeated action, so use **wouldn't make**."
+      "explain": "*every night* shows a complaint about a repeated action, so use **wouldn't make**.",
+      "explain_id": "*Every night* menandakan ini kebiasaan orang lain yang bikin kesal. Kamu ingin mereka berhenti, jadi setelah *wish* pakai **wouldn't make**."
     },
     {
       "type": "mcq",
@@ -615,7 +621,8 @@ registerUnit({
         "I hope I knew the answer."
       ],
       "answer": 1,
-      "explain": "Knowing is a state now, so use *wish* + past: **knew**."
+      "explain": "Knowing is a state now, so use *wish* + past: **knew**.",
+      "explain_id": "*Know* itu keadaan, bukan tindakan, jadi *wish* diikuti bentuk lampau **knew**. *Would* dipakai kalau kamu ingin orang lain melakukan sesuatu."
     },
     {
       "type": "gap",
@@ -624,7 +631,8 @@ registerUnit({
         "wish",
         "We wish"
       ],
-      "explain": "Use *wish* + person + noun."
+      "explain": "Use *wish* + person + noun.",
+      "explain_id": "Ini ucapan selamat. Polanya **wish**, orangnya, lalu kata bendanya: *wish you a merry Christmas*. *Hope* tidak bisa masuk ke pola ini."
     },
     {
       "type": "gap",
@@ -633,7 +641,8 @@ registerUnit({
         "could",
         "you could"
       ],
-      "explain": "After *wish*, *can* changes to **could**."
+      "explain": "After *wish*, *can* changes to **could**.",
+      "explain_id": "Kenyataannya dia tidak bisa tinggal lebih lama. *Wish* mengandaikan kebalikannya, jadi *can* mundur jadi **could**."
     },
     {
       "type": "gap",
@@ -644,7 +653,8 @@ registerUnit({
         "I hadn't bought",
         "I had not bought"
       ],
-      "explain": "You bought it and you regret it, so use **hadn't bought**."
+      "explain": "You bought it and you regret it, so use **hadn't bought**.",
+      "explain_id": "Jaketnya sudah telanjur dibeli, dan dia menyesal. Penyesalan soal masa lalu pakai *had* dan past participle (V3): **hadn't bought**."
     },
     {
       "type": "order",
@@ -660,7 +670,8 @@ registerUnit({
       "answer": [
         "I wish you'd tell me the truth."
       ],
-      "explain": "*you'd* means *you would*. The speaker wants you to do it."
+      "explain": "*you'd* means *you would*. The speaker wants you to do it.",
+      "explain_id": "*You'd* di sini singkatan dari *you would*. *Would* cocok karena dia ingin orang itu melakukan sesuatu, yaitu berkata jujur."
     },
     {
       "type": "fix",
@@ -668,13 +679,15 @@ registerUnit({
       "answer": [
         "I wish I could remember her name."
       ],
-      "explain": "After *wish*, *can* changes to **could**."
+      "explain": "After *wish*, *can* changes to **could**.",
+      "explain_id": "Dia sedang tidak ingat nama orang itu. Kemampuan yang cuma diandaikan setelah *wish* pakai **could**, bukan *can*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I wish you a happy birthday.",
-      "explain": "Use *wish* + person + noun."
+      "explain": "Use *wish* + person + noun.",
+      "explain_id": "Artinya: Selamat ulang tahun, ya. Dengarkan *a* sebelum *happy*. Bunyinya pendek sekali dan gampang terlewat."
     },
     {
       "type": "mcq",
@@ -686,7 +699,8 @@ registerUnit({
         "Rina called yesterday."
       ],
       "answer": 1,
-      "explain": "*wish* + **would** means the speaker wants an action to happen."
+      "explain": "*wish* + **would** means the speaker wants an action to happen.",
+      "explain_id": "*Would* setelah *wish* menunjukkan dia menunggu suatu tindakan, yaitu Rina menelepon. Kalau soal keadaan, bilangnya *I wish Rina were at home*."
     }
   ],
   "summary": {

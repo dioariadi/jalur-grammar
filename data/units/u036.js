@@ -356,11 +356,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'd love to live in Bali."
+      "say": "I'd love to live in Bali.",
+      "explain_id": "Artinya: \"Aku ingin sekali tinggal di Bali.\" Bunyi d di *I'd* pelan. Tanpa *'d*, *I love to live* artinya sudah berbeda."
     },
     {
       "task": "type",
-      "say": "You would have liked the party."
+      "say": "You would have liked the party.",
+      "explain_id": "Artinya: \"Kamu pasti suka pestanya, kalau waktu itu datang.\" *Would have* sering terdengar seperti \"wudev\"."
     },
     {
       "task": "mcq",
@@ -372,7 +374,8 @@ registerUnit({
         "'I would never call you.'"
       ],
       "answer": 1,
-      "explain": "*She'd call* reports her words *I'll call*. *Would* is the past of *will*."
+      "explain": "*She'd call* reports her words *I'll call*. *Would* is the past of *will*.",
+      "explain_id": "*She'd call me tonight* menceritakan ulang ucapan *I'll call you tonight*. Waktu diceritakan ulang, *will* berubah menjadi *would*."
     },
     {
       "task": "mcq",
@@ -384,7 +387,8 @@ registerUnit({
         "They didn't want the car."
       ],
       "answer": 1,
-      "explain": "*Wouldn't start* means the car refused to start."
+      "explain": "*Wouldn't start* means the car refused to start.",
+      "explain_id": "*The car wouldn't start* artinya mobilnya tidak mau menyala. Makanya mereka naik taksi: *so we took a taxi*."
     },
     {
       "task": "mcq",
@@ -396,7 +400,8 @@ registerUnit({
         "They will stay with their aunt."
       ],
       "answer": 1,
-      "explain": "*Would* with an action shows a repeated action in the past."
+      "explain": "*Would* with an action shows a repeated action in the past.",
+      "explain_id": "*Every summer we would stay* artinya dulu setiap musim panas mereka menginap di rumah bibi. Di sini *would* berarti kebiasaan masa lalu."
     }
   ],
   "practice": [
@@ -459,8 +464,8 @@ registerUnit({
         "I'd have been",
         "I would've been"
       ],
-      "explain": "You were not late, so it is an imagined past. Use **would have been**.",
-      "explain_id": "Kamu tidak jadi terlambat, jadi ini bayangan masa lalu. Pakai *would have been*."
+      "explain": "I was not late, so it is an imagined past. Use **would have been**.",
+      "explain_id": "Aku tidak jadi terlambat, jadi ini bayangan masa lalu. Pakai *would have been*."
     },
     {
       "type": "gap",
@@ -562,7 +567,8 @@ registerUnit({
         "drive"
       ],
       "answer": 1,
-      "explain": "*I don't have a car* shows it is imagined, so use **would drive**."
+      "explain": "*I don't have a car* shows it is imagined, so use **would drive**.",
+      "explain_id": "*I don't have a car* berarti tidak bisa mengantar, cuma berandai-andai. Untuk itu pakai **would drive**. *Will drive* terdengar seperti janji sungguhan."
     },
     {
       "type": "mcq",
@@ -574,7 +580,8 @@ registerUnit({
         "didn't come"
       ],
       "answer": 2,
-      "explain": "He was not invited, so it is an imagined past. Use **wouldn't have come**."
+      "explain": "He was not invited, so it is an imagined past. Use **wouldn't have come**.",
+      "explain_id": "Anton tidak diundang, dan pestanya sudah lewat. Pengandaian tentang masa lalu memakai **wouldn't have come**: *would have*, lalu past participle (V3)."
     },
     {
       "type": "mcq",
@@ -586,7 +593,8 @@ registerUnit({
         "didn't want"
       ],
       "answer": 0,
-      "explain": "The cat refused in the past, so use **wouldn't**."
+      "explain": "The cat refused in the past, so use **wouldn't**.",
+      "explain_id": "Kucingnya disuruh turun tapi tidak mau. \"Tidak mau\" di cerita masa lalu adalah **wouldn't**. *Won't* dipakai untuk sekarang."
     },
     {
       "type": "gap",
@@ -597,7 +605,8 @@ registerUnit({
         "he would fix",
         "he'd fix"
       ],
-      "explain": "When you report his words, *will* becomes **would**."
+      "explain": "When you report his words, *will* becomes **would**.",
+      "explain_id": "Kamu menceritakan ulang ucapan Pak Arif dengan *said*. *Will* dalam *I'll* mundur menjadi *would*, jadi **would fix**."
     },
     {
       "type": "gap",
@@ -610,7 +619,8 @@ registerUnit({
         "You'd have met",
         "You would've met"
       ],
-      "explain": "You did not come, so it is an imagined past. Use **would have met**."
+      "explain": "You did not come, so it is an imagined past. Use **would have met**.",
+      "explain_id": "Kamu tidak datang, jadi pertemuan itu cuma bayangan tentang masa lalu. Pakai *would have* dan V3: **would have met**."
     },
     {
       "type": "gap",
@@ -621,7 +631,8 @@ registerUnit({
         "'d read",
         "read"
       ],
-      "explain": "*Every night* shows a repeated past action, so use **would read**. *Used to read* or *read* is also fine."
+      "explain": "*Every night* shows a repeated past action, so use **would read**. *Used to read* or *read* is also fine.",
+      "explain_id": "*When I was little* dan *every night* menunjukkan kebiasaan waktu kecil, jadi pakai **would read**. *Used to read* juga benar."
     },
     {
       "type": "order",
@@ -637,7 +648,8 @@ registerUnit({
         "It would be nice to travel.",
         "Would it be nice to travel?"
       ],
-      "explain": "The order is *It would be*, the adjective, *to*, then the base verb."
+      "explain": "The order is *It would be*, the adjective, *to*, then the base verb.",
+      "explain_id": "Kalimat ini artinya \"Enak ya kalau bisa jalan-jalan.\" Mulai dengan *It would be*, lalu *nice*, baru *to travel*."
     },
     {
       "type": "fix",
@@ -646,13 +658,15 @@ registerUnit({
         "As a teenager, she used to be very shy.",
         "As a teenager, she was very shy."
       ],
-      "explain": "*Be shy* is a state, so use **used to be** or *was*, not *would*."
+      "explain": "*Be shy* is a state, so use **used to be** or *was*, not *would*.",
+      "explain_id": "Pemalu itu sifat, bukan kegiatan yang diulang. *Would* hanya untuk kegiatan berulang di masa lalu, jadi di sini pakai **used to be**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He wouldn't listen to me.",
-      "explain": "*Wouldn't listen* means he refused to listen."
+      "explain": "*Wouldn't listen* means he refused to listen.",
+      "explain_id": "Artinya: \"Dia tidak mau mendengarkan aku.\" Akhiran *n't* cepat sekali, padahal tanpa itu artinya jadi kebalikannya."
     },
     {
       "type": "mcq",
@@ -664,7 +678,8 @@ registerUnit({
         "I had to stay."
       ],
       "answer": 1,
-      "explain": "*I'd stay, but …* is imagined. In reality, I cannot stay."
+      "explain": "*I'd stay, but …* is imagined. In reality, I cannot stay.",
+      "explain_id": "*I'd stay* artinya \"aku sih mau tinggal\", tapi *but I have to go* membatalkannya. Jadi kenyataannya dia pergi."
     }
   ],
   "summary": {

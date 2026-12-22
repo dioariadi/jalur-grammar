@@ -359,11 +359,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "As usual, the bus was late."
+      "say": "As usual, the bus was late.",
+      "explain_id": "Artinya: seperti biasa, busnya telat. *As usual* itu frasa tetap. *As* diucapkan pendek dan lemah, jadi gampang terlewat."
     },
     {
       "task": "type",
-      "say": "My brother works as a photographer."
+      "say": "My brother works as a photographer.",
+      "explain_id": "Artinya: saudara laki-lakiku kerja sebagai fotografer. *As a* diucapkan menyambung, dan akhiran -s di *works* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -375,7 +377,8 @@ registerUnit({
         "We don't know anything about her."
       ],
       "answer": 1,
-      "explain": "*Like a nurse* means similar to a nurse. It is not her real job."
+      "explain": "*Like a nurse* means similar to a nurse. It is not her real job.",
+      "explain_id": "*Like a nurse* artinya seperti perawat. Dia merawat semua orang, tapi perawat bukan pekerjaannya."
     },
     {
       "task": "mcq",
@@ -387,7 +390,8 @@ registerUnit({
         "She wants to be a nurse."
       ],
       "answer": 0,
-      "explain": "*As a nurse* means in her role as a nurse. It is her real job."
+      "explain": "*As a nurse* means in her role as a nurse. It is her real job.",
+      "explain_id": "*As a nurse* artinya sebagai perawat. Itu memang pekerjaannya, dan jam kerjanya panjang."
     },
     {
       "task": "mcq",
@@ -398,7 +402,8 @@ registerUnit({
         "the same as mine",
         "the same of mine"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *the same as mine*, artinya sama dengan punyaku. Pasangan *the same* itu *as*, bukan *like*."
     }
   ],
   "practice": [
@@ -559,7 +564,8 @@ registerUnit({
         "as usual"
       ],
       "answer": 0,
-      "explain": "*That* is a pronoun, so use **like**."
+      "explain": "*That* is a pronoun, so use **like**.",
+      "explain_id": "Maksudnya \"jangan bicara seperti itu\". Untuk \"seperti\" di depan kata ganti *that*, pakai **like**. *As* + kata benda artinya \"sebagai\"."
     },
     {
       "type": "mcq",
@@ -571,7 +577,8 @@ registerUnit({
         "such"
       ],
       "answer": 1,
-      "explain": "Driving was his real job, so use **as** + noun."
+      "explain": "Driving was his real job, so use **as** + noun.",
+      "explain_id": "Sopir itu memang pekerjaan ayahnya, jadi artinya \"sebagai\": pakai **as**. *Like a driver* artinya cuma mirip sopir."
     },
     {
       "type": "gap",
@@ -579,7 +586,8 @@ registerUnit({
       "answer": [
         "as"
       ],
-      "explain": "This is a fixed phrase: **as always**."
+      "explain": "This is a fixed phrase: **as always**.",
+      "explain_id": "Untuk \"seperti biasa\" ada frasa tetap **as always**. Artinya memang \"seperti\", tapi di frasa ini tidak pakai *like*."
     },
     {
       "type": "gap",
@@ -588,7 +596,8 @@ registerUnit({
         "like",
         "of"
       ],
-      "explain": "The drink is similar to chocolate, so use **like** + noun."
+      "explain": "The drink is similar to chocolate, so use **like** + noun.",
+      "explain_id": "Rasanya mirip cokelat, jadi ini soal kemiripan. Untuk \"seperti\" + kata benda, pakai **like**. *Tastes of chocolate* juga bisa."
     },
     {
       "type": "gap",
@@ -596,7 +605,8 @@ registerUnit({
       "answer": [
         "as"
       ],
-      "explain": "*Do as you like* means \"do what you want\"."
+      "explain": "*Do as you like* means \"do what you want\".",
+      "explain_id": "*Do as you like* artinya terserah kamu mau apa. *Like* di sini kata kerja (mau, suka), dan di depan *you like* pakai **as**."
     },
     {
       "type": "gap",
@@ -605,7 +615,8 @@ registerUnit({
         "As",
         "Like"
       ],
-      "explain": "*As I said* is standard. *Like I said* is also common in speech."
+      "explain": "*As I said* is standard. *Like I said* is also common in speech.",
+      "explain_id": "Maksudnya \"seperti kubilang kemarin\". Sesudahnya ada subjek dan kata kerja, *I said*, jadi pakai **as**. Di percakapan, *like* juga sering dipakai."
     },
     {
       "type": "order",
@@ -621,7 +632,8 @@ registerUnit({
       "answer": [
         "We used the box as a table."
       ],
-      "explain": "*As* + noun here means \"in the function of a table\"."
+      "explain": "*As* + noun here means \"in the function of a table\".",
+      "explain_id": "Artinya: kami pakai kotak itu sebagai meja. *As a table* ada di akhir karena menjelaskan fungsi kotaknya."
     },
     {
       "type": "fix",
@@ -630,13 +642,15 @@ registerUnit({
         "I work as a waiter in a café.",
         "I work as a waiter in a cafe."
       ],
-      "explain": "Being a waiter is a real job, so use **as**."
+      "explain": "Being a waiter is a real job, so use **as**.",
+      "explain_id": "Pelayan kafe itu memang pekerjaannya, jadi artinya \"sebagai\": pakai **as**. *Like a waiter* artinya cuma mirip pelayan."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "As always, Rina was the first to arrive.",
-      "explain": "*As always* means \"like every time\"."
+      "explain": "*As always* means \"like every time\".",
+      "explain_id": "Artinya: seperti biasa, Rina yang paling dulu datang. Ada jeda pendek sesudah *as always*, dan bunyi /t/ di *first* melebur dengan *to*."
     },
     {
       "type": "mcq",
@@ -648,7 +662,8 @@ registerUnit({
         "I play football as my job."
       ],
       "answer": 0,
-      "explain": "*Like my brother* means similar to my brother. We both love football."
+      "explain": "*Like my brother* means similar to my brother. We both love football.",
+      "explain_id": "*Like my brother* di awal kalimat artinya \"sama seperti saudaraku\". Jadi dua-duanya suka sepak bola. Kalimat ini tidak menyebut alasannya."
     }
   ],
   "summary": {

@@ -405,11 +405,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I have to finish this report today."
+      "say": "I have to finish this report today.",
+      "explain_id": "Artinya: Aku harus menyelesaikan laporan ini hari ini. *Have to* biasanya terdengar seperti \"hafte\", bukan dua kata terpisah."
     },
     {
       "task": "type",
-      "say": "You don't have to come tomorrow."
+      "say": "You don't have to come tomorrow.",
+      "explain_id": "Artinya: Besok kamu tidak usah datang. Bunyi \"t\" di *don't* hampir hilang, padahal itu yang mengubah artinya."
     },
     {
       "task": "mcq",
@@ -421,7 +423,8 @@ registerUnit({
         "You can use your phone if you want."
       ],
       "answer": 0,
-      "explain": "*mustn't* means it is not allowed."
+      "explain": "*mustn't* means it is not allowed.",
+      "explain_id": "*Mustn't use your phone* artinya dilarang pakai ponsel. Kalau maksudnya \"tidak usah\", bunyinya *don't have to*."
     },
     {
       "task": "mcq",
@@ -433,11 +436,13 @@ registerUnit({
         "Tomorrow"
       ],
       "answer": 0,
-      "explain": "*had to* means it was necessary in the past."
+      "explain": "*had to* means it was necessary in the past.",
+      "explain_id": "*Had to take my cat to the vet* artinya tadi harus membawa kucing ke dokter hewan. *Had* menunjukkan itu sudah lewat."
     },
     {
       "task": "type",
-      "say": "Does she have to work on Saturday?"
+      "say": "Does she have to work on Saturday?",
+      "explain_id": "Artinya: Apa dia harus kerja hari Sabtu? *Does she* sudah membawa \"-s\"-nya, jadi yang terdengar *have*, bukan *has*."
     }
   ],
   "practice": [
@@ -615,7 +620,8 @@ registerUnit({
         "didn't have to"
       ],
       "answer": 1,
-      "explain": "It is against the law, so it is not allowed. Use **mustn't**."
+      "explain": "It is against the law, so it is not allowed. Use **mustn't**.",
+      "explain_id": "*Against the law* artinya melanggar hukum, jadi ini larangan: **mustn't**. *Don't have to* cuma berarti \"tidak usah\", jadi masih boleh."
     },
     {
       "type": "mcq",
@@ -627,7 +633,8 @@ registerUnit({
         "must"
       ],
       "answer": 1,
-      "explain": "It is not necessary, so use **don't have to**."
+      "explain": "It is not necessary, so use **don't have to**.",
+      "explain_id": "Hari Minggu libur, jadi anak-anak tidak usah ke sekolah: **don't have to**. *Mustn't* artinya dilarang, dan maksudnya bukan itu."
     },
     {
       "type": "mcq",
@@ -639,7 +646,8 @@ registerUnit({
         "must to"
       ],
       "answer": 1,
-      "explain": "This is the past, so use **had to**."
+      "explain": "This is the past, so use **had to**.",
+      "explain_id": "*Last month* sudah lewat. *Must* tidak punya bentuk lampau untuk kewajiban seperti ini, jadi pakai **had to**."
     },
     {
       "type": "gap",
@@ -647,7 +655,8 @@ registerUnit({
       "answer": [
         "Does"
       ],
-      "explain": "Questions with have to use **Does**: Does Sari have to…? Do not say *Has Sari to…?*"
+      "explain": "Questions with have to use **Does**: Does Sari have to…? Do not say *Has Sari to…?*",
+      "explain_id": "*Have to* diperlakukan seperti kata kerja biasa, jadi pertanyaannya perlu *do* atau *does*. *Sari* satu orang, jadi pakai **Does**."
     },
     {
       "type": "gap",
@@ -660,7 +669,8 @@ registerUnit({
         "needn't hurry",
         "don't need to hurry"
       ],
-      "explain": "Hurrying is not necessary, so use **don't have to hurry**."
+      "explain": "Hurrying is not necessary, so use **don't have to hurry**.",
+      "explain_id": "Filmnya baru mulai jam sembilan, jadi tidak usah buru-buru. \"Tidak usah\" itu **don't have to**, lalu *hurry*."
     },
     {
       "type": "gap",
@@ -669,7 +679,8 @@ registerUnit({
         "had to pay",
         "I had to pay"
       ],
-      "explain": "This is the past, so use **had to pay**."
+      "explain": "This is the past, so use **had to pay**.",
+      "explain_id": "*Didn't have* menunjukkan kejadiannya sudah lewat, jadi *have to* berubah menjadi **had to pay**. *Pay* tetap bentuk dasar."
     },
     {
       "type": "order",
@@ -684,7 +695,8 @@ registerUnit({
       "answer": [
         "What do we have to do?"
       ],
-      "explain": "The order is question word + **do** + subject + have to + verb."
+      "explain": "The order is question word + **do** + subject + have to + verb.",
+      "explain_id": "Dalam bahasa Inggris, pertanyaan dengan *have to* perlu **do** sebelum subjek. Jadi *What* dulu, lalu *do we have to do*."
     },
     {
       "type": "fix",
@@ -693,7 +705,8 @@ registerUnit({
         "My dad doesn't have to work on Fridays.",
         "My dad does not have to work on Fridays."
       ],
-      "explain": "The subject is he, so use **doesn't have to**."
+      "explain": "The subject is he, so use **doesn't have to**.",
+      "explain_id": "*My dad* satu orang, dan *have to* dibuat negatif dengan *doesn't*. Jadi **doesn't have to**, dengan *have* tanpa -s."
     },
     {
       "type": "listen",
@@ -706,13 +719,15 @@ registerUnit({
         "It happened in the past."
       ],
       "answer": 1,
-      "explain": "*must* shows the speaker's own opinion or recommendation."
+      "explain": "*must* shows the speaker's own opinion or recommendation.",
+      "explain_id": "*It's the best!* menunjukkan pembicaranya suka sekali dan ingin kamu mencobanya. *Must* di sini ajakan dari dia sendiri, bukan aturan."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We had to leave the party early.",
-      "explain": "*had to* shows an obligation in the past."
+      "explain": "*had to* shows an obligation in the past.",
+      "explain_id": "Artinya: Kami terpaksa pulang duluan dari pestanya. Di *had to*, bunyi \"d\" dan \"t\" menyatu, jadi terdengar seperti \"hatte\"."
     }
   ],
   "summary": {

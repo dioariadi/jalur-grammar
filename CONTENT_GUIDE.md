@@ -60,6 +60,8 @@ Result keys = option values of each control, in control order, joined by `|`. Ev
 
 Self-check every item before you move on. Is exactly one answer correct? Are all the natural correct variants listed? Could a strong learner give a correct answer that you have not accepted? If yes, add it, or rewrite the item so the context leaves only one answer.
 
+Every quiz item, including tests and listening, needs `explain_id`. The app opens it right after the answer.
+
 ## Done means
 
-`python3 tools/validate.py <ids>` prints OK for every one of your units. You touch only your own unit files.
+`python3 tools/validate.py <ids>` prints OK for every one of your units. Then `python3 tools/build_search.py` refreshes the search index. You touch only your own unit files.

@@ -387,11 +387,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Thanks for inviting me."
+      "say": "Thanks for inviting me.",
+      "explain_id": "Artinya: Terima kasih sudah mengundangku. Dengarkan -ing di *inviting*. Setelah *for*, kata kerjanya memang pakai bentuk itu."
     },
     {
       "task": "type",
-      "say": "I'm looking forward to seeing you."
+      "say": "I'm looking forward to seeing you.",
+      "explain_id": "Artinya: Aku tidak sabar ketemu kamu. Setelah *to* yang terdengar *seeing*, bukan *see*, jadi jangan lewatkan -ing-nya."
     },
     {
       "task": "mcq",
@@ -403,7 +405,8 @@ registerUnit({
         "She studied after the exam."
       ],
       "answer": 0,
-      "explain": "*by studying* is the method she used."
+      "explain": "*by studying* is the method she used.",
+      "explain_id": "*By studying every night* artinya \"dengan belajar tiap malam\". *By* menjelaskan cara dia bisa lulus."
     },
     {
       "task": "mcq",
@@ -415,7 +418,8 @@ registerUnit({
         "He stopped before driving."
       ],
       "answer": 1,
-      "explain": "*without stopping* means he did not stop."
+      "explain": "*without stopping* means he did not stop.",
+      "explain_id": "*Without stopping* artinya \"tanpa berhenti\". Jadi dia menyetir terus sampai rumah."
     },
     {
       "task": "mcq",
@@ -426,7 +430,8 @@ registerUnit({
         "Before you leave.",
         "Instead of leaving."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Before leaving* artinya \"sebelum pergi\". Jadi tutup jendelanya dulu, baru berangkat."
     }
   ],
   "practice": [
@@ -588,7 +593,8 @@ registerUnit({
         "drove"
       ],
       "answer": 1,
-      "explain": "*of* is a preposition, so use **driving**."
+      "explain": "*of* is a preposition, so use **driving**.",
+      "explain_id": "*Of* itu preposisi (kata depan). Kata kerja setelah preposisi pakai bentuk -ing, jadi **driving**, bukan *to drive*."
     },
     {
       "type": "mcq",
@@ -600,7 +606,8 @@ registerUnit({
         "without to eat"
       ],
       "answer": 0,
-      "explain": "This is the method in the negative, so use **by not eating**."
+      "explain": "This is the method in the negative, so use **by not eating**.",
+      "explain_id": "Berat badannya turun dengan cara tidak makan gula. \"Dengan cara\" itu *by*, lalu *not* ditaruh sebelum bentuk -ing: **by not eating**."
     },
     {
       "type": "gap",
@@ -608,7 +615,8 @@ registerUnit({
       "answer": [
         "feeling"
       ],
-      "explain": "*in spite of* is a preposition, so use the -ing form."
+      "explain": "*in spite of* is a preposition, so use the -ing form.",
+      "explain_id": "*In spite of* artinya \"meskipun\". Ujungnya *of*, sebuah preposisi, jadi kata kerja setelahnya pakai bentuk -ing: **feeling**."
     },
     {
       "type": "gap",
@@ -616,7 +624,8 @@ registerUnit({
       "answer": [
         "telling"
       ],
-      "explain": "After *without*, use the -ing form."
+      "explain": "After *without*, use the -ing form.",
+      "explain_id": "\"Tanpa memberi tahu\" itu *without* dan bentuk -ing: **telling**. *Without* tidak bisa diikuti *tell* atau *to tell*."
     },
     {
       "type": "gap",
@@ -624,7 +633,8 @@ registerUnit({
       "answer": [
         "running"
       ],
-      "explain": "In *prefer* X **to** Y, *to* is a preposition, so use **running**."
+      "explain": "In *prefer* X **to** Y, *to* is a preposition, so use **running**.",
+      "explain_id": "*To* di sini artinya \"daripada\", bukan *to* yang diikuti kata kerja dasar. Jadi dua kegiatannya sama-sama pakai -ing: *swimming* dan **running**."
     },
     {
       "type": "order",
@@ -641,7 +651,8 @@ registerUnit({
         "What did you do after leaving school?",
         "After leaving school, what did you do?"
       ],
-      "explain": "After *after*, use **leaving**."
+      "explain": "After *after*, use **leaving**.",
+      "explain_id": "*After leaving school* artinya \"setelah tamat sekolah\". Setelah *after*, *leave* berubah jadi *leaving*. Pertanyaannya sendiri mulai dari *What did you do*."
     },
     {
       "type": "fix",
@@ -650,7 +661,8 @@ registerUnit({
         "Thanks for coming to my party.",
         "Thank you for coming to my party."
       ],
-      "explain": "*for* is a preposition, so use **coming**."
+      "explain": "*for* is a preposition, so use **coming**.",
+      "explain_id": "*For* itu preposisi, jadi *come* harus berubah jadi **coming**. \"Terima kasih sudah datang\" bahasa Inggrisnya *thanks for coming*."
     },
     {
       "type": "fix",
@@ -659,13 +671,15 @@ registerUnit({
         "I'm looking forward to starting my new job.",
         "I am looking forward to starting my new job."
       ],
-      "explain": "After *look forward to*, use **starting**."
+      "explain": "After *look forward to*, use **starting**.",
+      "explain_id": "*To* di *look forward to* adalah preposisi, bukan bagian dari *to start*. Makanya kata kerja setelahnya pakai bentuk -ing: **starting**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He got in by breaking a window.",
-      "explain": "*by breaking* is the method."
+      "explain": "*by breaking* is the method.",
+      "explain_id": "Artinya: Dia masuk dengan cara memecahkan jendela. *Got in* diucapkan menyambung, jadi *in* gampang terlewat."
     },
     {
       "type": "mcq",
@@ -677,7 +691,8 @@ registerUnit({
         "I'd like to sleep."
       ],
       "answer": 1,
-      "explain": "Only *look forward to* has *to* as a preposition, so it takes the -ing form."
+      "explain": "Only *look forward to* has *to* as a preposition, so it takes the -ing form.",
+      "explain_id": "Coba ganti kata kerjanya dengan kata benda. *Looking forward to the holiday* tetap benar, jadi *to* di situ preposisi. *Want to the holiday* tidak bisa."
     }
   ],
   "summary": {

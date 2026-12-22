@@ -397,11 +397,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "You should drink more water."
+      "say": "You should drink more water.",
+      "explain_id": "Artinya: Kamu sebaiknya minum air lebih banyak. Huruf \"l\" di *should* tidak dibaca, dan \"d\"-nya terdengar pendek."
     },
     {
       "task": "type",
-      "say": "I shouldn't have said that."
+      "say": "I shouldn't have said that.",
+      "explain_id": "Artinya: Harusnya aku tidak bilang begitu. *Have* di sini lemah sekali, hampir seperti \"ev\", dan menempel ke *shouldn't*."
     },
     {
       "task": "mcq",
@@ -413,7 +415,8 @@ registerUnit({
         "Dani must go home."
       ],
       "answer": 0,
-      "explain": "*should be … by now* means I expect it to be true."
+      "explain": "*should be … by now* means I expect it to be true.",
+      "explain_id": "*Should be home by now* artinya mestinya sekarang sudah di rumah. Ini perkiraan, karena Dani selesai kerja jam enam dan sekarang jam delapan."
     },
     {
       "task": "mcq",
@@ -425,7 +428,8 @@ registerUnit({
         "We don't know"
       ],
       "answer": 1,
-      "explain": "*should have taken* means you did not take it, but it was a good idea."
+      "explain": "*should have taken* means you did not take it, but it was a good idea.",
+      "explain_id": "*Should have taken a jacket* artinya harusnya tadi bawa jaket. Kalimat seperti ini dipakai karena kenyataannya jaketnya tidak dibawa."
     }
   ],
   "practice": [
@@ -475,7 +479,7 @@ registerUnit({
     },
     {
       "type": "mcq",
-      "q": "The price on this jacket says 500,000, but it's on sale. It ___ be 300,000.",
+      "q": "The price tag says 500,000, but that's a mistake. It ___ be 300,000.",
       "options": [
         "should",
         "should have",
@@ -583,7 +587,8 @@ registerUnit({
         "ought"
       ],
       "answer": 0,
-      "explain": "This is advice, so use **should**."
+      "explain": "This is advice, so use **should**.",
+      "explain_id": "Ini saran untuk orang yang stres, jadi pakai **should**, langsung diikuti *take*. *Ought* tidak bisa di sini karena perlu *to*."
     },
     {
       "type": "mcq",
@@ -595,7 +600,8 @@ registerUnit({
         "ought"
       ],
       "answer": 0,
-      "explain": "This is an expectation, so use **should pass**."
+      "explain": "This is an expectation, so use **should pass**.",
+      "explain_id": "Sari belajar giat, jadi wajar kalau kita memperkirakan dia lulus. Perkiraan seperti ini pakai **should** ditambah kata kerja dasar *pass*."
     },
     {
       "type": "mcq",
@@ -607,7 +613,8 @@ registerUnit({
         "ought"
       ],
       "answer": 1,
-      "explain": "You did not write it, but it was a good idea. Use **should have** written."
+      "explain": "You did not write it, but it was a good idea. Use **should have** written.",
+      "explain_id": "*Written* itu V3 (kata kerja bentuk ketiga), dan ulang tahunnya sudah telanjur lupa. \"Harusnya tadi\" itu **should have** ditambah V3."
     },
     {
       "type": "gap",
@@ -618,7 +625,8 @@ registerUnit({
         "I shouldn't have stayed",
         "I should not have stayed"
       ],
-      "explain": "I did it and it was a mistake, so use **shouldn't have stayed**."
+      "explain": "I did it and it was a mistake, so use **shouldn't have stayed**.",
+      "explain_id": "Sekarang capek karena semalam begadang, dan itu disesali. \"Harusnya tidak\" untuk yang sudah terjadi: **shouldn't have stayed**."
     },
     {
       "type": "gap",
@@ -627,7 +635,8 @@ registerUnit({
         "ought to be",
         "It ought to be"
       ],
-      "explain": "This is an expectation, so use **ought to be**."
+      "explain": "This is an expectation, so use **ought to be**.",
+      "explain_id": "Tokonya buka jam sembilan, jadi mestinya sekarang sudah buka. Untuk perkiraan ini, *ought* selalu diikuti *to*: **ought to be**."
     },
     {
       "type": "gap",
@@ -638,7 +647,8 @@ registerUnit({
         "You shouldn't drive",
         "You should not drive"
       ],
-      "explain": "This is negative advice, so use **shouldn't drive**."
+      "explain": "This is negative advice, so use **shouldn't drive**.",
+      "explain_id": "Ada anak-anak, jadi ini nasihat supaya jangan mengebut. \"Sebaiknya jangan\" itu **shouldn't** ditambah kata kerja dasar *drive*."
     },
     {
       "type": "order",
@@ -653,7 +663,8 @@ registerUnit({
       "answer": [
         "Do you think I should apply?"
       ],
-      "explain": "To ask for advice, say **Do you think I should…?**"
+      "explain": "To ask for advice, say **Do you think I should…?**",
+      "explain_id": "Untuk minta saran, mulai dengan **Do you think**, lalu *I should* dengan urutan kalimat biasa. Jangan dibalik jadi *should I*."
     },
     {
       "type": "fix",
@@ -662,13 +673,15 @@ registerUnit({
         "Last week you should have come to my party.",
         "You should have come to my party last week."
       ],
-      "explain": "This is about the past, so use **should have come**."
+      "explain": "This is about the past, so use **should have come**.",
+      "explain_id": "*Last week* sudah lewat, jadi *should come* tidak cukup. \"Harusnya kamu datang\" untuk masa lalu itu **should have come**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We ought to leave now.",
-      "explain": "*ought to* means should."
+      "explain": "*ought to* means should.",
+      "explain_id": "Artinya: Kita sebaiknya berangkat sekarang. *Ought to* terdengar menyambung seperti satu kata, dan artinya mirip *should*."
     },
     {
       "type": "listen",
@@ -676,12 +689,13 @@ registerUnit({
       "say": "I shouldn't have bought these shoes. They hurt my feet.",
       "q": "What is true?",
       "options": [
-        "She didn't buy the shoes.",
-        "She bought the shoes and regrets it.",
-        "She wants to buy the shoes."
+        "The speaker didn't buy the shoes.",
+        "The speaker bought the shoes and regrets it.",
+        "The speaker wants to buy the shoes."
       ],
       "answer": 1,
-      "explain": "*shouldn't have bought* means she bought them, and it was a mistake."
+      "explain": "*shouldn't have bought* means the speaker bought them, and it was a mistake.",
+      "explain_id": "*Shouldn't have bought* artinya harusnya tidak beli. Berarti sepatunya sudah dibeli, lalu disesali karena bikin kaki sakit."
     }
   ],
   "summary": {

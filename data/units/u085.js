@@ -450,11 +450,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Would you like some water?"
+      "say": "Would you like some water?",
+      "explain_id": "Artinya: \"Kamu mau minum air?\" *Would you* sering diucapkan menyambung, seperti \"wudju\". Untuk menawarkan sesuatu, pakai *some*."
     },
     {
       "task": "type",
-      "say": "I didn't see anyone at the station."
+      "say": "I didn't see anyone at the station.",
+      "explain_id": "Artinya: \"Aku tidak melihat siapa pun di stasiun.\" Bunyi *t* di *didn't* hampir hilang. *Anyone* juga biasa dipakai setelah kata negatif."
     },
     {
       "task": "mcq",
@@ -465,7 +467,8 @@ registerUnit({
         "it doesn't matter which bus",
         "no bus"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Any bus* artinya bus mana saja. *They all go to the airport* menjelaskan alasannya: semuanya ke bandara."
     },
     {
       "task": "mcq",
@@ -476,7 +479,8 @@ registerUnit({
         "Is there anything in the fridge?",
         "Is there anyone in the fridge?"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Dengarkan dua bagiannya, *any* dan *thing*. *Anything* untuk benda, sedangkan *anyone* untuk orang."
     },
     {
       "task": "mcq",
@@ -488,7 +492,8 @@ registerUnit({
         "We don't know who it is."
       ],
       "answer": 2,
-      "explain": "We use *their* when we do not know the person."
+      "explain": "We use *their* when we do not know the person.",
+      "explain_id": "*Somebody* artinya \"ada orang\", tidak jelas siapa. *Their* di sini juga tidak memberi tahu dia laki-laki atau perempuan."
     }
   ],
   "practice": [
@@ -632,7 +637,8 @@ registerUnit({
         "everywhere"
       ],
       "answer": 1,
-      "explain": "*Can't* makes the sentence negative, so use **anywhere**."
+      "explain": "*Can't* makes the sentence negative, so use **anywhere**.",
+      "explain_id": "*Can't* sudah negatif, jadi pasangannya **anywhere**. *Nowhere* juga negatif, dan dua kata negatif tidak dipakai bersama."
     },
     {
       "type": "mcq",
@@ -644,7 +650,8 @@ registerUnit({
         "an"
       ],
       "answer": 0,
-      "explain": "You ask for information, a request, so use **some** information."
+      "explain": "You ask for information, a request, so use **some** information.",
+      "explain_id": "Kamu sedang meminta sesuatu, jadi pakai **some** walaupun ini kalimat tanya. *Information* tidak bisa dihitung, makanya *many* dan *an* salah."
     },
     {
       "type": "mcq",
@@ -656,7 +663,8 @@ registerUnit({
         "Some"
       ],
       "answer": 1,
-      "explain": "It does not matter who, so use **Anybody**."
+      "explain": "It does not matter who, so use **Anybody**.",
+      "explain_id": "Lagunya gampang, jadi siapa saja bisa menyanyikannya. \"Siapa saja\" itu **Anybody**, sedangkan *somebody* artinya \"seseorang\"."
     },
     {
       "type": "gap",
@@ -665,7 +673,8 @@ registerUnit({
         "somebody",
         "someone"
       ],
-      "explain": "The sentence is positive, so use **somebody**."
+      "explain": "The sentence is positive, so use **somebody**.",
+      "explain_id": "Kalimatnya positif dan memberi tahu bahwa ada orang di depan pintu. Jadi pakai **somebody** (seseorang)."
     },
     {
       "type": "gap",
@@ -673,15 +682,17 @@ registerUnit({
       "answer": [
         "anything"
       ],
-      "explain": "This is a normal question, so use **anything**."
+      "explain": "This is a normal question, so use **anything**.",
+      "explain_id": "Kamu belum tahu ada makanan atau tidak, jadi ini pertanyaan biasa. Pakai **anything**."
     },
     {
       "type": "gap",
-      "q": "I'm sorry for ___ problems I caused. (some / any)",
+      "q": "I'm sorry if there were ___ problems. (some / any)",
       "answer": [
         "any"
       ],
-      "explain": "The sentence has the idea of *if*, so use **any**."
+      "explain": "The sentence has *if*, so use **any**.",
+      "explain_id": "Ada kata *if*, \"kalau ada masalah\". Pembicaranya tidak tahu pasti masalahnya ada atau tidak, jadi pakai **any**."
     },
     {
       "type": "fix",
@@ -690,7 +701,8 @@ registerUnit({
         "He left the house without any breakfast.",
         "He left the house without breakfast."
       ],
-      "explain": "*Without* has a negative meaning, so use **any**."
+      "explain": "*Without* has a negative meaning, so use **any**.",
+      "explain_id": "*Without* artinya \"tanpa\", jadi maknanya sudah negatif. Karena itu pakai **any**, bukan *some*."
     },
     {
       "type": "fix",
@@ -700,7 +712,8 @@ registerUnit({
         "If anyone wants to leave early, they can.",
         "If somebody wants to leave early, they can."
       ],
-      "explain": "Use **they** for a person you do not know. *Anybody* is more usual after *if*."
+      "explain": "Use **they** for a person you do not know. *Anybody* is more usual after *if*.",
+      "explain_id": "Kita tidak tahu orangnya laki-laki atau perempuan, jadi pakai **they**, bukan *he*. Setelah *if*, *anybody* juga lebih umum daripada *somebody*."
     },
     {
       "type": "order",
@@ -718,13 +731,15 @@ registerUnit({
         "Can you come any time you like?",
         "Any time you like, you can come."
       ],
-      "explain": "**Any time** means it does not matter when."
+      "explain": "**Any time** means it does not matter when.",
+      "explain_id": "**Any time** *you like* artinya kapan saja kamu mau. Bagian waktu ini ada di akhir, setelah *You can come*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Is there anybody in the room?",
-      "explain": "This is a normal question, so use *anybody*."
+      "explain": "This is a normal question, so use *anybody*.",
+      "explain_id": "Artinya: \"Ada orang di ruangan itu?\" *Anybody* diucapkan cepat di tengah kalimat. Kata ini cocok untuk pertanyaan biasa."
     }
   ],
   "summary": {

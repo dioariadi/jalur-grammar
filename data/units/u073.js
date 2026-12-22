@@ -471,11 +471,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The moon goes round the earth."
+      "say": "The moon goes round the earth.",
+      "explain_id": "Artinya: \"Bulan mengelilingi bumi.\" Bulan dan bumi sama-sama pakai *the*. Sebelum *earth*, *the* terdengar seperti \"dhi\"."
     },
     {
       "task": "type",
-      "say": "We had lunch at the airport."
+      "say": "We had lunch at the airport.",
+      "explain_id": "Artinya: \"Kami makan siang di bandara.\" *Lunch* tidak pakai *the*, tapi *airport* pakai."
     },
     {
       "task": "mcq",
@@ -487,7 +489,8 @@ registerUnit({
         "A TV programme."
       ],
       "answer": 1,
-      "explain": "*The TV* here means the machine."
+      "explain": "*The TV* here means the machine.",
+      "explain_id": "*Turn off the TV* artinya matikan TV-nya. Yang bisa dimatikan itu mesinnya, bukan acaranya."
     },
     {
       "task": "mcq",
@@ -498,7 +501,8 @@ registerUnit({
         "Gate five.",
         "The ninth bus."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*From gate 9* artinya dari gerbang nomor sembilan. Angkanya nomor gerbang, bukan nomor bus."
     },
     {
       "task": "mcq",
@@ -510,7 +514,8 @@ registerUnit({
         "Yes, it's lower."
       ],
       "answer": 1,
-      "explain": "*The same* means not different."
+      "explain": "*The same* means not different.",
+      "explain_id": "*The same price as last year* artinya harganya sama dengan tahun lalu. Jadi tidak naik dan tidak turun."
     }
   ],
   "practice": [
@@ -674,7 +679,8 @@ registerUnit({
         "an"
       ],
       "answer": 1,
-      "explain": "A country has only one capital, so use **the**."
+      "explain": "A country has only one capital, so use **the**.",
+      "explain_id": "Satu negara cuma punya satu ibu kota, jadi orang tahu yang mana. Untuk hal yang cuma satu, pakai **the**, bukan *a*."
     },
     {
       "type": "mcq",
@@ -686,7 +692,8 @@ registerUnit({
         "internets"
       ],
       "answer": 1,
-      "explain": "We always say *on* **the internet**."
+      "explain": "We always say *on* **the internet**.",
+      "explain_id": "\"Di internet\" dalam bahasa Inggris selalu *on* **the internet**. Orang Indonesia sering lupa *the* karena kita memang tidak memakainya."
     },
     {
       "type": "gap",
@@ -694,7 +701,8 @@ registerUnit({
       "answer": [
         "the"
       ],
-      "explain": "We always say **the ground**."
+      "explain": "We always say **the ground**.",
+      "explain_id": "*Ground* di sini artinya tanah tempat kita berpijak. Bahasa Inggris menyebutnya **the ground**, sama seperti *the sky* dan *the sea*."
     },
     {
       "type": "gap",
@@ -702,7 +710,8 @@ registerUnit({
       "answer": [
         "the"
       ],
-      "explain": "*Best* is a superlative, so use **the best**."
+      "explain": "*Best* is a superlative, so use **the best**.",
+      "explain_id": "*Best* itu superlative (bentuk \"paling\"). Cara yang paling baik cuma satu, jadi di depannya ada **the**."
     },
     {
       "type": "mcq",
@@ -713,7 +722,8 @@ registerUnit({
         "a gate 12"
       ],
       "answer": 1,
-      "explain": "*Gate* has a number after it, so use **gate 12** with no article."
+      "explain": "*Gate* has a number after it, so use **gate 12** with no article.",
+      "explain_id": "*Gate* di sini diikuti nomor, yaitu 12. Kata benda + nomor tidak butuh *the* atau *a*, jadi cukup **gate 12**."
     },
     {
       "type": "order",
@@ -732,7 +742,8 @@ registerUnit({
         "Is your hair the same colour as your mother's?",
         "Your hair is the same colour as your mother's."
       ],
-      "explain": "We say **the same** colour *as*."
+      "explain": "We say **the same** colour *as*.",
+      "explain_id": "Kalimat tanya, jadi *is* di depan. \"Sama dengan\" jadi **the same** ... *as*, dan *the*-nya tidak boleh hilang."
     },
     {
       "type": "fix",
@@ -740,7 +751,8 @@ registerUnit({
       "answer": [
         "My grandfather listens to the radio every morning."
       ],
-      "explain": "We always say *listen to* **the radio**."
+      "explain": "We always say *listen to* **the radio**.",
+      "explain_id": "\"Mendengarkan radio\" jadi *listen to* **the radio**. *Radio* pakai *the*, walaupun *watch TV* tidak."
     },
     {
       "type": "fix",
@@ -748,13 +760,15 @@ registerUnit({
       "answer": [
         "We had a very big dinner last night."
       ],
-      "explain": "There is an adjective before the meal, so use **a**."
+      "explain": "There is an adjective before the meal, so use **a**.",
+      "explain_id": "*Dinner* biasanya tanpa *a*. Tapi di sini ada kata sifat *very big* di depannya, jadi perlu **a**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "There are no clouds in the sky.",
-      "explain": "There is only one sky, so we say **the sky**."
+      "explain": "There is only one sky, so we say **the sky**.",
+      "explain_id": "Artinya: \"Tidak ada awan di langit.\" Akhiran -s di *clouds* bunyinya *z* dan gampang terlewat."
     },
     {
       "type": "mcq",
@@ -765,7 +779,8 @@ registerUnit({
         "We live on a same street."
       ],
       "answer": 1,
-      "explain": "*Same* always comes with **the**."
+      "explain": "*Same* always comes with **the**.",
+      "explain_id": "*Same* selalu ditemani **the**. \"Jalan yang sama\" jadi *the same street*, bukan *a same street*."
     }
   ],
   "summary": {

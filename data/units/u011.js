@@ -353,11 +353,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "How long have you been married?"
+      "say": "How long have you been married?",
+      "explain_id": "Artinya: \"Sudah berapa lama kamu menikah?\" Akhiran -ed di *married* terdengar seperti d pelan, tapi harus tetap ditulis."
     },
     {
       "task": "type",
-      "say": "I haven't eaten since breakfast."
+      "say": "I haven't eaten since breakfast.",
+      "explain_id": "Artinya: \"Aku belum makan sejak sarapan.\" *Haven't eaten* tersambung, jadi bunyi t di *haven't* hampir hilang."
     },
     {
       "task": "mcq",
@@ -368,7 +370,8 @@ registerUnit({
         "We've known each other since we were kids.",
         "We've been knowing each other since we were kids."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Bunyi v di *We've* dan akhiran n di *known* menunjukkan \"sudah saling kenal\". *Know* tidak dipakai dalam bentuk -ing di sini."
     },
     {
       "task": "mcq",
@@ -380,7 +383,8 @@ registerUnit({
         "On the way to Japan"
       ],
       "answer": 0,
-      "explain": "*has been in Japan since March* means from March until now, so he is still there."
+      "explain": "*has been in Japan since March* means from March until now, so he is still there.",
+      "explain_id": "*Has been in Japan since March* artinya di Jepang dari Maret sampai sekarang. Beda dengan *has been to Japan*, yang berarti sudah pulang."
     },
     {
       "task": "mcq",
@@ -392,7 +396,8 @@ registerUnit({
         "Never"
       ],
       "answer": 0,
-      "explain": "*haven't … for three years* means the last time was three years ago."
+      "explain": "*haven't … for three years* means the last time was three years ago.",
+      "explain_id": "*I haven't played tennis for three years* artinya sudah tiga tahun tidak main tenis. Jadi terakhir mainnya tiga tahun lalu, bukan tidak pernah sama sekali."
     }
   ],
   "practice": [
@@ -568,7 +573,8 @@ registerUnit({
         "you have been"
       ],
       "answer": 1,
-      "explain": "This asks how long up to now, so use **have you been**."
+      "explain": "This asks how long up to now, so use **have you been**.",
+      "explain_id": "\"Sudah berapa lama\" dihitung sampai sekarang, jadi pakai **have you been**. *Are you* hanya bicara tentang keadaan saat ini."
     },
     {
       "type": "mcq",
@@ -580,7 +586,8 @@ registerUnit({
         "work"
       ],
       "answer": 2,
-      "explain": "since 2019 runs up to now, so use **has been working**. *has worked* is also correct."
+      "explain": "since 2019 runs up to now, so use **has been working**. *has worked* is also correct.",
+      "explain_id": "*Since 2019* menarik waktunya dari 2019 sampai sekarang, jadi pakai **has been working**. *Works* dan *is working* tidak cocok dengan *since*."
     },
     {
       "type": "mcq",
@@ -592,7 +599,8 @@ registerUnit({
         "I'm liking K-pop since I was ten."
       ],
       "answer": 2,
-      "explain": "*like* is a state verb, so use **have liked**."
+      "explain": "*like* is a state verb, so use **have liked**.",
+      "explain_id": "*Since I was ten* butuh *have* + V3. *Like* menunjukkan perasaan, bukan kegiatan, jadi pakai **have liked**, bukan bentuk -ing."
     },
     {
       "type": "gap",
@@ -602,7 +610,8 @@ registerUnit({
         "'ve had",
         "My grandparents have had"
       ],
-      "explain": "have means own, so use **have had**."
+      "explain": "have means own, so use **have had**.",
+      "explain_id": "*For fifty years* dihitung sampai sekarang. *Have* di sini artinya punya, jadi tidak pakai -ing. Bentuknya **have had**: *have*, lalu V3 *had*."
     },
     {
       "type": "gap",
@@ -616,7 +625,8 @@ registerUnit({
         "has not been drinking",
         "Bayu hasn't been drinking"
       ],
-      "explain": "The last time was last month, so use **hasn't drunk**."
+      "explain": "The last time was last month, so use **hasn't drunk**.",
+      "explain_id": "*Since last month* artinya dari bulan lalu sampai sekarang. Bayu belum minum kopi lagi, jadi pakai **hasn't drunk**."
     },
     {
       "type": "gap",
@@ -625,7 +635,8 @@ registerUnit({
         "have you lived",
         "have you been living"
       ],
-      "explain": "With live, both forms are fine."
+      "explain": "With live, both forms are fine.",
+      "explain_id": "*How long* menanyakan waktu dari dulu sampai sekarang, jadi *have* maju ke depan *you*: **have you lived**. *Have you been living* juga benar."
     },
     {
       "type": "order",
@@ -641,7 +652,8 @@ registerUnit({
         "My mother has always worked hard.",
         "Has my mother always worked hard?"
       ],
-      "explain": "always takes the simple: **has always worked**."
+      "explain": "always takes the simple: **has always worked**.",
+      "explain_id": "*Always* duduk di antara *has* dan V3 *worked*. *Hard* menjelaskan cara kerjanya, jadi tempatnya di akhir."
     },
     {
       "type": "fix",
@@ -650,7 +662,8 @@ registerUnit({
         "I have been a nurse for twelve years.",
         "I've been a nurse for twelve years."
       ],
-      "explain": "for runs up to now, so use **have been**."
+      "explain": "for runs up to now, so use **have been**.",
+      "explain_id": "\"Aku perawat selama 12 tahun\" dihitung sampai sekarang. *Am* tidak bisa memuat arti itu, jadi pakai **have been**."
     },
     {
       "type": "listen",
@@ -663,13 +676,15 @@ registerUnit({
         "Where the cat lives"
       ],
       "answer": 1,
-      "explain": "*have had* means owned from the start until now."
+      "explain": "*have had* means owned from the start until now.",
+      "explain_id": "*How long have you had your cat?* artinya \"Sudah berapa lama kamu punya kucing itu?\" *Had* di sini berarti memiliki. Umur kucing ditanya dengan *How old*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It hasn't rained for six weeks.",
-      "explain": "The order is hasn't + the past participle + for."
+      "explain": "The order is hasn't + the past participle + for.",
+      "explain_id": "Artinya: \"Sudah enam minggu tidak hujan.\" *Rained for* bersambung, jadi akhiran -ed-nya gampang terlewat."
     }
   ],
   "summary": {

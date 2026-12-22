@@ -431,11 +431,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Where did you grow up?"
+      "say": "Where did you grow up?",
+      "explain_id": "Artinya: \"Kamu besar di mana?\" *Did you* diucapkan cepat, sering terdengar seperti \"diju\"."
     },
     {
       "task": "type",
-      "say": "Go ahead. I'll catch up with you."
+      "say": "Go ahead. I'll catch up with you.",
+      "explain_id": "Artinya: \"Duluan saja. Nanti aku susul.\" *I'll* pendek sekali, jadi mudah dikira *I*."
     },
     {
       "task": "mcq",
@@ -447,7 +449,8 @@ registerUnit({
         "She taught yoga."
       ],
       "answer": 1,
-      "explain": "If you take up a hobby, you start it."
+      "explain": "If you take up a hobby, you start it.",
+      "explain_id": "*Took up yoga* artinya mulai menekuni yoga. Kalau berhenti, kamu akan dengar *gave up*."
     },
     {
       "task": "mcq",
@@ -459,7 +462,8 @@ registerUnit({
         "They never left home."
       ],
       "answer": 1,
-      "explain": "*End up* is what happens in the end."
+      "explain": "*End up* is what happens in the end.",
+      "explain_id": "*Ended up in the wrong city* artinya akhirnya malah sampai di kota yang salah. Mereka tersesat, jadi itu tidak direncanakan."
     },
     {
       "task": "mcq",
@@ -471,7 +475,8 @@ registerUnit({
         "The desk is broken."
       ],
       "answer": 0,
-      "explain": "If something takes up space, it uses space."
+      "explain": "If something takes up space, it uses space.",
+      "explain_id": "*Takes up too much space* artinya terlalu makan tempat. Jadi masalahnya ukuran meja, bukan harga."
     }
   ],
   "practice": [
@@ -484,7 +489,7 @@ registerUnit({
         "was grown up"
       ],
       "answer": 0,
-      "explain": "She became an adult, so use **grew up**, with no passive.",
+      "explain": "The speaker became an adult there, so use **grew up**, with no passive.",
       "explain_id": "Tumbuh besar itu **grew up**."
     },
     {
@@ -631,7 +636,8 @@ registerUnit({
         "makes up"
       ],
       "answer": 0,
-      "explain": "It uses space, so use **take up**."
+      "explain": "It uses space, so use **take up**.",
+      "explain_id": "Mejanya besar dan memenuhi hampir seluruh dapur. Makan tempat itu **take up**. *Set up* artinya mendirikan, *turn up* artinya muncul."
     },
     {
       "type": "mcq",
@@ -640,10 +646,11 @@ registerUnit({
         "Look at this mess! Tidy up it.",
         "Look at this mess! Tidy it up.",
         "Look at this mess! Up tidy it.",
-        "Look at this mess! Tidy it."
+        "Look at this mess! It tidy up."
       ],
       "answer": 1,
-      "explain": "The pronoun goes in the middle: **tidy it up**."
+      "explain": "The pronoun goes in the middle: **tidy it up**.",
+      "explain_id": "Kata ganti seperti *it* harus di tengah: **tidy it up**. *Up* di sini memberi kesan dibereskan sampai rapi."
     },
     {
       "type": "mcq",
@@ -655,7 +662,8 @@ registerUnit({
         "show up"
       ],
       "answer": 0,
-      "explain": "You reach the same level, so use **catch up with**."
+      "explain": "You reach the same level, so use **catch up with**.",
+      "explain_id": "*I'm behind* artinya dia ketinggalan. Mengejar ketinggalan itu **catch up**, sedangkan *give up* malah artinya menyerah."
     },
     {
       "type": "gap",
@@ -663,7 +671,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "This means arrange, so use **fix up**."
+      "explain": "This means arrange, so use **fix up**.",
+      "explain_id": "Rapatnya sudah dijadwalkan untuk hari Senin. Mengatur janji itu *fix* **up**. Di sini artinya bukan memperbaiki."
     },
     {
       "type": "gap",
@@ -671,7 +680,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "This is the final result, so use **end up**."
+      "explain": "This is the final result, so use **end up**.",
+      "explain_id": "Mereka berkelahi dan akhirnya masuk rumah sakit. Akhir yang tidak direncanakan itu *end* **up**."
     },
     {
       "type": "gap",
@@ -679,7 +689,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "The parts form a whole, so use **make up**."
+      "explain": "The parts form a whole, so use **make up**.",
+      "explain_id": "Sebagian besar isi sekolah itu murid di bawah 18 tahun. Membentuk suatu kelompok atau jumlah itu *make* **up**."
     },
     {
       "type": "gap",
@@ -687,7 +698,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "You stop trying, so use **give up**."
+      "explain": "You stop trying, so use **give up**.",
+      "explain_id": "Timnya belum pernah menang, tapi kamu menyemangati mereka supaya tidak menyerah. Menyerah itu *give* **up**."
     },
     {
       "type": "order",
@@ -701,22 +713,25 @@ registerUnit({
       "answer": [
         "She grew up in Lombok."
       ],
-      "explain": "We say **grow up** + a place."
+      "explain": "We say **grow up** + a place.",
+      "explain_id": "Tumbuh besar itu *grow up*, dan bentuk lampaunya **grew up**. Tempatnya disebut paling belakang: *in Lombok*."
     },
     {
       "type": "fix",
-      "q": "After the party, everyone helped to clean the mess.",
+      "q": "The party is over. Let's clean up it.",
       "answer": [
-        "After the party, everyone helped to clean up the mess.",
-        "After the party, everyone helped to clean the mess up."
+        "The party is over. Let's clean it up.",
+        "Let's clean it up."
       ],
-      "explain": "You make the place clean, so use **clean up** the mess."
+      "explain": "The object is the pronoun *it*, so it goes in the middle: **clean it up**.",
+      "explain_id": "Kalau objeknya kata ganti seperti *it*, taruh di tengah: **clean it up**. Kalau kata benda, boleh juga di belakang: *clean up the mess*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He set up a small coffee shop.",
-      "explain": "**Set up** means start a business."
+      "explain": "**Set up** means start a business.",
+      "explain_id": "Artinya: \"Dia mendirikan kedai kopi kecil.\" *Set up a* diucapkan menyambung, jadi *a* mudah terlewat."
     }
   ],
   "summary": {

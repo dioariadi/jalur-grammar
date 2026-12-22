@@ -462,11 +462,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I don't mind waiting here."
+      "say": "I don't mind waiting here.",
+      "explain_id": "Artinya: Aku tidak keberatan menunggu di sini. Bunyi t di *don't* sering hampir hilang, jadi dengarkan bunyi \"o\"-nya yang panjang."
     },
     {
       "task": "type",
-      "say": "Have you finished cleaning the kitchen?"
+      "say": "Have you finished cleaning the kitchen?",
+      "explain_id": "Artinya: Kamu sudah selesai membersihkan dapur? Akhiran -ed di *finished* cuma berbunyi \"t\" tipis, jadi gampang terlewat."
     },
     {
       "task": "mcq",
@@ -478,7 +480,8 @@ registerUnit({
         "The laptop is fine now."
       ],
       "answer": 1,
-      "explain": "*keeps* + the -ing form means again and again."
+      "explain": "*keeps* + the -ing form means again and again.",
+      "explain_id": "*Keeps crashing* artinya \"error terus\". *Keep* dan bentuk -ing menunjukkan kejadiannya berulang, bukan cuma sekali."
     },
     {
       "task": "mcq",
@@ -490,7 +493,8 @@ registerUnit({
         "They refuse to move."
       ],
       "answer": 1,
-      "explain": "*considering* means they are thinking about it."
+      "explain": "*considering* means they are thinking about it.",
+      "explain_id": "*We're considering moving* artinya \"kami sedang mempertimbangkan untuk pindah\". Baru dipikirkan, belum jadi pindah."
     },
     {
       "task": "mcq",
@@ -502,7 +506,8 @@ registerUnit({
         "Please break the window."
       ],
       "answer": 1,
-      "explain": "*deny* means you say you did not do it."
+      "explain": "*deny* means you say you did not do it.",
+      "explain_id": "*Denied breaking the window* artinya \"membantah memecahkan jendela\". Jadi dia bilang bukan dia yang melakukannya."
     }
   ],
   "practice": [
@@ -663,7 +668,8 @@ registerUnit({
         "went"
       ],
       "answer": 1,
-      "explain": "*fancy* takes the -ing form: **going**."
+      "explain": "*fancy* takes the -ing form: **going**.",
+      "explain_id": "*Do you fancy* itu ajakan santai, artinya \"kamu mau\". Memang mirip *want*, tapi *fancy* diikuti bentuk -ing: **going**, bukan *to go*."
     },
     {
       "type": "mcq",
@@ -675,7 +681,8 @@ registerUnit({
         "stole"
       ],
       "answer": 2,
-      "explain": "*deny* takes the -ing form: **stealing**."
+      "explain": "*deny* takes the -ing form: **stealing**.",
+      "explain_id": "*Denied* artinya \"membantah\". Kata kerja setelahnya pakai bentuk -ing, jadi **stealing**, bukan *to steal*."
     },
     {
       "type": "gap",
@@ -683,7 +690,8 @@ registerUnit({
       "answer": [
         "booking"
       ],
-      "explain": "*recommend* takes the -ing form: **booking**."
+      "explain": "*recommend* takes the -ing form: **booking**.",
+      "explain_id": "Kita biasa bilang \"menyarankan untuk memesan\", jadi *to book* terasa wajar. Tapi *recommend* langsung diikuti bentuk -ing: **booking**."
     },
     {
       "type": "gap",
@@ -691,7 +699,8 @@ registerUnit({
       "answer": [
         "walking"
       ],
-      "explain": "*carry on* takes the -ing form: **walking**."
+      "explain": "*carry on* takes the -ing form: **walking**.",
+      "explain_id": "*Carried on* artinya \"lanjut terus\". Hujan tidak membuat mereka berhenti, dan kegiatan yang diteruskan pakai bentuk -ing: **walking**."
     },
     {
       "type": "gap",
@@ -699,7 +708,8 @@ registerUnit({
       "answer": [
         "waiting"
       ],
-      "explain": "Use *keep* + a person + the -ing form: **waiting**."
+      "explain": "Use *keep* + a person + the -ing form: **waiting**.",
+      "explain_id": "*Keep you waiting* artinya \"membuatmu menunggu\". Setelah *keep* dan orangnya, pakai bentuk -ing: **waiting**."
     },
     {
       "type": "gap",
@@ -707,7 +717,8 @@ registerUnit({
       "answer": [
         "having"
       ],
-      "explain": "*risk* takes the -ing form: **having**."
+      "explain": "*risk* takes the -ing form: **having**.",
+      "explain_id": "*Risk* artinya \"berisiko\". Akibat buruk yang bisa terjadi ditulis dalam bentuk -ing: **having** an accident."
     },
     {
       "type": "order",
@@ -722,7 +733,8 @@ registerUnit({
       "answer": [
         "I don't mind getting up early."
       ],
-      "explain": "*mind* takes the -ing form."
+      "explain": "*mind* takes the -ing form.",
+      "explain_id": "Artinya: Aku tidak keberatan bangun pagi. Setelah *don't mind*, langsung bentuk -ing *getting*, tanpa *to*."
     },
     {
       "type": "fix",
@@ -730,7 +742,8 @@ registerUnit({
       "answer": [
         "Have you finished using the computer?"
       ],
-      "explain": "*finish* takes the -ing form: **using**."
+      "explain": "*finish* takes the -ing form: **using**.",
+      "explain_id": "*Finish* tidak diikuti *to*. Kegiatan yang selesai dikerjakan pakai bentuk -ing: **using**."
     },
     {
       "type": "fix",
@@ -742,7 +755,8 @@ registerUnit({
         "My brother suggested I buy a new phone.",
         "My brother suggested I should buy a new phone."
       ],
-      "explain": "*suggest* cannot take a person + *to*. Use **that I buy** or *buying*."
+      "explain": "*suggest* cannot take a person + *to*. Use **that I buy** or *buying*.",
+      "explain_id": "\"Menyarankan aku untuk membeli\" tidak bisa disalin langsung ke bahasa Inggris. Setelah *suggested*, pakai **that I buy**, bukan *me to buy*."
     },
     {
       "type": "listen",
@@ -755,7 +769,8 @@ registerUnit({
         "Wants to start eating sugar."
       ],
       "answer": 1,
-      "explain": "*gave up* + the -ing form means the speaker stopped doing it."
+      "explain": "*gave up* + the -ing form means the speaker stopped doing it.",
+      "explain_id": "*Gave up eating sugar* artinya \"berhenti makan gula\". Dia mulai berhenti bulan lalu, jadi sekarang sudah tidak makan gula."
     }
   ],
   "summary": {

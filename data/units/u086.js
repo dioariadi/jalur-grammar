@@ -429,11 +429,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "There's nobody in the office."
+      "say": "There's nobody in the office.",
+      "explain_id": "Artinya: \"Di kantor tidak ada siapa-siapa.\" *Nobody* sudah negatif, jadi di depannya *There's*, bukan *There isn't*."
     },
     {
       "task": "type",
-      "say": "None of my friends came."
+      "say": "None of my friends came.",
+      "explain_id": "Artinya: \"Tidak ada satu pun temanku yang datang.\" *None of* diucapkan menyambung, jadi *of* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -444,7 +446,8 @@ registerUnit({
         "There were no seats.",
         "The seats were dirty."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*We had nowhere to sit* artinya tidak ada tempat untuk duduk. *So we stood* artinya \"jadi kami berdiri\"."
     },
     {
       "task": "mcq",
@@ -455,7 +458,8 @@ registerUnit({
         "a lot",
         "zero"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain_id": "*None* artinya tidak ada sama sekali. Kata *rice* tidak diulang karena sudah ada di pertanyaan."
     },
     {
       "task": "mcq",
@@ -466,7 +470,8 @@ registerUnit({
         "It doesn't matter who: everyone can do it.",
         "Only one person can do it."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Anybody can do it* artinya siapa saja bisa melakukannya. Jangan tertukar dengan *nobody*, yang artinya tidak ada seorang pun."
     }
   ],
   "practice": [
@@ -616,7 +621,8 @@ registerUnit({
         "no"
       ],
       "answer": 1,
-      "explain": "The verb *want* is positive, and you want zero, so use **nothing**."
+      "explain": "The verb *want* is positive, and you want zero, so use **nothing**.",
+      "explain_id": "*I'm not hungry* menunjukkan kamu tidak mau makan apa-apa. Kata kerjanya positif (*want*, tanpa *don't*), jadi \"tidak\"-nya masuk ke **nothing**."
     },
     {
       "type": "mcq",
@@ -628,7 +634,8 @@ registerUnit({
         "Any"
       ],
       "answer": 1,
-      "explain": "There is no noun after it, so say **None**."
+      "explain": "There is no noun after it, so say **None**.",
+      "explain_id": "Jawabannya berdiri sendiri, tanpa *luggage* di belakangnya, jadi pakai **None**. Untuk arti \"tidak ada\", *no* perlu kata benda, misalnya *no luggage*."
     },
     {
       "type": "mcq",
@@ -640,7 +647,8 @@ registerUnit({
         "I can't find nowhere my keys."
       ],
       "answer": 2,
-      "explain": "*Can't* goes with **anywhere**, so there is one negative."
+      "explain": "*Can't* goes with **anywhere**, so there is one negative.",
+      "explain_id": "Satu kata negatif sudah cukup. *Can't* sudah negatif, jadi pasangannya **anywhere**, bukan *nowhere*."
     },
     {
       "type": "gap",
@@ -648,7 +656,8 @@ registerUnit({
       "answer": [
         "no"
       ],
-      "explain": "The word comes before a noun, so say **no** seats."
+      "explain": "The word comes before a noun, so say **no** seats.",
+      "explain_id": "Setelahnya langsung ada kata benda, *seats*, jadi pakai **no**. *None* dipakai sendirian, tanpa kata benda di belakangnya."
     },
     {
       "type": "gap",
@@ -658,7 +667,8 @@ registerUnit({
         "No one",
         "No-one"
       ],
-      "explain": "Zero people know it, so say **Nobody**."
+      "explain": "Zero people know it, so say **Nobody**.",
+      "explain_id": "*It's a secret* menunjukkan tidak ada yang tahu kata sandinya. \"Tidak ada yang\" jadi **Nobody**, dan *knows* tetap positif."
     },
     {
       "type": "gap",
@@ -666,7 +676,8 @@ registerUnit({
       "answer": [
         "any"
       ],
-      "explain": "It does not matter when, so say **any** time."
+      "explain": "It does not matter when, so say **any** time.",
+      "explain_id": "*I'm always awake* artinya aku selalu terjaga, jadi kamu boleh menelepon kapan saja. \"Kapan saja\" itu **any** *time*."
     },
     {
       "type": "fix",
@@ -675,19 +686,20 @@ registerUnit({
         "We didn't have anything to drink.",
         "We had nothing to drink."
       ],
-      "explain": "Use only one negative."
+      "explain": "Use only one negative.",
+      "explain_id": "*Didn't* dan *nothing* sama-sama negatif, padahal bahasa Inggris cukup satu. Jadi *nothing* diganti **anything**."
     },
     {
       "type": "fix",
       "q": "None people came to the meeting.",
       "answer": [
-        "No people came to the meeting.",
         "Nobody came to the meeting.",
-        "No-one came to the meeting.",
         "No one came to the meeting.",
-        "Nobody came to the meeting."
+        "No-one came to the meeting.",
+        "No people came to the meeting."
       ],
-      "explain": "Before a noun, use **no**. You can also say **Nobody**."
+      "explain": "*None* cannot stand before a noun. Say **Nobody came**. *No people came* is also correct.",
+      "explain_id": "*None* tidak bisa langsung diikuti kata benda. Yang paling biasa **Nobody came**. *No people came* juga benar."
     },
     {
       "type": "order",
@@ -701,13 +713,15 @@ registerUnit({
       "answer": [
         "They have nowhere to live."
       ],
-      "explain": "The pattern is *have* with **nowhere to** and a verb."
+      "explain": "The pattern is *have* with **nowhere to** and a verb.",
+      "explain_id": "\"Tidak punya tempat tinggal\" jadi *have* **nowhere** *to live*. *Nowhere* sudah negatif, jadi tidak perlu *don't*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I said nothing to anybody.",
-      "explain": "One negative (*nothing*), then *anybody*."
+      "explain": "One negative (*nothing*), then *anybody*.",
+      "explain_id": "Artinya: \"Aku tidak bilang apa-apa ke siapa pun.\" *Nothing* sudah negatif, makanya setelahnya *anybody*, bukan *nobody*."
     }
   ],
   "summary": {

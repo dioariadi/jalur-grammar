@@ -336,11 +336,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "What are you doing tomorrow evening?"
+      "say": "What are you doing tomorrow evening?",
+      "explain_id": "Artinya: \"Besok malam kamu ada acara apa?\" *What are you* diucapkan cepat dan menyambung, jadi *are* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "The shop closes at nine."
+      "say": "The shop closes at nine.",
+      "explain_id": "Artinya: \"Tokonya tutup jam sembilan.\" Akhiran -s di *closes* menambah satu suku kata: \"klou-ziz\"."
     },
     {
       "task": "mcq",
@@ -352,7 +354,8 @@ registerUnit({
         "Last Friday"
       ],
       "answer": 1,
-      "explain": "*I'm having … on Friday* is an arrangement for this Friday."
+      "explain": "*I'm having … on Friday* is an arrangement for this Friday.",
+      "explain_id": "*I'm having lunch… on Friday* itu janji yang sudah diatur untuk Jumat ini. Kalau tiap Jumat, bentuknya *I have lunch*."
     },
     {
       "task": "mcq",
@@ -364,7 +367,8 @@ registerUnit({
         "We are walking."
       ],
       "answer": 1,
-      "explain": "*The bus leaves* comes from the timetable."
+      "explain": "*The bus leaves* comes from the timetable.",
+      "explain_id": "*The bus leaves in five minutes* artinya busnya berangkat lima menit lagi. *Leaves* tanpa -ing dipakai karena ini jadwal bus."
     }
   ],
   "practice": [
@@ -527,7 +531,8 @@ registerUnit({
         "flying"
       ],
       "answer": 1,
-      "explain": "He booked the ticket, so this is a personal arrangement. Use **is flying**."
+      "explain": "He booked the ticket, so this is a personal arrangement. Use **is flying**.",
+      "explain_id": "Tiketnya sudah dipesan, jadi ini rencana pribadi yang sudah pasti. Untuk itu pakai **is flying**. *Flies* lebih cocok untuk jadwal pesawat."
     },
     {
       "type": "mcq",
@@ -539,7 +544,8 @@ registerUnit({
         "is depart"
       ],
       "answer": 1,
-      "explain": "Trains have a timetable, so use **departs**."
+      "explain": "Trains have a timetable, so use **departs**.",
+      "explain_id": "Jam kereta itu jadwal, jadi pakai bentuk simple (tanpa -ing) walaupun belum terjadi. *The last train* cuma satu, jadi **departs** dengan -s."
     },
     {
       "type": "mcq",
@@ -551,7 +557,8 @@ registerUnit({
         "I will coming"
       ],
       "answer": 1,
-      "explain": "You are about to move, so answer **I'm coming**."
+      "explain": "You are about to move, so answer **I'm coming**.",
+      "explain_id": "Kamu menjawab \"Iya, sebentar, ke situ!\" sambil mulai bergerak. Bahasa Inggrisnya **I'm coming**. *I come* terdengar seperti kebiasaan."
     },
     {
       "type": "gap",
@@ -559,7 +566,8 @@ registerUnit({
       "answer": [
         "does the match begin"
       ],
-      "explain": "The question is about a timetable, so use **does the match begin**."
+      "explain": "The question is about a timetable, so use **does the match begin**.",
+      "explain_id": "Jam pertandingan itu jadwal, jadi pakai bentuk simple. *The match* sama seperti *it*, jadi **does** di depan dan *begin* tanpa -s."
     },
     {
       "type": "gap",
@@ -570,7 +578,8 @@ registerUnit({
         "We're moving",
         "We are moving"
       ],
-      "explain": "*Everything is packed* shows the plan is arranged. Use **are moving**."
+      "explain": "*Everything is packed* shows the plan is arranged. Use **are moving**.",
+      "explain_id": "*Everything is packed* artinya barang sudah dikemas semua, jadi pindahannya sudah diatur. Pakai **are moving**, disingkat *we're moving*."
     },
     {
       "type": "gap",
@@ -583,7 +592,8 @@ registerUnit({
         "isn't opening",
         "is not opening"
       ],
-      "explain": "This is an official schedule, so use **doesn't open**. *isn't opening* is also possible."
+      "explain": "This is an official schedule, so use **doesn't open**. *isn't opening* is also possible.",
+      "explain_id": "Hari buka dan libur sekolah sudah ada jadwal resminya, jadi pakai bentuk simple: **doesn't open**. *Isn't opening* juga bisa dipakai di sini."
     },
     {
       "type": "order",
@@ -598,7 +608,8 @@ registerUnit({
       "answer": [
         "What are you doing this weekend?"
       ],
-      "explain": "The question asks about arrangements, so use **are you doing**."
+      "explain": "The question asks about arrangements, so use **are you doing**.",
+      "explain_id": "Yang ditanyakan rencana akhir pekan, jadi pakai bentuk -ing. Dalam pertanyaan, **are** maju ke depan *you*."
     },
     {
       "type": "fix",
@@ -607,7 +618,8 @@ registerUnit({
         "I'm playing tennis with Dani tomorrow at five.",
         "I am playing tennis with Dani tomorrow at five."
       ],
-      "explain": "Tennis with a friend is an arrangement, so use **I'm playing**."
+      "explain": "Tennis with a friend is an arrangement, so use **I'm playing**.",
+      "explain_id": "Main tenis dengan Dani itu janji berdua, bukan jadwal resmi. Jadi untuk besok pun pakai **I'm playing**."
     },
     {
       "type": "listen",
@@ -620,13 +632,15 @@ registerUnit({
         "Both parts."
       ],
       "answer": 1,
-      "explain": "*The clinic closes* is a timetable in the present simple. *I'm seeing* is an arrangement."
+      "explain": "*The clinic closes* is a timetable in the present simple. *I'm seeing* is an arrangement.",
+      "explain_id": "*The clinic closes at twelve* artinya kliniknya tutup jam dua belas, dan itu jadwal tetap. *I'm seeing the doctor* itu janji pribadi."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Are you coming to the party on Friday?",
-      "explain": "The question asks about a plan, so use **are you coming**."
+      "explain": "The question asks about a plan, so use **are you coming**.",
+      "explain_id": "Artinya: \"Jumat nanti kamu datang ke pesta?\" *Are you* diucapkan cepat. *To the* juga lemah dan gampang terlewat."
     }
   ],
   "summary": {

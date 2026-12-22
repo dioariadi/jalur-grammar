@@ -339,11 +339,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It might rain this afternoon."
+      "say": "It might rain this afternoon.",
+      "explain_id": "Artinya: \"Sore ini mungkin hujan.\" *Might* langsung disambung *rain*, dan bunyi t-nya hampir tidak terdengar."
     },
     {
       "task": "type",
-      "say": "We might as well walk home."
+      "say": "We might as well walk home.",
+      "explain_id": "Artinya: \"Ya sudah, kita jalan kaki pulang saja.\" *Might as well* diucapkan menyambung, kira-kira \"maitezwel\"."
     },
     {
       "task": "mcq",
@@ -352,10 +354,11 @@ registerUnit({
       "options": [
         "Yes, it is decided.",
         "No, it is only possible.",
-        "He moved last year."
+        "The speaker moved last year."
       ],
       "answer": 1,
-      "explain": "*Might be moving* is a possible plan, not a certain one."
+      "explain": "*Might be moving* is a possible plan, not a certain one.",
+      "explain_id": "*I might be moving to Bali* artinya \"Aku mungkin pindah ke Bali\". *Might* menandakan rencananya belum pasti."
     },
     {
       "task": "mcq",
@@ -367,7 +370,8 @@ registerUnit({
         "The train is cancelled forever."
       ],
       "answer": 1,
-      "explain": "*Might as well* means there is no better choice."
+      "explain": "*Might as well* means there is no better choice.",
+      "explain_id": "*We might as well get a taxi* artinya \"ya sudah, naik taksi saja\". Keretanya baru ada dua jam lagi, jadi tidak ada pilihan yang lebih baik."
     }
   ],
   "practice": [
@@ -381,7 +385,7 @@ registerUnit({
       ],
       "answer": 0,
       "explain": "*I haven't decided* tells you to use **might**.",
-      "explain_id": "Dia belum memutuskan, jadi pakai *might*."
+      "explain_id": "Aku belum memutuskan, jadi pakai *might*."
     },
     {
       "type": "mcq",
@@ -434,8 +438,8 @@ registerUnit({
         "may be having",
         "I may be having"
       ],
-      "explain": "Perhaps you will be in the middle of dinner then, so use **might be having**.",
-      "explain_id": "Mungkin saat itu kamu sedang makan malam, jadi pakai *might be having*."
+      "explain": "Perhaps I will be in the middle of dinner then, so use **might be having**.",
+      "explain_id": "Mungkin saat itu aku sedang makan malam, jadi pakai *might be having*."
     },
     {
       "type": "gap",
@@ -538,7 +542,8 @@ registerUnit({
         "might to rain"
       ],
       "answer": 0,
-      "explain": "*Might* takes the base verb, so use **might rain**."
+      "explain": "*Might* takes the base verb, so use **might rain**.",
+      "explain_id": "Awannya gelap, jadi mungkin nanti hujan. Setelah *might*, kata kerjanya polos, tanpa -s, -ing, atau *to*: **might rain**."
     },
     {
       "type": "mcq",
@@ -550,7 +555,8 @@ registerUnit({
         "must"
       ],
       "answer": 1,
-      "explain": "The tickets are not cheaper, so it is imaginary. Use **might**."
+      "explain": "The tickets are not cheaper, so it is imaginary. Use **might**.",
+      "explain_id": "*If the tickets were cheaper* cuma pengandaian, karena tiketnya sebenarnya mahal. Untuk \"mungkin\" dalam pengandaian, pakai **might**, bukan *may*."
     },
     {
       "type": "mcq",
@@ -562,7 +568,8 @@ registerUnit({
         "must have"
       ],
       "answer": 0,
-      "explain": "He is an hour late, so there is no reason to wait. Use **might as well**."
+      "explain": "He is an hour late, so there is no reason to wait. Use **might as well**.",
+      "explain_id": "Rudi sudah telat satu jam, jadi percuma ditunggu. \"Ya sudah, mulai saja\" dalam bahasa Inggris adalah **might as well**."
     },
     {
       "type": "gap",
@@ -573,7 +580,8 @@ registerUnit({
         "might change",
         "I might change"
       ],
-      "explain": "*I'm not sure* shows a possible future, so use **may change**."
+      "explain": "*I'm not sure* shows a possible future, so use **may change**.",
+      "explain_id": "*I'm not sure* menunjukkan rencananya belum pasti. Setelah *may*, pakai kata kerja dasar tanpa *to*: **may change**."
     },
     {
       "type": "gap",
@@ -584,7 +592,8 @@ registerUnit({
         "may be lying",
         "We may be lying"
       ],
-      "explain": "Perhaps you will be in the middle of an action then, so use **might be lying**."
+      "explain": "Perhaps we will be in the middle of an action then, so use **might be lying**.",
+      "explain_id": "*This time next week* menunjuk satu saat nanti, ketika kami mungkin sedang berbaring. Pakai **might be lying**. Ejaannya *lying*, bukan *lieing*."
     },
     {
       "type": "gap",
@@ -595,7 +604,8 @@ registerUnit({
         "might not be",
         "There might not be"
       ],
-      "explain": "Perhaps there will not be time, so use **may not be**."
+      "explain": "Perhaps there will not be time, so use **may not be**.",
+      "explain_id": "Rapatnya lama, jadi mungkin tidak ada waktu untuk tanya jawab. *Not* ada di antara *may* dan *be*: **may not be**."
     },
     {
       "type": "order",
@@ -610,7 +620,8 @@ registerUnit({
       "answer": [
         "You might as well ask her."
       ],
-      "explain": "Use *might as well* and the base verb."
+      "explain": "Use *might as well* and the base verb.",
+      "explain_id": "Kalimat ini artinya \"Mending tanya dia saja sekalian.\" *Might as well* tidak dipisah, lalu langsung kata kerja dasar *ask*."
     },
     {
       "type": "fix",
@@ -621,13 +632,15 @@ registerUnit({
         "Maybe she'll come with us tomorrow.",
         "Maybe she will come with us tomorrow."
       ],
-      "explain": "Use *might come* or *may come*. You can also say *maybe* with *will come*."
+      "explain": "Use *might come* or *may come*. You can also say *maybe* with *will come*.",
+      "explain_id": "Kata kerja setelah *she* tidak boleh polos begitu saja. Dengan *might*, barulah bentuk dasarnya benar: **might come**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She may not come tomorrow.",
-      "explain": "*May not come* means perhaps she will not come."
+      "explain": "*May not come* means perhaps she will not come.",
+      "explain_id": "Artinya: \"Mungkin besok dia tidak datang.\" *May not* selalu dua kata dan *not*-nya terdengar jelas."
     },
     {
       "type": "mcq",
@@ -639,7 +652,8 @@ registerUnit({
         "If I live by the sea, I might went surfing."
       ],
       "answer": 1,
-      "explain": "The situation is imaginary, so use *if* + the past, then **might** + the base verb."
+      "explain": "The situation is imaginary, so use *if* + the past, then **might** + the base verb.",
+      "explain_id": "*If I lived by the sea* cuma khayalan, jadi pasangannya **might** + kata kerja dasar *go*. *May* tidak dipakai untuk pengandaian seperti ini."
     }
   ],
   "summary": {

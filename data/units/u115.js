@@ -314,11 +314,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "You can't go in unless you have a ticket."
+      "say": "You can't go in unless you have a ticket.",
+      "explain_id": "Artinya: kamu tidak boleh masuk kecuali punya tiket. *Can't* diucapkan lebih kuat dan jelas daripada *can*, yang biasanya pendek."
     },
     {
       "task": "type",
-      "say": "You can stay as long as you keep quiet."
+      "say": "You can stay as long as you keep quiet.",
+      "explain_id": "Artinya: kamu boleh tetap di sini asal tidak berisik. *As long as* diucapkan cepat dan menyambung, dan artinya di sini \"asal\"."
     },
     {
       "task": "mcq",
@@ -330,7 +332,8 @@ registerUnit({
         "Don't use the phone."
       ],
       "answer": 0,
-      "explain": "*As long as* comes before the condition you must keep."
+      "explain": "*As long as* comes before the condition you must keep.",
+      "explain_id": "*As long as you don't call abroad* artinya asal kamu tidak menelepon ke luar negeri. Syaratnya ada sesudah *as long as*."
     },
     {
       "task": "mcq",
@@ -342,7 +345,8 @@ registerUnit({
         "Never"
       ],
       "answer": 0,
-      "explain": "*Unless* means \"except if they have to work\"."
+      "explain": "*Unless* means \"except if they have to work\".",
+      "explain_id": "*Unless I have to work* artinya kecuali aku harus kerja. Cuma itu yang bikin dia tidak datang."
     }
   ],
   "practice": [
@@ -601,7 +605,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "I won't call you unless there's a problem.",
-      "explain": "*Unless* means \"except if\"."
+      "explain": "*Unless* means \"except if\".",
+      "explain_id": "Artinya: aku tidak akan meneleponmu kecuali ada masalah. *Won't* bunyinya mirip *want*, tapi *want* butuh *to* sebelum kata kerja."
     },
     {
       "type": "listen",
@@ -614,7 +619,8 @@ registerUnit({
         "Leave now"
       ],
       "answer": 0,
-      "explain": "*Provided* means \"on condition that\"."
+      "explain": "*Provided* means \"on condition that\".",
+      "explain_id": "*Provided you finish your work* artinya asal pekerjaanmu selesai. Sesudah *provided* ada syaratnya. Kalau sudah dipenuhi, kamu boleh pulang cepat."
     }
   ],
   "summary": {

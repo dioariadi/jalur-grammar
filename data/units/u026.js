@@ -394,11 +394,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I can't hear you very well."
+      "say": "I can't hear you very well.",
+      "explain_id": "Artinya: Suaramu kurang jelas terdengar. Bunyi \"t\" di *can't* hampir hilang, tapi vokalnya lebih panjang dan jelas daripada *can*."
     },
     {
       "task": "type",
-      "say": "Will you be able to help me?"
+      "say": "Will you be able to help me?",
+      "explain_id": "Artinya: Nanti kamu bisa bantu aku? *Able to* diucapkan menyambung, jadi *to*-nya pendek sekali."
     },
     {
       "task": "mcq",
@@ -410,7 +412,8 @@ registerUnit({
         "They didn't go."
       ],
       "answer": 0,
-      "explain": "*managed to* means the person succeeded."
+      "explain": "*managed to* means the person succeeded.",
+      "explain_id": "*Managed to get there on time* artinya akhirnya berhasil sampai tepat waktu, walaupun macetnya parah."
     },
     {
       "task": "mcq",
@@ -422,7 +425,8 @@ registerUnit({
         "Permission now"
       ],
       "answer": 0,
-      "explain": "*could* is used here for a general ability in the past."
+      "explain": "*could* is used here for a general ability in the past.",
+      "explain_id": "*Could speak four languages* artinya dulu bisa bicara empat bahasa. Ini kemampuan umum, bukan satu kejadian tertentu."
     }
   ],
   "practice": [
@@ -578,7 +582,8 @@ registerUnit({
         "She cans sing well."
       ],
       "answer": 1,
-      "explain": "Use can + the base verb: **can sing**."
+      "explain": "Use can + the base verb: **can sing**.",
+      "explain_id": "Setelah *can* langsung kata kerja dasar, tanpa *to* dan tanpa -s, walaupun subjeknya *she*. Jadi **can sing**."
     },
     {
       "type": "mcq",
@@ -590,7 +595,8 @@ registerUnit({
         "manage"
       ],
       "answer": 2,
-      "explain": "This is one success in one situation, so use **managed to**."
+      "explain": "This is one success in one situation, so use **managed to**.",
+      "explain_id": "Mobilnya mogok, tapi Ayah berhasil memperbaikinya kali itu. Untuk satu keberhasilan seperti ini pakai **managed to**, bukan *could*."
     },
     {
       "type": "mcq",
@@ -602,7 +608,8 @@ registerUnit({
         "can"
       ],
       "answer": 0,
-      "explain": "This is a general ability in the past, so use **could**."
+      "explain": "This is a general ability in the past, so use **could**.",
+      "explain_id": "*When I was young* menunjukkan kemampuan umum di masa lalu, jadi pakai **could**. *Managed to* untuk satu keberhasilan tertentu."
     },
     {
       "type": "gap",
@@ -613,7 +620,8 @@ registerUnit({
         "I won't be able to help",
         "I will not be able to help"
       ],
-      "explain": "This is the future negative, so use **won't be able to help**."
+      "explain": "This is the future negative, so use **won't be able to help**.",
+      "explain_id": "*Tomorrow* menunjukkan masa depan, dan *can* tidak punya bentuk dengan *will*. Jadi \"tidak akan bisa\" itu **won't be able to help**."
     },
     {
       "type": "gap",
@@ -624,7 +632,8 @@ registerUnit({
         "Ani hasn't been able to find",
         "Ani has not been able to find"
       ],
-      "explain": "*yet* needs the present perfect: **hasn't been able to find**."
+      "explain": "*yet* needs the present perfect: **hasn't been able to find**.",
+      "explain_id": "*Yet* menunjukkan \"sampai sekarang belum bisa\", jadi pakai *has* + V3 (kata kerja bentuk ketiga). *Be* menjadi *been*: **hasn't been able to find**."
     },
     {
       "type": "gap",
@@ -635,7 +644,8 @@ registerUnit({
         "I couldn't find",
         "I could not find"
       ],
-      "explain": "The sentence is negative and about one situation. **couldn't** is fine."
+      "explain": "The sentence is negative and about one situation. **couldn't** is fine.",
+      "explain_id": "*But* menunjukkan kuncinya tidak ketemu. Kalau negatif, *could* boleh dipakai untuk satu kejadian, jadi **couldn't find**."
     },
     {
       "type": "order",
@@ -651,7 +661,8 @@ registerUnit({
         "She might be able to come.",
         "Might she be able to come?"
       ],
-      "explain": "After the modal **might**, use be able to."
+      "explain": "After the modal **might**, use be able to.",
+      "explain_id": "*Might* tidak bisa langsung diikuti *can*. \"Mungkin bisa\" jadi **might be able to**, lalu kata kerja dasar *come*."
     },
     {
       "type": "fix",
@@ -660,13 +671,15 @@ registerUnit({
         "It was very windy, but we were able to put up the tent.",
         "It was very windy, but we managed to put up the tent."
       ],
-      "explain": "This is one success, so use **were able to** or *managed to*."
+      "explain": "This is one success, so use **were able to** or *managed to*.",
+      "explain_id": "Tendanya berhasil berdiri pada satu kejadian itu, jadi pakai **were able to** atau *managed to*. *Could* untuk kemampuan umum."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I could smell coffee in the kitchen.",
-      "explain": "*smell* is a sense verb in the past, so use *could*."
+      "explain": "*smell* is a sense verb in the past, so use *could*.",
+      "explain_id": "Artinya: Tercium bau kopi di dapur. Di *could smell*, bunyi \"d\" hampir tidak terdengar, dan huruf \"l\" di *could* memang tidak dibaca."
     },
     {
       "type": "listen",
@@ -679,7 +692,8 @@ registerUnit({
         "She will call her mum this week."
       ],
       "answer": 1,
-      "explain": "*haven't been able to* means it was not possible until now."
+      "explain": "*haven't been able to* means it was not possible until now.",
+      "explain_id": "*Haven't been able to call* artinya belum sempat atau belum bisa menelepon. Jadi minggu ini ibunya belum ditelepon."
     }
   ],
   "summary": {

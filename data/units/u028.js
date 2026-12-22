@@ -350,15 +350,18 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "You must be very tired."
+      "say": "You must be very tired.",
+      "explain_id": "Artinya: \"Kamu pasti capek sekali.\" Bunyi t di *must* hampir hilang sebelum *be*, jadi terdengar seperti \"mas bi\"."
     },
     {
       "task": "type",
-      "say": "She can't have seen me."
+      "say": "She can't have seen me.",
+      "explain_id": "Artinya: \"Dia pasti tidak melihatku tadi.\" *Have* di tengah diucapkan sangat lemah, mirip \"ev\"."
     },
     {
       "task": "type",
-      "say": "They must have gone home."
+      "say": "They must have gone home.",
+      "explain_id": "Artinya: \"Mereka pasti sudah pulang.\" *Must have* sering terdengar seperti \"mastev\", padahal itu dua kata."
     },
     {
       "task": "mcq",
@@ -370,7 +373,8 @@ registerUnit({
         "He has to go to the office."
       ],
       "answer": 1,
-      "explain": "*Can't be* means the speaker is sure it is not true."
+      "explain": "*Can't be* means the speaker is sure it is not true.",
+      "explain_id": "*He can't be at the office* artinya \"Dia tidak mungkin di kantor\". Alasannya jelas: laptopnya ada di sini."
     },
     {
       "task": "mcq",
@@ -382,7 +386,8 @@ registerUnit({
         "I'm almost sure it rained last night."
       ],
       "answer": 2,
-      "explain": "*Must have rained* is a conclusion about the past from a clue now."
+      "explain": "*Must have rained* is a conclusion about the past from a clue now.",
+      "explain_id": "*It must have rained last night* artinya \"Pasti semalam hujan\". Dia menyimpulkan itu dari jalan yang basah."
     }
   ],
   "practice": [
@@ -543,7 +548,8 @@ registerUnit({
         "might to be"
       ],
       "answer": 0,
-      "explain": "The lights are off and the door is locked, so use **must be**."
+      "explain": "The lights are off and the door is locked, so use **must be**.",
+      "explain_id": "Lampunya mati dan pintunya terkunci, jadi kesimpulannya \"pasti tutup\". Pakai **must be**, karena *closed* di sini menjelaskan keadaan."
     },
     {
       "type": "mcq",
@@ -555,7 +561,8 @@ registerUnit({
         "mustn't"
       ],
       "answer": 1,
-      "explain": "We only ordered two drinks, so the bill is impossible. Use **can't be**."
+      "explain": "We only ordered two drinks, so the bill is impossible. Use **can't be**.",
+      "explain_id": "Pesannya cuma dua minuman, jadi tagihannya tidak mungkin benar. \"Tidak mungkin\" adalah **can't be**. *Mustn't* artinya dilarang."
     },
     {
       "type": "mcq",
@@ -567,7 +574,8 @@ registerUnit({
         "must studied"
       ],
       "answer": 1,
-      "explain": "She studied before the test, so use **must have studied**."
+      "explain": "She studied before the test, so use **must have studied**.",
+      "explain_id": "Nilainya 100, jadi dia pasti belajar keras sebelum tesnya. Untuk kesimpulan tentang masa lalu, pakai **must have studied**."
     },
     {
       "type": "gap",
@@ -576,7 +584,8 @@ registerUnit({
         "must be",
         "You must be"
       ],
-      "explain": "You have not eaten all day, so you conclude something about now: **must be**."
+      "explain": "You have not eaten all day, so you conclude something about now: **must be**.",
+      "explain_id": "Belum makan seharian, jadi kamu menyimpulkan keadaannya sekarang: \"pasti lapar\". Setelah *must* pakai kata kerja dasar, **must be**."
     },
     {
       "type": "gap",
@@ -587,7 +596,8 @@ registerUnit({
         "Dad must have taken",
         "Dad must've taken"
       ],
-      "explain": "The car went in the past, so use **must have taken**."
+      "explain": "The car went in the past, so use **must have taken**.",
+      "explain_id": "Mobilnya sudah tidak ada, berarti Ayah membawanya tadi. Kesimpulan tentang masa lalu memakai *must have* + V3, jadi **must have taken**."
     },
     {
       "type": "gap",
@@ -599,7 +609,8 @@ registerUnit({
         "She can't have read",
         "She couldn't have read"
       ],
-      "explain": "She answered too fast, so reading it all was impossible. Use **can't have read**."
+      "explain": "She answered too fast, so reading it all was impossible. Use **can't have read**.",
+      "explain_id": "Jawabannya terlalu cepat, jadi tidak mungkin suratnya dibaca semua. Pakai **can't have read**. Ejaan V3 dari *read* tetap sama."
     },
     {
       "type": "order",
@@ -614,7 +625,8 @@ registerUnit({
         "They must be waiting outside.",
         "Must they be waiting outside?"
       ],
-      "explain": "Use *must be* and the -ing form for an action in progress now."
+      "explain": "Use *must be* and the -ing form for an action in progress now.",
+      "explain_id": "Kalimat ini artinya \"Mereka pasti sedang menunggu di luar.\" Kata \"sedang\" ada di *be waiting*, dan *must* berdiri di depannya."
     },
     {
       "type": "fix",
@@ -623,7 +635,8 @@ registerUnit({
         "He can't hear us. The music is too loud.",
         "He can't hear us."
       ],
-      "explain": "Use *can't* and the base verb **hear**. Do not put *be* before a normal verb."
+      "explain": "Use *can't* and the base verb **hear**. Do not put *be* before a normal verb.",
+      "explain_id": "*Hear* sudah kata kerja, jadi tidak perlu *be*. Setelah *can't*, langsung pakai kata kerja dasar: **can't hear**."
     },
     {
       "type": "listen",
@@ -636,7 +649,8 @@ registerUnit({
         "You might have dropped it on the way."
       ],
       "answer": 1,
-      "explain": "*Must have dropped* means I am sure you dropped it in the past."
+      "explain": "*Must have dropped* means I am sure you dropped it in the past.",
+      "explain_id": "*Must have dropped* artinya \"pasti jatuh tadi\", sedangkan *might* cuma \"mungkin\". Bunyi *have* di tengah lemah sekali, jadi *must have* mirip \"mastev\"."
     },
     {
       "type": "mcq",
@@ -648,7 +662,8 @@ registerUnit({
         "She must not to be at home."
       ],
       "answer": 1,
-      "explain": "The house is dark, so she cannot be home. Use **can't be**."
+      "explain": "The house is dark, so she cannot be home. Use **can't be**.",
+      "explain_id": "Rumahnya gelap, jadi tidak mungkin dia di rumah. Pakai **can't be** tanpa *to*. *Mustn't* artinya \"tidak boleh\", bukan \"tidak mungkin\"."
     }
   ],
   "summary": {

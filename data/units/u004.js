@@ -366,23 +366,26 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I don't remember her name."
+      "say": "I don't remember her name.",
+      "explain_id": "Artinya: \"Aku tidak ingat namanya.\" *Her* sering kehilangan bunyi *h*, jadi *remember her* terdengar menyambung."
     },
     {
       "task": "type",
-      "say": "You're being very quiet today."
+      "say": "You're being very quiet today.",
+      "explain_id": "Artinya: \"Kamu diam sekali hari ini.\" Dengarkan *being* sesudah *You're*. Kata itu menandakan sikapnya cuma hari ini."
     },
     {
       "task": "mcq",
       "say": "I'm thinking of selling my motorbike.",
       "q": "What does the speaker mean?",
       "options": [
-        "He thinks his motorbike is bad.",
-        "He is considering selling it.",
-        "He sold it yesterday."
+        "The speaker's motorbike is bad.",
+        "The speaker is considering selling it.",
+        "The speaker sold it yesterday."
       ],
       "answer": 1,
-      "explain": "*I'm thinking of …* means the speaker is considering it."
+      "explain": "*I'm thinking of …* means the speaker is considering it.",
+      "explain_id": "*I'm thinking of selling* artinya sedang menimbang-nimbang untuk menjual. Belum dijual, dan ini juga bukan pendapat soal motornya."
     },
     {
       "task": "mcq",
@@ -393,7 +396,8 @@ registerUnit({
         "Are you hearing that noise?",
         "Can you hear that voice?"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Audio dimulai dengan *Can you hear*, dan kata terakhirnya *noise* (suara berisik). *Voice* artinya suara orang, dan bunyi awalnya \"v\"."
     }
   ],
   "practice": [
@@ -560,7 +564,8 @@ registerUnit({
         "doesn't remember"
       ],
       "answer": 1,
-      "explain": "The verb *remember* is a state verb, so use **don't remember**."
+      "explain": "The verb *remember* is a state verb, so use **don't remember**.",
+      "explain_id": "\"Ingat\" itu keadaan di kepala, bukan kegiatan. *Remember* termasuk state verb (kata kerja keadaan), jadi tanpa -ing: **don't remember**."
     },
     {
       "type": "mcq",
@@ -572,7 +577,8 @@ registerUnit({
         "thinking"
       ],
       "answer": 2,
-      "explain": "*Be quiet* tells you the mind is working now, so use **am thinking**."
+      "explain": "*Be quiet* tells you the mind is working now, so use **am thinking**.",
+      "explain_id": "Aku minta tenang karena sedang berpikir sekarang. *Think* di sini kegiatan, bukan pendapat, jadi pakai **am thinking**."
     },
     {
       "type": "mcq",
@@ -584,7 +590,8 @@ registerUnit({
         "be"
       ],
       "answer": 1,
-      "explain": "She is usually serious, so this behaviour is not normal. Use **is being**."
+      "explain": "She is usually serious, so this behaviour is not normal. Use **is being**.",
+      "explain_id": "Biasanya dia serius, jadi konyolnya cuma hari ini. Untuk sikap sementara, pakai **is being**. *Is silly* berarti memang sifatnya begitu."
     },
     {
       "type": "gap",
@@ -593,7 +600,8 @@ registerUnit({
         "consists",
         "The team consists"
       ],
-      "explain": "The verb *consist* is a state verb, so use **consists**."
+      "explain": "The verb *consist* is a state verb, so use **consists**.",
+      "explain_id": "*Consist of* artinya terdiri dari, dan itu keadaan, bukan kegiatan. *The team* di sini dihitung satu, jadi **consists** tanpa -ing."
     },
     {
       "type": "gap",
@@ -602,7 +610,8 @@ registerUnit({
         "prefer",
         "I prefer"
       ],
-      "explain": "The verb *prefer* is a state verb, so use the simple form."
+      "explain": "The verb *prefer* is a state verb, so use the simple form.",
+      "explain_id": "*Prefer* artinya lebih suka. Rasa suka itu keadaan, jadi tidak pakai -ing walaupun aku memilihnya sekarang. Cukup **prefer**."
     },
     {
       "type": "gap",
@@ -611,7 +620,8 @@ registerUnit({
         "smells",
         "Something smells"
       ],
-      "explain": "Here *smell* says what reaches your nose, so use **smells**."
+      "explain": "Here *smell* says what reaches your nose, so use **smells**.",
+      "explain_id": "\"Baunya enak\" itu keadaan, bukan kegiatan mencium, jadi tanpa -ing. *Something* dihitung tunggal, jadi pakai **smells**."
     },
     {
       "type": "order",
@@ -627,7 +637,8 @@ registerUnit({
       "answer": [
         "Do you know what this word means?"
       ],
-      "explain": "The verb *know* is a state verb, so the question is **Do you know**."
+      "explain": "The verb *know* is a state verb, so the question is **Do you know**.",
+      "explain_id": "Pertanyaannya cuma di depan: **Do you know**. Bagian sesudah *what* pakai urutan biasa, *this word means*, tanpa *does*."
     },
     {
       "type": "fix",
@@ -635,7 +646,8 @@ registerUnit({
       "answer": [
         "Do you like your new job?"
       ],
-      "explain": "The verb *like* is a state verb, so the question is **Do you like**."
+      "explain": "The verb *like* is a state verb, so the question is **Do you like**.",
+      "explain_id": "*Like* artinya suka, dan itu perasaan, bukan kegiatan. Jadi pertanyaannya pakai **Do you like**, bukan *are* dan -ing."
     },
     {
       "type": "listen",
@@ -648,13 +660,15 @@ registerUnit({
         "Quiet"
       ],
       "answer": 0,
-      "explain": "*is usually friendly* tells you his character. *is being difficult* is his behaviour this week."
+      "explain": "*is usually friendly* tells you his character. *is being difficult* is his behaviour this week.",
+      "explain_id": "Pertanyaannya soal biasanya, dan audionya bilang *is usually friendly*, artinya biasanya ramah. *Being very difficult* cuma untuk *this week*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I think this is the wrong address.",
-      "explain": "*I think* gives an opinion, so use the simple form."
+      "explain": "*I think* gives an opinion, so use the simple form.",
+      "explain_id": "Artinya: \"Sepertinya alamat ini salah.\" Bunyi *think* dan *this* beda: *th* di *think* tidak bergetar, sedangkan di *this* bergetar."
     }
   ],
   "summary": {

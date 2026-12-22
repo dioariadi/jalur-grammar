@@ -407,11 +407,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Both of my sisters live in Bali."
+      "say": "Both of my sisters live in Bali.",
+      "explain_id": "Artinya: \"Kedua saudara perempuanku tinggal di Bali.\" Akhiran -s di *sisters* menunjukkan orangnya lebih dari satu."
     },
     {
       "task": "type",
-      "say": "Neither answer is correct."
+      "say": "Neither answer is correct.",
+      "explain_id": "Artinya: \"Dua jawaban itu salah semua.\" Setelah *neither*, kata bendanya tunggal, jadi kamu mendengar *answer is*, tanpa -s."
     },
     {
       "task": "mcq",
@@ -423,7 +425,8 @@ registerUnit({
         "Tea or coffee, it doesn't matter"
       ],
       "answer": 2,
-      "explain": "*Either* means one or the other, and it does not matter which."
+      "explain": "*Either* means one or the other, and it does not matter which.",
+      "explain_id": "*Either* artinya salah satu, yang mana saja. *I don't mind* menegaskan bahwa dia tidak keberatan dikasih teh atau kopi."
     },
     {
       "task": "mcq",
@@ -436,7 +439,8 @@ registerUnit({
         "Neither of them"
       ],
       "answer": 3,
-      "explain": "*Neither … nor* means not Dani and not Sari."
+      "explain": "*Neither … nor* means not Dani and not Sari.",
+      "explain_id": "*Neither Dani nor Sari* artinya Dani tidak punya, Sari juga tidak. Kalimatnya pakai *has* yang positif, tapi maknanya negatif."
     },
     {
       "task": "mcq",
@@ -448,7 +452,8 @@ registerUnit({
         "Because the shops were closed"
       ],
       "answer": 0,
-      "explain": "There were more than two shops, so the speaker says **none**."
+      "explain": "There were more than two shops, so the speaker says **none**.",
+      "explain_id": "Tokonya ada lima (*five shops*). *Neither* cuma untuk dua, jadi untuk tiga ke atas dipakai *none*."
     }
   ],
   "practice": [
@@ -609,7 +614,8 @@ registerUnit({
         "All"
       ],
       "answer": 2,
-      "explain": "The speaker likes the two T-shirts, so use **Both**."
+      "explain": "The speaker likes the two T-shirts, so use **Both**.",
+      "explain_id": "*They're both great* artinya dua kaus itu bagus. Dia suka semuanya, jadi **Both**. *All* baru dipakai kalau jumlahnya lebih dari dua."
     },
     {
       "type": "mcq",
@@ -621,7 +627,8 @@ registerUnit({
         "All"
       ],
       "answer": 1,
-      "explain": "One of the two days is fine, so use **Either** + a singular noun."
+      "explain": "One of the two days is fine, so use **Either** + a singular noun.",
+      "explain_id": "Hari Jumat boleh, Sabtu juga boleh, pilih salah satu. Itu arti **Either**. *Both* tidak cocok karena sesudahnya harus jamak, *days*."
     },
     {
       "type": "mcq",
@@ -633,7 +640,8 @@ registerUnit({
         "Neither of phones is working."
       ],
       "answer": 1,
-      "explain": "*Neither* takes a singular noun and a singular verb."
+      "explain": "*Neither* takes a singular noun and a singular verb.",
+      "explain_id": "*Neither* artinya \"dua-duanya tidak\". Kata benda dan kata kerja sesudahnya tunggal, jadi *phone* **is**, bukan *phones* atau *are*."
     },
     {
       "type": "mcq",
@@ -645,7 +653,8 @@ registerUnit({
         "both"
       ],
       "answer": 1,
-      "explain": "There are ten companies, more than two, so use **none**."
+      "explain": "There are ten companies, more than two, so use **none**.",
+      "explain_id": "Perusahaannya ada sepuluh. *Neither* cuma untuk dua, jadi untuk \"tidak satu pun\" dari sepuluh, pakai **none**."
     },
     {
       "type": "gap",
@@ -653,7 +662,8 @@ registerUnit({
       "answer": [
         "Both"
       ],
-      "explain": "The speaker likes the two jackets, so use **Both**."
+      "explain": "The speaker likes the two jackets, so use **Both**.",
+      "explain_id": "Dia bingung memilih karena dua jaket itu sama-sama cocok. \"Dua-duanya\" jadi **Both** *of these jackets*."
     },
     {
       "type": "gap",
@@ -661,7 +671,8 @@ registerUnit({
       "answer": [
         "both"
       ],
-      "explain": "The film was two things together, so use **both** funny *and* sad."
+      "explain": "The film was two things together, so use **both** funny *and* sad.",
+      "explain_id": "Filmnya lucu dan sedih sekaligus, makanya dia tertawa dan menangis. Pasangannya **both** ... *and*."
     },
     {
       "type": "order",
@@ -676,7 +687,8 @@ registerUnit({
       "answer": [
         "Neither Sari nor I eat meat."
       ],
-      "explain": "Use **Neither** X *nor* Y, with a positive verb."
+      "explain": "Use **Neither** X *nor* Y, with a positive verb.",
+      "explain_id": "\"Sari dan aku sama-sama tidak makan daging.\" *Neither* berpasangan dengan **nor**. Maknanya sudah negatif, jadi *eat* tidak perlu *don't*."
     },
     {
       "type": "fix",
@@ -686,7 +698,8 @@ registerUnit({
         "Both the hotels have a pool.",
         "Both of the hotels have a pool."
       ],
-      "explain": "*The* never comes before *both*, so drop it."
+      "explain": "*The* never comes before *both*, so drop it.",
+      "explain_id": "*The* tidak ditaruh di depan *both*. Cukup **Both hotels**, atau *both the hotels* kalau mau tetap pakai *the*."
     },
     {
       "type": "fix",
@@ -695,7 +708,8 @@ registerUnit({
         "Either you study, or you fail.",
         "Either you study or you fail."
       ],
-      "explain": "The pair is *either … or*, not *either … either*."
+      "explain": "The pair is *either … or*, not *either … either*.",
+      "explain_id": "*Either* cuma muncul sekali, di pilihan pertama. Pilihan kedua dibuka dengan **or**: kamu belajar, atau kamu gagal."
     },
     {
       "type": "listen",
@@ -708,7 +722,8 @@ registerUnit({
         "Neither hotel is good."
       ],
       "answer": 1,
-      "explain": "*Either hotel* means one or the other, and it does not matter which."
+      "explain": "*Either hotel* means one or the other, and it does not matter which.",
+      "explain_id": "*Either hotel* artinya hotel yang mana saja boleh. *Both* memang terdengar juga, tapi itu cuma alasannya: dua-duanya dekat pantai."
     }
   ],
   "summary": {

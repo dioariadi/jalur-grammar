@@ -332,11 +332,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The package hasn't arrived yet."
+      "say": "The package hasn't arrived yet.",
+      "explain_id": "Artinya: paketnya belum sampai. Bunyi /t/ di *hasn't* pelan, tapi *yet* di akhir jadi petunjuk bahwa artinya \"belum\"."
     },
     {
       "task": "type",
-      "say": "Are you still living in Bogor?"
+      "say": "Are you still living in Bogor?",
+      "explain_id": "Artinya: kamu masih tinggal di Bogor? *Still* artinya \"masih\", dan letaknya sesudah *you*, di depan *living*."
     },
     {
       "task": "mcq",
@@ -348,7 +350,8 @@ registerUnit({
         "Here, part-time"
       ],
       "answer": 1,
-      "explain": "*not any longer* means she stopped working here."
+      "explain": "*not any longer* means she stopped working here.",
+      "explain_id": "*Doesn't work here any longer* artinya sudah tidak kerja di sini lagi. Dulu iya, sekarang tidak."
     },
     {
       "task": "mcq",
@@ -360,7 +363,8 @@ registerUnit({
         "Sad it isn't finished"
       ],
       "answer": 0,
-      "explain": "*already* means sooner than expected."
+      "explain": "*already* means sooner than expected.",
+      "explain_id": "*Wow* dan *already* menunjukkan dia kaget. Ternyata kamu sudah selesai, lebih cepat dari perkiraannya."
     }
   ],
   "practice": [
@@ -630,7 +634,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "I haven't decided yet.",
-      "explain": "*not ... yet* means until now."
+      "explain": "*not ... yet* means until now.",
+      "explain_id": "Artinya: aku belum memutuskan. Akhiran -ed di *decided* menambah satu suku kata, jadi terdengar jelas. *Yet* ada di paling akhir."
     },
     {
       "type": "listen",
@@ -643,7 +648,8 @@ registerUnit({
         "Will it rain tomorrow?"
       ],
       "answer": 1,
-      "explain": "*still* means it is continuing."
+      "explain": "*still* means it is continuing.",
+      "explain_id": "*Still raining* artinya masih hujan. Dia tahu tadi hujan, dan sekarang mau tahu apakah hujannya sudah berhenti atau belum."
     }
   ],
   "summary": {

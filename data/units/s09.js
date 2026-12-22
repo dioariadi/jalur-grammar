@@ -384,11 +384,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Please close the door."
+      "say": "Please close the door.",
+      "explain_id": "Artinya: \"Tolong tutup pintunya.\" Kata kerja *close* berakhir dengan bunyi \"z\", bukan \"s\"."
     },
     {
       "task": "type",
-      "say": "Let's take a break."
+      "say": "Let's take a break.",
+      "explain_id": "Artinya: \"Istirahat dulu, yuk.\" *Take a* terdengar menyambung, seperti \"teika\", jadi *a* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -396,10 +398,11 @@ registerUnit({
       "q": "What should you do?",
       "options": [
         "Drink the water.",
-        "Not drink the water.",
+        "Don't drink it.",
         "Clean the water."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Don't drink the water* artinya jangan minum airnya. Alasannya juga ada: *It's not clean*, airnya tidak bersih."
     },
     {
       "task": "mcq",
@@ -410,7 +413,8 @@ registerUnit({
         "at the school",
         "at the station"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Dengarkan bagian sesudah *turn left*: *at the bank*. Artinya, belok kirinya di bank."
     },
     {
       "task": "mcq",
@@ -421,7 +425,8 @@ registerUnit({
         "go for a walk",
         "stay home"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Let's not watch a movie* artinya tidak usah nonton. Ajakannya ada di kalimat kedua: *Let's go for a walk*, yuk jalan-jalan."
     }
   ],
   "practice": [
@@ -578,7 +583,8 @@ registerUnit({
         "Please eat."
       ],
       "answer": 1,
-      "explain": "Use **Don't** and a verb."
+      "explain": "Use **Don't** and a verb.",
+      "explain_id": "Untuk melarang, taruh **Don't** di depan kata kerja, seperti \"jangan\". *Eat that* justru menyuruh orang memakannya."
     },
     {
       "type": "mcq",
@@ -590,7 +596,8 @@ registerUnit({
         "We go home!"
       ],
       "answer": 1,
-      "explain": "It is a suggestion for us: **Let's** go home."
+      "explain": "It is a suggestion for us: **Let's** go home.",
+      "explain_id": "\"Ayo kita\" cukup satu kata, **Let's**, lalu kata kerja dasar *go*. *Go home* tanpa *Let's* berarti menyuruh orang pulang."
     },
     {
       "type": "mcq",
@@ -602,7 +609,8 @@ registerUnit({
         "Not be shy."
       ],
       "answer": 0,
-      "explain": "Shy is an adjective, so say **Don't be** shy."
+      "explain": "Shy is an adjective, so say **Don't be** shy.",
+      "explain_id": "*Shy* itu kata sifat, bukan kata kerja, jadi butuh *be*. Bentuk \"jangan malu\" adalah **Don't be shy**."
     },
     {
       "type": "gap",
@@ -610,7 +618,8 @@ registerUnit({
       "answer": [
         "Be"
       ],
-      "explain": "Use **Be** with an adjective."
+      "explain": "Use **Be** with an adjective.",
+      "explain_id": "*Quiet* itu kata sifat, jadi perintahnya butuh **Be** di depan. \"Diam\" cukup satu kata, tapi bahasa Inggris perlu *Be quiet*."
     },
     {
       "type": "gap",
@@ -618,7 +627,8 @@ registerUnit({
       "answer": [
         "watch"
       ],
-      "explain": "Use **Let's** and the base verb."
+      "explain": "Use **Let's** and the base verb.",
+      "explain_id": "Sesudah *Let's*, kata kerjanya selalu bentuk dasar. Jadi **watch** saja, tanpa -ing dan tanpa *to*."
     },
     {
       "type": "gap",
@@ -627,7 +637,8 @@ registerUnit({
         "Don't",
         "Do not"
       ],
-      "explain": "It is a warning, so use **Don't**."
+      "explain": "It is a warning, so use **Don't**.",
+      "explain_id": "Di luar hujan, jadi maksudnya \"jangan lupa payungmu\". \"Jangan\" dalam bahasa Inggris **Don't**."
     },
     {
       "type": "order",
@@ -643,7 +654,8 @@ registerUnit({
         "At the corner turn right.",
         "At the corner, turn right."
       ],
-      "explain": "Directions put the verb first."
+      "explain": "Directions put the verb first.",
+      "explain_id": "Petunjuk jalan langsung dimulai dengan kata kerja: **Turn right**, belok kanan. Tempatnya, *at the corner*, menyusul di belakang."
     },
     {
       "type": "fix",
@@ -651,7 +663,8 @@ registerUnit({
       "answer": [
         "Let's not argue."
       ],
-      "explain": "The negative is **Let's not**."
+      "explain": "The negative is **Let's not**.",
+      "explain_id": "\"Jangan\" memang *don't*, tapi sesudah *Let's* cukup tambahkan *not*. Jadi **Let's not** argue."
     },
     {
       "type": "fix",
@@ -660,13 +673,15 @@ registerUnit({
         "Sit down, please.",
         "Please sit down."
       ],
-      "explain": "An imperative has no subject."
+      "explain": "An imperative has no subject.",
+      "explain_id": "Kalimat perintah langsung mulai dengan kata kerja. Orang yang disuruh sudah jelas kamu, jadi *You* dibuang."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Don't be late tomorrow.",
-      "explain": "Use *Don't be* with an adjective."
+      "explain": "Use *Don't be* with an adjective.",
+      "explain_id": "Artinya: \"Besok jangan telat, ya.\" Bunyi -t di *Don't* hampir hilang sebelum *be*, jadi dengarkan baik-baik."
     }
   ],
   "summary": {

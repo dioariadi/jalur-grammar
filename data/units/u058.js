@@ -389,11 +389,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Would you like to come with us?"
+      "say": "Would you like to come with us?",
+      "explain_id": "Artinya: Kamu mau ikut kami? *Would you* sering terdengar seperti \"wuju\", karena bunyi d dan y menyatu."
     },
     {
       "task": "type",
-      "say": "I hate getting up early."
+      "say": "I hate getting up early.",
+      "explain_id": "Artinya: Aku benci bangun pagi. *Getting up early* diucapkan menyambung, jadi *up* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -405,7 +407,8 @@ registerUnit({
         "They will see them tomorrow."
       ],
       "answer": 1,
-      "explain": "*would love to have + pp* tells us about a missed chance."
+      "explain": "*would love to have + pp* tells us about a missed chance.",
+      "explain_id": "*I'd love to have seen* artinya \"aku ingin sekali bisa melihatnya waktu itu\". Kesempatannya sudah lewat, jadi dia tidak melihatnya."
     },
     {
       "task": "mcq",
@@ -417,7 +420,8 @@ registerUnit({
         "To know if the window is open."
       ],
       "answer": 1,
-      "explain": "*Would you mind + -ing?* is a polite request."
+      "explain": "*Would you mind + -ing?* is a polite request.",
+      "explain_id": "*Would you mind opening* artinya \"bisa tolong bukakan?\". Ini permintaan sopan, dan yang diminta membuka jendela adalah kamu."
     },
     {
       "task": "mcq",
@@ -429,7 +433,8 @@ registerUnit({
         "They don't check emails."
       ],
       "answer": 1,
-      "explain": "*like to* can mean you choose to do it."
+      "explain": "*like to* can mean you choose to do it.",
+      "explain_id": "*I like to check* di sini berarti dia memilih melakukannya sebelum sarapan karena menurutnya itu baik. Belum tentu dia menikmatinya."
     }
   ],
   "practice": [
@@ -585,7 +590,8 @@ registerUnit({
         "booked"
       ],
       "answer": 1,
-      "explain": "After *would like*, use **to**."
+      "explain": "After *would like*, use **to**.",
+      "explain_id": "*I'd like* itu singkatan dari *I would like*, artinya \"saya mau\". Setelahnya pakai **to book**. *I like booking* artinya lain, yaitu suka memesan."
     },
     {
       "type": "mcq",
@@ -597,7 +603,8 @@ registerUnit({
         "to being"
       ],
       "answer": 1,
-      "explain": "You are a student now, so use **being**."
+      "explain": "You are a student now, so use **being**.",
+      "explain_id": "Yang ditanya sedang jadi pelajar sekarang. Untuk keadaan yang sedang dijalani, *like* diikuti bentuk -ing: **being**. *Be* saja tidak bisa."
     },
     {
       "type": "gap",
@@ -605,7 +612,8 @@ registerUnit({
       "answer": [
         "waiting"
       ],
-      "explain": "After *would mind*, use the **-ing** form."
+      "explain": "After *would mind*, use the **-ing** form.",
+      "explain_id": "*Would you mind* arti dasarnya \"apa kamu keberatan\". Setelah *mind*, kata kerjanya pakai bentuk -ing: **waiting**, bukan *to wait*."
     },
     {
       "type": "gap",
@@ -613,7 +621,8 @@ registerUnit({
       "answer": [
         "to visit"
       ],
-      "explain": "After *would love*, use **to**."
+      "explain": "After *would love*, use **to**.",
+      "explain_id": "*One day* menunjukkan ini keinginan yang belum terjadi. *I'd love* polanya sama dengan *I'd like*, jadi lanjutannya **to visit**."
     },
     {
       "type": "gap",
@@ -621,7 +630,8 @@ registerUnit({
       "answer": [
         "to have been"
       ],
-      "explain": "You look back at the past, so use **to have been**."
+      "explain": "You look back at the past, so use **to have been**.",
+      "explain_id": "*Last week* menunjukkan situasinya sudah lewat. Setelah *I'd hate*, bayangan soal masa lalu pakai *to have* dan past participle (V3): **to have been**."
     },
     {
       "type": "gap",
@@ -630,7 +640,8 @@ registerUnit({
         "living",
         "to live"
       ],
-      "explain": "It was a past situation, so use **living**."
+      "explain": "It was a past situation, so use **living**.",
+      "explain_id": "Mereka benar-benar pernah tinggal di sana dan tidak suka. Untuk keadaan yang nyata seperti ini, *hated* diikuti bentuk -ing: **living**."
     },
     {
       "type": "order",
@@ -645,7 +656,8 @@ registerUnit({
       "answer": [
         "I'd like to have met him."
       ],
-      "explain": "It is a missed chance, so use *would like to have* + V3."
+      "explain": "It is a missed chance, so use *would like to have* + V3.",
+      "explain_id": "Artinya kira-kira: Sayang, aku tidak sempat bertemu dia. Kesempatannya sudah lewat, jadi setelah *I'd like to* pakai *have* dan past participle (V3) *met*."
     },
     {
       "type": "fix",
@@ -654,7 +666,8 @@ registerUnit({
         "Would you mind turning off your phone?",
         "Would you mind turning your phone off?"
       ],
-      "explain": "After *would mind*, use the **-ing** form."
+      "explain": "After *would mind*, use the **-ing** form.",
+      "explain_id": "*Would you mind* mirip \"keberatan tidak kalau\", dan *mind* diikuti bentuk -ing. Jadi **turning off**, tanpa *to*."
     },
     {
       "type": "fix",
@@ -663,7 +676,8 @@ registerUnit({
         "I would like to go home now.",
         "I'd like to go home now."
       ],
-      "explain": "After *would like*, use **to**."
+      "explain": "After *would like*, use **to**.",
+      "explain_id": "Dia mau pulang sekarang, jadi ini keinginan, bukan kesukaan. Setelah *would like*, pakai *to* dan kata kerja dasar: **to go**."
     },
     {
       "type": "listen",
@@ -676,7 +690,8 @@ registerUnit({
         "They played this afternoon."
       ],
       "answer": 1,
-      "explain": "*would like to* is a wish for a specific time."
+      "explain": "*would like to* is a wish for a specific time.",
+      "explain_id": "*I'd like to play* artinya \"aku mau main\", dan *this afternoon* menunjukkan waktunya. Kalau suka tenis secara umum, bilangnya *I like playing*."
     }
   ],
   "summary": {

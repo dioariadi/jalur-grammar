@@ -381,11 +381,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Please come as soon as possible."
+      "say": "Please come as soon as possible.",
+      "explain_id": "Artinya: Tolong datang secepatnya. Dua kata *as* di sini diucapkan pendek dan lemah, hampir seperti \"ez\"."
     },
     {
       "task": "type",
-      "say": "She's the same age as me."
+      "say": "She's the same age as me.",
+      "explain_id": "Artinya: Dia seumuran denganku. Bunyi \"s\" di *she's* gampang terlewat, dan *as* setelah *age* terdengar pendek."
     },
     {
       "task": "mcq",
@@ -397,7 +399,8 @@ registerUnit({
         "The same both times"
       ],
       "answer": 0,
-      "explain": "*wasn't as crowded as last weekend* means last weekend was more crowded."
+      "explain": "*wasn't as crowded as last weekend* means last weekend was more crowded.",
+      "explain_id": "*Wasn't as crowded as last weekend* artinya tidak seramai akhir pekan lalu. Jadi yang lebih ramai justru akhir pekan lalu."
     },
     {
       "task": "mcq",
@@ -409,7 +412,8 @@ registerUnit({
         "The same size"
       ],
       "answer": 1,
-      "explain": "*three times as big as* means three times the size."
+      "explain": "*three times as big as* means three times the size.",
+      "explain_id": "*Three times as big as the old one* artinya besarnya tiga kali kantor lama. Kalau sepertiga, bunyinya *a third*."
     }
   ],
   "practice": [
@@ -573,7 +577,8 @@ registerUnit({
         "the same quick"
       ],
       "answer": 0,
-      "explain": "Both take two hours, so they are equal. Use **as quick as**."
+      "explain": "Both take two hours, so they are equal. Use **as quick as**.",
+      "explain_id": "Dua-duanya makan waktu dua jam, jadi sama cepatnya. \"Secepat\" itu **as quick as**, dengan *as* di depan dan di belakang."
     },
     {
       "type": "mcq",
@@ -585,7 +590,8 @@ registerUnit({
         "Maya is the same age as Ayu."
       ],
       "answer": 0,
-      "explain": "*Ayu isn't as old as Maya* means Maya is older."
+      "explain": "*Ayu isn't as old as Maya* means Maya is older.",
+      "explain_id": "*Isn't as old as* artinya \"tidak setua\". Kalau Ayu tidak setua Maya, berarti Maya yang lebih tua."
     },
     {
       "type": "mcq",
@@ -597,7 +603,8 @@ registerUnit({
         "He's the same age than me."
       ],
       "answer": 1,
-      "explain": "With a noun, say **the same age as**."
+      "explain": "With a noun, say **the same age as**.",
+      "explain_id": "\"Sama dengan\" sering bikin kita memilih *like*. Setelah *the same* dan kata benda, pasangannya *as*: **the same age as**."
     },
     {
       "type": "gap",
@@ -605,7 +612,8 @@ registerUnit({
       "answer": [
         "as"
       ],
-      "explain": "This is a fixed phrase: **as soon as possible**."
+      "explain": "This is a fixed phrase: **as soon as possible**.",
+      "explain_id": "\"Secepatnya\" itu ungkapan tetap: *as soon* **as** *possible*. Kata *as* selalu muncul dua kali."
     },
     {
       "type": "gap",
@@ -613,7 +621,8 @@ registerUnit({
       "answer": [
         "as"
       ],
-      "explain": "For a multiple, say **three times as big as**."
+      "explain": "For a multiple, say **three times as big as**.",
+      "explain_id": "\"Besarnya tiga kali lipat\" polanya *three times* **as** *big as*. *As* yang kedua sudah ada sebelum *ours*, jadi tinggal pasangannya."
     },
     {
       "type": "gap",
@@ -621,7 +630,8 @@ registerUnit({
       "answer": [
         "less"
       ],
-      "explain": "You cannot count money, so use **less** money than."
+      "explain": "You cannot count money, so use **less** money than.",
+      "explain_id": "*Money* tidak bisa dihitung satu-satu, jadi pakai **less**. *Fewer* untuk benda yang bisa dihitung, misalnya *fewer coins*."
     },
     {
       "type": "order",
@@ -637,7 +647,8 @@ registerUnit({
       "answer": [
         "I can't swim as fast as her."
       ],
-      "explain": "The pattern is **not as** + adverb + as + an object pronoun."
+      "explain": "The pattern is **not as** + adverb + as + an object pronoun.",
+      "explain_id": "\"Tidak secepat dia\" itu *can't swim* **as fast as** *her*. Kata *fast* diapit dua *as*, dan orang pembandingnya di akhir."
     },
     {
       "type": "fix",
@@ -646,13 +657,15 @@ registerUnit({
         "My English isn't as good as yours.",
         "My English is not as good as yours."
       ],
-      "explain": "The pattern is a pair: **as good as**."
+      "explain": "The pattern is a pair: **as good as**.",
+      "explain_id": "*As* yang pertama perlu pasangan *as* juga, jadi **as good as**. *Like* memang berarti \"seperti\", tapi tidak masuk pola ini."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It isn't as cold as yesterday.",
-      "explain": "*isn't as cold as* means less cold."
+      "explain": "*isn't as cold as* means less cold.",
+      "explain_id": "Artinya: Hari ini tidak sedingin kemarin. Bunyi \"t\" di akhir *isn't* hampir hilang, padahal itu yang membuat kalimatnya negatif."
     },
     {
       "type": "listen",
@@ -665,7 +678,8 @@ registerUnit({
         "They earn the same"
       ],
       "answer": 1,
-      "explain": "*twice as much as I do* means the brother earns two times more."
+      "explain": "*twice as much as I do* means the brother earns two times more.",
+      "explain_id": "*Earns twice as much as I do* artinya gajinya dua kali lipat gajiku. Jadi yang gajinya lebih besar adalah saudara laki-lakiku."
     }
   ],
   "summary": {

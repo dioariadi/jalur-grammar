@@ -407,11 +407,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The man who called you is here."
+      "say": "The man who called you is here.",
+      "explain_id": "Artinya: \"Orang yang tadi meneleponmu ada di sini.\" *Who* di sini artinya \"yang\", dan diucapkan pendek."
     },
     {
       "task": "type",
-      "say": "I want a bag that has pockets."
+      "say": "I want a bag that has pockets.",
+      "explain_id": "Artinya: \"Aku mau tas yang ada sakunya.\" *That* di sini artinya \"yang\" dan bunyinya lemah, tidak ditekan."
     },
     {
       "task": "mcq",
@@ -423,7 +425,8 @@ registerUnit({
         "what"
       ],
       "answer": 1,
-      "explain": "*Someone* is a person, so the word is **who**."
+      "explain": "*Someone* is a person, so the word is **who**.",
+      "explain_id": "*Someone who looks after your teeth* artinya orang yang merawat gigimu. Kata \"yang\" untuk orang di kalimat ini *who*."
     },
     {
       "task": "mcq",
@@ -435,7 +438,8 @@ registerUnit({
         "Why I need it"
       ],
       "answer": 0,
-      "explain": "*What* means the thing that."
+      "explain": "*What* means the thing that.",
+      "explain_id": "*What I need now* artinya \"yang aku butuhkan sekarang\". Ini bukan pertanyaan, walaupun ada kata *what*."
     },
     {
       "task": "mcq",
@@ -447,7 +451,8 @@ registerUnit({
         "The bus from the airport"
       ],
       "answer": 1,
-      "explain": "*That goes to the airport* tells us which bus."
+      "explain": "*That goes to the airport* tells us which bus.",
+      "explain_id": "*That goes to the airport* artinya yang ke bandara. *To* berarti menuju bandara, bukan dari bandara."
     }
   ],
   "practice": [
@@ -614,7 +619,8 @@ registerUnit({
         "whose"
       ],
       "answer": 1,
-      "explain": "A nurse is a person, so use **who**."
+      "explain": "A nurse is a person, so use **who**.",
+      "explain_id": "\"Orang yang merawat orang sakit.\" Untuk orang, \"yang\" jadi **who**. *Which* cuma untuk benda, dan *what* tidak bisa menyambung setelah *someone*."
     },
     {
       "type": "mcq",
@@ -626,7 +632,8 @@ registerUnit({
         "it"
       ],
       "answer": 2,
-      "explain": "A road is a thing, so use **that**."
+      "explain": "A road is a thing, so use **that**.",
+      "explain_id": "\"Jalan yang menuju pantai.\" Jalan itu benda, jadi \"yang\" di sini **that**. *Who* cuma untuk orang."
     },
     {
       "type": "mcq",
@@ -638,7 +645,8 @@ registerUnit({
         "Who he said was funny."
       ],
       "answer": 0,
-      "explain": "There is no noun before it, so use **What**."
+      "explain": "There is no noun before it, so use **What**.",
+      "explain_id": "\"Yang dia bilang itu lucu.\" Tidak ada kata benda sebelum \"yang\", jadi pakai **What**. *That* dan *which* butuh kata benda di depannya."
     },
     {
       "type": "mcq",
@@ -650,7 +658,8 @@ registerUnit({
         "Everything it you need is in the box."
       ],
       "answer": 1,
-      "explain": "*Everything* comes before it, so use **that**."
+      "explain": "*Everything* comes before it, so use **that**.",
+      "explain_id": "*Everything* sudah ada di depan, jadi \"yang\" sesudahnya **that**. *What* sudah berarti \"hal yang\", jadi tidak bisa digabung dengan *everything*."
     },
     {
       "type": "gap",
@@ -659,7 +668,8 @@ registerUnit({
         "that",
         "which"
       ],
-      "explain": "A charger is a thing, so use **that** or *which*."
+      "explain": "A charger is a thing, so use **that** or *which*.",
+      "explain_id": "\"Charger yang cocok dengan HP ini.\" Charger itu benda, jadi pakai **that** atau *which*."
     },
     {
       "type": "gap",
@@ -668,7 +678,8 @@ registerUnit({
         "who",
         "that"
       ],
-      "explain": "*Anyone* is a person, so use **who** or *that*."
+      "explain": "*Anyone* is a person, so use **who** or *that*.",
+      "explain_id": "*Anyone* artinya \"siapa pun\", berarti orang. \"Yang bisa memperbaiki laptop\" jadi **who** *can fix a laptop*. *That* juga boleh."
     },
     {
       "type": "order",
@@ -684,7 +695,8 @@ registerUnit({
       "answer": [
         "I like people who smile a lot."
       ],
-      "explain": "Use *people* **who** + verb."
+      "explain": "Use *people* **who** + verb.",
+      "explain_id": "\"Orang yang banyak senyum\" jadi *people* **who** *smile a lot*. *Who* harus tepat setelah *people*, karena menjelaskan orangnya."
     },
     {
       "type": "fix",
@@ -693,7 +705,8 @@ registerUnit({
         "I found the wallet that was under the sofa.",
         "I found the wallet which was under the sofa."
       ],
-      "explain": "Join the two parts with **that** or *which*, not *it*."
+      "explain": "Join the two parts with **that** or *which*, not *it*.",
+      "explain_id": "Ada dua kalimat yang ditempel begitu saja. Ganti *it* dengan **that** atau *which*, supaya artinya \"dompet yang ada di bawah sofa\"."
     },
     {
       "type": "fix",
@@ -702,13 +715,15 @@ registerUnit({
         "The woman who called you is my boss.",
         "The woman that called you is my boss."
       ],
-      "explain": "A woman is a person, so use **who** or *that*."
+      "explain": "A woman is a person, so use **who** or *that*.",
+      "explain_id": "*The woman* itu orang, sedangkan *which* cuma untuk benda. Pakai **who** atau *that*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "What you need is some sleep.",
-      "explain": "*What* means the thing that."
+      "explain": "*What* means the thing that.",
+      "explain_id": "Artinya: \"Yang kamu butuhkan itu tidur.\" Dengarkan *is* yang pendek setelah *need*, jangan sampai terlewat."
     }
   ],
   "summary": {

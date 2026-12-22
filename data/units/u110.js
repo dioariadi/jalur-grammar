@@ -415,11 +415,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We were all very tired."
+      "say": "We were all very tired.",
+      "explain_id": "Artinya: kami semua capek sekali. *All* ada sesudah *were*, dan dua kata itu diucapkan menyambung."
     },
     {
       "task": "type",
-      "say": "I usually have rice for lunch."
+      "say": "I usually have rice for lunch.",
+      "explain_id": "Artinya: aku biasanya makan nasi untuk makan siang. *Have* di sini artinya \"makan\", dan *usually* ada di depannya."
     },
     {
       "task": "mcq",
@@ -431,7 +433,8 @@ registerUnit({
         "She is sometimes busy."
       ],
       "answer": 1,
-      "explain": "*she always is* means she is always busy."
+      "explain": "*she always is* means she is always busy.",
+      "explain_id": "*But she always is* artinya padahal dia selalu sibuk. Kata *busy* tidak diulang karena sudah disebut di bagian depan."
     },
     {
       "task": "mcq",
@@ -442,7 +445,8 @@ registerUnit({
         "I probably won't come tonight.",
         "I probably will come tonight."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Artinya: kemungkinan besar aku tidak datang nanti malam. Dengar *probably* dulu, baru *won't*. Di kalimat negatif, urutannya memang begitu."
     },
     {
       "task": "mcq",
@@ -454,7 +458,8 @@ registerUnit({
         "None"
       ],
       "answer": 1,
-      "explain": "*both* means the two of them."
+      "explain": "*both* means the two of them.",
+      "explain_id": "*Both* artinya dua-duanya, jadi yang pindah ada dua orang. Kalau lebih dari dua, dia akan bilang *all*."
     }
   ],
   "practice": [
@@ -762,7 +767,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "They will definitely arrive before noon.",
-      "explain": "Use will + definitely + verb."
+      "explain": "Use will + definitely + verb.",
+      "explain_id": "Artinya: mereka pasti sampai sebelum tengah hari. *Definitely* ada di antara *will* dan *arrive*."
     },
     {
       "type": "listen",
@@ -775,7 +781,8 @@ registerUnit({
         "If you never worked at a bank"
       ],
       "answer": 1,
-      "explain": "*still* means it is continuing."
+      "explain": "*still* means it is continuing.",
+      "explain_id": "*Still* artinya \"masih\": kamu masih kerja di bank itu? Dia sudah tahu kamu pernah kerja di sana, dan mau tahu apakah itu berlanjut."
     }
   ],
   "summary": {

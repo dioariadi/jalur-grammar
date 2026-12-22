@@ -483,11 +483,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Please call me tonight."
+      "say": "Please call me tonight.",
+      "explain_id": "Artinya: \"Tolong telepon aku nanti malam.\" *Call me* terdengar menyambung. Sesudah kata kerja *call*, pakai *me*, bukan *I*."
     },
     {
       "task": "type",
-      "say": "This phone is mine."
+      "say": "This phone is mine.",
+      "explain_id": "Artinya: \"HP ini punyaku.\" Dengarkan bunyi -n di akhir *mine*. Kata itu berdiri sendiri, tanpa benda di belakangnya."
     },
     {
       "task": "mcq",
@@ -499,7 +501,8 @@ registerUnit({
         "their brother"
       ],
       "answer": 1,
-      "explain": "Maya is a woman, so it is **her** brother."
+      "explain": "Maya is a woman, so it is **her** brother.",
+      "explain_id": "Di audio ada *with her brother*. Maya perempuan, jadi \"-nya\" di sini *her*. Kalau pemiliknya laki-laki, baru pakai *his*."
     },
     {
       "task": "mcq",
@@ -511,7 +514,8 @@ registerUnit({
         "a man's"
       ],
       "answer": 1,
-      "explain": "*hers* means belonging to a woman."
+      "explain": "*hers* means belonging to a woman.",
+      "explain_id": "*That isn't my coffee* berarti kopinya bukan punya si pembicara. Lalu ada *It's hers*, artinya punya dia (perempuan)."
     },
     {
       "task": "mcq",
@@ -522,7 +526,8 @@ registerUnit({
         "We love him.",
         "They love us."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Kata terakhirnya *them* (mereka), dengan bunyi *e* dan -m di akhir. *Him* artinya dia, untuk satu laki-laki."
     }
   ],
   "practice": [
@@ -686,7 +691,8 @@ registerUnit({
         "It"
       ],
       "answer": 1,
-      "explain": "A woman before the verb is **She**."
+      "explain": "A woman before the verb is **She**.",
+      "explain_id": "Nenek itu perempuan dan di sini jadi pelakunya, sebelum *is*. Pakai **She**. *Her* dipakai sesudah kata kerja atau sebelum benda."
     },
     {
       "type": "mcq",
@@ -698,7 +704,8 @@ registerUnit({
         "ours"
       ],
       "answer": 2,
-      "explain": "After the verb, use **us**."
+      "explain": "After the verb, use **us**.",
+      "explain_id": "\"Kami\" di sini yang ditolong, letaknya sesudah kata kerja *help*. Jadi bentuknya **us**, bukan *we*."
     },
     {
       "type": "mcq",
@@ -710,7 +717,8 @@ registerUnit({
         "you're"
       ],
       "answer": 1,
-      "explain": "Alone at the end, use **yours**."
+      "explain": "Alone at the end, use **yours**.",
+      "explain_id": "Tidak ada benda lagi sesudah titik-titik, jadi pakai **yours** (punyamu). *Your* harus diikuti benda, misalnya *your pen*."
     },
     {
       "type": "gap",
@@ -718,7 +726,8 @@ registerUnit({
       "answer": [
         "his"
       ],
-      "explain": "It comes before a noun, and the owner is Bayu, so use **his**."
+      "explain": "It comes before a noun, and the owner is Bayu, so use **his**.",
+      "explain_id": "Sesudah titik-titik ada benda, *car*, dan pemiliknya Bayu. \"Mobilnya\" untuk laki-laki jadi **his** car."
     },
     {
       "type": "gap",
@@ -726,7 +735,8 @@ registerUnit({
       "answer": [
         "hers"
       ],
-      "explain": "It stands alone, so use **hers**."
+      "explain": "It stands alone, so use **hers**.",
+      "explain_id": "Kalimatnya selesai di situ, tanpa benda di belakang. Jadi \"punya dia\" untuk perempuan pakai **hers**, dengan -s."
     },
     {
       "type": "gap",
@@ -734,7 +744,8 @@ registerUnit({
       "answer": [
         "them"
       ],
-      "explain": "After the verb, use **them**."
+      "explain": "After the verb, use **them**.",
+      "explain_id": "Rina dan Maya itu dua orang, dan letaknya sesudah kata kerja *visit*. Jadi *they* berubah jadi **them**."
     },
     {
       "type": "order",
@@ -749,7 +760,8 @@ registerUnit({
         "Our teacher is Ms Sari.",
         "Ms Sari is our teacher."
       ],
-      "explain": "**Our** comes before the noun (teacher), then is."
+      "explain": "**Our** comes before the noun (teacher), then is.",
+      "explain_id": "\"Guru kami\" urutannya terbalik dalam bahasa Inggris: pemiliknya dulu, jadi **Our teacher**. Sesudah itu baru *is* dan namanya."
     },
     {
       "type": "fix",
@@ -767,13 +779,15 @@ registerUnit({
         "Maya is my friend. I like her.",
         "I like her."
       ],
-      "explain": "Maya is a woman, so use **her**."
+      "explain": "Maya is a woman, so use **her**.",
+      "explain_id": "Kata \"dia\" berlaku untuk siapa saja, tapi bahasa Inggris membedakan. Maya perempuan, jadi *him* harus diganti **her**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Their house is next to ours.",
-      "explain": "*Their* comes before a noun, and *ours* stands alone."
+      "explain": "*Their* comes before a noun, and *ours* stands alone.",
+      "explain_id": "Artinya: \"Rumah mereka di sebelah rumah kami.\" *Their* bunyinya sama dengan *there*, tapi di sini ada benda *house*, jadi tulis *their*."
     }
   ],
   "summary": {

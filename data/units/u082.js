@@ -425,11 +425,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I taught myself to play the guitar."
+      "say": "I taught myself to play the guitar.",
+      "explain_id": "Artinya: \"Aku belajar main gitar sendiri.\" *Taught* adalah bentuk lampau *teach*, dan huruf *gh*-nya tidak dibaca."
     },
     {
       "task": "type",
-      "say": "They don't talk to each other."
+      "say": "They don't talk to each other.",
+      "explain_id": "Artinya: \"Mereka tidak saling bicara.\" *Each other* sering terdengar menyambung, seperti satu kata."
     },
     {
       "task": "mcq",
@@ -441,7 +443,8 @@ registerUnit({
         "the speaker's friend"
       ],
       "answer": 1,
-      "explain": "*Myself* means I did it and nobody else."
+      "explain": "*Myself* means I did it and nobody else.",
+      "explain_id": "*I fixed it myself* artinya \"aku perbaiki sendiri\". *Myself* menegaskan bahwa tidak ada orang lain yang mengerjakannya."
     },
     {
       "task": "mcq",
@@ -452,7 +455,8 @@ registerUnit({
         "Sari looked at Tono and Tono looked at Sari.",
         "They looked at a photo."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Looked at each other* artinya saling memandang. Kalau masing-masing bercermin, bunyinya *looked at themselves*."
     },
     {
       "task": "mcq",
@@ -463,7 +467,8 @@ registerUnit({
         "two or more people"
       ],
       "answer": 1,
-      "explain": "*Yourselves* means more than one person."
+      "explain": "*Yourselves* means more than one person.",
+      "explain_id": "*Yourselves* dipakai kalau \"kamu\"-nya lebih dari satu orang. *Everyone* juga jadi petunjuk. Untuk satu orang, bunyinya *yourself*."
     }
   ],
   "practice": [
@@ -513,7 +518,7 @@ registerUnit({
       ],
       "answer": 0,
       "explain": "*Nobody helped us* shows emphasis, so use **ourselves**.",
-      "explain_id": "*Nobody helped us* menegaskan mereka melakukannya sendiri, jadi pakai *ourselves*."
+      "explain_id": "*Nobody helped us* menegaskan bahwa kami melakukannya sendiri, jadi pakai *ourselves*."
     },
     {
       "type": "gap",
@@ -611,7 +616,8 @@ registerUnit({
         "each other"
       ],
       "answer": 1,
-      "explain": "You talk to one friend, so use **yourself**."
+      "explain": "You talk to one friend, so use **yourself**.",
+      "explain_id": "Yang menyalahkan dan yang disalahkan orangnya sama, yaitu temanmu. Karena dia cuma satu orang, pakai **yourself**, bukan *yourselves*."
     },
     {
       "type": "mcq",
@@ -623,7 +629,8 @@ registerUnit({
         "am feel"
       ],
       "answer": 1,
-      "explain": "*Feel* goes straight to an adjective, with no *myself*."
+      "explain": "*Feel* goes straight to an adjective, with no *myself*.",
+      "explain_id": "Untuk \"merasa lebih baik\", setelah **feel** langsung kata sifatnya, *better*. Tidak perlu *myself* atau *me*."
     },
     {
       "type": "mcq",
@@ -635,7 +642,8 @@ registerUnit({
         "theirselves"
       ],
       "answer": 1,
-      "explain": "Team A shook hands with team B, and B with A, so use **each other**."
+      "explain": "Team A shook hands with team B, and B with A, so use **each other**.",
+      "explain_id": "Kedua tim saling bersalaman, jadi pakai **each other**. *Themselves* berarti tiap tim menyalami dirinya sendiri."
     },
     {
       "type": "gap",
@@ -643,7 +651,8 @@ registerUnit({
       "answer": [
         "ourselves"
       ],
-      "explain": "The subject is *we*, so use **ourselves**."
+      "explain": "The subject is *we*, so use **ourselves**.",
+      "explain_id": "*Enjoy* di sini perlu objek, dan yang senang adalah *we* sendiri. Bentuk untuk *we* itu **ourselves**."
     },
     {
       "type": "gap",
@@ -653,7 +662,8 @@ registerUnit({
         "by himself",
         "on his own"
       ],
-      "explain": "The sentence asks for emphasis, so use **himself**."
+      "explain": "The sentence asks for emphasis, so use **himself**.",
+      "explain_id": "Kalimat ini menegaskan bahwa kakek membangunnya sendiri. *My grandfather* sama dengan *he*, jadi pakai **himself**."
     },
     {
       "type": "gap",
@@ -661,7 +671,8 @@ registerUnit({
       "answer": [
         "itself"
       ],
-      "explain": "*The concert itself* means only the concert."
+      "explain": "*The concert itself* means only the concert.",
+      "explain_id": "*The concert itself* artinya konsernya sendiri, dibedakan dari penontonnya. Konser bukan orang, jadi pakai **itself**."
     },
     {
       "type": "fix",
@@ -669,7 +680,8 @@ registerUnit({
       "answer": [
         "I introduced myself to the new neighbours."
       ],
-      "explain": "I did it to me, so use **myself**."
+      "explain": "I did it to me, so use **myself**.",
+      "explain_id": "Yang mengenalkan dan yang dikenalkan sama-sama *I*, jadi objeknya bukan *me*, tapi **myself**."
     },
     {
       "type": "fix",
@@ -680,7 +692,8 @@ registerUnit({
         "He got up, shaved, and dressed quickly.",
         "He got up, shaved, and got dressed quickly."
       ],
-      "explain": "Normally there is no reflexive pronoun after *shave* and *dress*."
+      "explain": "Normally there is no reflexive pronoun after *shave* and *dress*.",
+      "explain_id": "Bercukur dan berpakaian biasanya memang dilakukan ke diri sendiri. Jadi **shaved** dan **dressed** tidak perlu *himself*."
     },
     {
       "type": "order",
@@ -697,13 +710,15 @@ registerUnit({
         "We have known each other for years.",
         "Have we known each other for years?"
       ],
-      "explain": "*Each other* means A to B and B to A."
+      "explain": "*Each other* means A to B and B to A.",
+      "explain_id": "*Each other* artinya \"satu sama lain\". Letaknya setelah kata kerja *known*, lalu *for years* di akhir."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Please help yourself to a drink.",
-      "explain": "*Help yourself* means take it and do not wait."
+      "explain": "*Help yourself* means take it and do not wait.",
+      "explain_id": "Artinya: \"Silakan ambil minum sendiri.\" *Help yourself* adalah ungkapan untuk mempersilakan orang mengambil sendiri, bukan \"tolong dirimu\"."
     }
   ],
   "summary": {

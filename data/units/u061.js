@@ -444,11 +444,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm not used to the cold weather."
+      "say": "I'm not used to the cold weather.",
+      "explain_id": "Artinya: Aku belum terbiasa dengan cuaca dingin. *Used to* terdengar seperti \"yus-tu\", tapi tulisannya tetap pakai -d."
     },
     {
       "task": "type",
-      "say": "You'll get used to it soon."
+      "say": "You'll get used to it soon.",
+      "explain_id": "Artinya: Nanti kamu juga terbiasa. *You'll* diucapkan pendek, dan bunyi l di akhirnya adalah *will*."
     },
     {
       "task": "mcq",
@@ -457,10 +459,11 @@ registerUnit({
       "options": [
         "Yes, every day.",
         "No. That was a past habit.",
-        "He is starting next week."
+        "The new job starts next week."
       ],
       "answer": 1,
-      "explain": "*used to work* is a past habit. It is not true now."
+      "explain": "*used to work* is a past habit. It is not true now.",
+      "explain_id": "*I used to work in a bank* artinya \"dulu aku kerja di bank\". *Used to* memberi tahu bahwa sekarang sudah tidak lagi."
     },
     {
       "task": "mcq",
@@ -472,7 +475,8 @@ registerUnit({
         "She wants to work at night."
       ],
       "answer": 1,
-      "explain": "*be used to + -ing* means it feels normal."
+      "explain": "*be used to + -ing* means it feels normal.",
+      "explain_id": "Dengarkan *She's* sebelum *used to*. *She's used to working* artinya \"dia sudah terbiasa kerja\". Kalau cerita dulu, bilangnya *She used to work*."
     },
     {
       "task": "mcq",
@@ -481,10 +485,11 @@ registerUnit({
       "options": [
         "They feel totally normal.",
         "They are slowly becoming normal.",
-        "He doesn't wear them anymore."
+        "The speaker doesn't wear them anymore."
       ],
       "answer": 1,
-      "explain": "*getting used to* means the change is happening now."
+      "explain": "*getting used to* means the change is happening now.",
+      "explain_id": "*I'm getting used to* artinya \"aku mulai terbiasa\". *Getting* menunjukkan prosesnya masih berjalan, jadi belum sepenuhnya biasa."
     }
   ],
   "practice": [
@@ -650,7 +655,8 @@ registerUnit({
         "don't used"
       ],
       "answer": 1,
-      "explain": "It still feels strange now, so use **I'm not used to** the sound."
+      "explain": "It still feels strange now, so use **I'm not used to** the sound.",
+      "explain_id": "Dia susah tidur karena belum terbiasa dengan suara kereta. \"Terbiasa\" itu *be used to*, jadi pakai **am not used**. *Didn't use to* artinya \"dulu tidak\"."
     },
     {
       "type": "mcq",
@@ -662,7 +668,8 @@ registerUnit({
         "was used to"
       ],
       "answer": 1,
-      "explain": "It is a past state that is not true now, so use **used to have**."
+      "explain": "It is a past state that is not true now, so use **used to have**.",
+      "explain_id": "*But now it's short* menunjukkan rambut panjangnya cuma dulu. Untuk keadaan yang sudah berubah, pakai **used to**. *Is used to* artinya \"terbiasa\"."
     },
     {
       "type": "gap",
@@ -670,7 +677,8 @@ registerUnit({
       "answer": [
         "wearing"
       ],
-      "explain": "After *get used to*, use **wearing**."
+      "explain": "After *get used to*, use **wearing**.",
+      "explain_id": "*Get used to* artinya \"jadi terbiasa\". *To* di sini preposisi (kata depan), jadi kata kerjanya pakai bentuk -ing: **wearing**."
     },
     {
       "type": "gap",
@@ -678,7 +686,8 @@ registerUnit({
       "answer": [
         "used to be"
       ],
-      "explain": "It is a past state that stopped, so use **used to be**."
+      "explain": "It is a past state that stopped, so use **used to be**.",
+      "explain_id": "*Now it's a car park* berarti pasarnya sudah tidak ada. Untuk keadaan dulu, pakai *used to* dan kata kerja dasar: **used to be**."
     },
     {
       "type": "gap",
@@ -686,7 +695,8 @@ registerUnit({
       "answer": [
         "getting"
       ],
-      "explain": "After *be used to*, use the -ing form."
+      "explain": "After *be used to*, use the -ing form.",
+      "explain_id": "Ada *are* sebelum *used to*, jadi artinya \"sudah terbiasa\". Setelah *be used to*, kata kerjanya pakai bentuk -ing: **getting**."
     },
     {
       "type": "order",
@@ -702,16 +712,19 @@ registerUnit({
       "answer": [
         "He never got used to the weather."
       ],
-      "explain": "*got used to* can take a noun."
+      "explain": "*got used to* can take a noun.",
+      "explain_id": "Artinya: Dia tidak pernah terbiasa dengan cuacanya. *Never* ditaruh sebelum *got*, dan *used to* boleh langsung diikuti kata benda."
     },
     {
       "type": "fix",
       "q": "I am used to eat rice every day.",
       "answer": [
         "I am used to eating rice every day.",
-        "I'm used to eating rice every day."
+        "I'm used to eating rice every day.",
+        "I used to eat rice every day."
       ],
-      "explain": "After *be used to*, use the -ing form: *eating*."
+      "explain": "After *be used to*, use the -ing form: *eating*.",
+      "explain_id": "Maksudnya \"terbiasa makan nasi\". Karena ada *am* sebelum *used to*, kata kerjanya pakai bentuk -ing: **eating**."
     },
     {
       "type": "fix",
@@ -719,7 +732,8 @@ registerUnit({
       "answer": [
         "We were used to the heat."
       ],
-      "explain": "*We* goes with **were**."
+      "explain": "*We* goes with **were**.",
+      "explain_id": "Pasangan *we* adalah **were**, bukan *was*. Bagian lainnya sudah benar: *used to the heat* artinya \"terbiasa dengan panasnya\"."
     },
     {
       "type": "listen",
@@ -732,13 +746,15 @@ registerUnit({
         "They are learning to like camping."
       ],
       "answer": 0,
-      "explain": "*used to go* is a past habit."
+      "explain": "*used to go* is a past habit.",
+      "explain_id": "*We used to go* artinya \"dulu kami biasa pergi\". Tidak ada *are* sebelum *used to*, jadi artinya bukan \"terbiasa\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It took me a year to get used to it.",
-      "explain": "*get used to* means to become familiar."
+      "explain": "*get used to* means to become familiar.",
+      "explain_id": "Artinya: Aku butuh setahun untuk terbiasa. *Used to it* diucapkan menyambung, kira-kira seperti \"yus-tu-it\"."
     }
   ],
   "summary": {

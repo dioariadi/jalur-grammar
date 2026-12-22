@@ -346,11 +346,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Can I sit here?"
+      "say": "Can I sit here?",
+      "explain_id": "Artinya: \"Boleh aku duduk di sini?\" *Can I* terdengar menyambung, seperti \"kenai\". *Sit* bunyinya pendek, beda dengan *seat*."
     },
     {
       "task": "type",
-      "say": "She can't drive."
+      "say": "She can't drive.",
+      "explain_id": "Artinya: \"Dia tidak bisa menyetir.\" Bunyi -t di *can't* sering lemah, tapi vokalnya terdengar lebih jelas daripada *can*."
     },
     {
       "task": "mcq",
@@ -361,7 +363,8 @@ registerUnit({
         "play the guitar",
         "both"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*I can play the guitar* artinya bisa main gitar. Sesudah *but* ada *I can't sing*, jadi menyanyi tidak bisa."
     },
     {
       "task": "mcq",
@@ -371,7 +374,8 @@ registerUnit({
         "Yes",
         "No"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Jawabannya di akhir: *No, I can't*, artinya tidak bisa. *Can you speak Korean?* itu baru pertanyaannya."
     },
     {
       "task": "mcq",
@@ -383,7 +387,8 @@ registerUnit({
         "giving permission"
       ],
       "answer": 0,
-      "explain": "*Can you…, please?* is a request."
+      "explain": "*Can you…, please?* is a request.",
+      "explain_id": "*Can you open the window, please?* artinya \"Tolong bukakan jendelanya, ya?\". Kata *please* menandakan ini permintaan, bukan soal bisa atau tidak."
     }
   ],
   "practice": [
@@ -550,7 +555,8 @@ registerUnit({
         "She can to dance."
       ],
       "answer": 1,
-      "explain": "Use **can** and the base verb."
+      "explain": "Use **can** and the base verb.",
+      "explain_id": "*Can* tidak pernah pakai -s, walaupun untuk *she*. Sesudahnya langsung kata kerja dasar **dance**, tanpa *to* atau -s."
     },
     {
       "type": "mcq",
@@ -562,7 +568,8 @@ registerUnit({
         "I can go to the toilet?"
       ],
       "answer": 1,
-      "explain": "You ask for permission, so use **Can I …?**"
+      "explain": "You ask for permission, so use **Can I …?**",
+      "explain_id": "Yang mau ke toilet kamu sendiri, jadi minta izinnya **Can I**. *Can you go to the toilet?* malah menyuruh orang lain ke toilet."
     },
     {
       "type": "mcq",
@@ -574,7 +581,8 @@ registerUnit({
         "Can you to say that again?"
       ],
       "answer": 1,
-      "explain": "You make a request, so use **Can you …, please?**"
+      "explain": "You make a request, so use **Can you …, please?**",
+      "explain_id": "\"Tolong ulangi\" berarti orang lain yang mengulang, jadi pakai **Can you**. *Can I say that again?* berarti kamu sendiri yang mau mengulang."
     },
     {
       "type": "gap",
@@ -584,7 +592,8 @@ registerUnit({
         "cannot",
         "can not"
       ],
-      "explain": "The sentence is negative, so use **can't**."
+      "explain": "The sentence is negative, so use **can't**.",
+      "explain_id": "Ada *yet* di akhir, jadi maksudnya \"belum bisa jalan\". Bentuk negatif *can* adalah **can't**, tanpa *don't*."
     },
     {
       "type": "gap",
@@ -592,7 +601,8 @@ registerUnit({
       "answer": [
         "Can"
       ],
-      "explain": "In a question, **Can** comes first."
+      "explain": "In a question, **Can** comes first.",
+      "explain_id": "Jawabannya *Yes, a little*, jadi yang ditanyakan \"bisa atau tidak\". Dalam pertanyaan, **Can** pindah ke depan *you*."
     },
     {
       "type": "gap",
@@ -600,7 +610,8 @@ registerUnit({
       "answer": [
         "can"
       ],
-      "explain": "The short answer is **Yes, they can.**"
+      "explain": "The short answer is **Yes, they can.**",
+      "explain_id": "Pertanyaannya pakai *Can*, jadi jawaban pendeknya juga **can**. Kata kerja *come* tidak perlu diulang."
     },
     {
       "type": "order",
@@ -614,7 +625,8 @@ registerUnit({
         "Can I park here?",
         "I can park here."
       ],
-      "explain": "The order is **Can I**, a verb, then a place."
+      "explain": "The order is **Can I**, a verb, then a place.",
+      "explain_id": "Kamu minta izin untuk diri sendiri. **Can** pindah ke depan *I*, lalu kata kerja *park*, dan tempatnya di akhir."
     },
     {
       "type": "fix",
@@ -623,7 +635,8 @@ registerUnit({
         "I can't understand.",
         "I cannot understand."
       ],
-      "explain": "The sentence is negative, so use **can't**."
+      "explain": "The sentence is negative, so use **can't**.",
+      "explain_id": "\"Tidak bisa\" urutannya terbalik dalam bahasa Inggris: *can* dulu, baru *not*. Bentuk singkatnya **can't**."
     },
     {
       "type": "fix",
@@ -631,7 +644,8 @@ registerUnit({
       "answer": [
         "Can she speak Javanese?"
       ],
-      "explain": "After can, use **speak**."
+      "explain": "After can, use **speak**.",
+      "explain_id": "Sesudah *can*, kata kerjanya selalu bentuk dasar, walaupun pelakunya *she*. Jadi **speak**, tanpa -s."
     },
     {
       "type": "listen",
@@ -643,7 +657,8 @@ registerUnit({
         "No"
       ],
       "answer": 1,
-      "explain": "*can't* sounds strong and clear: KAHNT."
+      "explain": "*can't* sounds strong and clear: KAHNT.",
+      "explain_id": "*I can't come tonight* artinya malam ini tidak bisa datang. Alasannya menyusul: *I have to work*, dia harus kerja."
     }
   ],
   "summary": {

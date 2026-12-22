@@ -394,11 +394,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She said she was very tired."
+      "say": "She said she was very tired.",
+      "explain_id": "Artinya: Dia bilang dia capek sekali. *Was* setelah *she* diucapkan lemah, jadi gampang tertukar dengan *is*."
     },
     {
       "task": "type",
-      "say": "He told me he would call later."
+      "say": "He told me he would call later.",
+      "explain_id": "Artinya: Dia bilang nanti dia telepon aku. Huruf l di *would* tidak dibaca, dan di tengah kalimat bunyinya lemah."
     },
     {
       "task": "mcq",
@@ -410,7 +412,8 @@ registerUnit({
         "I won't go to the party."
       ],
       "answer": 0,
-      "explain": "*couldn't* in reported speech comes from *can't*."
+      "explain": "*couldn't* in reported speech comes from *can't*.",
+      "explain_id": "*He couldn't come* artinya \"dia tidak bisa datang\". Waktu Tono mengucapkannya, kata aslinya *can't*. Setelah *said*, *can't* mundur jadi *couldn't*."
     },
     {
       "task": "mcq",
@@ -422,7 +425,8 @@ registerUnit({
         "I'll lose my phone."
       ],
       "answer": 1,
-      "explain": "*had lost* comes from *have lost*."
+      "explain": "*had lost* comes from *have lost*.",
+      "explain_id": "*She had lost her phone* artinya HP-nya sudah hilang. Kata aslinya *I've lost*, lalu *have* mundur jadi *had* setelah *said*."
     },
     {
       "task": "mcq",
@@ -434,7 +438,8 @@ registerUnit({
         "We were selling the house."
       ],
       "answer": 1,
-      "explain": "*were going to* comes from *are going to*."
+      "explain": "*were going to* comes from *are going to*.",
+      "explain_id": "*They were going to sell* artinya mereka berencana menjual, jadi belum terjual. Kata aslinya *We're going to*, lalu *are* mundur jadi *were*."
     }
   ],
   "practice": [
@@ -592,7 +597,8 @@ registerUnit({
         "is having"
       ],
       "answer": 1,
-      "explain": "She said it yesterday, so *have* becomes **had**."
+      "explain": "She said it yesterday, so *have* becomes **had**.",
+      "explain_id": "Ani mengatakannya kemarin. Waktu kamu menceritakan ulang ucapannya dengan *said*, *have* mundur ke bentuk lampau: **had**."
     },
     {
       "type": "mcq",
@@ -604,7 +610,8 @@ registerUnit({
         "is"
       ],
       "answer": 1,
-      "explain": "The teacher said *You're* to me, so it becomes **I was**."
+      "explain": "The teacher said *You're* to me, so it becomes **I was**.",
+      "explain_id": "*You're late* ditujukan ke aku, jadi *you* berubah jadi *I*. Setelah *said*, kata kerjanya mundur, dan pasangan *I* adalah **was**."
     },
     {
       "type": "gap",
@@ -613,7 +620,8 @@ registerUnit({
         "couldn't",
         "could not"
       ],
-      "explain": "In reported speech, *can't* becomes **couldn't**."
+      "explain": "In reported speech, *can't* becomes **couldn't**.",
+      "explain_id": "Kamu sedang menceritakan ulang ucapan Dewi. Setelah *said*, *can't* mundur jadi **couldn't**, dan artinya tetap \"tidak bisa\"."
     },
     {
       "type": "gap",
@@ -622,7 +630,8 @@ registerUnit({
         "would",
         "'d"
       ],
-      "explain": "He said it last night, so *will* becomes **would**."
+      "explain": "He said it last night, so *will* becomes **would**.",
+      "explain_id": "Rudi mengatakannya *last night*, jadi *will* mundur jadi **would**. Kata \"akan\" tidak berubah dalam bahasa Indonesia, makanya ini gampang lupa."
     },
     {
       "type": "gap",
@@ -630,7 +639,8 @@ registerUnit({
       "answer": [
         "were waiting"
       ],
-      "explain": "*are waiting* moves back to **were waiting**."
+      "explain": "*are waiting* moves back to **were waiting**.",
+      "explain_id": "Kata aslinya *We're waiting*. Setelah *said*, cuma *are* yang mundur jadi *were*, sedangkan *waiting* tetap: **were waiting**."
     },
     {
       "type": "gap",
@@ -639,7 +649,8 @@ registerUnit({
         "had never eaten",
         "'d never eaten"
       ],
-      "explain": "She tried durian later, so this is no longer true. *have never eaten* becomes **had never eaten**."
+      "explain": "She tried durian later, so this is no longer true. *have never eaten* becomes **had never eaten**.",
+      "explain_id": "Setelah itu Sari mencoba durian, jadi ucapannya sudah tidak berlaku. *Have never eaten* mundur jadi **had never eaten**."
     },
     {
       "type": "order",
@@ -654,18 +665,20 @@ registerUnit({
       "answer": [
         "He said the shop was closed."
       ],
-      "explain": "Use *said* + a clause in the past."
+      "explain": "Use *said* + a clause in the past.",
+      "explain_id": "Setelah *he said*, langsung isi ucapannya: *the shop*, lalu *was closed*. Kata aslinya *is closed*, tapi *is* ikut mundur."
     },
     {
       "type": "fix",
-      "q": "Andi said he will come back soon.",
+      "q": "Yesterday Andi said he will help me.",
       "answer": [
-        "Andi said he would come back soon.",
-        "Andi said that he would come back soon.",
-        "Andi said he'd come back soon.",
-        "Andi said that he'd come back soon."
+        "Yesterday Andi said he would help me.",
+        "Yesterday Andi said that he would help me.",
+        "Yesterday Andi said he'd help me.",
+        "Yesterday Andi said that he'd help me."
       ],
-      "explain": "After *said*, *will* becomes **would**."
+      "explain": "After *said*, *will* becomes **would**.",
+      "explain_id": "Ucapan asli Andi: *I will help you*. Waktu diceritakan ulang dengan *said*, *will* biasanya mundur jadi **would**."
     },
     {
       "type": "fix",
@@ -682,7 +695,8 @@ registerUnit({
         "She told us that she didn't want to go.",
         "She told us she didn't want to go."
       ],
-      "explain": "*told* needs a person, like *told me*. Without a person, use **said**."
+      "explain": "*told* needs a person, like *told me*. Without a person, use **said**.",
+      "explain_id": "*Told* di sini butuh orang setelahnya, misalnya *told me*. Orangnya tidak disebut, jadi pakai **said**."
     },
     {
       "type": "listen",
@@ -695,7 +709,8 @@ registerUnit({
         "I'll work in Bali."
       ],
       "answer": 1,
-      "explain": "*was working* comes from *am working*."
+      "explain": "*was working* comes from *am working*.",
+      "explain_id": "*He was working* artinya \"dia sedang kerja\". Bentuk -ing tetap ada, jadi kata aslinya *I'm working*. Cuma *am* yang mundur jadi *was*."
     }
   ],
   "summary": {

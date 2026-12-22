@@ -372,11 +372,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The new bridge is expected to open soon."
+      "say": "The new bridge is expected to open soon.",
+      "explain_id": "Artinya: Jembatan barunya diperkirakan segera dibuka. *Expected to* diucapkan menyambung, jadi -ed di *expected* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "You're not supposed to park here."
+      "say": "You're not supposed to park here.",
+      "explain_id": "Artinya: Kamu sebenarnya tidak boleh parkir di sini. *Supposed to* terdengar seperti \"suppose to\", tapi tulisannya tetap pakai -d."
     },
     {
       "task": "mcq",
@@ -388,7 +390,8 @@ registerUnit({
         "She will leave soon."
       ],
       "answer": 1,
-      "explain": "*to have left* shows the past."
+      "explain": "*to have left* shows the past.",
+      "explain_id": "*To have left* menunjukkan perginya sudah terjadi: \"kabarnya sudah meninggalkan negara itu\". Kalau sedang pergi sekarang, bentuknya *to be leaving*."
     },
     {
       "task": "mcq",
@@ -400,7 +403,8 @@ registerUnit({
         "Rani always comes at seven."
       ],
       "answer": 1,
-      "explain": "*was supposed to* usually means the plan did not happen."
+      "explain": "*was supposed to* usually means the plan did not happen.",
+      "explain_id": "*Was supposed to come* artinya \"harusnya datang\". Sama seperti \"harusnya\" dalam bahasa Indonesia, biasanya ini berarti rencananya tidak terjadi."
     },
     {
       "task": "mcq",
@@ -412,7 +416,8 @@ registerUnit({
         "The speaker stayed there."
       ],
       "answer": 0,
-      "explain": "*is supposed to be* means people say it is."
+      "explain": "*is supposed to be* means people say it is.",
+      "explain_id": "*Is supposed to be very quiet* di sini artinya \"katanya tenang sekali\". Dia cuma menyampaikan kata orang."
     }
   ],
   "practice": [
@@ -487,8 +492,8 @@ registerUnit({
         "We're supposed",
         "We are supposed"
       ],
-      "explain": "This is the plan for us, so use **are supposed to**.",
-      "explain_id": "Ini rencananya, jadi pakai **are supposed to**, artinya seharusnya."
+      "explain": "This is the plan for us, so use **are supposed** before *to*.",
+      "explain_id": "Ini rencananya, jadi pakai **are supposed** di depan *to*. *Supposed to* artinya seharusnya."
     },
     {
       "type": "order",
@@ -567,7 +572,8 @@ registerUnit({
         "is believed riding"
       ],
       "answer": 1,
-      "explain": "*at the moment* shows it is in progress, so use **is believed to be riding**."
+      "explain": "*at the moment* shows it is in progress, so use **is believed to be riding**.",
+      "explain_id": "*At the moment* menandakan sedang berlangsung, jadi setelah *to* pakai **be riding**. *Is* di depan *believed* juga wajib, karena artinya \"diyakini\"."
     },
     {
       "type": "mcq",
@@ -579,7 +585,8 @@ registerUnit({
         "aren't suppose"
       ],
       "answer": 1,
-      "explain": "*It's not allowed* is the clue, so use **aren't supposed to**."
+      "explain": "*It's not allowed* is the clue, so use **aren't supposed to**.",
+      "explain_id": "*It's not allowed* artinya dilarang, jadi kamu butuh bentuk negatifnya: **aren't supposed to**. Negatifnya pakai *be*, bukan *don't*."
     },
     {
       "type": "gap",
@@ -587,7 +594,8 @@ registerUnit({
       "answer": [
         "to have"
       ],
-      "explain": "The island has beaches now, so use **to have**."
+      "explain": "The island has beaches now, so use **to have**.",
+      "explain_id": "Pantainya masih ada sampai sekarang, jadi setelah *is said* cukup **to have**. Setelah *to*, *has* kembali ke bentuk dasar."
     },
     {
       "type": "gap",
@@ -595,7 +603,8 @@ registerUnit({
       "answer": [
         "to have cheated"
       ],
-      "explain": "*cheated* is in the past, so use **to have cheated**."
+      "explain": "*cheated* is in the past, so use **to have cheated**.",
+      "explain_id": "Dugaannya sekarang, tapi curangnya sudah lewat (*cheated*). Untuk kejadian yang lebih dulu, pakai *to have* dan past participle (V3): **to have cheated**."
     },
     {
       "type": "gap",
@@ -603,7 +612,8 @@ registerUnit({
       "answer": [
         "to end"
       ],
-      "explain": "This is an expectation about the future, so use **to end**."
+      "explain": "This is an expectation about the future, so use **to end**.",
+      "explain_id": "*Tomorrow* menunjukkan mogoknya belum berakhir. Untuk perkiraan ke depan, setelah *is expected* cukup *to* dan kata kerja dasar: **to end**."
     },
     {
       "type": "order",
@@ -620,7 +630,8 @@ registerUnit({
       "answer": [
         "It is said that he is very rich."
       ],
-      "explain": "Start with **It is said that**, then a full clause."
+      "explain": "Start with **It is said that**, then a full clause.",
+      "explain_id": "*It is said that* artinya \"katanya\" atau \"kabarnya\". Setelah *that*, tulis kalimat lengkap dengan subjek dan kata kerja: *he is very rich*."
     },
     {
       "type": "fix",
@@ -628,7 +639,8 @@ registerUnit({
       "answer": [
         "The restaurant is supposed to have great sate."
       ],
-      "explain": "After *supposed*, use **to** + the verb."
+      "explain": "After *supposed*, use **to** + the verb.",
+      "explain_id": "Artinya \"katanya satenya enak\". Polanya *be supposed to*, jadi **to** tidak boleh hilang sebelum *have*."
     },
     {
       "type": "fix",
@@ -636,13 +648,15 @@ registerUnit({
       "answer": [
         "Two people are reported to have been injured in the crash."
       ],
-      "explain": "The injuries are in the past and passive, so use **to have been injured**."
+      "explain": "The injuries are in the past and passive, so use **to have been injured**.",
+      "explain_id": "Dua orang itu terluka, bukan melukai, jadi perlu pasif. Kejadiannya juga sudah lewat, makanya bentuknya **to have been injured**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The meeting was supposed to start at nine.",
-      "explain": "*was supposed to* means it was planned."
+      "explain": "*was supposed to* means it was planned.",
+      "explain_id": "Artinya: Harusnya rapatnya mulai jam sembilan. Bunyi d di *supposed* melebur dengan *to*, jadi terdengar seperti \"suppose to\"."
     },
     {
       "type": "mcq",
@@ -654,7 +668,8 @@ registerUnit({
         "It is said he to be a pilot."
       ],
       "answer": 1,
-      "explain": "He was a pilot in the past, so use **to have been**. *is said to be* means he is a pilot now."
+      "explain": "He was a pilot in the past, so use **to have been**. *is said to be* means he is a pilot now.",
+      "explain_id": "*He was a pilot* itu cerita dulu, jadi pakai **to have been**. *He is said to be a pilot* artinya katanya dia pilot sekarang."
     }
   ],
   "summary": {

@@ -454,11 +454,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I have an umbrella."
+      "say": "I have an umbrella.",
+      "explain_id": "Artinya: \"Aku punya payung.\" *An umbrella* terdengar menyambung, seperti \"a-numbrella\". Bunyi -n itu tanda bahwa katanya *an*."
     },
     {
       "task": "type",
-      "say": "There are three buses."
+      "say": "There are three buses.",
+      "explain_id": "Artinya: \"Ada tiga bus.\" *Buses* punya dua suku kata. Dengarkan akhiran -es yang bunyinya seperti \"iz\"."
     },
     {
       "task": "mcq",
@@ -469,7 +471,8 @@ registerUnit({
         "She's an artist.",
         "She's artists."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Di audio ada bunyi -n sebelum *artist*: *an artist*. *Artist* diawali bunyi vokal, jadi pakai *an*. Orangnya juga cuma satu."
     },
     {
       "task": "mcq",
@@ -481,7 +484,8 @@ registerUnit({
         "three"
       ],
       "answer": 1,
-      "explain": "*two children* means dua anak."
+      "explain": "*two children* means dua anak.",
+      "explain_id": "Jawabannya ada di *two children*, artinya dua anak. *A dog* itu anjing, jadi jangan ikut dihitung."
     },
     {
       "task": "mcq",
@@ -492,7 +496,8 @@ registerUnit({
         "four boxes",
         "a fox"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *four boxes*, artinya empat kotak. Akhiran -es di *boxes* juga menandakan jumlahnya lebih dari satu."
     }
   ],
   "practice": [
@@ -646,7 +651,8 @@ registerUnit({
         "two"
       ],
       "answer": 1,
-      "explain": "*idea* starts with a vowel sound, so use **an**."
+      "explain": "*idea* starts with a vowel sound, so use **an**.",
+      "explain_id": "*Idea* diawali bunyi vokal, jadi pakai **an**. Kalau pakai *a*, dua bunyi vokal bertemu dan susah diucapkan."
     },
     {
       "type": "mcq",
@@ -658,7 +664,8 @@ registerUnit({
         "three knifs"
       ],
       "answer": 1,
-      "explain": "Words with f or fe change to **ves**: knives."
+      "explain": "*Knife* is one of the words that change -fe to **-ves**: knives.",
+      "explain_id": "Pisaunya tiga, jadi harus bentuk jamak. *Knife* termasuk kata yang akhiran -fe-nya berubah jadi -ves: **knives**."
     },
     {
       "type": "mcq",
@@ -670,7 +677,8 @@ registerUnit({
         "an uniforms"
       ],
       "answer": 0,
-      "explain": "*uniform* starts with a 'y' sound, so use **a**. It is one thing, so it has no -s."
+      "explain": "*uniform* starts with a 'y' sound, so use **a**. It is one thing, so it has no -s.",
+      "explain_id": "Hurufnya memang *u*, tapi bunyi awalnya \"yu\", dan itu bukan bunyi vokal. Jadi pakai **a**. Seragamnya satu, jadi tanpa -s."
     },
     {
       "type": "gap",
@@ -678,7 +686,8 @@ registerUnit({
       "answer": [
         "people"
       ],
-      "explain": "The plural of person is irregular: **people**."
+      "explain": "The plural of person is irregular: **people**.",
+      "explain_id": "*Many* berarti orangnya banyak. Bentuk jamak *person* berubah total jadi **people**, tidak cukup ditambah -s."
     },
     {
       "type": "gap",
@@ -686,7 +695,8 @@ registerUnit({
       "answer": [
         "watches"
       ],
-      "explain": "The word ends in ch, so add **-es**."
+      "explain": "The word ends in ch, so add **-es**.",
+      "explain_id": "Ada *two*, jadi harus jamak. *Watch* berakhiran -ch, jadi tambahannya -es: **watches**."
     },
     {
       "type": "gap",
@@ -694,7 +704,8 @@ registerUnit({
       "answer": [
         "cities"
       ],
-      "explain": "A consonant comes before the y, so use **-ies**."
+      "explain": "A consonant comes before the y, so use **-ies**.",
+      "explain_id": "Surabaya dan Medan itu dua kota. Sebelum *y* ada huruf mati *t*, jadi *y* berubah jadi -ies: **cities**."
     },
     {
       "type": "order",
@@ -711,7 +722,8 @@ registerUnit({
         "I eat an egg and a banana.",
         "I eat a banana and an egg."
       ],
-      "explain": "Egg starts with a vowel sound, so it is **an** egg. Banana takes **a**."
+      "explain": "Egg starts with a vowel sound, so it is **an** egg. Banana takes **a**.",
+      "explain_id": "*Egg* diawali bunyi vokal, jadi pasangannya **an**. *Banana* diawali bunyi *b*, jadi pakai **a**."
     },
     {
       "type": "fix",
@@ -720,7 +732,8 @@ registerUnit({
         "He is an honest man.",
         "He's an honest man."
       ],
-      "explain": "The h in *honest* is silent, so use **an**."
+      "explain": "The h in *honest* is silent, so use **an**.",
+      "explain_id": "Huruf *h* di *honest* tidak dibunyikan. Kata itu mulai dengan bunyi vokal \"o\", jadi pakai **an**."
     },
     {
       "type": "fix",
@@ -728,13 +741,15 @@ registerUnit({
       "answer": [
         "I brush my teeth every night."
       ],
-      "explain": "The plural of tooth is irregular: **teeth**."
+      "explain": "The plural of tooth is irregular: **teeth**.",
+      "explain_id": "Gigi yang disikat lebih dari satu. Bentuk jamak *tooth* tidak pakai -s, tapi berubah jadi **teeth**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She has a cat and two fish.",
-      "explain": "*fish* has the same form for one and many."
+      "explain": "*fish* has the same form for one and many.",
+      "explain_id": "Artinya: \"Dia punya seekor kucing dan dua ekor ikan.\" Jangan tambah -es di *fish*. Bentuknya sama untuk satu atau banyak ikan."
     }
   ],
   "summary": {

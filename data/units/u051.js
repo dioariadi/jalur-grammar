@@ -413,11 +413,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I don't know and neither does Rina."
+      "say": "I don't know and neither does Rina.",
+      "explain_id": "Artinya: \"Aku tidak tahu, Rina juga tidak.\" Setelah *neither*, *does* muncul dulu, baru *Rina*."
     },
     {
       "task": "type",
-      "say": "I think so, but I'm not sure."
+      "say": "I think so, but I'm not sure.",
+      "explain_id": "Artinya: \"Sepertinya iya, tapi aku tidak yakin.\" *Think so* diucapkan menyambung, dan *so* mewakili hal yang ditanyakan."
     },
     {
       "task": "mcq",
@@ -429,7 +431,8 @@ registerUnit({
         "Both people have been to Lombok."
       ],
       "answer": 0,
-      "explain": "*Neither have I* means I have not been there either."
+      "explain": "*Neither have I* means I have not been there either.",
+      "explain_id": "*Neither have I* artinya \"aku juga belum\". Orang pertama belum pernah ke Lombok, jadi dua-duanya belum pernah."
     },
     {
       "task": "mcq",
@@ -441,7 +444,8 @@ registerUnit({
         "We don't know"
       ],
       "answer": 0,
-      "explain": "*I'm afraid not* means sorry, no."
+      "explain": "*I'm afraid not* means sorry, no.",
+      "explain_id": "*I'm afraid not* artinya \"maaf, tidak\". *Afraid* di sini bukan takut, tapi cara sopan menyampaikan kabar yang kurang enak."
     },
     {
       "task": "mcq",
@@ -452,7 +456,8 @@ registerUnit({
         "Angry",
         "Not interested"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Is she?* di sini artinya \"oh ya?\", tanda dia kaget. Lalu *That's great!* menunjukkan dia ikut senang."
     }
   ],
   "practice": [
@@ -487,7 +492,7 @@ registerUnit({
         "was"
       ],
       "explain": "It means her sister was at the party, so use **was**.",
-      "explain_id": "Artinya kakaknya datang ke pesta, jadi pakai *was*."
+      "explain_id": "Artinya saudara perempuannya datang ke pesta, jadi pakai *was*."
     },
     {
       "type": "gap",
@@ -603,7 +608,8 @@ registerUnit({
         "am"
       ],
       "answer": 0,
-      "explain": "The question uses *can*, so answer **Yes, I can**."
+      "explain": "The question uses *can*, so answer **Yes, I can**.",
+      "explain_id": "Jawaban pendek mengulang kata kerja bantu dari pertanyaannya. Pertanyaannya *Can you*, jadi jawabnya *Yes, I* **can**, bukan *do*."
     },
     {
       "type": "mcq",
@@ -615,7 +621,8 @@ registerUnit({
         "So have I."
       ],
       "answer": 0,
-      "explain": "Your friend said *I've lost*, so the interest reply is **Have you?**"
+      "explain": "Your friend said *I've lost*, so the interest reply is **Have you?**",
+      "explain_id": "*I've lost* itu *I have lost*, jadi tanggapannya **Have you?** (oh ya?). *Did you?* cocok kalau temanmu bilang *I lost*."
     },
     {
       "type": "mcq",
@@ -627,7 +634,8 @@ registerUnit({
         "So don't I."
       ],
       "answer": 1,
-      "explain": "*Never* makes the sentence negative, so say **Neither do I**."
+      "explain": "*Never* makes the sentence negative, so say **Neither do I**.",
+      "explain_id": "*Never* membuat kalimatnya negatif, jadi \"aku juga tidak\" itu **Neither do I**. Setelah *neither*, *do* dulu, baru *I*."
     },
     {
       "type": "gap",
@@ -635,7 +643,8 @@ registerUnit({
       "answer": [
         "does"
       ],
-      "explain": "This is the present simple, and *mine* means my brother, so say **So does mine**."
+      "explain": "This is the present simple, and *mine* means my brother, so say **So does mine**.",
+      "explain_id": "*Lives* itu present simple (bentuk sekarang), jadi kata kerja bantunya *do* atau *does*. *Mine* berarti satu saudara, makanya **does**."
     },
     {
       "type": "gap",
@@ -646,7 +655,8 @@ registerUnit({
         "didn't want",
         "did not want"
       ],
-      "explain": "It means my friends did not want to go, so use **didn't**."
+      "explain": "It means my friends did not want to go, so use **didn't**.",
+      "explain_id": "*But* menunjukkan teman-temanku kebalikannya, mereka tidak mau. *Wanted* bentuk lampau, jadi cukup **didn't**, tanpa mengulang *want to go*."
     },
     {
       "type": "gap",
@@ -654,7 +664,8 @@ registerUnit({
       "answer": [
         "so"
       ],
-      "explain": "**I think so** means I think they are new."
+      "explain": "**I think so** means I think they are new.",
+      "explain_id": "\"Sepertinya iya\" jadi *I think* **so**. Kata *so* menggantikan *those shoes are new*, jadi tidak perlu diulang."
     },
     {
       "type": "order",
@@ -671,7 +682,8 @@ registerUnit({
         "I can't cook and neither can Bayu.",
         "Bayu can't cook and neither can I."
       ],
-      "explain": "Say *neither*, then **can**, then *Bayu*."
+      "explain": "Say *neither*, then **can**, then *Bayu*.",
+      "explain_id": "*Neither* sudah berarti \"juga tidak\", jadi setelahnya **can**, bukan *can't*. Urutannya juga terbalik: *can* dulu, baru *Bayu*."
     },
     {
       "type": "fix",
@@ -682,7 +694,8 @@ registerUnit({
         "Yes, I enjoyed it.",
         "Yes, I did enjoy it."
       ],
-      "explain": "Give a short answer with **did**."
+      "explain": "Give a short answer with **did**.",
+      "explain_id": "Pertanyaannya *Did you…?*, jadi jawaban pendeknya *Yes, I* **did**. *Enjoyed* perlu objek, makanya tidak bisa berhenti di situ."
     },
     {
       "type": "listen",
@@ -695,13 +708,15 @@ registerUnit({
         "Yes, probably"
       ],
       "answer": 0,
-      "explain": "*I don't think so* means probably not."
+      "explain": "*I don't think so* means probably not.",
+      "explain_id": "*I don't think so* artinya \"sepertinya tidak\". Pembicara belum yakin, tapi kemungkinan besar Dani tidak datang."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I'm not ready and neither is Sari.",
-      "explain": "*Neither is Sari* means Sari is not ready either."
+      "explain": "*Neither is Sari* means Sari is not ready either.",
+      "explain_id": "Artinya: \"Aku belum siap, Sari juga belum.\" Dengarkan *is* yang muncul sebelum *Sari*, setelah *neither*."
     }
   ],
   "summary": {

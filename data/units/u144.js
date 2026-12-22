@@ -425,11 +425,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Cheer up! It's not the end of the world."
+      "say": "Cheer up! It's not the end of the world.",
+      "explain_id": "Artinya: \"Ayo semangat! Dunia belum kiamat.\" *It's not* diucapkan cepat, jadi bunyi s di *it's* mudah terlewat."
     },
     {
       "task": "type",
-      "say": "Look it up in the dictionary."
+      "say": "Look it up in the dictionary.",
+      "explain_id": "Artinya: \"Cari di kamus.\" *Look it up* diucapkan menyambung, jadi *it* mudah terlewat."
     },
     {
       "task": "mcq",
@@ -441,7 +443,8 @@ registerUnit({
         "We don't know."
       ],
       "answer": 1,
-      "explain": "*Make up* means invent something that is not true."
+      "explain": "*Make up* means invent something that is not true.",
+      "explain_id": "*Made up a story* artinya mengarang cerita. Jadi anjingnya tidak pernah makan PR itu."
     },
     {
       "task": "mcq",
@@ -453,7 +456,8 @@ registerUnit({
         "The speaker was robbed."
       ],
       "answer": 0,
-      "explain": "*Hold up* means delay."
+      "explain": "*Hold up* means delay.",
+      "explain_id": "*I was held up at the office* artinya dia tertahan di kantor. *Hold up* juga bisa berarti merampok, tapi di sini dia cuma telat."
     },
     {
       "task": "mcq",
@@ -465,7 +469,8 @@ registerUnit({
         "Borrowing money"
       ],
       "answer": 1,
-      "explain": "If you save up for something, you save money to buy or do it."
+      "explain": "If you save up for something, you save money to buy or do it.",
+      "explain_id": "*Saving up for a holiday* artinya menabung untuk liburan. Uangnya masih disimpan, belum dipakai di Bali."
     }
   ],
   "practice": [
@@ -623,7 +628,8 @@ registerUnit({
         "cheered up"
       ],
       "answer": 0,
-      "explain": "Somebody mentions it, so use **come up** with no object."
+      "explain": "The problems appeared in the meeting, so use **come up** with no object.",
+      "explain_id": "Masalahnya muncul sendiri waktu rapat, jadi **came up**. *Brought up* perlu orang yang mengangkat masalahnya."
     },
     {
       "type": "mcq",
@@ -635,7 +641,8 @@ registerUnit({
         "We put up of a lot of rain this year."
       ],
       "answer": 0,
-      "explain": "This means tolerate, so use **put up with**."
+      "explain": "This means tolerate, so use **put up with**.",
+      "explain_id": "Hujan terus itu tidak enak, tapi harus diterima. Sabar menghadapi hal seperti itu **put up with**, dan ketiga katanya wajib ada."
     },
     {
       "type": "mcq",
@@ -647,7 +654,8 @@ registerUnit({
         "did up"
       ],
       "answer": 0,
-      "explain": "They destroyed it with a bomb, so use **blow up**."
+      "explain": "They destroyed it with a bomb, so use **blow up**.",
+      "explain_id": "Jembatannya dihancurkan supaya musuh tidak bisa lewat. Meledakkan itu **blow up**. *Beat up* artinya memukuli orang, *tear up* artinya merobek."
     },
     {
       "type": "gap",
@@ -655,7 +663,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "They repair and improve it, so use **do up**."
+      "explain": "They repair and improve it, so use **do up**.",
+      "explain_id": "Rumahnya tua, tapi sekarang bagus sekali, jadi sudah direnovasi. Merenovasi itu *do* **up**."
     },
     {
       "type": "gap",
@@ -663,7 +672,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "**Get mixed up** means confuse."
+      "explain": "**Get mixed up** means confuse.",
+      "explain_id": "Dia minta maaf karena namamu tertukar dengan nama saudaramu. Tertukar itu *mixed* **up**."
     },
     {
       "type": "gap",
@@ -671,7 +681,8 @@ registerUnit({
       "answer": [
         "with"
       ],
-      "explain": "We say **come up with** + ideas."
+      "explain": "We say **come up with** + ideas.",
+      "explain_id": "Dia selalu punya cara baru untuk berhemat. Menemukan ide itu *come up* **with**. Tanpa *with*, *come up* artinya muncul."
     },
     {
       "type": "gap",
@@ -679,7 +690,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "They hit him badly, so use **beat up**."
+      "explain": "They hit him badly, so use **beat up**.",
+      "explain_id": "Ada orang dipukuli di luar kelab. *Beat* **up** artinya memukuli sampai luka parah, bukan sekadar memukul."
     },
     {
       "type": "order",
@@ -694,7 +706,8 @@ registerUnit({
         "They broke up last year.",
         "Last year they broke up."
       ],
-      "explain": "Their relationship ended, so use **break up**."
+      "explain": "Their relationship ended, so use **break up**.",
+      "explain_id": "Putus hubungan itu *break up*. Kejadiannya *last year*, jadi pakai bentuk lampaunya, **broke up**."
     },
     {
       "type": "fix",
@@ -702,13 +715,15 @@ registerUnit({
       "answer": [
         "I didn't know the word, so I looked it up."
       ],
-      "explain": "We say **look something up**, with no *at*."
+      "explain": "We say **look something up**, with no *at*.",
+      "explain_id": "Mencari kata di kamus itu *look up*, tanpa *at*. Kata ganti *it* ditaruh di tengah: **looked it up**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She came up with a brilliant idea.",
-      "explain": "**Come up with** means produce an idea."
+      "explain": "**Come up with** means produce an idea.",
+      "explain_id": "Artinya: \"Dia menemukan ide cemerlang.\" *Came up with a* diucapkan cepat, jadi *a* mudah terlewat."
     }
   ],
   "summary": {

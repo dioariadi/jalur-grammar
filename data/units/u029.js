@@ -372,11 +372,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She might be at the gym."
+      "say": "She might be at the gym.",
+      "explain_id": "Artinya: \"Mungkin dia di gym.\" Bunyi t di *might* tertahan sebelum *be*, jadi hampir tidak terdengar."
     },
     {
       "task": "type",
-      "say": "He may have missed the bus."
+      "say": "He may have missed the bus.",
+      "explain_id": "Artinya: \"Mungkin dia ketinggalan bus.\" *Have* terdengar seperti \"ev\", dan akhiran -ed di *missed* berbunyi t."
     },
     {
       "task": "mcq",
@@ -388,7 +390,8 @@ registerUnit({
         "They must hear the news."
       ],
       "answer": 1,
-      "explain": "*Might not have heard* means perhaps they did not hear."
+      "explain": "*Might not have heard* means perhaps they did not hear.",
+      "explain_id": "*They might not have heard the news* artinya \"Mungkin mereka belum dengar kabarnya\". *Might* menunjukkan dia tidak yakin."
     },
     {
       "task": "mcq",
@@ -400,11 +403,13 @@ registerUnit({
         "He was able to do it."
       ],
       "answer": 1,
-      "explain": "*Couldn't have done* means it was impossible."
+      "explain": "*Couldn't have done* means it was impossible.",
+      "explain_id": "*Couldn't have done it* artinya tidak mungkin dia pelakunya. Alasannya *He was in Bali*, jadi dia tidak ada di tempat kejadian."
     },
     {
       "task": "type",
-      "say": "Maybe the shop is closed today."
+      "say": "Maybe the shop is closed today.",
+      "explain_id": "Artinya: \"Mungkin tokonya tutup hari ini.\" *Maybe* di awal kalimat ditulis satu kata, dan setelahnya kalimat biasa."
     }
   ],
   "practice": [
@@ -496,7 +501,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "*I'm sure* tells you it was impossible, so use **couldn't have written**.",
-      "explain_id": "Kamu yakin, jadi artinya tidak mungkin. Pakai *couldn't have written*."
+      "explain_id": "*I'm sure* berarti yakin, jadi artinya tidak mungkin. Pakai *couldn't have written*."
     },
     {
       "type": "mcq",
@@ -508,7 +513,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "*I'm not sure why* tells you it is only a guess, so use **might not have seen**.",
-      "explain_id": "Kamu tidak tahu alasannya, jadi hanya menebak. Pakai *might not have seen*."
+      "explain_id": "*I'm not sure why* berarti alasannya belum diketahui, jadi ini hanya tebakan. Pakai *might not have seen*."
     },
     {
       "type": "order",
@@ -575,7 +580,8 @@ registerUnit({
         "can't"
       ],
       "answer": 0,
-      "explain": "You are not sure, and the subject is before the gap. So use **may be**."
+      "explain": "I am not sure, and the subject is before the gap. So use **may be**.",
+      "explain_id": "Aku tidak yakin Tono di mana, jadi butuh kata kerja \"mungkin ada\": **may be**, dua kata. *Maybe* satu kata biasanya di awal kalimat."
     },
     {
       "type": "mcq",
@@ -587,7 +593,8 @@ registerUnit({
         "might been"
       ],
       "answer": 1,
-      "explain": "This is a guess about the past, so use **might have been**."
+      "explain": "This is a guess about the past, so use **might have been**.",
+      "explain_id": "Jalannya ditutup waktu itu, jadi kamu menebak kejadian yang sudah lewat. Setelah *might* selalu *have*, bukan *has*: **might have been**."
     },
     {
       "type": "mcq",
@@ -599,7 +606,8 @@ registerUnit({
         "might take"
       ],
       "answer": 1,
-      "explain": "*It's impossible* tells you to use **couldn't have taken**."
+      "explain": "*It's impossible* tells you to use **couldn't have taken**.",
+      "explain_id": "*It's impossible* menutup semua kemungkinan, jadi pakai **couldn't have taken**. *Might not have taken* masih berarti \"mungkin tidak\"."
     },
     {
       "type": "gap",
@@ -612,7 +620,8 @@ registerUnit({
         "It may be",
         "It could be"
       ],
-      "explain": "This is a possibility, so use **might be**."
+      "explain": "This is a possibility, so use **might be**.",
+      "explain_id": "Kamu disuruh bawa jaket karena mungkin di gunung dingin. Setelah *might*, pakai kata kerja dasar: **might be**."
     },
     {
       "type": "gap",
@@ -627,7 +636,8 @@ registerUnit({
         "I might have left",
         "I could have left"
       ],
-      "explain": "This is a guess about the past, so use **may have left**."
+      "explain": "This is a guess about the past, so use **may have left**.",
+      "explain_id": "Kacamatanya hilang sekarang, tapi ketinggalannya terjadi tadi. Tebakan tentang masa lalu memakai *may have* dan past participle (V3): **may have left**."
     },
     {
       "type": "gap",
@@ -639,7 +649,8 @@ registerUnit({
         "may not have slept",
         "He may not have slept"
       ],
-      "explain": "This is a negative guess about last night, so use **might not have slept**."
+      "explain": "This is a negative guess about last night, so use **might not have slept**.",
+      "explain_id": "*Last night* sudah lewat, jadi butuh *have* + V3. *Not* ada tepat setelah *might*: **might not have slept**."
     },
     {
       "type": "order",
@@ -654,7 +665,8 @@ registerUnit({
         "They might be working late.",
         "Might they be working late?"
       ],
-      "explain": "The order is *might*, then *be*, then the -ing form."
+      "explain": "The order is *might*, then *be*, then the -ing form.",
+      "explain_id": "Kalimat ini artinya \"Mungkin mereka sedang lembur.\" *Might* selalu di depan, lalu *be*, baru bentuk -ing *working*."
     },
     {
       "type": "fix",
@@ -664,13 +676,15 @@ registerUnit({
         "He may have forgotten his wallet.",
         "He might have forgotten his wallet."
       ],
-      "explain": "After *maybe*, use a normal past verb: *forgot*. You can also use *may have forgotten* or *might have forgotten*."
+      "explain": "After *maybe*, use a normal past verb: *forgot*. You can also use *may have forgotten* or *might have forgotten*.",
+      "explain_id": "*Maybe* tidak mengubah kata kerja setelahnya. Lupanya sudah terjadi, jadi pakai bentuk lampau **forgot**, seperti kalimat biasa."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It could have been a mistake.",
-      "explain": "*Could have been* means it is possible that it was."
+      "explain": "*Could have been* means it is possible that it was.",
+      "explain_id": "Artinya: \"Bisa jadi itu sebuah kesalahan.\" *Could have been a* diucapkan beruntun, jadi *have* dan *a* sama-sama gampang hilang."
     },
     {
       "type": "mcq",
@@ -682,7 +696,8 @@ registerUnit({
         "It couldn't be true."
       ],
       "answer": 1,
-      "explain": "**Might not** means perhaps not. *Can't* and *couldn't* mean impossible."
+      "explain": "**Might not** means perhaps not. *Can't* and *couldn't* mean impossible.",
+      "explain_id": "\"Mungkin tidak benar\" masih menyisakan keraguan, jadi pakai **might not**. *Can't* dan *couldn't* artinya \"tidak mungkin\", jauh lebih yakin."
     }
   ],
   "summary": {

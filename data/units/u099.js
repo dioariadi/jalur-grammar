@@ -430,11 +430,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She has a lovely old wooden house."
+      "say": "She has a lovely old wooden house.",
+      "explain_id": "Artinya: Dia punya rumah kayu tua yang indah. Di *old wooden*, bunyi \"d\" di akhir *old* halus sekali dan gampang terlewat."
     },
     {
       "task": "type",
-      "say": "This soup smells really good."
+      "say": "This soup smells really good.",
+      "explain_id": "Artinya: Sup ini wangi sekali. Dengarkan akhiran *-s* di *smells*, karena *this soup* cuma satu benda."
     },
     {
       "task": "mcq",
@@ -445,7 +447,8 @@ registerUnit({
         "Brown",
         "We don't know"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Kamu dengar *a small black leather wallet*, artinya dompet kulit kecil warna hitam. *Leather* itu bahannya, bukan warna cokelat."
     },
     {
       "task": "mcq",
@@ -456,7 +459,8 @@ registerUnit({
         "In the past weeks",
         "Only next week"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*For the next few weeks* artinya selama beberapa minggu ke depan. Ada *few* dan *weeks*, jadi bukan cuma minggu depan."
     },
     {
       "task": "mcq",
@@ -467,7 +471,8 @@ registerUnit({
         "She makes a worried sound on purpose.",
         "She is worried about sounds."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Sounds worried* artinya terdengar khawatir. Pembicara menebak dari suaranya, lalu bertanya *Is everything OK?*"
     }
   ],
   "practice": [
@@ -594,8 +599,8 @@ registerUnit({
         "She was wearing a long black dress.",
         "She was wearing a long, black dress."
       ],
-      "explain": "Use *and* only between two colours. *long* is not a colour, so there is no *and*.",
-      "explain_id": "*and* cuma dipakai untuk menyambung dua warna. *long* bukan warna, jadi tanpa *and*."
+      "explain": "Before a noun, we usually put *and* between two colours. *long* is not a colour, so there is no *and*.",
+      "explain_id": "Sebelum kata benda, *and* biasanya dipakai di antara dua warna. *long* bukan warna, jadi tanpa *and*."
     },
     {
       "type": "fix",
@@ -619,7 +624,8 @@ registerUnit({
         "a delicious and hot meal"
       ],
       "answer": 0,
-      "explain": "Opinion comes before fact, so say **delicious hot**."
+      "explain": "Opinion comes before fact, so say **delicious hot**.",
+      "explain_id": "*Delicious* itu pendapat, sedangkan *hot* itu fakta. Pendapat disebut lebih dulu, jadi **delicious hot**, dan bendanya tetap paling akhir."
     },
     {
       "type": "mcq",
@@ -631,7 +637,8 @@ registerUnit({
         "a small and Japanese car"
       ],
       "answer": 1,
-      "explain": "Size comes before origin, so say **small Japanese**."
+      "explain": "Size comes before origin, so say **small Japanese**.",
+      "explain_id": "Ukuran disebut sebelum asal negara, jadi **small Japanese**. Bendanya, *car*, selalu di belakang, kebalikan dari \"mobil kecil Jepang\"."
     },
     {
       "type": "mcq",
@@ -643,7 +650,8 @@ registerUnit({
         "greatness"
       ],
       "answer": 0,
-      "explain": "*sound* takes an adjective."
+      "explain": "*sound* takes an adjective.",
+      "explain_id": "*Sound* di sini artinya \"terdengar\", dan sesudahnya pakai adjective (kata sifat). Jadi **great**, bukan *greatly*."
     },
     {
       "type": "gap",
@@ -652,7 +660,8 @@ registerUnit({
         "good",
         "great"
       ],
-      "explain": "*smell* takes an adjective, so use **good**."
+      "explain": "*smell* takes an adjective, so use **good**.",
+      "explain_id": "*Smells* menggambarkan bagaimana makan malamnya, jadi pakai kata sifat **good**. *Well* tidak cocok, karena ini bukan cara melakukan sesuatu."
     },
     {
       "type": "gap",
@@ -660,7 +669,8 @@ registerUnit({
       "answer": [
         "slowly"
       ],
-      "explain": "This is how you speak, an action. So use the adverb **slowly**."
+      "explain": "This is how you speak, an action. So use the adverb **slowly**.",
+      "explain_id": "Yang dijelaskan cara bicaranya. Cara melakukan sesuatu pakai adverb (kata keterangan), jadi *slow* ditambah -ly: **slowly**."
     },
     {
       "type": "gap",
@@ -668,7 +678,8 @@ registerUnit({
       "answer": [
         "friendly"
       ],
-      "explain": "*seem* takes an adjective, so use **friendly**."
+      "explain": "*seem* takes an adjective, so use **friendly**.",
+      "explain_id": "Setelah *seem* perlu kata sifat. *Friend* itu kata benda, dan kata sifatnya **friendly**, walaupun akhirannya -ly."
     },
     {
       "type": "order",
@@ -682,7 +693,8 @@ registerUnit({
       "answer": [
         "a lovely black leather jacket"
       ],
-      "explain": "The order is opinion, then colour, then material."
+      "explain": "The order is opinion, then colour, then material.",
+      "explain_id": "Urutannya pendapat dulu (*lovely*), lalu warna (*black*), lalu bahan (*leather*). Bendanya, *jacket*, paling belakang."
     },
     {
       "type": "fix",
@@ -690,7 +702,8 @@ registerUnit({
       "answer": [
         "I missed the last five minutes of the film."
       ],
-      "explain": "*last* comes before the number: **the last five** minutes."
+      "explain": "*last* comes before the number: **the last five** minutes.",
+      "explain_id": "Dalam bahasa Indonesia angkanya di depan: \"lima menit terakhir\". Bahasa Inggris menaruh *last* sebelum angka, jadi **the last five**."
     },
     {
       "type": "listen",
@@ -702,13 +715,15 @@ registerUnit({
         "long",
         "beach"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Lovely* artinya menyenangkan, dan orang bisa punya pendapat berbeda. *Long* cuma soal jarak atau waktu, sedangkan *beach* itu kata benda."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "You look really happy today.",
-      "explain": "*look* takes an adjective."
+      "explain": "*look* takes an adjective.",
+      "explain_id": "Artinya: Kamu kelihatan senang sekali hari ini. *Look* di sini artinya \"kelihatan\", jadi sesudahnya *happy*, bukan *happily*."
     }
   ],
   "summary": {

@@ -413,11 +413,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We decided to stay at home."
+      "say": "We decided to stay at home.",
+      "explain_id": "Artinya: Kami memutuskan untuk di rumah saja. Akhiran -ed di *decided* dibaca \"id\", lalu menyambung ke *to*."
     },
     {
       "task": "type",
-      "say": "I don't know what to say."
+      "say": "I don't know what to say.",
+      "explain_id": "Artinya: Aku tidak tahu harus bilang apa. Bunyi t di *what* dan *to* bergabung, jadi terdengar seperti satu kata."
     },
     {
       "task": "mcq",
@@ -429,7 +431,8 @@ registerUnit({
         "We don't know."
       ],
       "answer": 0,
-      "explain": "*managed to* means the speaker succeeded."
+      "explain": "*managed to* means the speaker succeeded.",
+      "explain_id": "*Managed to catch* artinya \"berhasil mengejar\". *Managed to* menunjukkan usahanya tidak gampang, tapi berhasil."
     },
     {
       "task": "mcq",
@@ -441,7 +444,8 @@ registerUnit({
         "She wanted to see me."
       ],
       "answer": 1,
-      "explain": "*pretend* means you act as if something is true when it is not."
+      "explain": "*pretend* means you act as if something is true when it is not.",
+      "explain_id": "*Pretended not to see me* artinya \"pura-pura tidak melihatku\". Kalau pura-pura, berarti sebenarnya dia lihat."
     },
     {
       "task": "mcq",
@@ -453,7 +457,8 @@ registerUnit({
         "The phone was found."
       ],
       "answer": 0,
-      "explain": "*seem to have lost* means it looks like I have lost it."
+      "explain": "*seem to have lost* means it looks like I have lost it.",
+      "explain_id": "*I seem to have lost my phone* artinya \"kayaknya HP-ku hilang\". Hilangnya sudah terjadi, dan HP-nya belum ketemu."
     }
   ],
   "practice": [
@@ -609,7 +614,7 @@ registerUnit({
   "test": [
     {
       "type": "mcq",
-      "q": "I forgot ___ the door.",
+      "q": "The door is open! I forgot ___ it.",
       "options": [
         "locking",
         "to lock",
@@ -617,7 +622,8 @@ registerUnit({
         "locked"
       ],
       "answer": 1,
-      "explain": "You did not do a task, so use *forget* + **to lock**."
+      "explain": "You did not do a task, so use *forget* + **to lock**.",
+      "explain_id": "Dia lupa mengunci, jadi tugas itu belum dikerjakan. Untuk arti ini, *forgot* diikuti **to lock**. *Locking* berarti sudah dikunci, tapi dia tidak ingat."
     },
     {
       "type": "mcq",
@@ -629,7 +635,8 @@ registerUnit({
         "to where go"
       ],
       "answer": 0,
-      "explain": "Use a question word + *to* + the base verb: **where to go**."
+      "explain": "Use a question word + *to* + the base verb: **where to go**.",
+      "explain_id": "\"Harus ke mana\" dalam bahasa Inggris cukup **where to go**: kata tanya, *to*, lalu kata kerja dasar. *To* tidak pindah ke depan *where*."
     },
     {
       "type": "gap",
@@ -637,7 +644,8 @@ registerUnit({
       "answer": [
         "to share"
       ],
-      "explain": "*agree* takes *to*: **to share**."
+      "explain": "*agree* takes *to*: **to share**.",
+      "explain_id": "*Agreed* artinya \"setuju\". Hal yang disetujui ditulis dengan *to* dan kata kerja dasar: **to share**."
     },
     {
       "type": "gap",
@@ -645,7 +653,8 @@ registerUnit({
       "answer": [
         "to pass"
       ],
-      "explain": "*fail* takes *to*: **to pass**."
+      "explain": "*fail* takes *to*: **to pass**.",
+      "explain_id": "*Failed to pass* artinya \"gagal lulus\". Setelah *fail*, kata kerjanya pakai *to*, bukan bentuk -ing: **to pass**."
     },
     {
       "type": "gap",
@@ -653,7 +662,8 @@ registerUnit({
       "answer": [
         "not to go"
       ],
-      "explain": "For the negative, put *not* before *to*: **not to go**."
+      "explain": "For the negative, put *not* before *to*: **not to go**.",
+      "explain_id": "Mereka memutuskan untuk tidak pergi. *Not* ditaruh tepat sebelum *to*, sama seperti urutan \"tidak pergi\": **not to go**."
     },
     {
       "type": "gap",
@@ -661,7 +671,8 @@ registerUnit({
       "answer": [
         "to have met"
       ],
-      "explain": "*last year* shows the past, so use **to have met**."
+      "explain": "*last year* shows the past, so use **to have met**.",
+      "explain_id": "Dia mengaku sekarang (*claims*), tapi bertemunya *last year*. Untuk kejadian yang lebih dulu, pakai *to have* dan past participle (V3): **to have met**."
     },
     {
       "type": "order",
@@ -675,7 +686,8 @@ registerUnit({
       "answer": [
         "He tends to arrive late."
       ],
-      "explain": "*tend* takes *to*."
+      "explain": "*tend* takes *to*.",
+      "explain_id": "*Tends to* artinya \"cenderung\". Setelahnya kata kerja dasar *arrive*. Akhiran -s cukup di *tends*."
     },
     {
       "type": "fix",
@@ -683,7 +695,8 @@ registerUnit({
       "answer": [
         "They planned to visit their grandparents."
       ],
-      "explain": "*plan* takes *to*: **to visit**."
+      "explain": "*plan* takes *to*: **to visit**.",
+      "explain_id": "*Planned* artinya \"berencana\", dan hal yang direncanakan pakai *to*: **to visit**. Bentuk -ing tidak dipakai langsung setelah *plan*."
     },
     {
       "type": "fix",
@@ -692,13 +705,15 @@ registerUnit({
         "You deserve to have a holiday.",
         "You deserve a holiday."
       ],
-      "explain": "*deserve* takes *to*: **to have**."
+      "explain": "*deserve* takes *to*: **to have**.",
+      "explain_id": "*Deserve* artinya \"layak\" atau \"pantas\". Di sini kata kerja setelahnya pakai *to*: **to have** a holiday, \"pantas liburan\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She refused to give me the money.",
-      "explain": "*refuse* takes *to*: *refused to give*."
+      "explain": "*refuse* takes *to*: *refused to give*.",
+      "explain_id": "Artinya: Dia menolak memberiku uangnya. Bunyi -ed di *refused* melebur dengan *to*, jadi gampang terlewat."
     }
   ],
   "summary": {

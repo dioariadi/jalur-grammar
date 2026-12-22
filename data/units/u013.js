@@ -345,11 +345,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I've forgotten my password."
+      "say": "I've forgotten my password.",
+      "explain_id": "Artinya: \"Aku lupa kata sandiku.\" Bunyi v di *I've* pelan, dan akhiran -en di *forgotten* cepat lewat."
     },
     {
       "task": "type",
-      "say": "Where were you born?"
+      "say": "Where were you born?",
+      "explain_id": "Artinya: \"Kamu lahir di mana?\" *Were* diucapkan lemah, mirip \"wer\", sementara *Where* dan *born* lebih jelas."
     },
     {
       "task": "mcq",
@@ -361,19 +363,21 @@ registerUnit({
         "A plan"
       ],
       "answer": 1,
-      "explain": "We often use the present perfect for news."
+      "explain": "We often use the present perfect for news.",
+      "explain_id": "*The police have arrested a man* artinya polisi menangkap seorang pria. Kabar baru seperti ini biasa memakai *have* + V3, tanpa menyebut waktunya."
     },
     {
       "task": "mcq",
       "say": "Dani has gone home.",
-      "q": "Where is Dani now?",
+      "q": "What do we know about Dani?",
       "options": [
-        "At home",
-        "Here with us",
-        "We don't know"
+        "He is not here now.",
+        "He is here with us.",
+        "He is coming here tomorrow."
       ],
       "answer": 0,
-      "explain": "*has gone* means he went and he is there now."
+      "explain": "*has gone* means he left and he is not back.",
+      "explain_id": "*Dani has gone home* artinya Dani sudah pulang. Dia tidak bersama kita lagi, karena *gone* berarti pergi dan belum kembali."
     },
     {
       "task": "mcq",
@@ -385,7 +389,8 @@ registerUnit({
         "It is a future plan."
       ],
       "answer": 0,
-      "explain": "The news takes the present perfect, and the details take the past simple."
+      "explain": "The news takes the present perfect, and the details take the past simple.",
+      "explain_id": "Kabarnya *I've found my wallet*: dompetnya ketemu. Lalu *It was under the bed* menjelaskan letaknya tadi, jadi pakai bentuk lampau *was*."
     }
   ],
   "practice": [
@@ -399,7 +404,7 @@ registerUnit({
         "am losing"
       ],
       "answer": 1,
-      "explain": "The result is true now: he cannot open the door. After *I*, use **have lost**.",
+      "explain": "The result is true now: I cannot open the door. After *I*, use **have lost**.",
       "explain_id": "Akibatnya terasa sekarang, jadi pakai *have lost*."
     },
     {
@@ -549,7 +554,8 @@ registerUnit({
         "have forgot"
       ],
       "answer": 1,
-      "explain": "I still cannot remember now, so use **have forgotten**. The forms are forget, forgot, forgotten."
+      "explain": "I still cannot remember now, so use **have forgotten**. The forms are forget, forgot, forgotten.",
+      "explain_id": "Ada permintaan diingatkan, jadi sekarang pun masih lupa. Setelah *I* pakai **have forgotten**. *Forgot* itu V2, sedangkan setelah *have* butuh V3."
     },
     {
       "type": "mcq",
@@ -561,7 +567,8 @@ registerUnit({
         "has born"
       ],
       "answer": 1,
-      "explain": "Birth is a past event, so use **was born**."
+      "explain": "Birth is a past event, so use **was born**.",
+      "explain_id": "Kelahiran terjadi sekali di masa lalu, jadi pakai **was born**. *Is born* salah, walaupun bahasa Indonesianya cuma \"lahir\"."
     },
     {
       "type": "mcq",
@@ -573,7 +580,8 @@ registerUnit({
         "has it costed"
       ],
       "answer": 1,
-      "explain": "This asks for a detail about the news, so use **did it cost**."
+      "explain": "This asks for a detail about the news, so use **did it cost**.",
+      "explain_id": "Kabar barunya sudah disebut: beli HP. Harganya adalah detail dari kejadian yang sudah lewat, jadi tanya dengan **did it cost**."
     },
     {
       "type": "gap",
@@ -586,7 +594,8 @@ registerUnit({
         "opened",
         "They opened"
       ],
-      "explain": "This is news, so use **have opened**. American English also says *opened*."
+      "explain": "This is news, so use **have opened**. American English also says *opened*.",
+      "explain_id": "*Good news!* menandakan kabar baru, dan perpustakaannya sekarang sudah buka. Pakai **have opened** karena subjeknya *they*."
     },
     {
       "type": "gap",
@@ -595,7 +604,8 @@ registerUnit({
         "gave",
         "Bung Tomo gave"
       ],
-      "explain": "This is history, so use **gave**."
+      "explain": "This is history, so use **gave**.",
+      "explain_id": "*In 1945* adalah waktu yang sudah selesai, dan ini cerita sejarah. Jadi pakai V2 dari *give*, yaitu **gave**."
     },
     {
       "type": "gap",
@@ -608,7 +618,8 @@ registerUnit({
         "cut",
         "I cut"
       ],
-      "explain": "The result is now: I need a plaster. Use **have cut**. American English also says *I cut*."
+      "explain": "The result is now: I need a plaster. Use **have cut**. American English also says *I cut*.",
+      "explain_id": "Plesternya dibutuhkan sekarang, jadi lukanya masih ada. Pakai **have cut**. Bentuk *cut* memang tidak berubah di V2 dan V3."
     },
     {
       "type": "order",
@@ -624,7 +635,8 @@ registerUnit({
         "My dad has given up smoking.",
         "Has my dad given up smoking?"
       ],
-      "explain": "This is news with a result now, so use **has given up**."
+      "explain": "This is news with a result now, so use **has given up**.",
+      "explain_id": "*Has given up* artinya \"sudah berhenti\". Setelah *give up*, kegiatannya memakai bentuk -ing, jadi *smoking* ada di akhir."
     },
     {
       "type": "fix",
@@ -632,7 +644,8 @@ registerUnit({
       "answer": [
         "Where did you lose it?"
       ],
-      "explain": "This is a detail, so use the past simple: **did you lose**."
+      "explain": "This is a detail, so use the past simple: **did you lose**.",
+      "explain_id": "Kabarnya sudah diceritakan di kalimat pertama. Tempat hilangnya adalah detail di masa lalu, jadi pakai **did you lose**."
     },
     {
       "type": "listen",
@@ -645,13 +658,15 @@ registerUnit({
         "He will break his leg."
       ],
       "answer": 0,
-      "explain": "*has broken* shows a result now."
+      "explain": "*has broken* shows a result now.",
+      "explain_id": "*Has broken his leg* menunjukkan akibat yang masih ada: kakinya patah sekarang. *Broke* saja tidak memberi tahu keadaannya sekarang."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Who invented the telephone?",
-      "explain": "This is history, so use the past simple."
+      "explain": "This is history, so use the past simple.",
+      "explain_id": "Artinya: \"Siapa penemu telepon?\" Akhiran -ed di *invented* membentuk satu suku kata lagi, \"in-ven-ted\", jadi dengarkan sampai ujung."
     }
   ],
   "summary": {

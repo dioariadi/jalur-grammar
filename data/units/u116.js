@@ -361,11 +361,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "As I opened the door, the cat ran out."
+      "say": "As I opened the door, the cat ran out.",
+      "explain_id": "Artinya: waktu aku membuka pintu, kucingnya lari keluar. Akhiran -ed di *opened* cuma bunyi /d/ pelan yang gampang terlewat."
     },
     {
       "task": "type",
-      "say": "Just as we arrived, it started to rain."
+      "say": "Just as we arrived, it started to rain.",
+      "explain_id": "Artinya: pas kami sampai, hujan mulai turun. *Just as* menunjukkan dua hal terjadi di saat yang sama persis."
     },
     {
       "task": "mcq",
@@ -377,7 +379,8 @@ registerUnit({
         "after"
       ],
       "answer": 1,
-      "explain": "The rain is the reason for staying at home, so *as* means \"because\"."
+      "explain": "The rain is the reason for staying at home, so *as* means \"because\".",
+      "explain_id": "*As it's raining* itu alasannya: karena hujan, lebih baik di rumah saja malam ini. Jadi *as* di sini artinya \"karena\"."
     },
     {
       "task": "mcq",
@@ -389,7 +392,8 @@ registerUnit({
         "The speaker made coffee because the office was cold."
       ],
       "answer": 0,
-      "explain": "*When I got to the office* means the arriving came first, then the coffee."
+      "explain": "*When I got to the office* means the arriving came first, then the coffee.",
+      "explain_id": "*When I got to the office* artinya begitu sampai di kantor. Dia sampai dulu, baru bikin kopi."
     },
     {
       "task": "mcq",
@@ -401,7 +405,8 @@ registerUnit({
         "The music stopped at night."
       ],
       "answer": 1,
-      "explain": "*As the night went on* shows two things changing together over time."
+      "explain": "*As the night went on* shows two things changing together over time.",
+      "explain_id": "*As the night went on* artinya makin malam, dan *got louder* artinya makin keras. Dua-duanya berubah bersamaan."
     }
   ],
   "practice": [
@@ -574,7 +579,8 @@ registerUnit({
         "For"
       ],
       "answer": 1,
-      "explain": "You arrive first, then you take off your shoes. Use **When**."
+      "explain": "You arrive first, then you take off your shoes. Use **When**.",
+      "explain_id": "Sampai rumah dulu, baru lepas sepatu. Untuk dua hal yang berurutan, pakai **when**. *As* dipakai kalau dua hal terjadi bersamaan."
     },
     {
       "type": "mcq",
@@ -586,7 +592,8 @@ registerUnit({
         "until"
       ],
       "answer": 1,
-      "explain": "The closed road is the reason, so *as* means \"because\"."
+      "explain": "The closed road is the reason, so *as* means \"because\".",
+      "explain_id": "Jalannya ditutup, makanya mereka lewat jalan lain. Bagian yang diawali *as* memberi alasan, jadi artinya \"karena\"."
     },
     {
       "type": "gap",
@@ -594,7 +601,8 @@ registerUnit({
       "answer": [
         "as"
       ],
-      "explain": "Two things change together over time, so use **as**."
+      "explain": "Two things change together over time, so use **as**.",
+      "explain_id": "Makin lama tahun itu berjalan, harga makin naik. Dua hal berubah bersamaan sedikit demi sedikit, jadi pakai **as**."
     },
     {
       "type": "gap",
@@ -603,7 +611,8 @@ registerUnit({
         "when",
         "while"
       ],
-      "explain": "This is a period of life, so use **when**."
+      "explain": "This is a period of life, so use **when**.",
+      "explain_id": "Masa kecil itu satu masa dalam hidup. Untuk \"waktu aku kecil\", pakai **when**. Kalau pakai *as*, artinya bisa jadi \"karena aku anak kecil\"."
     },
     {
       "type": "gap",
@@ -613,7 +622,8 @@ registerUnit({
         "Since",
         "Because"
       ],
-      "explain": "Here *as* means \"because\". *Since* and *Because* also work."
+      "explain": "Here *as* means \"because\". *Since* and *Because* also work.",
+      "explain_id": "Kamu memang mau ke toko, dan itu alasan dia minta tolong. Untuk arti \"karena\" atau \"berhubung\", pakai **as**. *Since* dan *because* juga bisa."
     },
     {
       "type": "order",
@@ -630,7 +640,8 @@ registerUnit({
       "answer": [
         "Just as I left, it started to rain."
       ],
-      "explain": "**Just as** means \"exactly at that moment\"."
+      "explain": "**Just as** means \"exactly at that moment\".",
+      "explain_id": "Artinya: pas aku berangkat, hujan mulai turun. **Just as** ada di depan *I left*, lalu ada koma sebelum bagian kedua."
     },
     {
       "type": "fix",
@@ -639,7 +650,8 @@ registerUnit({
         "When the film ended, we went for dinner.",
         "After the film ended, we went for dinner."
       ],
-      "explain": "The film ended, then we went. Use **When** or *After*."
+      "explain": "The film ended, then we went. Use **When** or *After*.",
+      "explain_id": "Filmnya selesai dulu, baru mereka pergi makan. Karena berurutan, pakai **when** atau *after*. *As* cocok untuk dua hal yang terjadi bersamaan."
     },
     {
       "type": "fix",
@@ -648,7 +660,8 @@ registerUnit({
         "I lost my passport when I was in Singapore.",
         "I lost my passport while I was in Singapore."
       ],
-      "explain": "You mean \"during the time you were there\", so use **when** or *while*. *As* would mean \"because\"."
+      "explain": "You mean \"during the time you were there\", so use **when** or *while*. *As* would mean \"because\".",
+      "explain_id": "Maksudnya \"waktu aku di Singapura\", jadi pakai **when** atau *while*. Kalau pakai *as*, artinya jadi \"karena aku di Singapura\"."
     },
     {
       "type": "listen",
@@ -661,7 +674,8 @@ registerUnit({
         "After they found some cash."
       ],
       "answer": 0,
-      "explain": "*As I didn't have any cash* means \"because I did not have any cash\"."
+      "explain": "*As I didn't have any cash* means \"because I did not have any cash\".",
+      "explain_id": "*As I didn't have any cash* artinya karena aku tidak punya uang tunai. Itu alasannya, makanya dia bayar pakai kartu."
     },
     {
       "type": "mcq",
@@ -673,7 +687,8 @@ registerUnit({
         "I will call you."
       ],
       "answer": 0,
-      "explain": "Something happens in the middle of the walk: *I heard someone call my name*."
+      "explain": "Something happens in the middle of the walk: *I heard someone call my name*.",
+      "explain_id": "*As I was walking home* artinya waktu aku sedang jalan pulang. Lanjutannya harus kejadian di tengah perjalanan itu, jadi belum sampai rumah."
     }
   ],
   "summary": {

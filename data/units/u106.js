@@ -398,11 +398,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I feel much better today."
+      "say": "I feel much better today.",
+      "explain_id": "Artinya: Hari ini aku merasa jauh lebih baik. *Much* di sini artinya \"jauh\", dan langsung menyambung ke *better*."
     },
     {
       "task": "type",
-      "say": "The sooner the better."
+      "say": "The sooner the better.",
+      "explain_id": "Artinya: Makin cepat makin baik. *The* muncul dua kali dan diucapkan lemah, jadi yang kedua gampang terlewat."
     },
     {
       "task": "mcq",
@@ -414,19 +416,21 @@ registerUnit({
         "No difference"
       ],
       "answer": 1,
-      "explain": "*slightly* means a little, so the difference is very small."
+      "explain": "*slightly* means a little, so the difference is very small.",
+      "explain_id": "*Slightly heavier* artinya sedikit lebih berat. Jadi bedanya ada, tapi kecil sekali."
     },
     {
       "task": "mcq",
       "say": "The more I listen to this song, the more I like it.",
       "q": "What happens?",
       "options": [
-        "She likes it less and less.",
-        "She likes it more each time.",
-        "She doesn't listen to it."
+        "The speaker likes it less and less.",
+        "The speaker likes it more each time.",
+        "The speaker doesn't listen to it."
       ],
       "answer": 1,
-      "explain": "*the more … the more* means the two things grow together."
+      "explain": "*the more … the more* means the two things grow together.",
+      "explain_id": "*The more I listen to this song, the more I like it* artinya makin sering didengar, makin suka. Dua hal itu naik bersamaan."
     }
   ],
   "practice": [
@@ -590,7 +594,8 @@ registerUnit({
         "any"
       ],
       "answer": 1,
-      "explain": "**far** faster means a lot faster."
+      "explain": "**far** faster means a lot faster.",
+      "explain_id": "\"Jauh lebih cepat\" itu **far** *faster*. *Very* tidak bisa ditaruh di depan bentuk perbandingan seperti *faster*."
     },
     {
       "type": "mcq",
@@ -602,7 +607,8 @@ registerUnit({
         "much more"
       ],
       "answer": 0,
-      "explain": "This is a question, so use **any** better."
+      "explain": "This is a question, so use **any** better.",
+      "explain_id": "Ini pertanyaan, dan maksudnya \"sudah agak mendingan belum?\". Di kalimat tanya pakai **any** *better*, sedangkan *very* tidak bisa bertemu *better*."
     },
     {
       "type": "mcq",
@@ -614,7 +620,8 @@ registerUnit({
         "He is more old than his wife."
       ],
       "answer": 1,
-      "explain": "We compare with **older than**."
+      "explain": "We compare with **older than**.",
+      "explain_id": "Kalau ada *than*, pakai **older**. *Elder* cuma dipakai di depan kata benda, misalnya *my elder brother*."
     },
     {
       "type": "gap",
@@ -622,7 +629,8 @@ registerUnit({
       "answer": [
         "more and more expensive"
       ],
-      "explain": "*expensive* is a long word, so say **more and more expensive**."
+      "explain": "*expensive* is a long word, so say **more and more expensive**.",
+      "explain_id": "\"Makin lama makin mahal\" dibuat dengan mengulang perbandingannya. *Expensive* kata panjang, jadi yang diulang *more*-nya: **more and more expensive**."
     },
     {
       "type": "gap",
@@ -630,7 +638,8 @@ registerUnit({
       "answer": [
         "hotter"
       ],
-      "explain": "The pattern needs the + comparative: **The hotter** the weather, the more…"
+      "explain": "The pattern needs the + comparative: **The hotter** the weather, the more…",
+      "explain_id": "Polanya \"makin…, makin…\", dan dua-duanya pakai bentuk perbandingan. *Hot* jadi **hotter**, dengan \"t\" digandakan."
     },
     {
       "type": "gap",
@@ -638,7 +647,8 @@ registerUnit({
       "answer": [
         "no"
       ],
-      "explain": "*it's* is positive, so say **no** more expensive."
+      "explain": "*it's* is positive, so say **no** more expensive.",
+      "explain_id": "Kata kerjanya positif (*it's*), jadi pakai **no**. Artinya harganya sama sekali tidak lebih mahal. *Any* perlu *isn't* di depannya."
     },
     {
       "type": "order",
@@ -654,7 +664,8 @@ registerUnit({
         "Today it is slightly warmer.",
         "Is it slightly warmer today?"
       ],
-      "explain": "Put **slightly** before the comparative."
+      "explain": "Put **slightly** before the comparative.",
+      "explain_id": "\"Sedikit lebih hangat\" urutannya sama dengan bahasa Indonesia: **slightly** dulu, baru *warmer*. *Today* biasanya di akhir."
     },
     {
       "type": "fix",
@@ -665,13 +676,15 @@ registerUnit({
         "The faster, the better.",
         "The faster the better."
       ],
-      "explain": "*fast* is a short word, so say **the faster**, the better."
+      "explain": "*fast* is a short word, so say **the faster**, the better.",
+      "explain_id": "*Fast* cuma satu suku kata, jadi \"makin cepat\" di pola ini **The faster**. *More fast* tidak dipakai."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It's getting colder and colder.",
-      "explain": "A repeated comparative shows a change that continues."
+      "explain": "A repeated comparative shows a change that continues.",
+      "explain_id": "Artinya: Udaranya makin lama makin dingin. *And* di tengah terdengar pendek sekali, hampir cuma \"en\"."
     },
     {
       "type": "listen",
@@ -684,7 +697,8 @@ registerUnit({
         "Wait much longer"
       ],
       "answer": 1,
-      "explain": "*not … any longer* means not even a little longer."
+      "explain": "*not … any longer* means not even a little longer.",
+      "explain_id": "*Not going to wait any longer* artinya tidak mau menunggu lagi, sebentar pun tidak. Jadi menunggunya selesai sekarang."
     }
   ],
   "summary": {

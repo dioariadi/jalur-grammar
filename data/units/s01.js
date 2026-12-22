@@ -436,11 +436,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm not tired."
+      "say": "I'm not tired.",
+      "explain_id": "Artinya: \"Aku tidak capek.\" *I'm* terdengar pendek sekali, hampir seperti \"aim\". Kata *not* biasanya diucapkan lebih jelas."
     },
     {
       "task": "type",
-      "say": "Are you from Jakarta?"
+      "say": "Are you from Jakarta?",
+      "explain_id": "Artinya: \"Kamu dari Jakarta?\" *Are you* sering diucapkan cepat dan menyambung, jadi *are* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -451,7 +453,8 @@ registerUnit({
         "My brother isn't at home.",
         "My brothers aren't at home."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Kuncinya di *isn't* (is not), artinya kakak atau adiknya tidak ada di rumah. *My brother* juga tanpa -s, jadi orangnya cuma satu."
     },
     {
       "task": "mcq",
@@ -463,7 +466,8 @@ registerUnit({
         "a student"
       ],
       "answer": 1,
-      "explain": "*She's a nurse* means she is a nurse."
+      "explain": "*She's a nurse* means she is a nurse.",
+      "explain_id": "Kata *teacher* memang terdengar, tapi langsung dijawab *No, she isn't*. Sesudah itu ada *She's a nurse*, artinya dia perawat."
     },
     {
       "task": "mcq",
@@ -475,7 +479,8 @@ registerUnit({
         "They aren't late."
       ],
       "answer": 0,
-      "explain": "*We're late* means we are late."
+      "explain": "*We're late* means we are late.",
+      "explain_id": "*We're late!* artinya \"Kita telat!\". Filmnya mulai sekarang (*starts now*), jadi masalahnya soal waktu."
     }
   ],
   "practice": [
@@ -649,7 +654,8 @@ registerUnit({
         "be"
       ],
       "answer": 1,
-      "explain": "*It* takes **is**."
+      "explain": "*It* takes **is**.",
+      "explain_id": "*It* di sini dipakai untuk cuaca. *It* selalu berpasangan dengan **is**, sedangkan *am* hanya untuk *I*."
     },
     {
       "type": "mcq",
@@ -661,7 +667,8 @@ registerUnit({
         "We am from Bali."
       ],
       "answer": 2,
-      "explain": "*We* takes **are** (we're)."
+      "explain": "*We* takes **are** (we're).",
+      "explain_id": "*We* berpasangan dengan *are*, disingkat **we're**. \"Kami dari Bali\" memang tanpa kata kerja, tapi *We from Bali* belum lengkap dalam bahasa Inggris."
     },
     {
       "type": "mcq",
@@ -673,7 +680,8 @@ registerUnit({
         "he's not brother"
       ],
       "answer": 0,
-      "explain": "The short answer is **No, he isn't.**"
+      "explain": "The short answer is **No, he isn't.**",
+      "explain_id": "Dani itu *he*, jadi jawaban pendeknya pakai **he isn't**. *He not* salah karena belum ada *is*."
     },
     {
       "type": "gap",
@@ -683,7 +691,8 @@ registerUnit({
         "'s",
         "My phone is"
       ],
-      "explain": "One thing takes **is**."
+      "explain": "One thing takes **is**.",
+      "explain_id": "*My phone* cuma satu benda, sama seperti *it*. Karena itu *be* berubah jadi **is**."
     },
     {
       "type": "gap",
@@ -696,7 +705,8 @@ registerUnit({
         "We're not",
         "We are not"
       ],
-      "explain": "After we, the negative is **aren't**."
+      "explain": "After we, the negative is **aren't**.",
+      "explain_id": "*We* berpasangan dengan *are*. Untuk arti \"tidak\", tambahkan *not*, lalu singkat jadi **aren't**."
     },
     {
       "type": "gap",
@@ -704,7 +714,8 @@ registerUnit({
       "answer": [
         "Are"
       ],
-      "explain": "A question with you starts with **Are**."
+      "explain": "A question with you starts with **Are**.",
+      "explain_id": "Ada *you*, jadi pasangannya *are*. Karena ini pertanyaan, **Are** pindah ke depan, sebelum *you*."
     },
     {
       "type": "order",
@@ -718,7 +729,8 @@ registerUnit({
         "Are they your friends?",
         "They are your friends."
       ],
-      "explain": "The order is **Are**, then they, then your friends."
+      "explain": "The order is **Are**, then they, then your friends.",
+      "explain_id": "Dalam pertanyaan, **Are** pindah ke depan *they*. Kalau urutannya *They are your friends*, itu pernyataan biasa."
     },
     {
       "type": "fix",
@@ -727,7 +739,8 @@ registerUnit({
         "She is a good singer.",
         "She's a good singer."
       ],
-      "explain": "*She* takes **is**."
+      "explain": "*She* takes **is**.",
+      "explain_id": "*She* itu satu orang, jadi pakai **is**. *Are* dipakai untuk *you*, *we* dan *they*."
     },
     {
       "type": "fix",
@@ -736,7 +749,8 @@ registerUnit({
         "I am tired.",
         "I'm tired."
       ],
-      "explain": "Add **am** before the adjective."
+      "explain": "Add **am** before the adjective.",
+      "explain_id": "\"Aku capek\" cukup dua kata, tapi bahasa Inggris butuh *be* sebelum kata sifat seperti *tired*. Untuk *I*, pakai **am**."
     },
     {
       "type": "listen",
@@ -749,7 +763,8 @@ registerUnit({
         "We don't know."
       ],
       "answer": 1,
-      "explain": "*No, it isn't. It's closed.*"
+      "explain": "*No, it isn't. It's closed.*",
+      "explain_id": "*It isn't* artinya tokonya tidak buka. Kalimat berikutnya menegaskan itu: *It's closed*, artinya sudah tutup."
     }
   ],
   "summary": {

@@ -369,11 +369,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Sorry to bother you."
+      "say": "Sorry to bother you.",
+      "explain_id": "Artinya: \"Maaf mengganggu.\" Ungkapan ini dipakai waktu kamu mau menyela atau minta tolong. *To* diucapkan pendek sekali."
     },
     {
       "task": "type",
-      "say": "Are you interested in coming?"
+      "say": "Are you interested in coming?",
+      "explain_id": "Artinya: \"Kamu tertarik ikut?\" *Interested* biasanya terdengar cuma tiga suku kata: *in-tres-ted*."
     },
     {
       "task": "mcq",
@@ -381,23 +383,25 @@ registerUnit({
       "q": "Did the speaker tell the boss?",
       "options": [
         "Yes, immediately.",
-        "No, he didn't dare.",
-        "The boss told him."
+        "No, the speaker didn't dare.",
+        "The boss already knew."
       ],
       "answer": 1,
-      "explain": "*afraid to tell* means he did not tell because he was scared."
+      "explain": "*afraid to tell* means the speaker did not tell the boss because of fear.",
+      "explain_id": "*Afraid to tell my boss* artinya dia takut bilang ke bos, jadi tidak berani melakukannya."
     },
     {
       "task": "mcq",
       "say": "I'm sorry for losing your book.",
       "q": "What is the speaker doing?",
       "options": [
-        "Apologising for something he did.",
+        "Apologising for a mistake.",
         "Showing sympathy about news.",
         "Asking for a new book."
       ],
       "answer": 0,
-      "explain": "*sorry for -ing* is an apology."
+      "explain": "*sorry for -ing* is an apology.",
+      "explain_id": "*Sorry for losing your book* artinya dia minta maaf karena menghilangkan bukumu. *Sorry for* + bentuk -ing mengakui kesalahan sendiri."
     },
     {
       "task": "mcq",
@@ -408,7 +412,8 @@ registerUnit({
         "That she won't try.",
         "That others are wrong."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Afraid of making mistakes* artinya takut kalau sampai berbuat salah. Yang ditakuti kesalahannya sendiri, bukan kesalahan orang lain."
     }
   ],
   "practice": [
@@ -574,7 +579,8 @@ registerUnit({
         "for touching"
       ],
       "answer": 0,
-      "explain": "I did not touch it, so use **afraid to touch**."
+      "explain": "I did not touch it, so use **afraid to touch**.",
+      "explain_id": "Anjingnya terlihat galak, jadi kamu tidak berani menyentuhnya. \"Takut melakukan sesuatu\" pakai *afraid* **to** + kata kerja dasar. *Of touch* salah karena setelah *of* harus bentuk -ing."
     },
     {
       "type": "mcq",
@@ -586,7 +592,8 @@ registerUnit({
         "being for"
       ],
       "answer": 1,
-      "explain": "This is an apology for what happened, so use **sorry for being** late."
+      "explain": "This is an apology for what happened, so use **sorry for being** late.",
+      "explain_id": "Kamu minta maaf karena sudah terlambat. Untuk kesalahan yang sudah terjadi, pakai *sorry* **for** + bentuk -ing."
     },
     {
       "type": "gap",
@@ -594,7 +601,8 @@ registerUnit({
       "answer": [
         "in working"
       ],
-      "explain": "This is a wish, so use **interested in working**."
+      "explain": "This is a wish, so use **interested in working**.",
+      "explain_id": "Ini soal keinginan: kamu mau kerja di Singapura atau tidak? Untuk arti \"berminat\", pakai *interested* **in** + bentuk -ing."
     },
     {
       "type": "gap",
@@ -603,7 +611,8 @@ registerUnit({
         "to read",
         "in reading"
       ],
-      "explain": "It was interesting for me, so use **interested to read**."
+      "explain": "It was interesting for me, so use **interested to read**.",
+      "explain_id": "Artikelnya sudah dibaca, dan ternyata menarik. Untuk reaksi seperti ini, pakai *interested* **to read**."
     },
     {
       "type": "gap",
@@ -611,7 +620,8 @@ registerUnit({
       "answer": [
         "to call"
       ],
-      "explain": "*promise* takes *to* + verb."
+      "explain": "*promise* takes *to* + verb.",
+      "explain_id": "*Promise* (berjanji) diikuti *to* + kata kerja dasar. \"Janji mau menelepon\" jadi *promised* **to call**."
     },
     {
       "type": "order",
@@ -625,7 +635,8 @@ registerUnit({
       "answer": [
         "I'm sorry to hear that."
       ],
-      "explain": "This shows sympathy, so use **sorry to hear**."
+      "explain": "This shows sympathy, so use **sorry to hear**.",
+      "explain_id": "Kalimat ini diucapkan waktu mendengar kabar buruk. Untuk ikut bersimpati, pakai *sorry* **to hear**, lalu *that* di akhir."
     },
     {
       "type": "fix",
@@ -634,7 +645,8 @@ registerUnit({
         "Walk slowly. I'm afraid of slipping on the wet floor.",
         "I'm afraid of slipping on the wet floor."
       ],
-      "explain": "Slipping is an accident, so use **afraid of slipping**."
+      "explain": "Slipping is an accident, so use **afraid of slipping**.",
+      "explain_id": "Terpeleset itu kecelakaan, bukan hal yang sengaja kamu lakukan. Takut sesuatu terjadi pakai *afraid* **of** + bentuk -ing."
     },
     {
       "type": "fix",
@@ -642,13 +654,15 @@ registerUnit({
       "answer": [
         "She succeeded in passing the test."
       ],
-      "explain": "*succeed* takes *in* + the -ing form."
+      "explain": "*succeed* takes *in* + the -ing form.",
+      "explain_id": "*Succeed* (berhasil) tidak diikuti *to*. Pasangannya *in* + bentuk -ing, jadi *succeeded* **in passing**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I'm sorry for being so rude.",
-      "explain": "This is an apology, so use **sorry for being**."
+      "explain": "This is an apology, so use **sorry for being**.",
+      "explain_id": "Artinya: \"Maaf, aku tadi kasar sekali.\" *I'm* bunyinya pendek, dan *for being* diucapkan menyambung."
     },
     {
       "type": "listen",
@@ -656,12 +670,13 @@ registerUnit({
       "say": "I was interested to hear about your trip.",
       "q": "What does the speaker mean?",
       "options": [
-        "He wants to go on a trip.",
-        "The story of your trip was interesting for him.",
-        "He wasn't interested."
+        "The speaker wants to go on a trip.",
+        "The story of your trip was interesting.",
+        "The speaker wasn't interested."
       ],
       "answer": 1,
-      "explain": "*interested to hear* means it was interesting to hear."
+      "explain": "*interested to hear* means it was interesting to hear.",
+      "explain_id": "*Interested to hear about your trip* artinya cerita perjalananmu menarik buat dia. Dia tidak bilang mau ikut jalan-jalan."
     }
   ],
   "summary": {

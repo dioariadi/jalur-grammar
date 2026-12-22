@@ -81,3 +81,15 @@ After: *Kata kerjanya sama, tapi polanya beda, dan artinya ikut berubah.*
 2. Indonesian: find `→`, ` = `, `tersebut`, `merupakan`, `Anda`, `kalian`, `dapat`, `apabila`, `namun`, `Oleh karena itu`, `Hal ini`. Fix every hit.
 3. Count bold spans per field: two at most.
 4. Read three Indonesian fields aloud in your head. If one sounds like a translation, rewrite it.
+
+## Indonesian feedback for tests and listening (`explain_id`, written through `tools/feedback.py`)
+
+The learner reads this right after a wrong answer, often on a phone. One or two short sentences, 30 words at most.
+
+- **Test items:** name the clue in the sentence, then the form. Say why, not only what. "*Yesterday* menunjukkan waktunya sudah selesai, jadi pakai **went**."
+- **mcq with a tempting distractor:** say in a few words why the tempting one is wrong.
+- **Dictation (`listen:type`):** give the natural Indonesian meaning first ("Artinya: …"), then one listening tip about that sentence, for example a contraction that sounds short (*I'm*, *they're*), or a final -s or -ed that is easy to miss. Leave the tip out if there is nothing worth hearing.
+- **Listening questions (`listen:mcq`):** quote the words in the audio that give the answer, and say what they mean.
+- Explain English grammar words the first time in a unit's feedback: "past participle (V3)", "clause (anak kalimat)".
+- Do not write "Jawaban yang benar adalah…". The screen already shows the answer.
+- Do not refer to "opsi A" or "pilihan kedua". The app shuffles the options.

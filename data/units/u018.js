@@ -412,11 +412,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I used to have a bicycle."
+      "say": "I used to have a bicycle.",
+      "explain_id": "Artinya: \"Dulu aku punya sepeda.\" *Used to* terdengar menyambung, seperti \"yusta\". Huruf *d*-nya tetap harus ditulis."
     },
     {
       "task": "type",
-      "say": "Did you use to live in Bali?"
+      "say": "Did you use to live in Bali?",
+      "explain_id": "Artinya: \"Dulu kamu tinggal di Bali?\" Sesudah *Did*, tulis *use to* tanpa *d*, walaupun bunyinya sama dengan *used to*."
     },
     {
       "task": "mcq",
@@ -428,19 +430,21 @@ registerUnit({
         "Student"
       ],
       "answer": 1,
-      "explain": "*used to be a teacher* is about the past. Now he runs a restaurant."
+      "explain": "*used to be a teacher* is about the past. Now he runs a restaurant.",
+      "explain_id": "*Used to be a teacher* itu pekerjaan dulu. Yang sekarang ada sesudah *but now*: *he runs a restaurant*, artinya mengelola restoran."
     },
     {
       "task": "mcq",
       "say": "Don't worry about me. I'm used to working late.",
       "q": "What does the speaker mean?",
       "options": [
-        "He worked late in the past, but not now.",
-        "Working late is normal for him.",
-        "He wants to work late."
+        "The speaker worked late in the past, but not now.",
+        "Working late is normal for the speaker.",
+        "The speaker wants to work late."
       ],
       "answer": 1,
-      "explain": "*be used to* + -ing means something is familiar and normal."
+      "explain": "*be used to* + -ing means something is familiar and normal.",
+      "explain_id": "*I'm used to working late* artinya sudah biasa kerja sampai malam. Ada *I'm* di depannya, jadi bukan cerita kebiasaan dulu."
     }
   ],
   "practice": [
@@ -502,7 +506,7 @@ registerUnit({
     },
     {
       "type": "gap",
-      "q": "My grandfather ___ (work) on a ship for twenty years.",
+      "q": "My grandfather ___ (work) on a ship when he was young.",
       "answer": [
         "used to work",
         "worked",
@@ -610,7 +614,8 @@ registerUnit({
         "were"
       ],
       "answer": 0,
-      "explain": "*but we don't have time now* shows a habit that stopped, so use **used to**."
+      "explain": "*but we don't have time now* shows a habit that stopped, so use **used to**.",
+      "explain_id": "*But we don't have time now* menunjukkan kebiasaan itu sudah berhenti. \"Dulu biasanya\" jadi **used to**. *Are used to* artinya sudah terbiasa."
     },
     {
       "type": "mcq",
@@ -622,7 +627,8 @@ registerUnit({
         "uses to"
       ],
       "answer": 1,
-      "explain": "After *did*, write **use to**."
+      "explain": "After *did*, write **use to**.",
+      "explain_id": "*Did* sudah menunjukkan masa lalu, jadi *d* di *used* hilang. Tulisannya **use to**, walaupun bunyinya sama."
     },
     {
       "type": "mcq",
@@ -634,7 +640,8 @@ registerUnit({
         "used"
       ],
       "answer": 1,
-      "explain": "The traffic is familiar now, so use **am used to** + noun."
+      "explain": "The traffic is familiar now, so use **am used to** + noun.",
+      "explain_id": "Artinya \"sekarang aku sudah terbiasa dengan macetnya\". Untuk \"terbiasa dengan\", pakai **am used to**. *Used to* tanpa *am* berarti \"dulu\"."
     },
     {
       "type": "gap",
@@ -647,7 +654,8 @@ registerUnit({
         "Kevin was",
         "He was"
       ],
-      "explain": "He was thin before, but not now. Use **used to be**."
+      "explain": "He was thin before, but not now. Use **used to be**.",
+      "explain_id": "Dulu kurus, sekarang kuat, jadi keadaannya sudah berubah. \"Dulu\" di sini **used to**, lalu *be* karena *thin* kata sifat."
     },
     {
       "type": "gap",
@@ -660,7 +668,8 @@ registerUnit({
         "used not to",
         "I used not to"
       ],
-      "explain": "The negative is **didn't use to**."
+      "explain": "The negative is **didn't use to**.",
+      "explain_id": "Sekarang selalu sarapan, berarti dulu tidak. Sesudah *didn't*, tulis *use* tanpa *d*: **didn't use to**."
     },
     {
       "type": "gap",
@@ -669,7 +678,8 @@ registerUnit({
         "was studying",
         "I was studying"
       ],
-      "explain": "*At eight o'clock last night* is one moment in the past. Use **was studying**, not *used to*."
+      "explain": "*At eight o'clock last night* is one moment in the past. Use **was studying**, not *used to*.",
+      "explain_id": "*At eight o'clock last night* itu satu saat saja, bukan kebiasaan dulu. Waktu itu aku sedang belajar, jadi **was studying**."
     },
     {
       "type": "order",
@@ -686,7 +696,8 @@ registerUnit({
       "answer": [
         "What did you use to do at weekends?"
       ],
-      "explain": "The order is *What* + **did** + *you* + **use to** + verb."
+      "explain": "The order is *What* + **did** + *you* + **use to** + verb.",
+      "explain_id": "Kata tanya dulu, lalu **did** dan *you*. Karena sudah ada *did*, tulisannya **use to**, tanpa *d*."
     },
     {
       "type": "fix",
@@ -695,7 +706,8 @@ registerUnit({
         "My sister is used to working night shifts.",
         "My sister used to work night shifts."
       ],
-      "explain": "Use *be used to* + **-ing**, or *used to* + base verb."
+      "explain": "Use *be used to* + **-ing**, or *used to* + base verb.",
+      "explain_id": "\"Sudah terbiasa\" itu *is used to*, dan sesudahnya kata kerja pakai -ing: **working**. *Used to work* tanpa *is* artinya \"dulu bekerja\"."
     },
     {
       "type": "listen",
@@ -708,13 +720,15 @@ registerUnit({
         "We don't know."
       ],
       "answer": 1,
-      "explain": "*used to be* means it is not there now."
+      "explain": "*used to be* means it is not there now.",
+      "explain_id": "*There used to be a small river* artinya dulu ada sungai kecil. *It dried up* menegaskan sungainya sudah kering."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We didn't use to have a car.",
-      "explain": "The negative is **didn't use to** + *have*."
+      "explain": "The negative is **didn't use to** + *have*.",
+      "explain_id": "Artinya: \"Dulu kami tidak punya mobil.\" Bunyi *d* tidak terdengar jelas, tapi sesudah *didn't* tulisannya memang *use to*."
     }
   ],
   "summary": {

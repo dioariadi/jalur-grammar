@@ -343,11 +343,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'd rather stay at home tonight."
+      "say": "I'd rather stay at home tonight.",
+      "explain_id": "Artinya: Malam ini aku lebih pilih di rumah saja. Bunyi *'d* di *I'd* hampir tidak terdengar. Itu singkatan dari *would*."
     },
     {
       "task": "type",
-      "say": "I prefer tea to coffee."
+      "say": "I prefer tea to coffee.",
+      "explain_id": "Artinya: Aku lebih suka teh daripada kopi. \"Daripada\" di sini *to*, dan bunyinya pendek sekali sebelum *coffee*."
     },
     {
       "task": "mcq",
@@ -359,7 +361,8 @@ registerUnit({
         "You tell everyone."
       ],
       "answer": 1,
-      "explain": "*I'd rather you didn't* means please do not do it. The meaning is present."
+      "explain": "*I'd rather you didn't* means please do not do it. The meaning is present.",
+      "explain_id": "*I'd rather you didn't tell anyone* artinya \"sebaiknya kamu jangan cerita ke siapa-siapa\". *Didn't* memang bentuk lampau, tapi maksudnya untuk sekarang."
     },
     {
       "task": "mcq",
@@ -371,7 +374,8 @@ registerUnit({
         "Maybe later."
       ],
       "answer": 1,
-      "explain": "*I'd rather not* is a polite no."
+      "explain": "*I'd rather not* is a polite no.",
+      "explain_id": "*I'd rather not* artinya \"lebih baik tidak\". Ini cara sopan untuk menolak ajakan."
     },
     {
       "task": "mcq",
@@ -383,7 +387,8 @@ registerUnit({
         "Nobody."
       ],
       "answer": 1,
-      "explain": "*I'd rather you drove* means I want **you** to drive now."
+      "explain": "*I'd rather you drove* means I want **you** to drive now.",
+      "explain_id": "*I'd rather you drove* artinya \"aku lebih suka kamu yang menyetir\". *Drove* di sini bukan cerita masa lalu."
     }
   ],
   "practice": [
@@ -546,7 +551,8 @@ registerUnit({
         "took"
       ],
       "answer": 1,
-      "explain": "After *would rather*, use the base verb."
+      "explain": "After *would rather*, use the base verb.",
+      "explain_id": "Setelah *would rather*, langsung kata kerja dasar tanpa *to*: **take**. Jangan tertukar dengan *would prefer*, yang memang pakai *to*."
     },
     {
       "type": "mcq",
@@ -558,7 +564,8 @@ registerUnit({
         "not to read"
       ],
       "answer": 1,
-      "explain": "It is about another person and negative, so use **didn't read**."
+      "explain": "It is about another person and negative, so use **didn't read**.",
+      "explain_id": "Setelah *I'd rather* ada orang lain, *you*. Kalau begitu, kata kerjanya pakai bentuk lampau walau artinya sekarang: **didn't read**."
     },
     {
       "type": "gap",
@@ -567,7 +574,8 @@ registerUnit({
         "to",
         "rather than"
       ],
-      "explain": "Compare with *prefer* X **to** Y, or with **rather than**."
+      "explain": "Compare with *prefer* X **to** Y, or with **rather than**.",
+      "explain_id": "Dia membandingkan dua kegiatan. \"Daripada\" setelah *prefer* adalah **to**, bukan *than*."
     },
     {
       "type": "gap",
@@ -575,7 +583,8 @@ registerUnit({
       "answer": [
         "not"
       ],
-      "explain": "To say no politely, use **I'd rather not**."
+      "explain": "To say no politely, use **I'd rather not**.",
+      "explain_id": "*I have work* menunjukkan dia menolak ajakan. Cara sopannya *I'd rather* lalu langsung **not**, tanpa *don't*."
     },
     {
       "type": "gap",
@@ -583,7 +592,8 @@ registerUnit({
       "answer": [
         "drove"
       ],
-      "explain": "It is about another person, so use the past simple: *drove*."
+      "explain": "It is about another person, so use the past simple: *drove*.",
+      "explain_id": "Setelah *would you rather* ada orang lain yang melakukan, yaitu *I*. Pola ini butuh bentuk lampau walau artinya nanti: **drove**."
     },
     {
       "type": "gap",
@@ -591,7 +601,8 @@ registerUnit({
       "answer": [
         "to stay"
       ],
-      "explain": "After *would prefer*, use **to**."
+      "explain": "After *would prefer*, use **to**.",
+      "explain_id": "*I'd prefer* artinya \"aku lebih pilih\", khusus untuk situasi ini karena di luar dingin. Lanjutannya *to* dan kata kerja dasar: **to stay**."
     },
     {
       "type": "order",
@@ -606,7 +617,8 @@ registerUnit({
         "I'd rather walk than wait.",
         "I'd rather wait than walk."
       ],
-      "explain": "Use *would rather* + verb + **than** + verb."
+      "explain": "Use *would rather* + verb + **than** + verb.",
+      "explain_id": "Artinya: Lebih baik jalan kaki daripada menunggu. Setelah *would rather*, \"daripada\" adalah *than*, dan kedua kata kerjanya bentuk dasar."
     },
     {
       "type": "fix",
@@ -615,7 +627,8 @@ registerUnit({
         "I'd rather have the vegetable soup.",
         "I'd prefer to have the vegetable soup."
       ],
-      "explain": "After *would rather*, use the base verb with no *to*."
+      "explain": "After *would rather*, use the base verb with no *to*.",
+      "explain_id": "*Would rather* mirip *can* atau *must*: setelahnya langsung kata kerja dasar. Jadi **have**, tanpa *to*."
     },
     {
       "type": "fix",
@@ -626,13 +639,15 @@ registerUnit({
         "I prefer living in Bandung to Jakarta.",
         "I prefer living in Bandung rather than Jakarta."
       ],
-      "explain": "After *prefer*, use **to** or **rather than**, not *than*."
+      "explain": "After *prefer*, use **to** or **rather than**, not *than*.",
+      "explain_id": "\"Daripada\" biasanya *than*, tapi *prefer* berpasangan dengan **to**. Setelah *to*, ulangi bentuk -ing: *living in Jakarta*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I'd rather you didn't smoke here.",
-      "explain": "*I'd rather you didn't* means please do not."
+      "explain": "*I'd rather you didn't* means please do not.",
+      "explain_id": "Artinya: Tolong jangan merokok di sini, ya. Dengarkan *didn't* sebelum *smoke*, karena bunyi t di akhirnya hampir hilang."
     }
   ],
   "summary": {

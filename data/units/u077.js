@@ -478,11 +478,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We stayed near Lake Toba."
+      "say": "We stayed near Lake Toba.",
+      "explain_id": "Artinya: \"Kami menginap di dekat Danau Toba.\" Nama danau tidak pakai *the*, jadi setelah *near* langsung *Lake*."
     },
     {
       "task": "type",
-      "say": "The ferry crossed the Bali Strait."
+      "say": "The ferry crossed the Bali Strait.",
+      "explain_id": "Artinya: \"Feri itu menyeberangi Selat Bali.\" Akhiran -ed di *crossed* bunyinya *t*, dan menyatu dengan *the*."
     },
     {
       "task": "mcq",
@@ -494,7 +496,8 @@ registerUnit({
         "East of the island of Java, in the sea"
       ],
       "answer": 1,
-      "explain": "*The east of Java* means the eastern part of Java."
+      "explain": "*The east of Java* means the eastern part of Java.",
+      "explain_id": "*In the east of Java* artinya di bagian timur Pulau Jawa. Kalau maksudnya nama provinsi, bahasa Inggrisnya *East Java*, tanpa *the* dan *of*."
     },
     {
       "task": "mcq",
@@ -506,7 +509,8 @@ registerUnit({
         "A company called Wijaya"
       ],
       "answer": 1,
-      "explain": "*The* + a plural family name means the whole family."
+      "explain": "*The* + a plural family name means the whole family.",
+      "explain_id": "*The Wijayas* pakai *the* dan akhiran -s. Artinya keluarga Wijaya, bukan satu orang."
     },
     {
       "task": "mcq",
@@ -517,7 +521,8 @@ registerUnit({
         "Have you ever been to the Maldives?",
         "Have you ever been to the Maldive?"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *to the Maldives*, dengan *the* pendek dan *z* di akhir. Negara kepulauan ini memang selalu pakai *the* dan -s."
     }
   ],
   "practice": [
@@ -682,7 +687,8 @@ registerUnit({
         "A Everest"
       ],
       "answer": 1,
-      "explain": "Everest is one mountain, so it takes no *the*."
+      "explain": "Everest is one mountain, so it takes no *the*.",
+      "explain_id": "Nama satu gunung tidak pakai *the*, jadi cukup **Everest**. Yang pakai *the* itu nama pegunungan, misalnya *the Himalayas*."
     },
     {
       "type": "mcq",
@@ -694,7 +700,8 @@ registerUnit({
         "Mediterranean Sea"
       ],
       "answer": 1,
-      "explain": "The Mediterranean is a sea, so use **the Mediterranean**."
+      "explain": "The Mediterranean is a sea, so use **the Mediterranean**.",
+      "explain_id": "Mediterania itu laut, dan nama laut selalu pakai **the**. Lihat *the Red Sea* di kalimat yang sama, polanya sama."
     },
     {
       "type": "mcq",
@@ -706,7 +713,8 @@ registerUnit({
         "The Captain Bayu sailed to Moluccas."
       ],
       "answer": 0,
-      "explain": "Title + name takes no *the*. The Moluccas are a group of islands, so they take **the**."
+      "explain": "Title + name takes no *the*. The Moluccas are a group of islands, so they take **the**.",
+      "explain_id": "Gelar + nama orang tidak pakai *the*, jadi cukup *Captain Bayu*. Maluku itu kepulauan, jadi pakai *the*: **the Moluccas**."
     },
     {
       "type": "mcq",
@@ -718,7 +726,8 @@ registerUnit({
         "the Kingdom United"
       ],
       "answer": 0,
-      "explain": "The name has *Kingdom* in it, so use **the United Kingdom**."
+      "explain": "The name has *Kingdom* in it, so use **the United Kingdom**.",
+      "explain_id": "Nama negara biasanya tanpa *the*. Tapi kalau ada kata *Kingdom*, *States* atau *Republic* di dalamnya, pakai **the**."
     },
     {
       "type": "gap",
@@ -726,7 +735,8 @@ registerUnit({
       "answer": [
         "the Bali Strait"
       ],
-      "explain": "A strait is water, so use **the**."
+      "explain": "A strait is water, so use **the**.",
+      "explain_id": "Selat itu perairan, sama seperti laut dan sungai. Nama perairan seperti ini pakai *the*, jadi **the Bali Strait**."
     },
     {
       "type": "gap",
@@ -734,7 +744,8 @@ registerUnit({
       "answer": [
         "Lake Maninjau"
       ],
-      "explain": "*Lake* + name takes no *the*: **Lake Maninjau**."
+      "explain": "*Lake* + name takes no *the*: **Lake Maninjau**.",
+      "explain_id": "Laut dan sungai pakai *the*, tapi danau tidak. Kata *Lake* langsung diikuti namanya: **Lake Maninjau**."
     },
     {
       "type": "gap",
@@ -742,7 +753,8 @@ registerUnit({
       "answer": [
         "North"
       ],
-      "explain": "North Sumatra is a province name, so there is no *the*."
+      "explain": "North Sumatra is a province name, so there is no *the*.",
+      "explain_id": "Sumatera Utara itu nama provinsi, jadi **North** *Sumatra* tanpa *the*. *The north of Sumatra* artinya lain: bagian utara pulaunya."
     },
     {
       "type": "order",
@@ -757,7 +769,8 @@ registerUnit({
         "The Himalayas are in Asia.",
         "Are the Himalayas in Asia?"
       ],
-      "explain": "The Himalayas are a range, so use **the**. Asia is a continent, so it has no *the*."
+      "explain": "The Himalayas are a range, so use **the**. Asia is a continent, so it has no *the*.",
+      "explain_id": "Himalaya itu pegunungan, jadi pakai **the** dan kata kerjanya *are*. Asia itu benua, jadi tanpa *the*."
     },
     {
       "type": "fix",
@@ -765,7 +778,8 @@ registerUnit({
       "answer": [
         "The Mahakam flows into the Makassar Strait."
       ],
-      "explain": "A strait is water, so use **the Makassar Strait**."
+      "explain": "A strait is water, so use **the Makassar Strait**.",
+      "explain_id": "Di kalimat ini sungainya sudah benar, *the Mahakam*. Selat juga perairan, jadi perlu *the*: **the Makassar Strait**."
     },
     {
       "type": "listen",
@@ -779,7 +793,8 @@ registerUnit({
         "none of them"
       ],
       "answer": 2,
-      "explain": "Islands take no *the*, but a strait is water. So only **the Lombok Strait** has *the*."
+      "explain": "Islands take no *the*, but a strait is water. So only **the Lombok Strait** has *the*.",
+      "explain_id": "Yang terdengar *across the Lombok Strait*. Lombok dan Bali itu nama pulau, jadi tanpa *the*. Selatnya yang pakai *the*."
     }
   ],
   "summary": {

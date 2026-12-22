@@ -457,11 +457,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We have plenty of time."
+      "say": "We have plenty of time.",
+      "explain_id": "Artinya: \"Waktu kita masih banyak.\" *Plenty of* terdengar menyambung, dan artinya lebih dari cukup."
     },
     {
       "task": "type",
-      "say": "There aren't many people here."
+      "say": "There aren't many people here.",
+      "explain_id": "Artinya: \"Di sini orangnya tidak banyak.\" Bunyi *t* di *aren't* hampir hilang, padahal kata itu yang membuat kalimatnya negatif."
     },
     {
       "task": "mcq",
@@ -472,7 +474,8 @@ registerUnit({
         "No, not at all."
       ],
       "answer": 0,
-      "explain": "*A little* means some, enough to talk."
+      "explain": "*A little* means some, enough to talk.",
+      "explain_id": "*A little Indonesian* artinya bisa sedikit, dan *so we could talk* menunjukkan yang sedikit itu cukup untuk mengobrol."
     },
     {
       "task": "mcq",
@@ -484,7 +487,8 @@ registerUnit({
         "surprised, too many came"
       ],
       "answer": 1,
-      "explain": "*Very few* means not many, with a negative feeling."
+      "explain": "*Very few* means not many, with a negative feeling.",
+      "explain_id": "*Very few people* artinya sedikit sekali yang datang. *Few* tanpa *a* bernada kecewa, beda dengan *a few* yang artinya \"beberapa\"."
     },
     {
       "task": "mcq",
@@ -495,7 +499,8 @@ registerUnit({
         "three or four days ago",
         "never"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*A few* menunjukkan jumlah yang kecil, kira-kira tiga atau empat. Jadi *a few days ago* artinya beberapa hari yang lalu."
     }
   ],
   "practice": [
@@ -645,7 +650,8 @@ registerUnit({
         "a few"
       ],
       "answer": 1,
-      "explain": "*Milk* is uncountable and the sentence is negative, so use **much**."
+      "explain": "*Milk* is uncountable and the sentence is negative, so use **much**.",
+      "explain_id": "*Milk* itu uncountable (tidak bisa dihitung), dan kalimatnya negatif, jadi pakai **much**. *Many* hanya untuk benda yang bisa dihitung."
     },
     {
       "type": "mcq",
@@ -657,7 +663,8 @@ registerUnit({
         "few"
       ],
       "answer": 1,
-      "explain": "*Very hard to talk* shows it was not enough, so use **little**."
+      "explain": "*Very hard to talk* shows it was not enough, so use **little**.",
+      "explain_id": "*Very hard to talk* menunjukkan bahasa Inggrisnya kurang sekali, jadi pakai **little**. *A little* artinya bisa sedikit, masih cukup untuk mengobrol."
     },
     {
       "type": "mcq",
@@ -669,7 +676,8 @@ registerUnit({
         "few"
       ],
       "answer": 1,
-      "explain": "The sentence is positive, so use **a lot**, not *much*."
+      "explain": "The sentence is positive, so use **a lot**, not *much*.",
+      "explain_id": "Empat atau lima kali seminggu itu sering, dan kalimatnya positif, jadi pakai **a lot**. *Much* lebih cocok di kalimat negatif atau pertanyaan."
     },
     {
       "type": "gap",
@@ -677,7 +685,8 @@ registerUnit({
       "answer": [
         "a few"
       ],
-      "explain": "*Minutes* is plural and it is a small number, so say **a few** minutes."
+      "explain": "*Minutes* is plural and it is a small number, so say **a few** minutes.",
+      "explain_id": "*Minutes* bisa dihitung dan jamak, jadi pakai **a few**. *A little* untuk yang tidak bisa dihitung, misalnya *a little time*."
     },
     {
       "type": "gap",
@@ -685,7 +694,8 @@ registerUnit({
       "answer": [
         "much"
       ],
-      "explain": "*Homework* is uncountable, so use **much**."
+      "explain": "*Homework* is uncountable, so use **much**.",
+      "explain_id": "*Homework* (PR) tidak bisa dihitung dalam bahasa Inggris, walaupun tugasnya ada lima. Jadi pakai **much**."
     },
     {
       "type": "gap",
@@ -693,7 +703,8 @@ registerUnit({
       "answer": [
         "plenty"
       ],
-      "explain": "*Don't worry* shows there are more than enough, so use **plenty of**."
+      "explain": "*Don't worry* shows there are more than enough, so use **plenty of**.",
+      "explain_id": "*Don't worry* menunjukkan kursinya lebih dari cukup, jadi pakai **plenty** *of*. *Much* tidak cocok karena kursi bisa dihitung."
     },
     {
       "type": "fix",
@@ -703,7 +714,8 @@ registerUnit({
         "She has lots of experience, so they gave her the job.",
         "She has plenty of experience, so they gave her the job."
       ],
-      "explain": "The sentence is positive, so say **a lot of** experience."
+      "explain": "The sentence is positive, so say **a lot of** experience.",
+      "explain_id": "Kalimatnya positif, dan *much* jarang dipakai di kalimat positif seperti ini. Ganti dengan **a lot of**."
     },
     {
       "type": "fix",
@@ -711,7 +723,8 @@ registerUnit({
       "answer": [
         "There are too many cars on this road."
       ],
-      "explain": "*Cars* is plural, so use **too many**."
+      "explain": "*Cars* is plural, so use **too many**.",
+      "explain_id": "Mobil bisa dihitung, dan *cars* jamak, jadi pakai **too many**. *Too much* untuk yang tidak bisa dihitung, misalnya *too much traffic*."
     },
     {
       "type": "order",
@@ -727,13 +740,15 @@ registerUnit({
         "We only have a little time.",
         "We have only a little time."
       ],
-      "explain": "Use **only a little** with an uncountable noun."
+      "explain": "Use **only a little** with an uncountable noun.",
+      "explain_id": "*Only* **a little** *time* artinya waktunya cuma sedikit. *Time* di sini tidak bisa dihitung, makanya bukan *a few*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "There's a lot of traffic today.",
-      "explain": "The sentence is positive, so it uses *a lot of*."
+      "explain": "The sentence is positive, so it uses *a lot of*.",
+      "explain_id": "Artinya: \"Lalu lintas hari ini ramai sekali.\" *Lot of* sering terdengar seperti *lotta*, jadi *of*-nya gampang terlewat."
     }
   ],
   "summary": {

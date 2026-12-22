@@ -439,11 +439,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Don't wait for me."
+      "say": "Don't wait for me.",
+      "explain_id": "Artinya: \"Jangan tunggu aku.\" Bunyi t di akhir *don't* sering hampir hilang, dan *for* pendek sekali."
     },
     {
       "task": "type",
-      "say": "We discussed the plan yesterday."
+      "say": "We discussed the plan yesterday.",
+      "explain_id": "Artinya: \"Kemarin kami membahas rencananya.\" Akhiran -ed di *discussed* berbunyi t. Setelahnya langsung *the plan*, tanpa *about*."
     },
     {
       "task": "mcq",
@@ -455,7 +457,8 @@ registerUnit({
         "Selling a flat."
       ],
       "answer": 1,
-      "explain": "*Look for* means try to find."
+      "explain": "*Look for* means try to find.",
+      "explain_id": "*Looking for a new flat* artinya sedang mencari apartemen baru. Kalau merawat, pakai *looking after*."
     },
     {
       "task": "mcq",
@@ -467,7 +470,8 @@ registerUnit({
         "He doesn't like other people's food."
       ],
       "answer": 0,
-      "explain": "*Not care about* other people means you do not think they are important."
+      "explain": "*Not care about* other people means you do not think they are important.",
+      "explain_id": "*He doesn't care about other people* artinya dia tidak peduli pada orang lain. Orang seperti itu egois."
     },
     {
       "task": "mcq",
@@ -479,7 +483,8 @@ registerUnit({
         "Directions."
       ],
       "answer": 1,
-      "explain": "You ask for the thing you want. A refund is your money back."
+      "explain": "You ask for the thing you want. A refund is your money back.",
+      "explain_id": "Kamu dengar *for a refund*. *Refund* artinya pengembalian uang, jadi dia mau uangnya kembali."
     }
   ],
   "practice": [
@@ -652,7 +657,8 @@ registerUnit({
         "— (no preposition)"
       ],
       "answer": 0,
-      "explain": "You **search** a place **for** something."
+      "explain": "You **search** a place **for** something.",
+      "explain_id": "Polisi menggeledah mobil untuk mencari narkoba. Tempatnya langsung setelah *search*, lalu barang yang dicari pakai **for**."
     },
     {
       "type": "mcq",
@@ -664,7 +670,8 @@ registerUnit({
         "wait for"
       ],
       "answer": 0,
-      "explain": "It means take care of, so use **look after**."
+      "explain": "It means take care of, so use **look after**.",
+      "explain_id": "Alan sudah 85 tahun dan tinggal sendiri, jadi dia butuh orang yang merawatnya. Merawat itu **look after**. *Look for* artinya mencari."
     },
     {
       "type": "gap",
@@ -672,7 +679,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "**Not care for** means not like."
+      "explain": "**Not care for** means not like.",
+      "explain_id": "Dia lebih suka gunung, jadi dia tidak suka cuaca panas. *Not care* **for** artinya tidak suka. *Not care about* artinya tidak peduli."
     },
     {
       "type": "gap",
@@ -680,7 +688,8 @@ registerUnit({
       "answer": [
         "what"
       ],
-      "explain": "We say **care what**, with no about before what."
+      "explain": "We say **care what**, with no about before what.",
+      "explain_id": "*Wear what you like* artinya pakai baju apa saja. Lanjutannya \"aku tidak peduli kamu pakai apa\", dan \"apa\" di sini **what**."
     },
     {
       "type": "gap",
@@ -688,7 +697,8 @@ registerUnit({
       "answer": [
         "about"
       ],
-      "explain": "We say **know about**."
+      "explain": "We say **know about**.",
+      "explain_id": "Yang ditanya pengetahuan soal komputer. \"Tahu tentang\" bahasa Inggrisnya *know* **about**."
     },
     {
       "type": "gap",
@@ -696,7 +706,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "We say **wait for**."
+      "explain": "We say **wait for**.",
+      "explain_id": "Kita bilang \"tunggu aku\" tanpa kata depan. Bahasa Inggris perlu **for** antara *wait* dan orangnya."
     },
     {
       "type": "gap",
@@ -704,7 +715,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "We say **apply for**."
+      "explain": "We say **apply for**.",
+      "explain_id": "Beasiswa itu hal yang ingin dia dapatkan. Mendaftar untuk mendapatkan sesuatu itu *apply* **for**."
     },
     {
       "type": "order",
@@ -721,7 +733,8 @@ registerUnit({
       "answer": [
         "I asked somebody the way to the station."
       ],
-      "explain": "We say **ask somebody the way**, with no for."
+      "explain": "We say **ask somebody the way**, with no for.",
+      "explain_id": "Menanyakan jalan itu *ask somebody the way*, orangnya langsung disebut. Jangan tambah *for*, karena *ask for* artinya meminta."
     },
     {
       "type": "fix",
@@ -730,7 +743,8 @@ registerUnit({
         "I'm waiting for her to reply.",
         "I am waiting for her to reply."
       ],
-      "explain": "The pattern is **wait for** + person + *to* + verb."
+      "explain": "The pattern is **wait for** + person + *to* + verb.",
+      "explain_id": "Kita bilang \"menunggu dia\", tapi *wait* perlu **for** sebelum orangnya. Baru setelah itu *to reply*."
     },
     {
       "type": "listen",
@@ -743,7 +757,8 @@ registerUnit({
         "Someone to buy plants."
       ],
       "answer": 1,
-      "explain": "*Look after* means take care of."
+      "explain": "*Look after* means take care of.",
+      "explain_id": "*Look after my plants* artinya merawat tanamannya, dan *while I'm away* artinya selama dia pergi. Mencari itu *look for*."
     }
   ],
   "summary": {

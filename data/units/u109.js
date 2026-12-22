@@ -324,11 +324,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "He left his phone in the taxi last night."
+      "say": "He left his phone in the taxi last night.",
+      "explain_id": "Artinya: HP-nya ketinggalan di taksi tadi malam. Urutannya benda, tempat, lalu waktu: *his phone, in the taxi, last night*."
     },
     {
       "task": "type",
-      "say": "I like my new job very much."
+      "say": "I like my new job very much.",
+      "explain_id": "Artinya: aku suka sekali pekerjaan baruku. *Very much* ada di akhir, sesudah *my new job*, tidak menempel ke *like*."
     },
     {
       "task": "mcq",
@@ -339,7 +341,8 @@ registerUnit({
         "At the hotel",
         "At the airport"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*At the hotel* menyebut tempatnya: dia akan menjemputmu di hotel. *At six* yang di akhir itu jamnya."
     },
     {
       "task": "mcq",
@@ -351,7 +354,8 @@ registerUnit({
         "She very well speaks Mandarin."
       ],
       "answer": 1,
-      "explain": "The verb and the object stay together (*speaks Mandarin*), then *very well*."
+      "explain": "The verb and the object stay together (*speaks Mandarin*), then *very well*.",
+      "explain_id": "Yang terdengar *speaks Mandarin*, baru *very well*. Kata kerja dan objeknya tidak boleh dipisah, jadi *very well* menunggu di akhir."
     }
   ],
   "practice": [
@@ -648,7 +652,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "I left my keys in the car this morning.",
-      "explain": "The order is object, place, time."
+      "explain": "The order is object, place, time.",
+      "explain_id": "Artinya: kunciku ketinggalan di mobil tadi pagi. Akhiran -s di *keys* bunyinya /z/ halus dan menyambung ke *in*."
     },
     {
       "type": "listen",
@@ -661,7 +666,8 @@ registerUnit({
         "For two years"
       ],
       "answer": 1,
-      "explain": "*for ten years* comes after the place."
+      "explain": "*for ten years* comes after the place.",
+      "explain_id": "*For ten years* artinya selama sepuluh tahun. Letaknya di akhir, sesudah tempatnya, *in this house*."
     }
   ],
   "summary": {

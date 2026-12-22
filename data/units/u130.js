@@ -422,11 +422,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It was kind of you to help."
+      "say": "It was kind of you to help.",
+      "explain_id": "Artinya: \"Kamu baik sekali mau membantu.\" *Kind of* diucapkan menyambung, jadi *of* mudah terlewat."
     },
     {
       "task": "type",
-      "say": "Are you worried about the test?"
+      "say": "Are you worried about the test?",
+      "explain_id": "Artinya: \"Kamu khawatir soal tesnya?\" Bunyi d di akhir *worried* tipis, jadi bisa terdengar seperti *worry*."
     },
     {
       "task": "mcq",
@@ -438,7 +440,8 @@ registerUnit({
         "They are surprised by it."
       ],
       "answer": 1,
-      "explain": "*Fed up with* means you have had enough of it."
+      "explain": "*Fed up with* means you have had enough of it.",
+      "explain_id": "*I'm fed up with this traffic* artinya dia sudah muak dengan macetnya. *Fed up* di sini tidak ada hubungannya dengan makan."
     },
     {
       "task": "mcq",
@@ -450,7 +453,8 @@ registerUnit({
         "They want to apologise to him."
       ],
       "answer": 0,
-      "explain": "*Feel sorry for* means you feel pity."
+      "explain": "*Feel sorry for* means you feel pity.",
+      "explain_id": "*I feel sorry for him* artinya \"aku kasihan sama dia\", karena dia kehilangan dompet. Di sini *sorry* bukan minta maaf."
     },
     {
       "task": "mcq",
@@ -461,7 +465,8 @@ registerUnit({
         "Her brother.",
         "Herself."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Kamu dengar *annoyed with her brother*, jadi dia kesal pada saudara laki-lakinya. *Taking her phone* adalah alasannya."
     }
   ],
   "practice": [
@@ -635,7 +640,8 @@ registerUnit({
         "from"
       ],
       "answer": 0,
-      "explain": "This comments on an action, so use *nice* **of** you."
+      "explain": "This comments on an action, so use *nice* **of** you.",
+      "explain_id": "Kamu memuji tindakan orangnya: \"baik sekali kamu\". Untuk itu, pakai *nice* **of** you. *Nice to you* artinya ramah kepadamu."
     },
     {
       "type": "mcq",
@@ -647,7 +653,8 @@ registerUnit({
         "to"
       ],
       "answer": 0,
-      "explain": "*Impressed* takes **with**, or *by*."
+      "explain": "*Impressed* takes **with**, or *by*.",
+      "explain_id": "Orang ini kagum dengan bahasa Inggrismu. *Impressed* berpasangan dengan **with**, dan kadang *by*. *At* dan *to* tidak dipakai."
     },
     {
       "type": "gap",
@@ -656,7 +663,8 @@ registerUnit({
         "with",
         "at"
       ],
-      "explain": "The anger is toward a person, so use *angry* **with**. *At* is also used."
+      "explain": "The anger is toward a person, so use *angry* **with**. *At* is also used.",
+      "explain_id": "*Me* itu orang, dan marah pada orang pakai *angry* **with**. *At* juga bisa. Kalau marah soal suatu masalah, pakai *about*."
     },
     {
       "type": "gap",
@@ -664,7 +672,8 @@ registerUnit({
       "answer": [
         "about"
       ],
-      "explain": "*Excited* takes **about**."
+      "explain": "*Excited* takes **about**.",
+      "explain_id": "Perjalanan ke Jepang itu hal yang dia tunggu-tunggu. Senang dan tidak sabar soal sesuatu itu *excited* **about**."
     },
     {
       "type": "gap",
@@ -673,7 +682,8 @@ registerUnit({
         "to",
         "towards"
       ],
-      "explain": "This is how they treated us, so use *friendly* **to**."
+      "explain": "This is how they treated us, so use *friendly* **to**.",
+      "explain_id": "Stafnya ramah kepada kami. Untuk sikap kepada orang, pakai *friendly* **to**. *Friendly with* artinya berteman dengan."
     },
     {
       "type": "gap",
@@ -682,7 +692,8 @@ registerUnit({
         "at",
         "by"
       ],
-      "explain": "*Shocked* takes **at** or *by*."
+      "explain": "*Shocked* takes **at** or *by*.",
+      "explain_id": "Harga tiketnya bikin kaget. Hal yang bikin kaget disebut setelah *shocked* **at** atau *shocked by*."
     },
     {
       "type": "gap",
@@ -692,7 +703,8 @@ registerUnit({
         "of",
         "by"
       ],
-      "explain": "*Bored* takes **with**. *Bored of* is common in speech."
+      "explain": "*Bored* takes **with**. *Bored of* is common in speech.",
+      "explain_id": "Dia bosan dengan pekerjaannya, makanya mau yang baru. *Bored* berpasangan dengan **with**. *Bored of* juga sering dipakai waktu bicara."
     },
     {
       "type": "order",
@@ -707,7 +719,8 @@ registerUnit({
       "answer": [
         "I'm sorry for shouting at you."
       ],
-      "explain": "Use *sorry* **for** + the -ing form for something you did."
+      "explain": "Use *sorry* **for** + the -ing form for something you did.",
+      "explain_id": "Kamu minta maaf atas sesuatu yang sudah kamu lakukan, jadi pakai *sorry* **for**. Kata kerja setelahnya pakai -ing: *shouting*."
     },
     {
       "type": "fix",
@@ -715,7 +728,8 @@ registerUnit({
       "answer": [
         "It was very nice of you to call me."
       ],
-      "explain": "Use *nice* **of** you, not *from you*."
+      "explain": "Use *nice* **of** you, not *from you*.",
+      "explain_id": "Yang dipuji itu tindakan orangnya, yaitu menelepon. Polanya *nice* **of** you *to call*, bukan *from you*."
     },
     {
       "type": "listen",
@@ -728,7 +742,8 @@ registerUnit({
         "Her friend was rude to her."
       ],
       "answer": 0,
-      "explain": "*Upset about not being invited* names the thing that upset her."
+      "explain": "*Upset about not being invited* names the thing that upset her.",
+      "explain_id": "Kamu dengar *not being invited to the party*, artinya tidak diundang ke pesta. Itu yang bikin Lisa sedih."
     }
   ],
   "summary": {

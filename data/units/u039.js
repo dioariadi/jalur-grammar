@@ -381,23 +381,26 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I wish I knew the answer."
+      "say": "I wish I knew the answer.",
+      "explain_id": "Artinya: Andai aku tahu jawabannya. Huruf k di *knew* tidak dibaca, jadi bunyinya sama dengan *new*."
     },
     {
       "task": "type",
-      "say": "If I were you, I'd say sorry."
+      "say": "If I were you, I'd say sorry.",
+      "explain_id": "Artinya: Kalau aku jadi kamu, aku bakal minta maaf. Bunyi *'d* di *I'd* pendek sekali. Itu singkatan dari *I would*."
     },
     {
       "task": "mcq",
       "say": "I wish I lived closer to my parents.",
       "q": "What is true now?",
       "options": [
-        "She lives close to her parents.",
-        "She doesn't live close to her parents.",
-        "She lived close to them before."
+        "The speaker lives close to them.",
+        "The speaker doesn't live close to them.",
+        "The speaker lived close to them before."
       ],
       "answer": 1,
-      "explain": "*I wish I lived* means she does not live close to them now."
+      "explain": "*I wish I lived* means the opposite is true now. The speaker does not live close to them.",
+      "explain_id": "*I wish I lived closer* artinya \"andai aku tinggal lebih dekat\". Berarti sekarang rumahnya jauh. *Lived* di sini bukan cerita masa lalu."
     },
     {
       "task": "mcq",
@@ -409,7 +412,8 @@ registerUnit({
         "He had it last year."
       ],
       "answer": 1,
-      "explain": "*If he had* shows an imagined present. He does not have enough money now."
+      "explain": "*If he had* shows an imagined present. He does not have enough money now.",
+      "explain_id": "*If he had more money* artinya \"andai uangnya lebih banyak\". Ini cuma bayangan, jadi sekarang uangnya belum cukup. *Had* di sini bukan soal tahun lalu."
     }
   ],
   "practice": [
@@ -572,7 +576,8 @@ registerUnit({
         "will be"
       ],
       "answer": 1,
-      "explain": "*I miss you* shows you are not here now. After *wish*, use **were**."
+      "explain": "*I miss you* shows you are not here now. After *wish*, use **were**.",
+      "explain_id": "*I miss you* berarti kamu sedang tidak ada di sini. Untuk mengandaikan kebalikan dari keadaan sekarang, *wish* diikuti bentuk lampau: **were**."
     },
     {
       "type": "mcq",
@@ -584,7 +589,8 @@ registerUnit({
         "will have"
       ],
       "answer": 1,
-      "explain": "The speaker has no car now, so the if-part takes the past: **had**."
+      "explain": "The speaker has no car now, so the if-part takes the past: **had**.",
+      "explain_id": "Dari *I'd drive* kelihatan ini cuma bayangan: dia tidak punya mobil. Bagian if pakai bentuk lampau **had**, dan *would* tidak masuk ke situ."
     },
     {
       "type": "mcq",
@@ -596,7 +602,8 @@ registerUnit({
         "will get"
       ],
       "answer": 1,
-      "explain": "This is the result part, so use **could get**. It means *would be able to get*."
+      "explain": "This is the result part, so use **could get**. It means *would be able to get*.",
+      "explain_id": "*If she could use Excel* itu bayangan, sekarang dia belum bisa. Hasilnya ikut jadi bayangan: **could get**. *Can get* cuma cocok untuk hal yang nyata."
     },
     {
       "type": "gap",
@@ -605,7 +612,8 @@ registerUnit({
         "knew",
         "I knew"
       ],
-      "explain": "After *wish*, use the past: **knew**."
+      "explain": "After *wish*, use the past: **knew**.",
+      "explain_id": "Kenyataannya dia tidak bisa masak sekarang. Untuk mengandaikan kebalikannya, *wish* diikuti bentuk lampau: *know* jadi **knew**."
     },
     {
       "type": "gap",
@@ -616,7 +624,8 @@ registerUnit({
         "was not",
         "were not"
       ],
-      "explain": "The phone is old now, so this is imagined. Use **wasn't** or **weren't**."
+      "explain": "The phone is old now, so this is imagined. Use **wasn't** or **weren't**.",
+      "explain_id": "HP-nya memang sudah tua, dan dia membayangkan kebalikannya. Makanya *be* jadi bentuk lampau negatif: **wasn't**. *Weren't* juga boleh."
     },
     {
       "type": "gap",
@@ -625,7 +634,8 @@ registerUnit({
         "needed",
         "you needed"
       ],
-      "explain": "The if-part does not take *would*, so use the past: **needed**."
+      "explain": "The if-part does not take *would*, so use the past: **needed**.",
+      "explain_id": "*Who would you ask* menandakan situasinya cuma diandaikan. Di bagian if, kata kerjanya pakai bentuk lampau **needed**, bukan *would need*."
     },
     {
       "type": "order",
@@ -642,7 +652,8 @@ registerUnit({
         "If I were you, I would wait.",
         "I would wait if I were you."
       ],
-      "explain": "Start with *If I were you*, then use *would* and the base verb."
+      "explain": "Start with *If I were you*, then use *would* and the base verb.",
+      "explain_id": "*If I were you* artinya \"kalau aku jadi kamu\". Setelah itu baru sarannya: *I would* dan kata kerja dasar *wait*."
     },
     {
       "type": "fix",
@@ -650,13 +661,15 @@ registerUnit({
       "answer": [
         "I wish I could stay longer."
       ],
-      "explain": "After *wish*, *can* changes to **could**."
+      "explain": "After *wish*, *can* changes to **could**.",
+      "explain_id": "Kenyataannya dia tidak bisa tinggal lebih lama. Setelah *wish*, kata kerjanya mundur ke bentuk lampau, jadi *can* berubah jadi **could**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I wish it wasn't so cold.",
-      "explain": "It is cold now, and the speaker does not like it."
+      "explain": "It is cold now, and the speaker does not like it.",
+      "explain_id": "Artinya: Andai saja tidak sedingin ini. Bunyi t di akhir *wasn't* sering hampir hilang, jadi gampang tertukar dengan *was*."
     },
     {
       "type": "mcq",
@@ -668,7 +681,8 @@ registerUnit({
         "The speaker will get a dog."
       ],
       "answer": 1,
-      "explain": "*wish* + past means it is not true now. The speaker does not have a dog."
+      "explain": "*wish* + past means it is not true now. The speaker does not have a dog.",
+      "explain_id": "*I wish I had* mengandaikan sesuatu yang tidak ada sekarang. Walau *had* bentuk lampau, ini bukan cerita bahwa dulu dia punya anjing."
     }
   ],
   "summary": {

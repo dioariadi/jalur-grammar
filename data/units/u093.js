@@ -356,11 +356,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The film we watched was boring."
+      "say": "The film we watched was boring.",
+      "explain_id": "Artinya: film yang kami tonton membosankan. Sesudah *film* langsung *we watched*, tanpa *that*. Akhiran -ed di *watched* bunyinya cuma /t/ pendek."
     },
     {
       "task": "type",
-      "say": "Is this the bag you were looking for?"
+      "say": "Is this the bag you were looking for?",
+      "explain_id": "Artinya: ini tas yang kamu cari? Kata *for* ada di paling akhir, karena kata kerjanya *look for*."
     },
     {
       "task": "mcq",
@@ -371,7 +373,8 @@ registerUnit({
         "The woman I spoke to was very helpful.",
         "The woman I spoke to her was very helpful."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Dengar *spoke to* sebelum *was*. *To* wajib ada karena kata kerjanya *speak to*. Orangnya sudah disebut di depan, jadi tidak perlu *her* lagi."
     },
     {
       "task": "mcq",
@@ -383,7 +386,8 @@ registerUnit({
         "Yes, always."
       ],
       "answer": 1,
-      "explain": "A verb follows (*who sold*), so *who* is the subject. Keep it."
+      "explain": "A verb follows (*who sold*), so *who* is the subject. Keep it.",
+      "explain_id": "Di audio, sesudah *who* langsung ada kata kerja *sold*. Jadi *who* itu subjek (pelakunya), dan subjek tidak boleh dibuang."
     },
     {
       "task": "mcq",
@@ -395,7 +399,8 @@ registerUnit({
         "who"
       ],
       "answer": 1,
-      "explain": "It means everything **that** we ate. It is the object, so *that* can go."
+      "explain": "It means everything **that** we ate. It is the object, so *that* can go.",
+      "explain_id": "*Everything we ate* artinya semua yang kami makan. Lengkapnya *everything that we ate*. Sesudah *everything*, \"yang\" jadi *that*, bukan *what*."
     }
   ],
   "practice": [
@@ -564,7 +569,8 @@ registerUnit({
         "The dog which barks all night is huge."
       ],
       "answer": 1,
-      "explain": "In *that I saw*, the word is the object, so you can drop it."
+      "explain": "In *that I saw*, the word is the object, so you can drop it.",
+      "explain_id": "Sesudah *that* ada subjek lain, yaitu *I*, jadi *that* itu objek dan boleh dibuang. Di kalimat lain, sesudahnya langsung kata kerja: *bit, lives, barks*."
     },
     {
       "type": "mcq",
@@ -576,7 +582,8 @@ registerUnit({
         "The teacher what I wanted to see was away."
       ],
       "answer": 0,
-      "explain": "It is the object, so drop *who*. Do not add *her*."
+      "explain": "It is the object, so drop *who*. Do not add *her*.",
+      "explain_id": "Gurunya objek dari *see*, jadi *who* boleh dibuang. *Her* tidak perlu, karena orangnya sudah disebut di awal: *the teacher*."
     },
     {
       "type": "mcq",
@@ -588,7 +595,8 @@ registerUnit({
         "Is there a shop it sells SIM cards?"
       ],
       "answer": 1,
-      "explain": "It is the subject, so keep **that**."
+      "explain": "It is the subject, so keep **that**.",
+      "explain_id": "Toko itu yang menjual, jadi kata penghubungnya subjek dan wajib ada. Untuk \"yang\" di sini pakai **that**, bukan *what*."
     },
     {
       "type": "gap",
@@ -597,7 +605,8 @@ registerUnit({
         "on",
         "in"
       ],
-      "explain": "You *sit on* a chair, so **on** goes at the end."
+      "explain": "You *sit on* a chair, so **on** goes at the end.",
+      "explain_id": "Duduk di kursi itu *sit on a chair*. Kursinya sudah pindah ke depan, tapi **on** tetap ikut di belakang *sitting*."
     },
     {
       "type": "gap",
@@ -606,7 +615,8 @@ registerUnit({
         "who",
         "that"
       ],
-      "explain": "It is the subject, so you need **who / that**."
+      "explain": "It is the subject, so you need **who / that**.",
+      "explain_id": "Sesudah bagian yang kosong langsung ada kata kerja *speaks*, jadi kamu butuh subjek untuk orang: **who**. *That* juga boleh."
     },
     {
       "type": "gap",
@@ -614,7 +624,8 @@ registerUnit({
       "answer": [
         "with"
       ],
-      "explain": "You *go with* a friend, so **with** goes at the end."
+      "explain": "You *go with* a friend, so **with** goes at the end.",
+      "explain_id": "Pergi bareng teman itu *go with a friend*. Temannya sudah disebut di depan, jadi **with** tinggal sendirian di akhir."
     },
     {
       "type": "order",
@@ -630,7 +641,8 @@ registerUnit({
       "answer": [
         "I spent all the money I had."
       ],
-      "explain": "Say all the money (that) I had."
+      "explain": "Say all the money (that) I had.",
+      "explain_id": "Artinya: aku menghabiskan semua uang yang kupunya. Kata \"yang\" di sini tidak perlu diterjemahkan, jadi *I had* langsung menempel sesudah *money*."
     },
     {
       "type": "fix",
@@ -640,7 +652,8 @@ registerUnit({
         "The photos that I took in Toraja are amazing.",
         "The photos which I took in Toraja are amazing."
       ],
-      "explain": "Remove *them*."
+      "explain": "Remove *them*.",
+      "explain_id": "Fotonya sudah disebut di awal kalimat. Kalau ada *them* lagi, benda yang sama disebut dua kali. Jadi buang *them*."
     },
     {
       "type": "fix",
@@ -650,13 +663,15 @@ registerUnit({
         "The woman that owns this café is from Medan.",
         "The woman who owns this cafe is from Medan."
       ],
-      "explain": "It is the subject, so add **who / that**."
+      "explain": "It is the subject, so add **who / that**.",
+      "explain_id": "Kalimat ini punya dua kata kerja, *owns* dan *is*. *Owns* butuh subjek sendiri, jadi tambahkan **who** atau *that* di depannya."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The hotel we stayed at was lovely.",
-      "explain": "The preposition *at* goes at the end."
+      "explain": "The preposition *at* goes at the end.",
+      "explain_id": "Artinya: hotel tempat kami menginap bagus sekali. *At* gampang terlewat karena bunyinya pendek, tapi wajib ada, karena kata kerjanya *stay at*."
     }
   ],
   "summary": {

@@ -439,11 +439,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "What's your brother's name?"
+      "say": "What's your brother's name?",
+      "explain_id": "Artinya: \"Siapa nama saudara laki-lakimu?\" Untuk nama, bahasa Inggris pakai *What's*, bukan *Who's*. Dengarkan juga bunyi -'s di *brother's*."
     },
     {
       "task": "type",
-      "say": "We live at the end of the street."
+      "say": "We live at the end of the street.",
+      "explain_id": "Artinya: \"Kami tinggal di ujung jalan.\" *End of the* diucapkan cepat dan menyambung, jadi *of* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -454,7 +456,8 @@ registerUnit({
         "Rina's",
         "Rina's sister's"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*No, it's Rina's* artinya \"bukan, itu punya Rina\". Kata *phone* tidak diulang karena sudah jelas."
     },
     {
       "task": "mcq",
@@ -465,7 +468,8 @@ registerUnit({
         "yesterday's newspaper",
         "the newspaper of yesterday"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Dengarkan -'s di *yesterday's*, bunyinya seperti \"z\". \"Koran kemarin\" dalam bahasa Inggris perlu -'s di kata waktunya."
     },
     {
       "task": "mcq",
@@ -477,7 +481,8 @@ registerUnit({
         "ten stations"
       ],
       "answer": 1,
-      "explain": "*Ten minutes' walk* means it takes ten minutes to walk."
+      "explain": "*Ten minutes' walk* means it takes ten minutes to walk.",
+      "explain_id": "*Ten minutes' walk* artinya sepuluh menit jalan kaki. Yang disebut waktunya, bukan jarak dalam kilometer."
     }
   ],
   "practice": [
@@ -635,7 +640,8 @@ registerUnit({
         "my father computer's"
       ],
       "answer": 1,
-      "explain": "The owner is a person, so say **my father's** computer."
+      "explain": "The owner is a person, so say **my father's** computer.",
+      "explain_id": "Pemiliknya orang, jadi sebut pemiliknya dulu dengan -'s: **my father's** *computer*. Urutannya kebalikan dari \"komputer ayahku\"."
     },
     {
       "type": "mcq",
@@ -647,7 +653,8 @@ registerUnit({
         "the bottom's bottle"
       ],
       "answer": 1,
-      "explain": "*Bottom* goes with *of*: **the bottom of** the bottle."
+      "explain": "*Bottom* goes with *of*: **the bottom of** the bottle.",
+      "explain_id": "Untuk bagian sebuah benda, seperti dasar botol, pakai **the bottom of**. Akhiran -'s lebih cocok kalau pemiliknya orang."
     },
     {
       "type": "mcq",
@@ -659,7 +666,8 @@ registerUnit({
         "The Tans"
       ],
       "answer": 1,
-      "explain": "The Tans are a plural family, so write **the Tans'**."
+      "explain": "The Tans are a plural family, so write **the Tans'**.",
+      "explain_id": "*The Tans* artinya keluarga Tan, sudah jamak dan berakhiran -s. Jadi cukup tambahkan tanda petik di belakangnya: **The Tans'**."
     },
     {
       "type": "gap",
@@ -667,7 +675,8 @@ registerUnit({
       "answer": [
         "Tomorrow's"
       ],
-      "explain": "*Tomorrow* is a time word, so say **Tomorrow's** weather."
+      "explain": "*Tomorrow* is a time word, so say **Tomorrow's** weather.",
+      "explain_id": "\"Cuaca besok\" jadi **Tomorrow's** *weather*. Kata waktu seperti *tomorrow* dan *yesterday* juga bisa pakai -'s."
     },
     {
       "type": "gap",
@@ -675,7 +684,8 @@ registerUnit({
       "answer": [
         "children's"
       ],
-      "explain": "*Children* is an irregular plural, so write **children's**."
+      "explain": "*Children* is an irregular plural, so write **children's**.",
+      "explain_id": "*Children* sudah jamak, tapi tidak berakhiran -s. Karena itu tetap tambahkan -'s: **children's**."
     },
     {
       "type": "gap",
@@ -683,7 +693,8 @@ registerUnit({
       "answer": [
         "Nina's"
       ],
-      "explain": "Two people own one thing, so put -'s after the last name: **Joko and Nina's**."
+      "explain": "Two people own one thing, so put -'s after the last name: **Joko and Nina's**.",
+      "explain_id": "Pernikahannya satu untuk berdua, jadi -'s cukup sekali, yaitu di nama terakhir: *Joko and* **Nina's**."
     },
     {
       "type": "fix",
@@ -692,7 +703,8 @@ registerUnit({
         "I need three weeks' holiday.",
         "I need three weeks of holiday."
       ],
-      "explain": "Three weeks is a plural period, so write **weeks'**."
+      "explain": "Three weeks is a plural period, so write **weeks'**.",
+      "explain_id": "Liburnya tiga minggu, jadi *weeks* jamak dan tanda petiknya ada setelah -s: **weeks'**. *Week's* hanya untuk satu minggu."
     },
     {
       "type": "fix",
@@ -700,7 +712,8 @@ registerUnit({
       "answer": [
         "The bag of the girl who sits next to me is pink."
       ],
-      "explain": "The owner is a long group of words, so use **of**."
+      "explain": "The owner is a long group of words, so use **of**.",
+      "explain_id": "Pemiliknya panjang, *the girl who sits next to me*, jadi -'s tidak enak ditempel di ujungnya. Sebut *the bag* dulu, lalu **of**."
     },
     {
       "type": "order",
@@ -714,13 +727,15 @@ registerUnit({
       "answer": [
         "The company's decision surprised everyone."
       ],
-      "explain": "A company is an organisation, so -'s is fine."
+      "explain": "A company is an organisation, so -'s is fine.",
+      "explain_id": "Perusahaan adalah organisasi yang isinya orang, jadi boleh pakai -'s. Sebut pemiliknya dulu, **The company's**, baru *decision*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The top of the hill is beautiful.",
-      "explain": "The hill is a thing, so say *the top of* the hill."
+      "explain": "The hill is a thing, so say *the top of* the hill.",
+      "explain_id": "Artinya: \"Puncak bukit itu indah.\" Bukit itu benda, jadi pakai *the top of*. Bunyi *of*-nya lemah, jadi dengarkan baik-baik."
     }
   ],
   "summary": {

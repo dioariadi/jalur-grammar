@@ -366,11 +366,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The meeting started on time."
+      "say": "The meeting started on time.",
+      "explain_id": "Artinya: Rapatnya mulai tepat waktu. Akhiran *-ed* di *started* terdengar sebagai suku kata sendiri, seperti \"id\"."
     },
     {
       "task": "type",
-      "say": "In the end, we stayed at home."
+      "say": "In the end, we stayed at home.",
+      "explain_id": "Artinya: Akhirnya kami di rumah saja. Akhiran *-ed* di *stayed* cuma bunyi \"d\" pendek, jadi gampang terlewat."
     },
     {
       "task": "mcq",
@@ -382,7 +384,8 @@ registerUnit({
         "They waited a long time for the train."
       ],
       "answer": 0,
-      "explain": "*just in time* means almost too late, so they almost missed the train."
+      "explain": "*just in time* means almost too late, so they almost missed the train.",
+      "explain_id": "*Just in time* artinya hampir saja terlambat. Mereka masih sempat naik keretanya, tapi waktunya mepet sekali."
     },
     {
       "task": "mcq",
@@ -393,7 +396,8 @@ registerUnit({
         "Finally, after many problems",
         "At the start of the month"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*At the end of the month* artinya di akhir bulan, jadi di hari-hari terakhirnya. Kalau maksudnya \"akhirnya\", bunyinya *in the end*."
     },
     {
       "task": "mcq",
@@ -404,7 +408,8 @@ registerUnit({
         "He refused the job.",
         "He took the job immediately."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Awalnya Dani tidak mau, tapi *in the end he took it*, artinya akhirnya pekerjaan itu diambil juga."
     }
   ],
   "practice": [
@@ -553,7 +558,8 @@ registerUnit({
         "at the end"
       ],
       "answer": 0,
-      "explain": "The flight was delayed, so it did not leave at the planned time. Use **on time**."
+      "explain": "The flight was delayed, so it did not leave at the planned time. Use **on time**.",
+      "explain_id": "*Delayed* berarti pesawatnya tertunda, jadi berangkatnya tidak sesuai jadwal. \"Sesuai jadwal\" itu **on time**. Kalau *in time*, artinya \"belum terlambat\"."
     },
     {
       "type": "mcq",
@@ -565,7 +571,8 @@ registerUnit({
         "at the end"
       ],
       "answer": 0,
-      "explain": "We were early enough for the first song, so use **in time for**."
+      "explain": "We were early enough for the first song, so use **in time for**.",
+      "explain_id": "Kami sampai sebelum lagu pertama mulai, jadi belum terlambat. Itu artinya **in time**. *On time* artinya tepat sesuai jadwal."
     },
     {
       "type": "mcq",
@@ -577,7 +584,8 @@ registerUnit({
         "At first"
       ],
       "answer": 0,
-      "explain": "After he could not decide, this is the final result. Use **In the end**."
+      "explain": "After he could not decide, this is the final result. Use **In the end**.",
+      "explain_id": "Tadinya bingung, lalu hasil akhirnya pesan nasi goreng lagi. \"Akhirnya\" seperti ini **in the end**. *At the end* dipakai untuk bagian akhir sesuatu."
     },
     {
       "type": "gap",
@@ -585,7 +593,8 @@ registerUnit({
       "answer": [
         "late"
       ],
-      "explain": "The sun was already up. This is the opposite of in time: **too late**."
+      "explain": "The sun was already up. This is the opposite of in time: **too late**.",
+      "explain_id": "Mataharinya sudah terbit (*already up*), jadi kami tidak sempat melihatnya. Terlambat untuk sesuatu itu *too* **late**."
     },
     {
       "type": "gap",
@@ -593,7 +602,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "This is when each lesson finishes, so use **at the end of**."
+      "explain": "This is when each lesson finishes, so use **at the end of**.",
+      "explain_id": "PR-nya diberikan waktu pelajaran selesai. Untuk bagian akhir sesuatu, polanya **at** *the end of*."
     },
     {
       "type": "gap",
@@ -601,7 +611,8 @@ registerUnit({
       "answer": [
         "time"
       ],
-      "explain": "The wedding is a noun, so use **in time for**."
+      "explain": "The wedding is a noun, so use **in time for**.",
+      "explain_id": "Harapannya hujan berhenti sebelum pernikahan dimulai, jadi belum terlambat. Belum terlambat untuk sesuatu itu **in time for**."
     },
     {
       "type": "gap",
@@ -609,7 +620,8 @@ registerUnit({
       "answer": [
         "first"
       ],
-      "explain": "The job changed later, so the first feeling takes **At first**."
+      "explain": "The job changed later, so the first feeling takes **At first**.",
+      "explain_id": "*But it got easier* menunjukkan keadaannya berubah belakangan. Jadi bagian awalnya dibuka dengan *At* **first**, artinya \"awalnya\"."
     },
     {
       "type": "fix",
@@ -617,7 +629,8 @@ registerUnit({
       "answer": [
         "My contract finishes at the end of June."
       ],
-      "explain": "This is the last part of June, so use **at the end of** June."
+      "explain": "This is the last part of June, so use **at the end of** June.",
+      "explain_id": "Ada *of June* di belakangnya, jadi maksudnya bagian akhir bulan Juni. Polanya **at the end of**. *In the end* artinya \"akhirnya\"."
     },
     {
       "type": "listen",
@@ -630,13 +643,15 @@ registerUnit({
         "The wedding will start late."
       ],
       "answer": 0,
-      "explain": "*in time for* means early enough, so they will not be late."
+      "explain": "*in time for* means early enough. So we will not be late for the wedding.",
+      "explain_id": "*In time for the wedding* artinya sampai sebelum terlambat. Jadi tidak harus persis waktu acaranya mulai."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We got to the airport just in time.",
-      "explain": "*just in time* means almost too late."
+      "explain": "*just in time* means almost too late.",
+      "explain_id": "Artinya: Kami sampai di bandara pas sebelum terlambat. Bunyi \"t\" di akhir *just* hampir hilang karena langsung disambung ke *in*."
     }
   ],
   "summary": {

@@ -5,7 +5,7 @@ registerUnit({
   "explain": [
     {
       "heading": "Preposition + whom / which",
-      "en": "Sometimes the verb in the extra clause needs a preposition (to, with, about, without). In formal English, the preposition goes before **whom** (people) or **which** (things). In everyday speech, the preposition stays at the end, and we use *who*, not *whom*.",
+      "en": "Sometimes the verb in the extra clause needs a preposition (to, with, about, without). In formal English, the preposition goes before **whom** (people) or **which** (things). In everyday speech, the preposition stays at the end, and we usually use *who*.",
       "form": "formal: noun, **to whom / with which** + clause · spoken: noun, **who / which** + clause + **to / with**",
       "visual": {
         "type": "table",
@@ -56,7 +56,7 @@ registerUnit({
           "note": "Not *whom I talked to*"
         }
       ],
-      "id": "Ada kata kerja yang butuh preposisi, misalnya *talk to*, *work with* atau *hear of*. Ada dua gaya untuk ini. Dalam gaya formal, preposisinya di depan, lalu **whom** untuk orang atau **which** untuk benda: *to whom*, *with which*. Dalam gaya lisan, preposisinya pindah ke akhir dan kamu pakai *who*: *who I talked to*. Jangan campur dua gaya ini, karena *whom I talked to* dianggap salah."
+      "id": "Ada kata kerja yang butuh preposisi, misalnya *talk to*, *work with* atau *hear of*. Ada dua gaya untuk ini. Dalam gaya formal, preposisinya di depan, lalu **whom** untuk orang atau **which** untuk benda: *to whom*, *with which*. Dalam gaya lisan, preposisinya pindah ke akhir dan kamu pakai *who*: *who I talked to*. Kamu mungkin juga ketemu *whom I talked to*. Itu tidak salah, cuma lebih formal dan jarang dipakai waktu ngobrol."
     },
     {
       "heading": "all of whom, most of which, none of which ...",
@@ -184,7 +184,7 @@ registerUnit({
         "a": "Mr Hadi, to whom I spoke, agreed.",
         "b": "Mr Hadi, who I spoke to, agreed.",
         "diff": "The meaning is the same. The first is formal (preposition first + *whom*). The second is spoken style (preposition last + *who*).",
-        "diff_id": "Artinya sama. Kalimat pertama formal, kalimat kedua gaya lisan. Yang salah itu *whom I spoke to*."
+        "diff_id": "Artinya sama. Kalimat pertama formal, kalimat kedua gaya lisan. Yang salah itu *to who I spoke*."
       },
       {
         "a": "I have two cousins, both of whom are nurses.",
@@ -298,10 +298,10 @@ registerUnit({
       "why_id": "Komentarnya tentang seluruh kejadian, jadi pakai **which**, bukan *what*."
     },
     {
-      "wrong": "Mr Hadi, whom I spoke to, agreed.",
+      "wrong": "Mr Hadi, to who I spoke, agreed.",
       "right": "Mr Hadi, **to whom** I spoke, agreed. / Mr Hadi, **who** I spoke **to**, agreed.",
-      "why": "*whom* comes right after the preposition. If the preposition is at the end, use **who**.",
-      "why_id": "*whom* dipakai tepat sesudah preposisi. Kalau preposisinya di akhir, pakai **who**."
+      "why": "The word comes right after the preposition *to*, so use **whom**. Or put *to* at the end and use *who*.",
+      "why_id": "Tepat sesudah *to* harus **whom**. Di percakapan, lebih gampang taruh *to* di akhir: *who I spoke to*."
     },
     {
       "wrong": "She bought five mangoes, most of whom were sweet.",
@@ -310,10 +310,10 @@ registerUnit({
       "why_id": "Mangga itu benda, jadi pakai **which**. *whom* hanya untuk orang."
     },
     {
-      "wrong": "My boss, with who I work, is kind.",
-      "right": "My boss, **with whom** I work, is kind.",
-      "why": "The word comes right after a preposition, so use **whom**, not *who*.",
-      "why_id": "Kalau tepat sesudah preposisi, harus pakai **whom**, bukan *who*."
+      "wrong": "The clinic, in where I was born, is closed.",
+      "right": "The clinic, **in which** I was born, is closed.",
+      "why": "After a preposition, use **which** for a thing or a place, not *where*. You can also say *where I was born* without *in*.",
+      "why_id": "Sesudah preposisi, pakai **which** untuk benda atau tempat, bukan *where*. Bisa juga *where I was born*, tanpa *in*."
     }
   ],
   "vocab": [
@@ -361,11 +361,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She has two sons, both of whom are doctors."
+      "say": "She has two sons, both of whom are doctors.",
+      "explain_id": "Artinya: dia punya dua anak laki-laki, dan dua-duanya dokter. *Both of whom* diucapkan menyambung. Dengar bunyi /m/ di akhir *whom*."
     },
     {
       "task": "type",
-      "say": "The train was late, which was annoying."
+      "say": "The train was late, which was annoying.",
+      "explain_id": "Artinya: keretanya telat, dan itu bikin kesal. *Which* di sini menunjuk ke seluruh kejadian, bukan cuma ke keretanya."
     },
     {
       "task": "mcq",
@@ -377,7 +379,8 @@ registerUnit({
         "None of them"
       ],
       "answer": 2,
-      "explain": "*none of which I have read* means I have not read any of them."
+      "explain": "*none of which I have read* means I have not read any of them.",
+      "explain_id": "*None of which I have read* artinya tidak satu pun yang sudah kubaca. *None* sudah negatif, jadi kamu tidak akan mendengar *not*."
     },
     {
       "task": "mcq",
@@ -389,7 +392,8 @@ registerUnit({
         "His friend"
       ],
       "answer": 1,
-      "explain": "*which* points to the whole idea: the fact that he lost his phone."
+      "explain": "*which* points to the whole idea: the fact that he lost his phone.",
+      "explain_id": "*Which made him very angry* artinya dan itu membuatnya marah sekali. Kata \"itu\" menunjuk ke seluruh kejadian: HP-nya hilang."
     },
     {
       "task": "mcq",
@@ -400,7 +404,8 @@ registerUnit({
         "who I studied",
         "whom I studied with"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *with whom I studied*. *With* ada di depan, dan ini gaya formal. Di gaya santai, *with* pindah ke akhir."
     }
   ],
   "practice": [
@@ -540,7 +545,7 @@ registerUnit({
         "Bu Sari, whom I spoke to yesterday, is our new teacher."
       ],
       "explain": "Right after a preposition, use **whom**. Or put *to* at the end and use *who* (or *whom*).",
-      "explain_id": "Tepat sesudah preposisi, pakai *whom*. Atau taruh *to* di akhir dan pakai *who* (atau *whom*)."
+      "explain_id": "Tepat sesudah *to* harus **whom**, bukan *who*. Bisa juga *to*-nya pindah ke akhir: *who I spoke to*."
     },
     {
       "type": "mcq",
@@ -633,7 +638,7 @@ registerUnit({
         "My boss, whom I work with every day, is very kind."
       ],
       "explain": "After a preposition, use **whom**. Or put *with* at the end and use *who*.",
-      "explain_id": "Sesudah preposisi, pakai *whom*."
+      "explain_id": "Sesudah preposisi *with*, pakai **whom**. Bisa juga *with*-nya pindah ke akhir, lalu pakai *who*: *who I work with*."
     },
     {
       "type": "mcq",
@@ -644,14 +649,15 @@ registerUnit({
         "Pak Joko, whom I sold my motorbike to, lives nearby."
       ],
       "answer": 1,
-      "explain": "In spoken style, use **who** + the preposition at the end. The first answer is correct but formal. The third mixes the two styles.",
-      "explain_id": "Gaya lisan memakai *who* + preposisi di akhir. Jawaban pertama juga benar, tapi formal."
+      "explain": "In spoken style, use **who** and put *to* at the end. *To whom* is also correct, but it is formal. *Whom* with *to* at the end mixes the two styles.",
+      "explain_id": "Gaya lisan memakai *who* + preposisi di akhir. Kalimat dengan *to whom* juga benar, tapi formal."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "They have three cars, two of which are red.",
-      "explain": "*two of which* means two of the cars."
+      "explain": "*two of which* means two of the cars.",
+      "explain_id": "Artinya: mereka punya tiga mobil, dua di antaranya merah. Dengar *of which* sesudah *two*. Untuk benda pakai *which*, untuk orang pakai *whom*."
     },
     {
       "type": "listen",
@@ -664,13 +670,14 @@ registerUnit({
         "That Rina called at midnight"
       ],
       "answer": 2,
-      "explain": "*which* points to the whole event."
+      "explain": "*which* points to the whole event.",
+      "explain_id": "*Which was strange* artinya dan itu aneh. Kata \"itu\" menunjuk ke seluruh kejadian: Rina menelepon tengah malam. Bukan Rinanya yang aneh."
     }
   ],
   "summary": {
     "en": [
       "In formal English, use **preposition + whom / which** (to whom, with which).",
-      "In speech, put the preposition at the end with *who*. Never use *whom* there.",
+      "In speech, put the preposition at the end and use *who*.",
       "For part of a group, use *all / most / none / both / two* + **of whom** (people) or *of which* (things).",
       "You can also say *the name of which* and *the cause of which*.",
       "**which** can point to the whole idea: He got the job, which surprised me. Never use *what* here."

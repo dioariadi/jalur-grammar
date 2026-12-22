@@ -307,11 +307,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Oh, I'll do it now."
+      "say": "Oh, I'll do it now.",
+      "explain_id": "Artinya: \"Oh, ya sudah, aku kerjakan sekarang.\" Keputusannya baru muncul saat itu, makanya *I'll*. Bunyinya pendek sekali."
     },
     {
       "task": "type",
-      "say": "We're going to be late."
+      "say": "We're going to be late.",
+      "explain_id": "Artinya: \"Kita bakal telat.\" *We're* gampang terdengar seperti *we*, padahal *are* harus ada sebelum *going to*."
     },
     {
       "task": "mcq",
@@ -323,19 +325,21 @@ registerUnit({
         "We don't know"
       ],
       "answer": 1,
-      "explain": "*I'm going to* shows he decided before."
+      "explain": "*I'm going to* shows he decided before.",
+      "explain_id": "*I'm going to help my dad* menunjukkan rencananya sudah ada sebelum B diajak ke pantai. Karena itu dia bilang *Sorry*."
     },
     {
       "task": "mcq",
       "say": "Watch out! That shelf is going to fall!",
       "q": "Why does the speaker use *going to*?",
       "options": [
-        "She can see the shelf moving now.",
-        "She decided to drop the shelf.",
-        "It's her opinion about shelves."
+        "The speaker can see the shelf moving now.",
+        "The speaker decided to drop the shelf.",
+        "It's an opinion about shelves."
       ],
       "answer": 0,
-      "explain": "She can see the evidence now, so she uses *going to*."
+      "explain": "The speaker can see the evidence now, so *going to* fits.",
+      "explain_id": "*Watch out!* artinya \"awas!\". Dia melihat raknya sudah mau jatuh, dan tanda yang kelihatan seperti itu pakai *going to*."
     }
   ],
   "practice": [
@@ -396,8 +400,8 @@ registerUnit({
         "I'm going to fix",
         "I am going to fix"
       ],
-      "explain": "He already has the ladder, so he decided before. Use **'m going to fix**.",
-      "explain_id": "Dia sudah berniat dari tadi, jadi pakai *going to*."
+      "explain": "B already has the ladder, so B decided before. Use **'m going to fix**.",
+      "explain_id": "Aku sudah berniat dari tadi, jadi pakai *going to*."
     },
     {
       "type": "gap",
@@ -434,7 +438,7 @@ registerUnit({
       "answer": [
         "It's going to snow."
       ],
-      "explain": "The sky is the evidence, so use **going to**.",
+      "explain": "This is a prediction from what you can see now, so use **going to**.",
       "explain_id": "Ada bukti, jadi pakai *going to*."
     },
     {
@@ -498,7 +502,8 @@ registerUnit({
         "taking"
       ],
       "answer": 1,
-      "explain": "B decides at this moment, so use **'ll take**."
+      "explain": "B decides at this moment, so use **'ll take**.",
+      "explain_id": "B baru memutuskan setelah mendengar A, jadi pakai **'ll take**. *'m going to take* cocok kalau B sudah berencana sebelumnya."
     },
     {
       "type": "mcq",
@@ -510,7 +515,8 @@ registerUnit({
         "joined"
       ],
       "answer": 1,
-      "explain": "A asks *Have you decided*, and B says yes. B decided before, so use **'m going to join**."
+      "explain": "A asks *Have you decided*, and B says yes. B decided before, so use **'m going to join**.",
+      "explain_id": "A bertanya *Have you decided* dan B menjawab *Yes*. Keputusannya sudah ada sebelum obrolan ini, jadi **'m going to join**, bukan *'ll join*."
     },
     {
       "type": "mcq",
@@ -522,7 +528,8 @@ registerUnit({
         "fell"
       ],
       "answer": 1,
-      "explain": "You can see the man on the roof now, so use **is going to fall**."
+      "explain": "You can see the man on the roof now, so use **is going to fall**.",
+      "explain_id": "*Look* mengajak orang melihat sekarang, dan bahayanya kelihatan. Karena ada tandanya, pakai **is going to fall**, bukan *will fall*."
     },
     {
       "type": "gap",
@@ -533,7 +540,8 @@ registerUnit({
         "I'll try",
         "I will try"
       ],
-      "explain": "B decides at this moment, so use **'ll try**."
+      "explain": "B decides at this moment, so use **'ll try**.",
+      "explain_id": "B menawarkan bantuan setelah tahu A kesulitan. Niatnya baru muncul, jadi pakai **'ll try**."
     },
     {
       "type": "gap",
@@ -544,7 +552,8 @@ registerUnit({
         "is going to be",
         "'s going to be"
       ],
-      "explain": "*I don't think* shows an opinion, so use **will be**."
+      "explain": "*I don't think* shows an opinion, so use **will be**.",
+      "explain_id": "*I don't think* menunjukkan ini cuma pendapat, belum ada tanda yang kelihatan. Jadi pakai **will be**."
     },
     {
       "type": "gap",
@@ -555,7 +564,8 @@ registerUnit({
         "We're going to run",
         "We are going to run"
       ],
-      "explain": "The petrol light is evidence now, so use **'re going to run**."
+      "explain": "The petrol light is evidence now, so use **'re going to run**.",
+      "explain_id": "Lampu bensin yang menyala itu tanda bahwa bensinnya hampir habis. Tandanya ada sekarang, jadi pakai **'re going to run**."
     },
     {
       "type": "order",
@@ -570,7 +580,8 @@ registerUnit({
       "answer": [
         "I'm going to sell my car."
       ],
-      "explain": "This is an earlier decision, so use **going to**."
+      "explain": "This is an earlier decision, so use **going to**.",
+      "explain_id": "Aku sudah memutuskan mau menjual mobil. Urutannya *I'm*, lalu **going to**, lalu kata kerja dasar *sell*."
     },
     {
       "type": "fix",
@@ -580,7 +591,8 @@ registerUnit({
         "I'll go to the bakery.",
         "I will go to the bakery."
       ],
-      "explain": "B decides at this moment, so use **I'll go**."
+      "explain": "B decides at this moment, so use **I'll go**.",
+      "explain_id": "B baru tahu rotinya habis, lalu langsung memutuskan pergi. Pakai **I'll go**, karena *I go* itu untuk kebiasaan."
     },
     {
       "type": "listen",
@@ -593,13 +605,15 @@ registerUnit({
         "B is washing it now."
       ],
       "answer": 1,
-      "explain": "*I know. I'm going to…* shows an earlier decision."
+      "explain": "*I know. I'm going to…* shows an earlier decision.",
+      "explain_id": "*I know* menunjukkan B sudah sadar mobilnya kotor. Jadi *I'm going to wash it* adalah niat yang sudah ada, bukan ide mendadak."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Don't worry. I'll show you the way.",
-      "explain": "This is an offer you decide now, so use **I'll**."
+      "explain": "This is an offer you decide now, so use **I'll**.",
+      "explain_id": "Artinya: \"Tenang, nanti aku tunjukkan jalannya.\" *I'll* di sini menawarkan bantuan, dan bunyinya pendek sebelum *show*."
     }
   ],
   "summary": {

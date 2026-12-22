@@ -423,11 +423,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Do you want me to help you?"
+      "say": "Do you want me to help you?",
+      "explain_id": "Artinya: Kamu mau aku bantu? *To* setelah *me* diucapkan pendek sekali, jadi gampang terlewat."
     },
     {
       "task": "type",
-      "say": "My parents let me stay up late."
+      "say": "My parents let me stay up late.",
+      "explain_id": "Artinya: Orang tuaku membolehkan aku begadang. Setelah *let me* langsung *stay*, jadi jangan tambahkan *to* waktu menulisnya."
     },
     {
       "task": "mcq",
@@ -439,7 +441,8 @@ registerUnit({
         "The teacher read it again."
       ],
       "answer": 1,
-      "explain": "*made us read* means they forced us to read."
+      "explain": "*made us read* means they forced us to read.",
+      "explain_id": "*Made us read* artinya \"menyuruh kami membaca\", dan kami tidak punya pilihan. Yang membaca kami, bukan gurunya."
     },
     {
       "task": "mcq",
@@ -451,7 +454,8 @@ registerUnit({
         "You lost your passport."
       ],
       "answer": 0,
-      "explain": "You *remind someone to* do a thing so they do not forget it."
+      "explain": "You *remind someone to* do a thing so they do not forget it.",
+      "explain_id": "*Reminded me to bring my passport* artinya \"mengingatkan aku supaya bawa paspor\". Sama saja dengan bilang \"jangan lupa paspormu\"."
     },
     {
       "task": "mcq",
@@ -463,7 +467,8 @@ registerUnit({
         "Someone took our photos."
       ],
       "answer": 1,
-      "explain": "*not allowed to* means it is not permitted."
+      "explain": "*not allowed to* means it is not permitted.",
+      "explain_id": "*Weren't allowed to* artinya \"tidak dibolehkan\". Jadi di sana memang dilarang memotret."
     }
   ],
   "practice": [
@@ -628,7 +633,8 @@ registerUnit({
         "that you swim"
       ],
       "answer": 2,
-      "explain": "After *teach* + a person, use **to**."
+      "explain": "After *teach* + a person, use **to**.",
+      "explain_id": "Setelah *taught* ada orangnya, *you*, lalu hal yang diajarkan pakai *to*: **to swim**. \"Mengajari kamu berenang\" tidak butuh \"untuk\", tapi bahasa Inggris butuh *to*."
     },
     {
       "type": "mcq",
@@ -640,7 +646,8 @@ registerUnit({
         "me opening"
       ],
       "answer": 0,
-      "explain": "After *would like* + a person, use **to**."
+      "explain": "After *would like* + a person, use **to**.",
+      "explain_id": "Artinya \"mau aku bukakan jendelanya?\". Setelah *would you like*, sebut orangnya, lalu *to* dan kata kerja dasar: **me to open**."
     },
     {
       "type": "gap",
@@ -648,7 +655,8 @@ registerUnit({
       "answer": [
         "to stay"
       ],
-      "explain": "After *tell* + a person, use **to**."
+      "explain": "After *tell* + a person, use **to**.",
+      "explain_id": "*Told us* di sini artinya \"menyuruh kami\". Isi perintahnya pakai *to* dan kata kerja dasar: **to stay**."
     },
     {
       "type": "gap",
@@ -656,7 +664,8 @@ registerUnit({
       "answer": [
         "go"
       ],
-      "explain": "After *let* + a person, use the base verb with no *to*."
+      "explain": "After *let* + a person, use the base verb with no *to*.",
+      "explain_id": "*Let* beda dengan *tell* atau *want*. Setelah *let me*, langsung kata kerja dasar tanpa *to*: **go**."
     },
     {
       "type": "gap",
@@ -664,7 +673,8 @@ registerUnit({
       "answer": [
         "to land"
       ],
-      "explain": "After *force* + an object, use **to**."
+      "explain": "After *force* + an object, use **to**.",
+      "explain_id": "Cuaca buruk memaksa pesawatnya mendarat. Setelah *forced* dan yang dipaksa, pakai *to*: **to land**. Beda dengan *make*, yang tidak pakai *to*."
     },
     {
       "type": "gap",
@@ -672,7 +682,8 @@ registerUnit({
       "answer": [
         "to know"
       ],
-      "explain": "After *want* + a person, use **to**."
+      "explain": "After *want* + a person, use **to**.",
+      "explain_id": "\"Aku tidak mau ada yang tahu\" pakai pola *want*, orangnya, lalu *to*: **to know**. Jangan pakai *that* setelah *want*."
     },
     {
       "type": "order",
@@ -686,7 +697,8 @@ registerUnit({
       "answer": [
         "The joke made everyone laugh."
       ],
-      "explain": "After *make* + a person, use the base verb with no *to*."
+      "explain": "After *make* + a person, use the base verb with no *to*.",
+      "explain_id": "Artinya: Leluconnya bikin semua orang tertawa. Setelah *made* dan orangnya, langsung kata kerja dasar *laugh*, tanpa *to*."
     },
     {
       "type": "fix",
@@ -696,7 +708,8 @@ registerUnit({
         "I expected that you would call me yesterday.",
         "I expected you would call me yesterday."
       ],
-      "explain": "After *expect* + a person, use **to**."
+      "explain": "After *expect* + a person, use **to**.",
+      "explain_id": "Kamu mengira orang lain akan melakukan sesuatu. Polanya *expected*, orangnya, lalu *to*: **you to call**, tanpa *that*."
     },
     {
       "type": "fix",
@@ -704,13 +717,15 @@ registerUnit({
       "answer": [
         "We were made to wait at the border."
       ],
-      "explain": "This is the passive of *make*, so use **made to**."
+      "explain": "This is the passive of *make*, so use **made to**.",
+      "explain_id": "Di kalimat aktif, *make* tidak pakai *to*: *They made us wait*. Di kalimat pasif, *to* harus muncul: **made to wait**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He warned me not to touch it.",
-      "explain": "*warn* takes a person + *not to*: *warned me not to touch*."
+      "explain": "*warn* takes a person + *not to*: *warned me not to touch*.",
+      "explain_id": "Artinya: Dia memperingatkan aku supaya jangan menyentuhnya. *Not to touch it* diucapkan beruntun, jadi *not* gampang terlewat."
     }
   ],
   "summary": {

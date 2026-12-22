@@ -11,11 +11,11 @@ Each lesson has eight steps:
 5. **Dengar**: dictation and listening questions
 6. **Latihan**: practice; answers are checked one by one
 7. **Ringkasan**: a summary card to screenshot, copy or print
-8. **Tes unit**: 10 questions; you pass at 80%
+8. **Tes**: 10 questions; you pass at 80%
 
-Every explanation has a "Jelaskan dalam Bahasa Indonesia" button. Each module also has a mixed module test, and there is a 30-question placement test that suggests where to start.
+Every explanation has a "Jelaskan dalam Bahasa Indonesia" button, and one switch shows them all. After each answer, the feedback appears in English and Indonesian. The home page has a search box that accepts grammar terms and Indonesian words (gerund, passive, sudah, yang), and a glossary explains the terms in Indonesian. Each module also has a mixed module test, and there is a 30-question placement test that suggests where to start.
 
-Lessons u001–u145 follow the topic order of *English Grammar in Use* (Murphy, 5th edition). Each lesson page shows the matching unit and PDF page so you can study with the book. All explanations, examples and exercises on the site were written for it. Lessons s01–s10 are extra starter lessons that are not in the book.
+Lessons u001–u145 cover the same 145 topics as *English Grammar in Use* (Murphy, 5th edition), in an order that suits beginners. Each lesson page shows the matching unit and PDF page so you can study with the book. All explanations, examples and exercises on the site were written for it. Lessons s01–s10 are extra starter lessons that are not in the book.
 
 ## Run it locally
 
@@ -35,6 +35,8 @@ Then open http://localhost:8765. You can also open `index.html` directly from di
 
 - `index.html`, `unit.html?u=<id>`, `test.html`: the pages. All rendering is in `assets/app.js`.
 - `data/syllabus.js`: the course order.
+- `glossary.html` and `data/glossary.js`: the glossary and the search keywords.
+- `data/search.js`: the search index. Rebuild it with `python3 tools/build_search.py`.
 - `data/units/<id>.js`: one file per lesson. The format is in `CONTENT_GUIDE.md`.
 - `tools/validate.py`: checks every lesson file. Run it before you publish.
 

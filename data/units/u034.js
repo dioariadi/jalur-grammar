@@ -391,11 +391,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She insisted that I should stay."
+      "say": "She insisted that I should stay.",
+      "explain_id": "Artinya: \"Dia bersikeras aku harus tetap di sini.\" Akhiran -ed di *insisted* jadi suku kata sendiri. Huruf l di *should* tidak dibunyikan."
     },
     {
       "task": "type",
-      "say": "What do you suggest we do?"
+      "say": "What do you suggest we do?",
+      "explain_id": "Artinya: \"Menurutmu, enaknya kita melakukan apa?\" *Do you* cepat sekali. Setelah *suggest* langsung *we do*, tanpa *to*."
     },
     {
       "task": "mcq",
@@ -407,7 +409,8 @@ registerUnit({
         "You should not call reception."
       ],
       "answer": 1,
-      "explain": "*Should you need* means *if you need*. It is formal."
+      "explain": "*Should you need* means *if you need*. It is formal.",
+      "explain_id": "*Should you need anything* artinya \"kalau kamu butuh apa-apa\". *Should* di awal menggantikan *if* dalam bahasa formal, jadi bukan nasihat atau larangan."
     },
     {
       "task": "mcq",
@@ -419,7 +422,8 @@ registerUnit({
         "Happy that he is late."
       ],
       "answer": 0,
-      "explain": "*Strange … should* is a reaction of surprise to a fact."
+      "explain": "*Strange … should* is a reaction of surprise to a fact.",
+      "explain_id": "*It's strange that he should be so late* artinya \"Aneh, kok dia telat sekali\". *Should* di sini menunjukkan rasa heran, bukan nasihat."
     }
   ],
   "practice": [
@@ -580,7 +584,8 @@ registerUnit({
         "to us use"
       ],
       "answer": 1,
-      "explain": "Use *suggest that* + person + the base verb: **that we use**."
+      "explain": "Use *suggest that* + person + the base verb: **that we use**.",
+      "explain_id": "\"Menyarankan kami memakai\" tidak bisa jadi *suggest us to use*. Setelah *suggest*, pakai *that*, orangnya, lalu kata kerja dasar: **that we use**."
     },
     {
       "type": "mcq",
@@ -592,7 +597,8 @@ registerUnit({
         "don't eats"
       ],
       "answer": 1,
-      "explain": "This is formal with no *should*, so use *not* + the base verb: **not eat**. It means *should not eat*."
+      "explain": "This is formal with no *should*, so use *not* + the base verb: **not eat**. It means *should not eat*.",
+      "explain_id": "Setelah *It's vital that*, kata kerjanya bentuk dasar, tanpa -s, walaupun subjeknya *the patient*. Bentuk negatifnya cukup **not eat**."
     },
     {
       "type": "mcq",
@@ -604,7 +610,8 @@ registerUnit({
         "should saying"
       ],
       "answer": 0,
-      "explain": "After *should*, use the base verb: **should say**."
+      "explain": "After *should*, use the base verb: **should say**.",
+      "explain_id": "*I was surprised that* menunjukkan rasa heran, dan *should* bisa dipakai di sini. Setelah *should* selalu kata kerja dasar: **should say**."
     },
     {
       "type": "gap",
@@ -615,7 +622,8 @@ registerUnit({
         "stay",
         "we stay"
       ],
-      "explain": "After *insist that*, use **should stay**."
+      "explain": "After *insist that*, use **should stay**.",
+      "explain_id": "\"Memaksa kami tinggal\" menjadi *insist that we*, lalu *should* dan kata kerja dasar: **should stay**. Jangan pakai *to*."
     },
     {
       "type": "gap",
@@ -623,7 +631,8 @@ registerUnit({
       "answer": [
         "close"
       ],
-      "explain": "Without *should*, use the base verb **close**, not *closes*."
+      "explain": "Without *should*, use the base verb **close**, not *closes*.",
+      "explain_id": "Setelah *proposed that*, gaya formal boleh tanpa *should*. Kata kerjanya tetap bentuk dasar, jadi *the office* pun memakai **close**, bukan *closes*."
     },
     {
       "type": "gap",
@@ -631,7 +640,8 @@ registerUnit({
       "answer": [
         "Should"
       ],
-      "explain": "This is the formal pattern: **Should** + subject + verb."
+      "explain": "This is the formal pattern: **Should** + subject + verb.",
+      "explain_id": "Kalimat formal ini membuang *if* dan menaruh **Should** di awal. Petunjuknya *change* tanpa -s, padahal subjeknya *the weather*."
     },
     {
       "type": "order",
@@ -647,7 +657,8 @@ registerUnit({
         "What do you suggest we eat?",
         "What do we suggest you eat?"
       ],
-      "explain": "The pattern is *What do you suggest* + *we* + the base verb."
+      "explain": "The pattern is *What do you suggest* + *we* + the base verb.",
+      "explain_id": "Pertanyaannya *What do you suggest*. Setelah itu urutannya kembali seperti kalimat biasa: *we eat*, tanpa *do* atau *to*."
     },
     {
       "type": "fix",
@@ -658,7 +669,8 @@ registerUnit({
         "She suggested that I applied for the job.",
         "She suggested applying for the job."
       ],
-      "explain": "Do not say *suggest me to*. Use **suggested that I (should) apply** or *suggested applying*."
+      "explain": "Do not say *suggest me to*. Use **suggested that I (should) apply** or *suggested applying*.",
+      "explain_id": "*Suggest* tidak bisa langsung diikuti orang dan *to*, beda dengan \"menyarankan aku untuk\". Pakai **suggested that I apply**."
     },
     {
       "type": "listen",
@@ -671,7 +683,8 @@ registerUnit({
         "Nobody is allowed to call."
       ],
       "answer": 1,
-      "explain": "*If … should* shows a smaller possibility."
+      "explain": "*If … should* shows a smaller possibility.",
+      "explain_id": "*If anyone should call* artinya \"kalau-kalau ada yang telepon\". Tambahan *should* membuat kemungkinannya terdengar kecil, tapi tetap ada."
     },
     {
       "type": "mcq",
@@ -683,7 +696,8 @@ registerUnit({
         "shall not to"
       ],
       "answer": 0,
-      "explain": "**I shouldn't** means \"I would not do it if I were you\". It is advice."
+      "explain": "**I shouldn't** means \"I would not do it if I were you\". It is advice.",
+      "explain_id": "Dia tidak pernah bayar utang, jadi sarannya jangan. **I shouldn't** di sini artinya \"kalau aku jadi kamu, aku tidak akan kasih\"."
     }
   ],
   "summary": {

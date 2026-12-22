@@ -348,11 +348,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Although the food was cheap, it was delicious."
+      "say": "Although the food was cheap, it was delicious.",
+      "explain_id": "Artinya: walaupun makanannya murah, rasanya enak. Sesudah koma tidak ada *but*, karena *although* saja sudah cukup."
     },
     {
       "task": "type",
-      "say": "Despite the traffic, we arrived on time."
+      "say": "Despite the traffic, we arrived on time.",
+      "explain_id": "Artinya: walaupun macet, kami sampai tepat waktu. Sesudah *despite* langsung kata benda *the traffic*, tanpa *of*."
     },
     {
       "task": "mcq",
@@ -364,7 +366,8 @@ registerUnit({
         "It was cheap and they loved it."
       ],
       "answer": 1,
-      "explain": "*though* at the end means but."
+      "explain": "*though* at the end means but.",
+      "explain_id": "*We loved it, though* artinya tapi kami suka sekali. *Though* di akhir kalimat berarti \"tapi\". Hotelnya mahal, tapi mereka tetap suka."
     },
     {
       "task": "mcq",
@@ -375,7 +378,8 @@ registerUnit({
         "It continued, even with the rain.",
         "It started after the rain."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*In spite of the rain* artinya walaupun hujan, dan *continued* artinya berlanjut. Jadi konsernya tetap jalan."
     }
   ],
   "practice": [
@@ -650,7 +654,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "Even though it was cold, we went swimming.",
-      "explain": "Use *even though* + clause."
+      "explain": "Use *even though* + clause.",
+      "explain_id": "Artinya: walaupun dingin, kami tetap berenang. *Though* diucapkan seperti *go* dengan bunyi th di depan. Huruf gh tidak dibaca."
     },
     {
       "type": "listen",
@@ -663,7 +668,8 @@ registerUnit({
         "They went out anyway"
       ],
       "answer": 0,
-      "explain": "*because of* gives a reason."
+      "explain": "*because of* gives a reason.",
+      "explain_id": "*Because of the storm* artinya gara-gara badai, jadi badai itu alasannya. Beda dengan *in spite of*, yang artinya \"walaupun ada\"."
     }
   ],
   "summary": {

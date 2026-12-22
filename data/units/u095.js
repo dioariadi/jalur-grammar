@@ -351,11 +351,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "My mother, who is a nurse, works at night."
+      "say": "My mother, who is a nurse, works at night.",
+      "explain_id": "Artinya: ibuku, yang seorang perawat, kerja malam. Dengar jeda pendek sebelum *who* dan sesudah *nurse*. Di tulisan, jeda itu jadi koma."
     },
     {
       "task": "type",
-      "say": "We went to Bali, where my uncle lives."
+      "say": "We went to Bali, where my uncle lives.",
+      "explain_id": "Artinya: kami pergi ke Bali, tempat pamanku tinggal. Ada jeda pendek sesudah *Bali*, dan akhiran -s di *lives* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -367,7 +369,8 @@ registerUnit({
         "It asks a question"
       ],
       "answer": 1,
-      "explain": "The speaker pauses where the commas are, so the clause is extra information."
+      "explain": "The speaker pauses where the commas are, so the clause is extra information.",
+      "explain_id": "Pembicara berhenti sebentar sebelum dan sesudah *who lives in Medan*. Jeda itu tandanya info tambahan. Kalau dibuang, inti kalimatnya tetap sama."
     },
     {
       "task": "mcq",
@@ -379,7 +382,8 @@ registerUnit({
         "It is about a person"
       ],
       "answer": 0,
-      "explain": "*that sells cheap phones* tells us which shop, so it is Type 1."
+      "explain": "*that sells cheap phones* tells us which shop, so it is Type 1.",
+      "explain_id": "*That sells cheap phones* menjelaskan toko yang mana. Kalau bagian itu dibuang, kita tidak tahu toko apa. Makanya tidak ada koma."
     },
     {
       "task": "mcq",
@@ -391,7 +395,8 @@ registerUnit({
         "who"
       ],
       "answer": 1,
-      "explain": "It comes after a comma, so use **which**, never *that*."
+      "explain": "It comes after a comma, so use **which**, never *that*.",
+      "explain_id": "Yang kamu dengar *which my friend recommended*, artinya yang direkomendasikan temanku. Sesudah koma, *that* tidak bisa dipakai."
     }
   ],
   "practice": [
@@ -558,7 +563,8 @@ registerUnit({
         "whose"
       ],
       "answer": 2,
-      "explain": "It is Type 2 and about a person, so use **who**."
+      "explain": "It is Type 2 and about a person, so use **who**.",
+      "explain_id": "*Our teacher* sudah jelas orangnya, dan ada koma. Jadi ini info tambahan tentang orang: pakai **who**. *That* tidak bisa dipakai sesudah koma."
     },
     {
       "type": "mcq",
@@ -570,7 +576,8 @@ registerUnit({
         "Medan, is in Sumatra, is famous for durian."
       ],
       "answer": 1,
-      "explain": "It comes after a name, so use commas + **which**."
+      "explain": "It comes after a name, so use commas + **which**.",
+      "explain_id": "Dari nama *Medan* saja kotanya sudah jelas. Letaknya cuma info tambahan, jadi pakai **which** dan dua koma. *That* tidak bisa dipakai sesudah koma."
     },
     {
       "type": "mcq",
@@ -581,7 +588,8 @@ registerUnit({
         "Nobody went home."
       ],
       "answer": 1,
-      "explain": "There are no commas, so it tells us which workers."
+      "explain": "There are no commas, so it tells us which workers.",
+      "explain_id": "Tidak ada koma, jadi *who were tired* menjelaskan pekerja yang mana: hanya yang capek. Kalau pakai koma, artinya semua pekerja capek dan pulang."
     },
     {
       "type": "mcq",
@@ -593,7 +601,8 @@ registerUnit({
         "Pak Hadi, that teaches maths, …"
       ],
       "answer": 1,
-      "explain": "Only Type 1 (no commas) can use **that**."
+      "explain": "Only Type 1 (no commas) can use **that**.",
+      "explain_id": "*That you made* menjelaskan kue yang mana dan tidak pakai koma, jadi **that** boleh. Contoh lainnya pakai koma, jadi harus *who* atau *which*."
     },
     {
       "type": "gap",
@@ -601,7 +610,8 @@ registerUnit({
       "answer": [
         "whose"
       ],
-      "explain": "The meaning is his wife, so use **whose**."
+      "explain": "The meaning is his wife, so use **whose**.",
+      "explain_id": "Yang dari Jepang itu istrinya. Akhiran \"-nya\" tanda kepemilikan, jadi sebelum *wife* pakai **whose**."
     },
     {
       "type": "gap",
@@ -609,7 +619,8 @@ registerUnit({
       "answer": [
         "where"
       ],
-      "explain": "It is a place, so use **where**."
+      "explain": "It is a place, so use **where**.",
+      "explain_id": "*There are lots of art galleries* sudah kalimat lengkap, dan semua galeri itu ada di Ubud. Untuk menyambung ke nama tempat, pakai **where**."
     },
     {
       "type": "gap",
@@ -617,7 +628,8 @@ registerUnit({
       "answer": [
         "which"
       ],
-      "explain": "It is Type 2 and about a thing, so use **which**."
+      "explain": "It is Type 2 and about a thing, so use **which**.",
+      "explain_id": "Mal itu benda, dan ada koma karena ini info tambahan. Jadi pakai **which**. *That* cuma boleh kalau tidak ada koma."
     },
     {
       "type": "order",
@@ -633,7 +645,8 @@ registerUnit({
       "answer": [
         "My phone, which is old, still works."
       ],
-      "explain": "It is extra information, so use commas + **which**."
+      "explain": "It is extra information, so use commas + **which**.",
+      "explain_id": "Artinya: HP-ku, yang sudah tua, masih berfungsi. Info tambahan *which is old* diapit dua koma, tepat sesudah *my phone*."
     },
     {
       "type": "fix",
@@ -641,7 +654,8 @@ registerUnit({
       "answer": [
         "Pak Joko, who owns the shop, gave us a discount."
       ],
-      "explain": "It comes after a name, so use commas + **who**."
+      "explain": "It comes after a name, so use commas + **who**.",
+      "explain_id": "*Pak Joko* itu nama, jadi orangnya sudah jelas. Info sesudahnya cuma tambahan. Ganti *that* dengan **who**, lalu apit dengan dua koma."
     },
     {
       "type": "listen",
@@ -654,7 +668,8 @@ registerUnit({
         "The speaker"
       ],
       "answer": 1,
-      "explain": "*whose brother* means Ayu's brother."
+      "explain": "*whose brother* means Ayu's brother.",
+      "explain_id": "*Ayu, whose brother is a chef* artinya Ayu, yang saudara laki-lakinya koki. Ayu memang memasak, tapi yang koki itu saudaranya."
     }
   ],
   "summary": {

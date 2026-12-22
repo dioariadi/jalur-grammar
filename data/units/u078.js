@@ -471,11 +471,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Meet me at Gambir Station at six."
+      "say": "Meet me at Gambir Station at six.",
+      "explain_id": "Artinya: \"Ketemu aku di Stasiun Gambir jam enam, ya.\" Ada dua *at* pendek di sini: satu untuk tempat, satu untuk jam."
     },
     {
       "task": "type",
-      "say": "We stayed at the Shangri-La."
+      "say": "We stayed at the Shangri-La.",
+      "explain_id": "Artinya: \"Kami menginap di Shangri-La.\" Nama hotel pakai *the*, tapi bunyinya pendek dan mudah terlewat setelah *at*."
     },
     {
       "task": "mcq",
@@ -486,7 +488,8 @@ registerUnit({
         "At a museum",
         "At a café"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*At the National Museum* artinya di Museum Nasional. *Turn left* berarti belok kiri, jadi museum itu patokannya."
     },
     {
       "task": "mcq",
@@ -498,7 +501,8 @@ registerUnit({
         "A newspaper"
       ],
       "answer": 1,
-      "explain": "*The United Nations* is an international organisation."
+      "explain": "*The United Nations* is an international organisation.",
+      "explain_id": "*The United Nations* itu PBB, organisasi yang anggotanya negara-negara. *Works for* memang bisa untuk perusahaan juga, tapi PBB bukan perusahaan."
     },
     {
       "task": "mcq",
@@ -509,7 +513,8 @@ registerUnit({
         "at Bayu's Café on Braga Street",
         "at Bayu's Café on the Braga Street"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Tidak ada *the* sama sekali di kalimat ini. Kafe yang memakai nama orang (*Bayu's*) dan nama jalan sama-sama tanpa *the*."
     }
   ],
   "practice": [
@@ -662,7 +667,8 @@ registerUnit({
         "Merdeka's Square"
       ],
       "answer": 1,
-      "explain": "Merdeka Square is a square, so it takes no *the*."
+      "explain": "Merdeka Square is a square, so it takes no *the*.",
+      "explain_id": "Nama lapangan atau alun-alun tidak pakai *the*, sama seperti nama jalan. Jadi cukup **Merdeka Square**."
     },
     {
       "type": "mcq",
@@ -674,7 +680,8 @@ registerUnit({
         "Braga Street"
       ],
       "answer": 2,
-      "explain": "Museums take **the**, so we say *the Fatahillah Museum*."
+      "explain": "Museums take **the**, so we say *the Fatahillah Museum*.",
+      "explain_id": "Nama museum pakai *the*, jadi **the** *Fatahillah Museum*. Nama toko, stasiun dan jalan tidak pakai *the*."
     },
     {
       "type": "mcq",
@@ -686,7 +693,8 @@ registerUnit({
         "St Peter's Church"
       ],
       "answer": 3,
-      "explain": "St … Church takes no *the*. The hotel, the organisation and the Bank *of* England all take *the*."
+      "explain": "St … Church takes no *the*. The hotel, the organisation and the Bank *of* England all take *the*.",
+      "explain_id": "Gereja yang namanya diawali *St* tidak pakai *the*. Hotel, organisasi, dan nama dengan *of* seperti *Bank of England* semuanya pakai *the*."
     },
     {
       "type": "mcq",
@@ -698,7 +706,8 @@ registerUnit({
         "the AirAsia company"
       ],
       "answer": 1,
-      "explain": "AirAsia is an airline, so it takes no *the*."
+      "explain": "AirAsia is an airline, so it takes no *the*.",
+      "explain_id": "Nama maskapai dan perusahaan biasanya tanpa *the*. Jadi \"kerja di AirAsia\" cukup *works for* **AirAsia**."
     },
     {
       "type": "gap",
@@ -706,7 +715,8 @@ registerUnit({
       "answer": [
         "the Petronas Towers"
       ],
-      "explain": "This is a famous building, so use **the Petronas Towers**."
+      "explain": "This is a famous building, so use **the Petronas Towers**.",
+      "explain_id": "Menara Petronas itu bangunan terkenal, dan namanya berbentuk jamak (*Towers*). Pakai *the*: **the Petronas Towers**."
     },
     {
       "type": "gap",
@@ -714,7 +724,8 @@ registerUnit({
       "answer": [
         "the University of Melbourne"
       ],
-      "explain": "*University of* … takes **the**."
+      "explain": "*University of* … takes **the**.",
+      "explain_id": "Ada *of* di dalam namanya, jadi perlu *the*: **the University of Melbourne**. Kalau urutannya *Melbourne University*, *the* tidak dipakai."
     },
     {
       "type": "order",
@@ -731,7 +742,8 @@ registerUnit({
         "The Istiqlal Mosque is near Gambir Station.",
         "Is the Istiqlal Mosque near Gambir Station?"
       ],
-      "explain": "The mosque is a famous building, so it takes **the**. Name + *Station* takes no *the*."
+      "explain": "The mosque is a famous building, so it takes **the**. Name + *Station* takes no *the*.",
+      "explain_id": "*Mosque* di sini bangunan terkenal, jadi pakai **the**. Nama stasiun tidak, jadi langsung *near Gambir Station*."
     },
     {
       "type": "fix",
@@ -739,7 +751,8 @@ registerUnit({
       "answer": [
         "I bought this book at Gramedia on Malioboro Street."
       ],
-      "explain": "Gramedia is a shop and company name, and Malioboro Street is a street. Neither takes *the*."
+      "explain": "Gramedia is a shop and company name, and Malioboro Street is a street. Neither takes *the*.",
+      "explain_id": "Gramedia itu nama toko, dan Malioboro nama jalan. Dua-duanya tidak pakai *the*, jadi buang keduanya."
     },
     {
       "type": "fix",
@@ -747,7 +760,8 @@ registerUnit({
       "answer": [
         "The article was in the New York Times."
       ],
-      "explain": "This is a newspaper, so use **the New York Times**."
+      "explain": "This is a newspaper, so use **the New York Times**.",
+      "explain_id": "Nama koran seperti ini pakai *the*, dan *the* tetap ada setelah *in*. Jadi *in* **the New York Times**."
     },
     {
       "type": "listen",
@@ -761,7 +775,8 @@ registerUnit({
         "neither"
       ],
       "answer": 1,
-      "explain": "*The Esplanade* is a theatre, so it takes **the**. Orchard Road is a road, so it has no *the*."
+      "explain": "*The Esplanade* is a theatre, so it takes **the**. Orchard Road is a road, so it has no *the*.",
+      "explain_id": "Yang terdengar *at the Esplanade*. Gedung teater pakai *the*, sedangkan nama jalan seperti Orchard Road tidak."
     }
   ],
   "summary": {

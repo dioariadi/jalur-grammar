@@ -323,11 +323,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Even my grandmother uses WhatsApp."
+      "say": "Even my grandmother uses WhatsApp.",
+      "explain_id": "Artinya: nenekku saja pakai WhatsApp. *Even* ada di depan *my grandmother*, karena neneknya yang bikin kaget."
     },
     {
       "task": "type",
-      "say": "She didn't even say goodbye."
+      "say": "She didn't even say goodbye.",
+      "explain_id": "Artinya: dia bahkan tidak pamit. *Even* ada di antara *didn't* dan *say*. Bunyi /t/ di *didn't* hampir tidak terdengar."
     },
     {
       "task": "mcq",
@@ -339,7 +341,8 @@ registerUnit({
         "Only if it stops"
       ],
       "answer": 0,
-      "explain": "*even if* means the rain does not change the plan."
+      "explain": "*even if* means the rain does not change the plan.",
+      "explain_id": "*Even if it rains* artinya hujan pun tidak masalah. Rencananya tidak berubah, jadi mereka tetap main."
     },
     {
       "task": "mcq",
@@ -351,7 +354,8 @@ registerUnit({
         "They are the same."
       ],
       "answer": 1,
-      "explain": "*even hotter* means hotter, and yesterday was already hot."
+      "explain": "*even hotter* means hotter, and yesterday was already hot.",
+      "explain_id": "*Today is even hotter* artinya hari ini lebih panas lagi. Kemarin sudah panas, tapi hari ini melebihinya."
     }
   ],
   "practice": [
@@ -600,7 +604,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "He never gets angry, even when he's tired.",
-      "explain": "Use *even when* + subject + verb."
+      "explain": "Use *even when* + subject + verb.",
+      "explain_id": "Artinya: dia tidak pernah marah, bahkan waktu capek. *He's* bunyinya pendek, hampir seperti *his*, tapi di sini artinya *he is*."
     },
     {
       "type": "listen",
@@ -613,7 +618,8 @@ registerUnit({
         "Grandfather didn't dance."
       ],
       "answer": 1,
-      "explain": "*even* shows something surprising."
+      "explain": "*even* shows something surprising.",
+      "explain_id": "*Even my grandfather* artinya kakekku pun ikut. *Even* dipakai untuk hal yang tidak disangka, jadi orang kaget melihat kakeknya ikut joget."
     }
   ],
   "summary": {

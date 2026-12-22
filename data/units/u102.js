@@ -389,11 +389,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It was such a lovely day."
+      "say": "It was such a lovely day.",
+      "explain_id": "Artinya: harinya indah sekali. *Such a* diucapkan menyambung, jadi *a* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "I'm so hungry. Let's eat."
+      "say": "I'm so hungry. Let's eat.",
+      "explain_id": "Artinya: aku lapar sekali. Ayo makan. *I'm* bunyinya pendek, dan *let's eat* terdengar hampir seperti satu kata."
     },
     {
       "task": "mcq",
@@ -405,7 +407,8 @@ registerUnit({
         "They were tired."
       ],
       "answer": 1,
-      "explain": "*so loud (that) we left* means the loud music made them leave."
+      "explain": "*so loud (that) we left* means the loud music made them leave.",
+      "explain_id": "*So loud we left early* artinya begitu kerasnya sampai kami pulang cepat. Kata *that* dibuang, tapi artinya tetap \"sampai\"."
     },
     {
       "task": "mcq",
@@ -416,7 +419,8 @@ registerUnit({
         "They're such nice people.",
         "They're such a nice people."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *such nice people*. Ada kata benda *people*, jadi *such*, bukan *so*. Karena *people* jamak, tidak ada *a* di depannya."
     },
     {
       "task": "mcq",
@@ -428,7 +432,8 @@ registerUnit({
         "They know the way well."
       ],
       "answer": 1,
-      "explain": "*such a long way* means farther than expected."
+      "explain": "*such a long way* means farther than expected.",
+      "explain_id": "*Such a long way* artinya jauh sekali, dan *I didn't know* artinya dia baru tahu. Ternyata lebih jauh dari perkiraannya."
     }
   ],
   "practice": [
@@ -691,7 +696,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "There were so many people at the market.",
-      "explain": "Use *so many* + plural noun."
+      "explain": "Use *so many* + plural noun.",
+      "explain_id": "Artinya: ada banyak sekali orang di pasar. *There were* diucapkan cepat. *So many* dipakai karena *people* itu jamak."
     },
     {
       "type": "listen",
@@ -704,7 +710,8 @@ registerUnit({
         "Because they were ill."
       ],
       "answer": 1,
-      "explain": "*such a hot day that ...* means the heat caused the result."
+      "explain": "*such a hot day that ...* means the heat caused the result.",
+      "explain_id": "*Such a hot day that we stayed indoors* artinya harinya begitu panas sampai kami di dalam rumah saja. Jadi alasannya panas."
     }
   ],
   "summary": {

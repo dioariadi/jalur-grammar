@@ -379,11 +379,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm staying with my cousin this week."
+      "say": "I'm staying with my cousin this week.",
+      "explain_id": "Artinya: \"Minggu ini aku menginap di rumah sepupuku.\" *I'm* terdengar pendek. *This week* menunjukkan ini cuma sementara."
     },
     {
       "task": "type",
-      "say": "She usually walks to school."
+      "say": "She usually walks to school.",
+      "explain_id": "Artinya: \"Dia biasanya jalan kaki ke sekolah.\" Akhiran -s di *walks* gampang terlewat karena langsung disambung *to*."
     },
     {
       "task": "mcq",
@@ -395,7 +397,8 @@ registerUnit({
         "Your plans for tonight"
       ],
       "answer": 0,
-      "explain": "*What do you do?* means what is your job?"
+      "explain": "*What do you do?* means what is your job?",
+      "explain_id": "*What do you do?* artinya \"Kerjamu apa?\". Kalau mau tahu kegiatan sekarang, yang terdengar *What are you doing?*"
     },
     {
       "task": "mcq",
@@ -407,7 +410,8 @@ registerUnit({
         "Surprised"
       ],
       "answer": 1,
-      "explain": "*always* with the -ing form shows a complaint."
+      "explain": "*always* with the -ing form shows a complaint.",
+      "explain_id": "*He's always leaving…* artinya \"Dia itu selalu saja meninggalkan…\". *Always* dengan bentuk -ing sering dipakai untuk mengeluh, jadi dia kesal."
     }
   ],
   "practice": [
@@ -480,7 +484,7 @@ registerUnit({
         "We are having"
       ],
       "explain": "It is happening now, so use **are having**.",
-      "explain_id": "Mereka sedang makan sekarang."
+      "explain_id": "Kami sedang makan sekarang."
     },
     {
       "type": "gap",
@@ -565,7 +569,8 @@ registerUnit({
         "are wait"
       ],
       "answer": 1,
-      "explain": "It is happening now, and *everybody* is singular, so use **is waiting**."
+      "explain": "It is happening now, and *everybody* is singular, so use **is waiting**.",
+      "explain_id": "*Hurry up!* menunjukkan orang-orang sedang menunggu sekarang. *Everybody* artinya semua orang, tapi dihitung tunggal, jadi **is waiting**."
     },
     {
       "type": "mcq",
@@ -577,7 +582,8 @@ registerUnit({
         "flowing"
       ],
       "answer": 2,
-      "explain": "It is a general fact, and *rivers* is plural, so use **flow**."
+      "explain": "It is a general fact, and *rivers* is plural, so use **flow**.",
+      "explain_id": "Sungai mengalir ke laut itu fakta umum, bukan kejadian saat ini, jadi tidak pakai -ing. *Rivers* jamak, jadi **flow** tanpa -s."
     },
     {
       "type": "mcq",
@@ -589,7 +595,8 @@ registerUnit({
         "working"
       ],
       "answer": 1,
-      "explain": "*this month* shows it is temporary, so use **is working**."
+      "explain": "*this month* shows it is temporary, so use **is working**.",
+      "explain_id": "*Usually* untuk yang biasa, tapi *this month* menandakan sementara. Untuk keadaan sementara, pakai **is working**. *Works* berarti memang rutin di sana."
     },
     {
       "type": "gap",
@@ -599,7 +606,8 @@ registerUnit({
         "'s getting",
         "Your English is getting"
       ],
-      "explain": "It is a change in progress, so use **is getting**."
+      "explain": "It is a change in progress, so use **is getting**.",
+      "explain_id": "*Get better every week* artinya makin bagus tiap minggu. Perubahannya masih berjalan, jadi pakai **is getting**, walaupun ada *every*."
     },
     {
       "type": "gap",
@@ -610,7 +618,8 @@ registerUnit({
         "I don't understand",
         "I do not understand"
       ],
-      "explain": "*understand* is a state verb (a verb for a state, not an action, unit 4). So use the present simple: **don't understand**."
+      "explain": "*understand* is a state verb (a verb for a state, not an action, unit 4). So use the present simple: **don't understand**.",
+      "explain_id": "*Understand* itu state verb (kata kerja keadaan, bukan kegiatan), jadi tidak pakai -ing. Untuk \"tidak paham sekarang\" pun, pakai **don't understand**."
     },
     {
       "type": "gap",
@@ -620,7 +629,8 @@ registerUnit({
         "My grandfather goes",
         "He goes"
       ],
-      "explain": "It is a habit, so use **goes**."
+      "explain": "It is a habit, so use **goes**.",
+      "explain_id": "*Every morning* artinya tiap pagi, jadi ini kebiasaan. *My grandfather* itu *he*, dan *go* jadi **goes**."
     },
     {
       "type": "order",
@@ -634,7 +644,8 @@ registerUnit({
       "answer": [
         "How often do you cook?"
       ],
-      "explain": "The order is *How often*, **do**, you, then the base verb."
+      "explain": "The order is *How often*, **do**, you, then the base verb.",
+      "explain_id": "*How often* menanyakan kebiasaan, jadi bantuannya **do**, bukan *are*. Urutannya kata tanya, *do*, *you*, lalu *cook*."
     },
     {
       "type": "fix",
@@ -643,7 +654,8 @@ registerUnit({
         "My sister is always complaining about her boss!",
         "My sister's always complaining about her boss!"
       ],
-      "explain": "The word order is **is always** and the -ing form."
+      "explain": "The word order is **is always** and the -ing form.",
+      "explain_id": "Letak *always* sesudah *is*, bukan sebelumnya. Jadi **is always** *complaining*, mirip \"selalu saja mengeluh\"."
     },
     {
       "type": "listen",
@@ -656,13 +668,15 @@ registerUnit({
         "At home"
       ],
       "answer": 1,
-      "explain": "*I normally work in Bandung* is permanent. *I'm working from Bali this week* is temporary."
+      "explain": "*I normally work in Bandung* is permanent. *I'm working from Bali this week* is temporary.",
+      "explain_id": "*I normally work in Bandung* artinya biasanya kerja di Bandung. Bali cuma untuk *this week*, minggu ini saja."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Why are you laughing?",
-      "explain": "It is a question about now, so use **are** you and the -ing form."
+      "explain": "It is a question about now, so use **are** you and the -ing form.",
+      "explain_id": "Artinya: \"Kenapa kamu tertawa?\" *Are you* diucapkan cepat. Huruf *gh* di *laughing* dibaca \"f\"."
     }
   ],
   "summary": {

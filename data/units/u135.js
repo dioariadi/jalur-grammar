@@ -408,11 +408,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'll pay for the drinks."
+      "say": "I'll pay for the drinks.",
+      "explain_id": "Artinya: \"Minumannya aku yang bayar.\" *I'll* singkatan dari *I will* dan terdengar pendek, jadi mudah dikira *I*."
     },
     {
       "task": "type",
-      "say": "It depends on the weather."
+      "say": "It depends on the weather.",
+      "explain_id": "Artinya: \"Tergantung cuacanya.\" Akhiran -s di *depends* menyambung ke *on*, kira-kira \"dipendzon\"."
     },
     {
       "task": "mcq",
@@ -424,7 +426,8 @@ registerUnit({
         "He lost his phone."
       ],
       "answer": 0,
-      "explain": "If you accuse somebody of something, you say they did something wrong."
+      "explain": "If you accuse somebody of something, you say they did something wrong.",
+      "explain_id": "*Accused him of stealing a phone* artinya mereka menuduh dia mencuri ponsel. Hal yang dituduhkan ada setelah *of*."
     },
     {
       "task": "mcq",
@@ -436,7 +439,8 @@ registerUnit({
         "She protects her knees."
       ],
       "answer": 1,
-      "explain": "If you suffer from something, you have an illness or a problem."
+      "explain": "If you suffer from something, you have an illness or a problem.",
+      "explain_id": "*Suffers from bad knees* artinya lutut neneknya bermasalah. *Suffer from* dipakai untuk penyakit atau gangguan kesehatan."
     },
     {
       "task": "mcq",
@@ -444,11 +448,12 @@ registerUnit({
       "q": "Who did the speaker say sorry to?",
       "options": [
         "The mistake",
-        "His boss",
+        "The speaker's boss",
         "Nobody"
       ],
       "answer": 1,
-      "explain": "The person comes after *apologise to*."
+      "explain": "The person comes after *apologise to*.",
+      "explain_id": "Kamu dengar *apologised to my boss*. Orangnya ada setelah *to*, sedangkan *the mistake* setelah *for* cuma alasannya."
     }
   ],
   "practice": [
@@ -605,7 +610,8 @@ registerUnit({
         "to"
       ],
       "answer": 1,
-      "explain": "We say **depend on**."
+      "explain": "We say **depend on**.",
+      "explain_id": "Kita kadang bilang \"tergantung dari\", tapi *depend* tidak pakai *from* atau *of*. Pasangannya **on**."
     },
     {
       "type": "mcq",
@@ -617,7 +623,8 @@ registerUnit({
         "Who's going to pay of the pizza?"
       ],
       "answer": 1,
-      "explain": "You get something, so use **pay for**."
+      "explain": "You get something, so use **pay for**.",
+      "explain_id": "Pizza itu barang yang kamu dapat, jadi pakai *pay* **for**. Tanpa *for*, *pay* diikuti uang atau tagihan, misalnya *pay the bill*."
     },
     {
       "type": "mcq",
@@ -629,7 +636,8 @@ registerUnit({
         "from"
       ],
       "answer": 0,
-      "explain": "You **live on** money."
+      "explain": "You **live on** money.",
+      "explain_id": "Gaji itu uang yang dia pakai untuk hidup sehari-hari. Kita bilang \"hidup dari gaji\", tapi bahasa Inggrisnya *live* **on**."
     },
     {
       "type": "gap",
@@ -637,7 +645,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "You **forgive** somebody **for** something."
+      "explain": "You **forgive** somebody **for** something.",
+      "explain_id": "Ucapannya adalah kesalahan yang tidak bisa dimaafkan. Orangnya langsung setelah *forgive*, lalu kesalahannya pakai **for**."
     },
     {
       "type": "gap",
@@ -645,7 +654,8 @@ registerUnit({
       "answer": [
         "for"
       ],
-      "explain": "We say **be to blame for**."
+      "explain": "We say **be to blame for**.",
+      "explain_id": "*Be to blame* artinya bersalah. Kejadian yang jadi tanggung jawabnya, di sini kecelakaan, pakai **for**."
     },
     {
       "type": "gap",
@@ -654,7 +664,8 @@ registerUnit({
         "on",
         "for"
       ],
-      "explain": "You **compliment** somebody **on** something."
+      "explain": "You **compliment** somebody **on** something.",
+      "explain_id": "Kokinya dipuji karena rendangnya. Orang yang dipuji langsung setelah *compliment*, lalu hal yang dipuji pakai **on**. *For* juga bisa."
     },
     {
       "type": "gap",
@@ -663,7 +674,8 @@ registerUnit({
         "of",
         "from"
       ],
-      "explain": "People **die of** or **die from** an illness."
+      "explain": "People **die of** or **die from** an illness.",
+      "explain_id": "Yang ditanya penyebab raja itu meninggal. Penyebabnya pakai *die* **of**, atau *die from*."
     },
     {
       "type": "order",
@@ -678,7 +690,8 @@ registerUnit({
       "answer": [
         "My father suffers from heart disease."
       ],
-      "explain": "We say **suffer from**."
+      "explain": "We say **suffer from**.",
+      "explain_id": "*Heart disease* itu penyakitnya, dan *suffer* berpasangan dengan **from**. Subjeknya *my father*, jadi kata kerjanya *suffers*."
     },
     {
       "type": "fix",
@@ -686,13 +699,15 @@ registerUnit({
       "answer": [
         "We had to pay a fine for parking there."
       ],
-      "explain": "We say **pay a fine**, with no preposition after pay."
+      "explain": "We say **pay a fine**, with no preposition after pay.",
+      "explain_id": "Denda itu uang yang kamu serahkan, jadi langsung **pay a fine**. *Pay for* dipakai untuk barang atau jasa yang kamu beli."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Don't blame the mistake on me.",
-      "explain": "You **blame** the problem **on** the person."
+      "explain": "You **blame** the problem **on** the person.",
+      "explain_id": "Artinya: \"Jangan salahkan aku atas kesalahan itu.\" Masalahnya disebut dulu, orangnya baru di akhir setelah *on*."
     }
   ],
   "summary": {

@@ -421,11 +421,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "This is the café where we met."
+      "say": "This is the café where we met.",
+      "explain_id": "Artinya: ini kafe tempat kita bertemu. *Where* di sini artinya \"tempat\", bukan \"di mana\" untuk bertanya."
     },
     {
       "task": "type",
-      "say": "I have a friend whose father is a chef."
+      "say": "I have a friend whose father is a chef.",
+      "explain_id": "Artinya: aku punya teman yang ayahnya koki. *Whose* bunyinya persis sama dengan *who's*, tapi sesudahnya ada kata benda *father*."
     },
     {
       "task": "mcq",
@@ -437,7 +439,8 @@ registerUnit({
         "The speaker's daughter"
       ],
       "answer": 1,
-      "explain": "Here *whose daughter* means her daughter."
+      "explain": "Here *whose daughter* means her daughter.",
+      "explain_id": "*A woman whose daughter goes to my school* artinya wanita yang anak perempuannya bersekolah di sekolahku. Jadi yang sekolah itu anaknya."
     },
     {
       "task": "mcq",
@@ -449,7 +452,8 @@ registerUnit({
         "who was"
       ],
       "answer": 1,
-      "explain": "Here *who's living* means who is living."
+      "explain": "Here *who's living* means who is living.",
+      "explain_id": "Sesudah *who's* ada *living*, jadi ini singkatan *who is*: teman yang sedang tinggal di Tokyo. *Whose* diikuti kata benda, misalnya *whose house*."
     },
     {
       "task": "mcq",
@@ -460,7 +464,8 @@ registerUnit({
         "To say thank you",
         "To say sorry"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Alasannya ada di akhir: *to say thank you*, artinya untuk bilang terima kasih. *The reason I called* artinya alasan aku menelepon."
     }
   ],
   "practice": [
@@ -622,7 +627,8 @@ registerUnit({
         "whom"
       ],
       "answer": 1,
-      "explain": "The meaning is her husband, so use **whose**."
+      "explain": "The meaning is her husband, so use **whose**.",
+      "explain_id": "Yang meninggal itu suaminya. Akhiran \"-nya\" tanda kepemilikan, jadi pakai **whose** + kata benda. *Who's* bunyinya sama, tapi itu singkatan *who is*."
     },
     {
       "type": "mcq",
@@ -634,7 +640,8 @@ registerUnit({
         "whose"
       ],
       "answer": 1,
-      "explain": "It is a place, so use **where**."
+      "explain": "It is a place, so use **where**.",
+      "explain_id": "Maksudnya rumah sakit tempat aku lahir, jadi pakai **where**. Kalau mau pakai *which*, harus ada *in*: *which I was born in*."
     },
     {
       "type": "mcq",
@@ -646,7 +653,8 @@ registerUnit({
         "She's the person that I spoke to."
       ],
       "answer": 1,
-      "explain": "**to whom** is the formal style."
+      "explain": "**to whom** is the formal style.",
+      "explain_id": "Tandanya *to whom*: preposisi *to* pindah ke depan dan *who* berubah jadi **whom**. Kalau *to* ada di akhir, gayanya santai."
     },
     {
       "type": "mcq",
@@ -658,7 +666,8 @@ registerUnit({
         "I know someone whom car is red."
       ],
       "answer": 1,
-      "explain": "It shows possession, so use **whose** car."
+      "explain": "It shows possession, so use **whose** car.",
+      "explain_id": "Mobil itu milik orangnya, jadi pakai **whose** + *car*. *Who's* menjebak karena bunyinya sama, padahal artinya *who is*."
     },
     {
       "type": "gap",
@@ -666,7 +675,8 @@ registerUnit({
       "answer": [
         "where"
       ],
-      "explain": "It is a place, so use **where**."
+      "explain": "It is a place, so use **where**.",
+      "explain_id": "Kakek dan neneknya tinggal di desa itu. Maksudnya \"desa tempat mereka tinggal\", jadi pakai **where**."
     },
     {
       "type": "gap",
@@ -675,7 +685,8 @@ registerUnit({
         "that",
         "when"
       ],
-      "explain": "Say the first time **that / when**, or use nothing."
+      "explain": "Say the first time **that / when**, or use nothing.",
+      "explain_id": "Sesudah *the first time*, kamu bisa pakai **that** atau *when*. Di percakapan, kata itu sering dibuang: *the first time we met*."
     },
     {
       "type": "gap",
@@ -683,7 +694,8 @@ registerUnit({
       "answer": [
         "whose"
       ],
-      "explain": "The meaning is his or her cat, so use **whose**."
+      "explain": "The meaning is his or her cat, so use **whose**.",
+      "explain_id": "Maksudnya tetangga yang kucingnya tidur di kebunku. Akhiran \"-nya\" di \"kucingnya\" itu tanda kepemilikan, jadi pakai **whose**."
     },
     {
       "type": "order",
@@ -701,7 +713,8 @@ registerUnit({
         "The reason I'm calling is to say sorry.",
         "Is the reason I'm calling to say sorry?"
       ],
-      "explain": "After the reason, add the clause."
+      "explain": "After the reason, add the clause.",
+      "explain_id": "Artinya: aku menelepon karena mau minta maaf. *I'm calling* langsung menempel ke *the reason*, baru sesudah itu *is to say sorry*."
     },
     {
       "type": "fix",
@@ -710,7 +723,8 @@ registerUnit({
         "The man who sold me this bike was very kind.",
         "The man that sold me this bike was very kind."
       ],
-      "explain": "It is the subject, so use **who**, not whom."
+      "explain": "It is the subject, so use **who**, not whom.",
+      "explain_id": "Pria itu yang menjual, jadi dia subjek dari *sold*. *Whom* cuma untuk objek. Di sini pakai **who** atau *that*."
     },
     {
       "type": "listen",
@@ -723,7 +737,8 @@ registerUnit({
         "Nobody's"
       ],
       "answer": 1,
-      "explain": "*whose house* means their house (the family's house)."
+      "explain": "*whose house* means their house (the family's house).",
+      "explain_id": "*A family whose house is next to the beach* artinya keluarga yang rumahnya di sebelah pantai. Pembicaranya cuma menginap di sana."
     }
   ],
   "summary": {

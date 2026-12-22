@@ -325,11 +325,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We'd better leave now."
+      "say": "We'd better leave now.",
+      "explain_id": "Artinya: \"Sebaiknya kita pergi sekarang.\" Bunyi d di *We'd* hampir hilang sebelum *better*, tapi tetap harus ditulis."
     },
     {
       "task": "type",
-      "say": "It's time we went home."
+      "say": "It's time we went home.",
+      "explain_id": "Artinya: \"Sudah waktunya kita pulang.\" Yang terdengar *went*, bentuk lampau, padahal maksudnya sekarang."
     },
     {
       "task": "mcq",
@@ -341,7 +343,8 @@ registerUnit({
         "You told her yesterday."
       ],
       "answer": 1,
-      "explain": "*'d better not* means do not do it, or there will be a problem."
+      "explain": "*'d better not* means do not do it, or there will be a problem.",
+      "explain_id": "*You'd better not tell her* artinya \"Sebaiknya jangan bilang ke dia\". Akibatnya disebut juga: *She'll be upset*, dia bakal kesal."
     },
     {
       "task": "mcq",
@@ -353,7 +356,8 @@ registerUnit({
         "Surprised that the room is clean."
       ],
       "answer": 1,
-      "explain": "*It's about time* means it needed to happen before now. It is a complaint."
+      "explain": "*It's about time* means it needed to happen before now. It is a complaint.",
+      "explain_id": "*It's about time you cleaned your room* artinya \"Sudah dari tadi harusnya kamarmu dibersihkan\". Nadanya kesal karena kamarnya masih kotor."
     }
   ],
   "practice": [
@@ -514,7 +518,8 @@ registerUnit({
         "hadn't better to"
       ],
       "answer": 0,
-      "explain": "The roads are icy, so use the negative **'d better not** + the base verb."
+      "explain": "The roads are icy, so use the negative **'d better not** + the base verb.",
+      "explain_id": "Jalannya licin karena es, jadi ini peringatan. *Not* ada setelah *better*, lalu langsung kata kerja dasar tanpa *to*: **'d better not**."
     },
     {
       "type": "mcq",
@@ -526,7 +531,8 @@ registerUnit({
         "will have"
       ],
       "answer": 1,
-      "explain": "After *It's time we*, use the past form **had**."
+      "explain": "After *It's time we*, use the past form **had**.",
+      "explain_id": "Setelah *It's time we*, bahasa Inggris pakai bentuk lampau walaupun maksudnya sekarang. Jadi pakai **had**, bukan *have*."
     },
     {
       "type": "mcq",
@@ -538,7 +544,8 @@ registerUnit({
         "It's time you sleep eight hours."
       ],
       "answer": 1,
-      "explain": "This is general advice, so use **should**."
+      "explain": "This is general advice, so use **should**.",
+      "explain_id": "Tidur delapan jam itu nasihat umum, jadi pakai **should**. *Had better* cocok untuk situasi tertentu yang ada risikonya kalau diabaikan."
     },
     {
       "type": "gap",
@@ -549,7 +556,8 @@ registerUnit({
         "We'd better hurry",
         "We had better hurry"
       ],
-      "explain": "The shop closes soon, so there is a risk. Use **'d better hurry**."
+      "explain": "The shop closes soon, so there is a risk. Use **'d better hurry**.",
+      "explain_id": "Tokonya tutup jam lima, jadi ada akibatnya kalau lambat. Pakai **'d better hurry**, dengan kata kerja dasar tanpa *to*."
     },
     {
       "type": "gap",
@@ -558,7 +566,8 @@ registerUnit({
         "found",
         "he found"
       ],
-      "explain": "After *It's about time he*, use the past form **found**."
+      "explain": "After *It's about time he*, use the past form **found**.",
+      "explain_id": "*It's about time* artinya \"sudah seharusnya dari dulu\". Setelah *he*, pakai bentuk lampau dari *find*, yaitu **found**."
     },
     {
       "type": "gap",
@@ -569,7 +578,8 @@ registerUnit({
         "I'd better not stay",
         "I had better not stay"
       ],
-      "explain": "You have work early, so use **'d better not stay**."
+      "explain": "I have work early, so use **'d better not stay**.",
+      "explain_id": "Besok kerja pagi, jadi sebaiknya jangan lama-lama. *Not* datang setelah *better*, bukan setelah *'d*: **'d better not stay**."
     },
     {
       "type": "order",
@@ -583,7 +593,8 @@ registerUnit({
       "answer": [
         "We'd better book a table."
       ],
-      "explain": "Use *We'd better* and the base verb."
+      "explain": "Use *We'd better* and the base verb.",
+      "explain_id": "*We'd better* artinya \"sebaiknya kita\". Setelah itu langsung *book*, yang di sini berarti memesan, tanpa *to*."
     },
     {
       "type": "fix",
@@ -592,13 +603,15 @@ registerUnit({
         "It's time they were here. Why are they so late?",
         "It's time they were here."
       ],
-      "explain": "After *It's time they*, use **were**. It is a past form with a present meaning."
+      "explain": "After *It's time they*, use **were**. It is a past form with a present meaning.",
+      "explain_id": "\"Sudah waktunya mereka di sini\", tapi mereka belum datang. Setelah *It's time they*, pakai bentuk lampau **were**, bukan *are*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "You'd better ask your boss first.",
-      "explain": "*You'd better* is short for *you had better*."
+      "explain": "*You'd better* is short for *you had better*.",
+      "explain_id": "Artinya: \"Sebaiknya kamu tanya bosmu dulu.\" Bunyi d di *You'd* nyaris tidak terdengar karena langsung bertemu b di *better*."
     },
     {
       "type": "mcq",
@@ -610,7 +623,8 @@ registerUnit({
         "should"
       ],
       "answer": 1,
-      "explain": "In *had better*, *'d* is short for **had**."
+      "explain": "In *had better*, *'d* is short for **had**.",
+      "explain_id": "*'d* memang bisa berarti *would*, tapi di depan *better* artinya selalu **had**. Bentuk lengkapnya *I had better call him*."
     }
   ],
   "summary": {

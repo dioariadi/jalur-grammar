@@ -420,11 +420,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "A friend of mine is a doctor."
+      "say": "A friend of mine is a doctor.",
+      "explain_id": "Artinya: \"Salah satu temanku dokter.\" *Friend of mine* diucapkan menyambung, dan *of*-nya sangat lemah."
     },
     {
       "task": "type",
-      "say": "I want a room of my own."
+      "say": "I want a room of my own.",
+      "explain_id": "Artinya: \"Aku ingin punya kamar sendiri.\" Di *of my own*, kata *own* terdengar paling jelas, sedangkan *of* hampir hilang."
     },
     {
       "task": "mcq",
@@ -436,7 +438,8 @@ registerUnit({
         "a friend"
       ],
       "answer": 1,
-      "explain": "*By himself* means alone."
+      "explain": "*By himself* means alone.",
+      "explain_id": "*Lives by himself* artinya tinggal sendirian. Jadi tidak ada orang lain yang tinggal bersamanya."
     },
     {
       "task": "mcq",
@@ -447,7 +450,8 @@ registerUnit({
         "she makes it",
         "a friend"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Makes her own jam* artinya dia bikin selai sendiri, bukan beli atau dikasih orang."
     },
     {
       "task": "mcq",
@@ -458,7 +462,8 @@ registerUnit({
         "a good idea of yours",
         "a good idea of your"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Di akhir *yours* ada bunyi \"z\". Setelah *a good idea of*, bentuknya memang *yours*, bukan *you* atau *your*."
     }
   ],
   "practice": [
@@ -605,7 +610,8 @@ registerUnit({
         "of your"
       ],
       "answer": 1,
-      "explain": "You ask if the bag is not borrowed, so say **your own**."
+      "explain": "You ask if the bag is not borrowed, so say **your own**.",
+      "explain_id": "\"Punyamu sendiri\" bahasa Inggrisnya **your own**. *Own* selalu perlu kata pemilik di depannya, misalnya *my* atau *your*, jadi *an own* salah."
     },
     {
       "type": "mcq",
@@ -617,7 +623,8 @@ registerUnit({
         "colleague of my"
       ],
       "answer": 1,
-      "explain": "Rudi is one of my colleagues, so say **a colleague of mine**."
+      "explain": "Rudi is one of my colleagues, so say **a colleague of mine**.",
+      "explain_id": "\"Salah satu rekan kerjaku\" jadi **a colleague of mine**. Setelah *of*, pakai *mine* (punyaku), bukan *me* atau *my*."
     },
     {
       "type": "mcq",
@@ -629,7 +636,8 @@ registerUnit({
         "by her"
       ],
       "answer": 0,
-      "explain": "She walked alone for the first time, so say **by herself**."
+      "explain": "She walked alone for the first time, so say **by herself**.",
+      "explain_id": "Maksudnya adikku jalan ke sekolah sendirian, jadi pakai **by herself**. Kalau mau pakai *own*, bentuknya *on her own*, bukan *by her own*."
     },
     {
       "type": "gap",
@@ -637,7 +645,8 @@ registerUnit({
       "answer": [
         "yours"
       ],
-      "explain": "The word comes after *of*, so use **yours**."
+      "explain": "The word comes after *of*, so use **yours**.",
+      "explain_id": "Setelah *a friend of*, pakai kata yang artinya \"punyamu\". Jadi *you* berubah menjadi **yours**."
     },
     {
       "type": "gap",
@@ -645,7 +654,8 @@ registerUnit({
       "answer": [
         "own"
       ],
-      "explain": "We grow them ourselves, so say **our own**."
+      "explain": "We grow them ourselves, so say **our own**.",
+      "explain_id": "*We don't buy vegetables* artinya sayurnya tidak beli, tapi menanam sendiri. \"Punya kami sendiri\" jadi *our* **own**."
     },
     {
       "type": "gap",
@@ -653,7 +663,8 @@ registerUnit({
       "answer": [
         "myself"
       ],
-      "explain": "*On my own* has the same meaning as **by myself**."
+      "explain": "*On my own* has the same meaning as **by myself**.",
+      "explain_id": "*On my own* dan *by myself* sama-sama berarti sendirian. Setelah *by*, bentuknya **myself**."
     },
     {
       "type": "fix",
@@ -661,7 +672,8 @@ registerUnit({
       "answer": [
         "She went to the concert with a friend of hers."
       ],
-      "explain": "The word comes after *of*, so use **hers**."
+      "explain": "The word comes after *of*, so use **hers**.",
+      "explain_id": "Setelah *a friend of*, pakai **hers** (punyanya). *Her* masih butuh benda di belakangnya, misalnya *her friend*."
     },
     {
       "type": "fix",
@@ -671,7 +683,8 @@ registerUnit({
         "Every child in the family has his or her own bedroom.",
         "Every child in the family has a bedroom of their own."
       ],
-      "explain": "There is no *an own*. Say **their own** bedroom."
+      "explain": "There is no *an own*. Say **their own** bedroom.",
+      "explain_id": "*Own* tidak bisa dipasangkan dengan *an*. Di depannya harus ada kata pemilik, dan untuk *every child* pakai **their own**."
     },
     {
       "type": "order",
@@ -685,13 +698,15 @@ registerUnit({
       "answer": [
         "He fixes his own car."
       ],
-      "explain": "He does it himself, so say **his own** car."
+      "explain": "He does it himself, so say **his own** car.",
+      "explain_id": "Dia memperbaiki mobilnya sendiri, tidak menyuruh orang lain. Urutannya **his own**, baru *car*, kebalikan dari \"mobilnya sendiri\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Do you live on your own?",
-      "explain": "*On your own* means alone."
+      "explain": "*On your own* means alone.",
+      "explain_id": "Artinya: \"Kamu tinggal sendirian?\" *On your own* terdengar menyambung, dan artinya sama dengan *by yourself*."
     }
   ],
   "summary": {

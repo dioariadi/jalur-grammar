@@ -397,11 +397,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm going to bed now."
+      "say": "I'm going to bed now.",
+      "explain_id": "Artinya: \"Aku mau tidur sekarang.\" Setelah *to* langsung *bed*, tanpa *the*, karena maksudnya pergi tidur."
     },
     {
       "task": "type",
-      "say": "She's still at work."
+      "say": "She's still at work.",
+      "explain_id": "Artinya: \"Dia masih di kantor.\" *She's* itu singkatan *she is*, dan bunyi *s*-nya mudah hilang karena bertemu *still*."
     },
     {
       "task": "mcq",
@@ -413,19 +415,21 @@ registerUnit({
         "He is repairing the building."
       ],
       "answer": 0,
-      "explain": "*In hospital* with no *the* means he is a patient."
+      "explain": "*In hospital* with no *the* means he is a patient.",
+      "explain_id": "*In hospital* tanpa *the* artinya dirawat di rumah sakit. Kalau cuma berkunjung atau memperbaiki gedung, dipakai *the hospital*."
     },
     {
       "task": "mcq",
       "say": "I went to the school to talk to the head teacher.",
       "q": "Is the speaker a student?",
       "options": [
-        "Yes, she studies there.",
-        "No, she went there as a visitor.",
-        "She is the teacher."
+        "Yes, the speaker studies there.",
+        "No, the speaker went there as a visitor.",
+        "The speaker is the teacher."
       ],
       "answer": 1,
-      "explain": "*The school* means the building. She went there for another reason."
+      "explain": "*The school* means the building. The speaker went there for another reason, not to study.",
+      "explain_id": "*To talk to the head teacher* artinya untuk bicara dengan kepala sekolah. Dia pakai *the school*, jadi maksudnya gedungnya, bukan tempat dia belajar."
     },
     {
       "task": "mcq",
@@ -436,7 +440,8 @@ registerUnit({
         "When you buy a house.",
         "When you leave home."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Get home* artinya sampai di rumah. *Get* di sini berarti \"tiba\", bukan \"membeli\"."
     }
   ],
   "practice": [
@@ -599,7 +604,8 @@ registerUnit({
         "the school"
       ],
       "answer": 1,
-      "explain": "Grandpa goes there as a patient, so use **hospital**."
+      "explain": "Grandpa goes there as a patient, so use **hospital**.",
+      "explain_id": "Kakek jatuh dan dibawa untuk dirawat. Kalau orang masuk sebagai pasien, pakai **hospital** tanpa *the*."
     },
     {
       "type": "mcq",
@@ -610,7 +616,8 @@ registerUnit({
         "a prison to"
       ],
       "answer": 1,
-      "explain": "The workers go to the building to fix it, so use **the prison**."
+      "explain": "The workers go to the building to fix it, so use **the prison**.",
+      "explain_id": "Para pekerja datang untuk memperbaiki jendela, bukan sebagai narapidana. Mereka cuma ke gedungnya, jadi pakai **the prison**."
     },
     {
       "type": "gap",
@@ -618,7 +625,8 @@ registerUnit({
       "answer": [
         "bed"
       ],
-      "explain": "*In bed* is a fixed phrase with no article: **bed**."
+      "explain": "*In bed* is a fixed phrase with no article: **bed**.",
+      "explain_id": "Orang biasa membaca di tempat tidur sebelum tidur. Ungkapannya *in* **bed**, tanpa *the*."
     },
     {
       "type": "gap",
@@ -626,7 +634,8 @@ registerUnit({
       "answer": [
         "home"
       ],
-      "explain": "*At home* is a fixed phrase with no article: **home**."
+      "explain": "*At home* is a fixed phrase with no article: **home**.",
+      "explain_id": "Kamu sakit, jadi tinggal di rumah saja. \"Di rumah\" itu *at* **home**, tanpa *the* dan tanpa *my*."
     },
     {
       "type": "gap",
@@ -634,7 +643,8 @@ registerUnit({
       "answer": [
         "the"
       ],
-      "explain": "Her mother visits the building to watch a concert, so use **the**."
+      "explain": "Her mother visits the building to watch a concert, so use **the**.",
+      "explain_id": "Ibu Rina datang untuk menonton konser, bukan untuk belajar. Yang dimaksud gedung sekolahnya, jadi pakai **the**."
     },
     {
       "type": "order",
@@ -650,7 +660,8 @@ registerUnit({
         "She goes to church every Sunday.",
         "Every Sunday she goes to church."
       ],
-      "explain": "She goes there for the service, so use **church** with no article."
+      "explain": "She goes there for the service, so use **church** with no article.",
+      "explain_id": "Dia ke gereja untuk beribadah, jadi *church* tidak pakai *the*. Keterangan waktu *every Sunday* bisa ditaruh di akhir."
     },
     {
       "type": "fix",
@@ -659,7 +670,8 @@ registerUnit({
         "I'll call you when I get home.",
         "I will call you when I get home."
       ],
-      "explain": "We say **get home**, with no *to*."
+      "explain": "We say **get home**, with no *to*.",
+      "explain_id": "\"Sampai di rumah\" jadi **get home**. *Home* di sini sudah berarti \"ke rumah\", jadi *to* tidak perlu."
     },
     {
       "type": "fix",
@@ -667,13 +679,15 @@ registerUnit({
       "answer": [
         "He left school at sixteen and started working."
       ],
-      "explain": "He finished his studies, so use **leave school** with no article."
+      "explain": "He finished his studies, so use **leave school** with no article.",
+      "explain_id": "Artinya dia berhenti sekolah, bukan keluar dari gedungnya. Untuk arti itu, pakai *left* **school** tanpa *the*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He was taken to hospital.",
-      "explain": "He went there as a patient, so use **hospital** with no article."
+      "explain": "He went there as a patient, so use **hospital** with no article.",
+      "explain_id": "Artinya: \"Dia dibawa ke rumah sakit.\" Dia masuk sebagai pasien, jadi tidak ada *the* sebelum *hospital*."
     },
     {
       "type": "listen",
@@ -686,7 +700,8 @@ registerUnit({
         "He lives there."
       ],
       "answer": 1,
-      "explain": "*The university* comes with another reason, to give a talk. So he is a visitor."
+      "explain": "*The university* comes with another reason, to give a talk. So he is a visitor.",
+      "explain_id": "*To give a talk* artinya untuk memberi ceramah. Dani datang ke *the university* sebagai tamu, bukan mahasiswa di sana."
     }
   ],
   "summary": {

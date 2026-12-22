@@ -377,11 +377,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "There's a cat under the table."
+      "say": "There's a cat under the table.",
+      "explain_id": "Artinya: \"Ada kucing di bawah meja.\" *There's a* terdengar cepat seperti satu kata, padahal isinya *there is a*."
     },
     {
       "task": "type",
-      "say": "Are there any eggs?"
+      "say": "Are there any eggs?",
+      "explain_id": "Artinya: \"Ada telur?\" *Are there any* diucapkan menyambung. Dengarkan juga -s di *eggs*."
     },
     {
       "task": "mcq",
@@ -393,7 +395,8 @@ registerUnit({
         "Yes, one bus."
       ],
       "answer": 1,
-      "explain": "*There aren't any* means there are no buses."
+      "explain": "*There aren't any* means there are no buses.",
+      "explain_id": "*There aren't any buses tonight* artinya malam ini tidak ada bus sama sekali. *Aren't any* sama maksudnya dengan *no*."
     },
     {
       "task": "mcq",
@@ -404,7 +407,8 @@ registerUnit({
         "four",
         "five"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Jawabannya di akhir audio: *There are four*. Artinya, keluarganya ada empat orang."
     },
     {
       "task": "mcq",
@@ -415,7 +419,8 @@ registerUnit({
         "Is that an ATM near here?",
         "Are there ATMs near here?"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Audio dimulai dengan *Is there an ATM*, artinya \"Ada ATM?\". *Is that an ATM* lain lagi, artinya \"Itu ATM, ya?\"."
     }
   ],
   "practice": [
@@ -583,7 +588,8 @@ registerUnit({
         "It has"
       ],
       "answer": 0,
-      "explain": "There is one test, so use **There is**."
+      "explain": "There is one test, so use **There is**.",
+      "explain_id": "Artinya \"Besok ada tes\". \"Ada\" di sini bukan *has*, tapi *there is*. Tesnya satu (*an*), jadi **There is**."
     },
     {
       "type": "mcq",
@@ -595,7 +601,8 @@ registerUnit({
         "an"
       ],
       "answer": 2,
-      "explain": "It is a question with a plural, so use **any**."
+      "explain": "It is a question with a plural, so use **any**.",
+      "explain_id": "Ini pertanyaan *Are there* dengan benda jamak, *restaurants*, jadi pakai **any**. *A* dan *an* cuma untuk satu benda."
     },
     {
       "type": "mcq",
@@ -607,7 +614,8 @@ registerUnit({
         "Isn't money in my wallet."
       ],
       "answer": 0,
-      "explain": "You cannot count *money*, so use **isn't any**."
+      "explain": "You cannot count *money*, so use **isn't any**.",
+      "explain_id": "*Money* tidak dihitung satu-satu, jadi pasangannya *isn't*, bukan *aren't*. Dalam kalimat negatif, pakai **any**, bukan *some*."
     },
     {
       "type": "gap",
@@ -616,7 +624,8 @@ registerUnit({
         "are",
         "There are"
       ],
-      "explain": "There are three, so use **are**."
+      "explain": "There are three, so use **are**.",
+      "explain_id": "\"Ada\" berubah bentuk mengikuti jumlah bendanya. Kamarnya tiga (*three bedrooms*), jadi pakai **are**."
     },
     {
       "type": "gap",
@@ -627,7 +636,8 @@ registerUnit({
         "There aren't",
         "There are not"
       ],
-      "explain": "It is plural and negative, so use **aren't**."
+      "explain": "It is plural and negative, so use **aren't**.",
+      "explain_id": "*Tomatoes* itu jamak, jadi pasangannya *are*. Artinya tomatnya sudah tidak ada, jadi pakai **aren't**."
     },
     {
       "type": "gap",
@@ -635,7 +645,8 @@ registerUnit({
       "answer": [
         "is"
       ],
-      "explain": "The short answer is **Yes, there is.** Do not use there's here."
+      "explain": "The short answer is **Yes, there is.** Do not use there's here.",
+      "explain_id": "Pertanyaannya *Is there*, jadi jawab dengan kata yang sama: *Yes, there* **is**. Di jawaban pendek, jangan disingkat jadi *there's*."
     },
     {
       "type": "order",
@@ -648,7 +659,8 @@ registerUnit({
       "answer": [
         "Are there any questions?"
       ],
-      "explain": "The question is **Are there any**, then a plural."
+      "explain": "The question is **Are there any**, then a plural.",
+      "explain_id": "Untuk bertanya \"Ada pertanyaan?\", *are* pindah ke depan: **Are there**. Sesudah itu *any* dan benda jamaknya."
     },
     {
       "type": "fix",
@@ -659,7 +671,8 @@ registerUnit({
         "In my bag there is a book and a pen.",
         "In my bag there's a book and a pen."
       ],
-      "explain": "Something is in a place, so use **There is**."
+      "explain": "Something is in a place, so use **There is**.",
+      "explain_id": "\"Di tasku ada…\" jangan diterjemahkan dengan *have*. Untuk benda yang ada di suatu tempat, pakai **There is**. *In my bag* boleh di awal atau di akhir."
     },
     {
       "type": "fix",
@@ -668,13 +681,15 @@ registerUnit({
         "There is a lot of water on the floor.",
         "There's a lot of water on the floor."
       ],
-      "explain": "You cannot count *water*, so use **There is**."
+      "explain": "You cannot count *water*, so use **There is**.",
+      "explain_id": "*A lot of* memang artinya banyak, tapi *water* tidak dihitung satu-satu. Jadi tetap pakai **is**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "There isn't any sugar in my coffee.",
-      "explain": "You cannot count *sugar*, so use isn't any."
+      "explain": "You cannot count *sugar*, so use isn't any.",
+      "explain_id": "Artinya: \"Kopiku tidak pakai gula.\" *Isn't any* terdengar menyambung, dan bunyi -t-nya hampir hilang."
     }
   ],
   "summary": {

@@ -365,11 +365,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "My bike was stolen last night."
+      "say": "My bike was stolen last night.",
+      "explain_id": "Artinya: Sepedaku dicuri semalam. *Was* diucapkan pendek dan lemah, jadi gampang terlewat sebelum *stolen*."
     },
     {
       "task": "type",
-      "say": "These shoes are made in Bandung."
+      "say": "These shoes are made in Bandung.",
+      "explain_id": "Artinya: Sepatu ini dibuat di Bandung. Bunyi i di *these* panjang. Kalau pendek, itu *this*, untuk satu benda."
     },
     {
       "task": "mcq",
@@ -381,7 +383,8 @@ registerUnit({
         "The museum workers."
       ],
       "answer": 1,
-      "explain": "*by the president* tells us who did it."
+      "explain": "*by the president* tells us who did it.",
+      "explain_id": "*By the president* artinya \"oleh presiden\". Di kalimat pasif, kata *by* memberi tahu siapa pelakunya."
     },
     {
       "task": "mcq",
@@ -393,7 +396,8 @@ registerUnit({
         "Monday only."
       ],
       "answer": 1,
-      "explain": "This is passive, so the topic is the rubbish, not the workers."
+      "explain": "This is passive, so the topic is the rubbish, not the workers.",
+      "explain_id": "*The rubbish is collected* artinya \"sampahnya diangkut\". Yang dibicarakan sampahnya dan jadwalnya, *every Monday*. Petugasnya malah tidak disebut."
     }
   ],
   "practice": [
@@ -541,13 +545,14 @@ registerUnit({
       "type": "mcq",
       "q": "Coffee ___ in Aceh and Toraja.",
       "options": [
-        "grows",
+        "grow",
         "is grown",
         "is grow",
         "grown"
       ],
       "answer": 1,
-      "explain": "Coffee receives the action, and this is a general fact. Use **is grown**."
+      "explain": "Farmers grow the coffee, so the coffee receives the action. This is a general fact. Use **is grown**.",
+      "explain_id": "Maksudnya kopi ditanam orang di sana, jadi pakai kalimat pasif: *is* dan past participle (V3), **is grown**. *Grown* sendirian belum cukup, harus ada *is*."
     },
     {
       "type": "mcq",
@@ -559,7 +564,8 @@ registerUnit({
         "are woke"
       ],
       "answer": 1,
-      "explain": "The noise woke us, so we received the action. With *we*, use **were woken**."
+      "explain": "The noise woke us, so we received the action. With *we*, use **were woken**.",
+      "explain_id": "*By a loud noise* menunjukkan suara itu pelakunya, dan kami yang dibangunkan. Subjeknya *we*, jadi **were woken**, bukan *was woken*."
     },
     {
       "type": "mcq",
@@ -571,7 +577,8 @@ registerUnit({
         "am not invite"
       ],
       "answer": 1,
-      "explain": "Nobody invited me, so I received the action. Use **wasn't invited**."
+      "explain": "Nobody invited me, so I received the action. Use **wasn't invited**.",
+      "explain_id": "Dia tidak datang karena tidak diundang. Dia yang menerima tindakannya, jadi pakai pasif **wasn't invited**. *I didn't invite* artinya \"aku tidak mengundang\"."
     },
     {
       "type": "gap",
@@ -580,7 +587,8 @@ registerUnit({
         "is delivered",
         "The post is delivered"
       ],
-      "explain": "*every morning* shows the present simple passive: **is delivered**."
+      "explain": "*every morning* shows the present simple passive: **is delivered**.",
+      "explain_id": "Kiriman pos diantar orang, jadi kalimatnya pasif. *Every morning* menandakan rutinitas, makanya pakai **is delivered**."
     },
     {
       "type": "gap",
@@ -589,7 +597,8 @@ registerUnit({
         "was damaged",
         "Our house was damaged"
       ],
-      "explain": "*last week* shows the past simple passive: **was damaged**."
+      "explain": "*last week* shows the past simple passive: **was damaged**.",
+      "explain_id": "*By the storm* menunjukkan rumahnya dirusak badai, jadi pasif. *Last week* menunjukkan waktunya sudah lewat, jadi *be*-nya *was*: **was damaged**."
     },
     {
       "type": "gap",
@@ -597,7 +606,8 @@ registerUnit({
       "answer": [
         "was the telephone invented"
       ],
-      "explain": "This is a past passive question, so use **was** + the subject + *invented*."
+      "explain": "This is a past passive question, so use **was** + the subject + *invented*.",
+      "explain_id": "Telepon ditemukan orang, dan itu dulu, jadi pakai pasif lampau. Di pertanyaan, *was* pindah ke depan subjek: **was the telephone invented**."
     },
     {
       "type": "order",
@@ -612,7 +622,8 @@ registerUnit({
         "Fifty people are employed here.",
         "Are fifty people employed here?"
       ],
-      "explain": "Use the subject + *are* + V3."
+      "explain": "Use the subject + *are* + V3.",
+      "explain_id": "*Employed* artinya \"dipekerjakan\". Urutannya subjek dulu, lalu *are*, lalu V3. *Are* dipakai karena orangnya banyak."
     },
     {
       "type": "fix",
@@ -620,7 +631,8 @@ registerUnit({
       "answer": [
         "This photo was taken in Raja Ampat."
       ],
-      "explain": "The V3 of *take* is **taken**."
+      "explain": "The V3 of *take* is **taken**.",
+      "explain_id": "Pasif butuh V3, dan V3 dari *take* adalah **taken**. *Took* itu bentuk lampau biasa, jadi tidak bisa dipasang setelah *was*."
     },
     {
       "type": "listen",
@@ -630,7 +642,8 @@ registerUnit({
         "The meeting was cancelled this morning.",
         "The meeting was canceled this morning."
       ],
-      "explain": "*was cancelled* is the past simple passive."
+      "explain": "*was cancelled* is the past simple passive.",
+      "explain_id": "Artinya: Rapatnya dibatalkan tadi pagi. Akhiran -ed di *cancelled* bunyinya cuma \"d\" tipis, jadi gampang terlewat."
     },
     {
       "type": "mcq",
@@ -642,7 +655,8 @@ registerUnit({
         "The wall looks nice."
       ],
       "answer": 1,
-      "explain": "*was painted* is *be* + V3, so it is passive."
+      "explain": "*was painted* is *be* + V3, so it is passive.",
+      "explain_id": "Di *the wall was painted*, temboknya dicat orang. Tanda pasifnya *was* dan V3. *Are painting* bukan pasif, artinya \"sedang mengecat\"."
     }
   ],
   "summary": {

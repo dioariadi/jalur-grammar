@@ -403,11 +403,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Can you turn off the light, please?"
+      "say": "Can you turn off the light, please?",
+      "explain_id": "Artinya: \"Bisa tolong matikan lampunya?\" *Turn off* terdengar menyambung. *The light* mirip \"lampunya\", karena sudah jelas lampu yang mana."
     },
     {
       "task": "type",
-      "say": "I go swimming twice a week."
+      "say": "I go swimming twice a week.",
+      "explain_id": "Artinya: \"Aku berenang dua kali seminggu.\" *Twice a* terdengar menyambung, dan *a* di sini artinya \"per\"."
     },
     {
       "task": "mcq",
@@ -418,7 +420,8 @@ registerUnit({
         "Because the listener now knows which dog.",
         "Because there is only one dog in the world."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*I saw a dog* mengenalkan anjing itu untuk pertama kali. Setelah itu pendengar tahu anjing yang mana, jadi *the dog*, mirip \"anjingnya\"."
     },
     {
       "task": "mcq",
@@ -430,7 +433,8 @@ registerUnit({
         "the pharmacy we talked about"
       ],
       "answer": 0,
-      "explain": "*A pharmacy* means any pharmacy."
+      "explain": "*A pharmacy* means any pharmacy.",
+      "explain_id": "*A pharmacy* artinya apotek mana saja, yang penting dekat. Kalau apoteknya sudah jelas, pembicara akan bilang *the pharmacy*."
     },
     {
       "task": "mcq",
@@ -441,7 +445,8 @@ registerUnit({
         "twenty thousand a kilo",
         "twenty thousand kilo"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*A kilo* di sini artinya \"per kilo\", seperti \"dua puluh ribu sekilo\". Bunyi *a*-nya pendek sekali sebelum *kilo*."
     }
   ],
   "practice": [
@@ -596,7 +601,8 @@ registerUnit({
         "-"
       ],
       "answer": 1,
-      "explain": "The boy is mentioned the second time, so use **The** boy."
+      "explain": "The boy is mentioned the second time, so use **The** boy.",
+      "explain_id": "Anak laki-laki itu sudah disebut di kalimat pertama (*a boy*). Sekarang sudah jelas anak yang mana, jadi pakai **The**."
     },
     {
       "type": "mcq",
@@ -608,7 +614,8 @@ registerUnit({
         "-"
       ],
       "answer": 2,
-      "explain": "It is one specific post office, on Jalan Merdeka, so use **the**."
+      "explain": "It is one specific post office, on Jalan Merdeka, so use **the**.",
+      "explain_id": "Kantor posnya tertentu, yaitu yang di Jalan Merdeka, jadi pakai **the**. *A post office* berarti kantor pos mana saja."
     },
     {
       "type": "mcq",
@@ -620,7 +627,8 @@ registerUnit({
         "-"
       ],
       "answer": 0,
-      "explain": "You mention the village for the first time and say what type it is, so use **a**."
+      "explain": "You mention the village for the first time and say what type it is, so use **a**.",
+      "explain_id": "Desanya baru disebut pertama kali, dan kamu cuma menggambarkan seperti apa desanya. Jadi pakai **a**, bukan *the*."
     },
     {
       "type": "gap",
@@ -630,7 +638,8 @@ registerUnit({
         "per",
         "every"
       ],
-      "explain": "*Hour* starts with a vowel sound, so say twice **an** hour."
+      "explain": "*Hour* starts with a vowel sound, so say twice **an** hour.",
+      "explain_id": "\"Dua kali sejam\" jadi *twice* **an** *hour*. Huruf *h* di *hour* tidak dibaca, jadi bunyi awalnya vokal."
     },
     {
       "type": "gap",
@@ -638,7 +647,8 @@ registerUnit({
       "answer": [
         "the"
       ],
-      "explain": "It is the ceiling of this room, so use **the**."
+      "explain": "It is the ceiling of this room, so use **the**.",
+      "explain_id": "Cicaknya baru disebut, tapi langit-langitnya sudah jelas, yaitu yang ada di ruangan ini. Jadi pakai **the**."
     },
     {
       "type": "gap",
@@ -646,7 +656,8 @@ registerUnit({
       "answer": [
         "a"
       ],
-      "explain": "Any bicycle is fine, so use **a**."
+      "explain": "Any bicycle is fine, so use **a**.",
+      "explain_id": "*I need to borrow one* menunjukkan sepeda mana saja boleh, jadi pakai **a**. *The bicycle* berarti sepeda yang sudah jelas."
     },
     {
       "type": "fix",
@@ -655,7 +666,8 @@ registerUnit({
         "I bought a new phone, but the phone stopped working after a week.",
         "I bought a new phone, but it stopped working after a week."
       ],
-      "explain": "The phone is mentioned again, so use **the** phone (or *it*)."
+      "explain": "The phone is mentioned again, so use **the** phone (or *it*).",
+      "explain_id": "Ponsel yang rusak itu ponsel yang baru dibeli tadi. Karena sudah disebut, pakai **the phone**, mirip \"ponselnya\"."
     },
     {
       "type": "fix",
@@ -664,7 +676,8 @@ registerUnit({
         "Petrol is ten thousand rupiah a litre.",
         "Petrol is ten thousand rupiah per litre."
       ],
-      "explain": "This is a price per unit, so say **a** litre."
+      "explain": "This is a price per unit, so say **a** litre.",
+      "explain_id": "Untuk harga per satuan, bahasa Inggris pakai **a** *litre*, mirip \"se-\" dalam \"sepuluh ribu seliter\"."
     },
     {
       "type": "order",
@@ -680,7 +693,8 @@ registerUnit({
       "answer": [
         "I took a taxi to the station."
       ],
-      "explain": "*A taxi* is any taxi. *The station* is the one in this town."
+      "explain": "*A taxi* is any taxi. *The station* is the one in this town.",
+      "explain_id": "Taksinya mana saja boleh, jadi **a taxi**. Stasiunnya sudah jelas, yaitu yang ada di kota itu, jadi **the station**."
     },
     {
       "type": "listen",
@@ -693,7 +707,8 @@ registerUnit({
         "a manager they met before"
       ],
       "answer": 1,
-      "explain": "In a shop, *the manager* means the manager of this shop."
+      "explain": "In a shop, *the manager* means the manager of this shop.",
+      "explain_id": "*The manager* menunjukkan orangnya sudah jelas, yaitu manajer di tempat itu. Kalau manajer mana saja, bunyinya *a manager*."
     }
   ],
   "summary": {

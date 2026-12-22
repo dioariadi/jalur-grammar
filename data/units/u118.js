@@ -346,11 +346,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It looks like it's going to rain."
+      "say": "It looks like it's going to rain.",
+      "explain_id": "Artinya: kelihatannya mau hujan. *Going to* sering diucapkan cepat, hampir seperti *gonna*, jadi tulis lengkap *going to*."
     },
     {
       "task": "type",
-      "say": "You look as if you need a holiday."
+      "say": "You look as if you need a holiday.",
+      "explain_id": "Artinya: kamu kelihatannya butuh liburan. *Look as if* diucapkan menyambung, jadi *as if* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -362,7 +364,8 @@ registerUnit({
         "They were invited."
       ],
       "answer": 1,
-      "explain": "*It sounds like* is a guess from what you hear."
+      "explain": "*It sounds like* is a guess from what you hear.",
+      "explain_id": "*It sounds like* artinya \"kedengarannya\". Dia menebak dari suara yang dia dengar. Kalau menebak dari yang dilihat, pakai *it looks like*."
     },
     {
       "task": "mcq",
@@ -374,7 +377,8 @@ registerUnit({
         "He owned it in the past."
       ],
       "answer": 1,
-      "explain": "*As if he owned* uses the past form for an idea that is not true now."
+      "explain": "*As if he owned* uses the past form for an idea that is not true now.",
+      "explain_id": "*As if he owned the place* artinya seolah-olah tempat itu miliknya. Bentuk lampau *owned* menandakan hal itu tidak nyata, bukan kejadian dulu."
     },
     {
       "task": "mcq",
@@ -386,7 +390,8 @@ registerUnit({
         "She asked what had happened."
       ],
       "answer": 1,
-      "explain": "*As if nothing had happened* means she behaved normally."
+      "explain": "*As if nothing had happened* means she behaved normally.",
+      "explain_id": "*Carried on* artinya melanjutkan, dan *as if nothing had happened* artinya seolah-olah tidak terjadi apa-apa. Jadi dia bersikap biasa saja."
     }
   ],
   "practice": [
@@ -564,7 +569,8 @@ registerUnit({
         "such"
       ],
       "answer": 0,
-      "explain": "Use **It sounds like** + subject + verb."
+      "explain": "Use **It sounds like** + subject + verb.",
+      "explain_id": "Artinya \"kedengarannya dia lapar\". Sesudahnya ada kalimat lengkap, *he's hungry*, jadi pakai **like**. *As* saja tidak cukup, harus *as if*."
     },
     {
       "type": "mcq",
@@ -575,7 +581,8 @@ registerUnit({
         "I was her son before."
       ],
       "answer": 1,
-      "explain": "*As if I were* means it is not true. I am not her son."
+      "explain": "*As if I were* means it is not true. I am not her son.",
+      "explain_id": "*As if I were* artinya seolah-olah aku anaknya. Bentuk **were** sesudah *I* menandakan ini tidak nyata, jadi aku bukan anaknya."
     },
     {
       "type": "gap",
@@ -585,7 +592,8 @@ registerUnit({
         "as if",
         "as though"
       ],
-      "explain": "Use *sound* + *like*, *as if* or *as though* + subject + verb."
+      "explain": "Use *sound* + *like*, *as if* or *as though* + subject + verb.",
+      "explain_id": "Maksudnya \"kedengarannya kamu pilek\". Sesudahnya ada kalimat *you have a cold*, jadi kamu butuh **like**, *as if* atau *as though*."
     },
     {
       "type": "gap",
@@ -602,7 +610,8 @@ registerUnit({
         "won't come",
         "will not come"
       ],
-      "explain": "This is a guess about now or later, so use **isn't coming**."
+      "explain": "This is a guess about now or later, so use **isn't coming**.",
+      "explain_id": "Sudah jam 9 dan Bayu belum ada, jadi tebakan ini masuk akal. Tidak perlu bentuk lampau. Untuk rencana hari ini, pakai **isn't coming**."
     },
     {
       "type": "gap",
@@ -611,7 +620,8 @@ registerUnit({
         "were",
         "was"
       ],
-      "explain": "She is not my boss, so use the past: **were** or *was*."
+      "explain": "She is not my boss, so use the past: **were** or *was*.",
+      "explain_id": "*Rina is not my boss* menunjukkan ini tidak nyata. Untuk \"seolah-olah\" yang tidak nyata, pakai bentuk lampau: **were** atau *was*."
     },
     {
       "type": "order",
@@ -628,7 +638,8 @@ registerUnit({
       "answer": [
         "You look as if you need a rest."
       ],
-      "explain": "Use *look* + **as if** + subject + verb."
+      "explain": "Use *look* + **as if** + subject + verb.",
+      "explain_id": "Artinya: kamu kelihatannya butuh istirahat. Sesudah *as if* harus ada kalimat dengan subjek dan kata kerja: *you need a rest*."
     },
     {
       "type": "fix",
@@ -642,7 +653,8 @@ registerUnit({
         "It looks as if it will snow.",
         "It looks like it will snow."
       ],
-      "explain": "*As if* needs a subject + verb. With a noun alone, use **like**: *It looks like snow.*"
+      "explain": "*As if* needs a subject + verb. With a noun alone, use **like**: *It looks like snow.*",
+      "explain_id": "*Snow* di sini cuma kata benda, sedangkan *as if* butuh subjek dan kata kerja. Jadi pakai **like**, atau lengkapi: *as if it's going to snow*."
     },
     {
       "type": "listen",
@@ -655,7 +667,8 @@ registerUnit({
         "Sarah was laughing."
       ],
       "answer": 0,
-      "explain": "*Sounded as if* gives the impression from her voice."
+      "explain": "*Sounded as if* gives the impression from her voice.",
+      "explain_id": "*Sounded as if she had been crying* artinya suaranya seperti habis menangis. Itu kesan si pembicara dari suara Sarah, bukan pengakuan Sarah."
     },
     {
       "type": "mcq",
@@ -667,7 +680,8 @@ registerUnit({
         "She looks as happy."
       ],
       "answer": 1,
-      "explain": "Use *look* + an adjective: **She looks happy**."
+      "explain": "Use *look* + an adjective: **She looks happy**.",
+      "explain_id": "*Happy* itu kata sifat, jadi langsung menempel ke *looks*. *Like* baru dipakai kalau sesudahnya ada kata benda atau kalimat."
     },
     {
       "type": "gap",
@@ -676,7 +690,8 @@ registerUnit({
         "had happened",
         "'d happened"
       ],
-      "explain": "Nothing happened before he walked away, so use **had happened**."
+      "explain": "Nothing happened before he walked away, so use **had happened**.",
+      "explain_id": "Maksudnya \"seolah-olah tidak terjadi apa-apa\". Kejadiannya lebih dulu daripada *walked away*, jadi pakai **had happened**."
     }
   ],
   "summary": {

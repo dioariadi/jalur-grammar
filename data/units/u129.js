@@ -532,15 +532,18 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "What's the reason for the delay?"
+      "say": "What's the reason for the delay?",
+      "explain_id": "Artinya: \"Apa alasan penundaannya?\" *What's* singkatan dari *what is*, dan *for* terdengar pendek sekali."
     },
     {
       "task": "type",
-      "say": "We need a solution to this problem."
+      "say": "We need a solution to this problem.",
+      "explain_id": "Artinya: \"Kita butuh solusi untuk masalah ini.\" Kata pendek setelah *solution* itu *to*, bukan *for*."
     },
     {
       "task": "type",
-      "say": "There was a big fall in sales."
+      "say": "There was a big fall in sales.",
+      "explain_id": "Artinya: \"Penjualan turun tajam.\" *There was a* diucapkan cepat, jadi *a* mudah terlewat."
     },
     {
       "task": "mcq",
@@ -551,7 +554,8 @@ registerUnit({
         "to",
         "of"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Kamu dengar *an invitation to the party*, artinya undangan ke pesta. *To* di sini diucapkan pendek, jadi dengarkan baik-baik."
     },
     {
       "task": "mcq",
@@ -563,7 +567,8 @@ registerUnit({
         "The tourists complained."
       ],
       "answer": 1,
-      "explain": "*A rise in* means an increase."
+      "explain": "*A rise in* means an increase.",
+      "explain_id": "*A sharp rise in the number of tourists* artinya jumlah turis naik tajam. Jadi turisnya makin banyak."
     },
     {
       "task": "mcq",
@@ -574,7 +579,8 @@ registerUnit({
         "They live with their cousins.",
         "They don't have cousins."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*I don't have much contact with my cousins* artinya dia jarang berhubungan dengan sepupunya. Sepupunya ada, cuma jarang bicara."
     }
   ],
   "practice": [
@@ -744,7 +750,8 @@ registerUnit({
         "in"
       ],
       "answer": 0,
-      "explain": "*Need* takes **for**."
+      "explain": "*Need* takes **for**.",
+      "explain_id": "Sebelum *you* perlu **for**, karena *you* itu orangnya. *To* baru muncul sebelum kata kerja: *need for you to come*."
     },
     {
       "type": "mcq",
@@ -756,7 +763,8 @@ registerUnit({
         "for"
       ],
       "answer": 0,
-      "explain": "There are two crimes, so use **between**."
+      "explain": "There are two crimes, so use **between**.",
+      "explain_id": "Yang dicari hubungan antara dua kejahatan. Untuk dua hal, pakai **between**, bukan *among*."
     },
     {
       "type": "gap",
@@ -764,7 +772,8 @@ registerUnit({
       "answer": [
         "to"
       ],
-      "explain": "*Reaction* takes **to**."
+      "explain": "*Reaction* takes **to**.",
+      "explain_id": "Kita bilang \"reaksi terhadap berita\". Setelah *reaction*, kata \"terhadap\" itu jadi **to**."
     },
     {
       "type": "gap",
@@ -772,7 +781,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "*Disadvantage* takes **of**."
+      "explain": "*Disadvantage* takes **of**.",
+      "explain_id": "Kerugian \"dari\" tinggal di kota bukan *from*. *Disadvantage* berpasangan dengan **of**, sama seperti *advantage*."
     },
     {
       "type": "gap",
@@ -780,7 +790,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "The number changes, so use **in**."
+      "explain": "The number changes, so use **in**.",
+      "explain_id": "Yang berkurang itu jumlah turisnya. Setelah *a decrease*, hal yang berubah pakai **in**."
     },
     {
       "type": "gap",
@@ -789,7 +800,8 @@ registerUnit({
         "to",
         "for"
       ],
-      "explain": "You say *the key* **to** a door. You also hear *for*."
+      "explain": "You say *the key* **to** a door. You also hear *for*.",
+      "explain_id": "Kita bilang \"kunci pintu\" tanpa kata depan, tapi bahasa Inggris perlu **to**: *the key to the front door*. *For* juga bisa."
     },
     {
       "type": "gap",
@@ -797,7 +809,8 @@ registerUnit({
       "answer": [
         "with"
       ],
-      "explain": "*Contact* takes **with**."
+      "explain": "*Contact* takes **with**.",
+      "explain_id": "Kontak itu selalu dengan seseorang, di sini teman sekolah lama. Jadi *in contact* pakai **with**."
     },
     {
       "type": "order",
@@ -814,7 +827,8 @@ registerUnit({
       "answer": [
         "Thank you for your reply to my letter."
       ],
-      "explain": "You send a reply **to** a message or a letter."
+      "explain": "You send a reply **to** a message or a letter.",
+      "explain_id": "Balasan ditujukan ke suratnya, jadi *reply* pakai **to**: *reply to my letter*. Setelah *thank you*, pakai *for*."
     },
     {
       "type": "fix",
@@ -822,13 +836,15 @@ registerUnit({
       "answer": [
         "There has been a rise in crime in our area."
       ],
-      "explain": "Crime is the thing that changes, so use **in**."
+      "explain": "Crime is the thing that changes, so use **in**.",
+      "explain_id": "Yang naik itu kejahatannya, jadi pakai **in**: *a rise in crime*. *Of* dipakai untuk angkanya, misalnya *a rise of 5%*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "There's no excuse for being rude.",
-      "explain": "*Excuse* takes **for** + the -ing form."
+      "explain": "*Excuse* takes **for** + the -ing form.",
+      "explain_id": "Artinya: \"Tidak ada alasan untuk bersikap kasar.\" Setelah *for* ada *being*, jadi dengarkan akhiran -ing-nya."
     }
   ],
   "summary": {

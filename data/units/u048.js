@@ -433,11 +433,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She told me not to worry."
+      "say": "She told me not to worry.",
+      "explain_id": "Artinya: Dia bilang ke aku jangan khawatir. Dengarkan *not* sebelum *to*, karena kata kecil itu membalik artinya."
     },
     {
       "task": "type",
-      "say": "He asked us to wait outside."
+      "say": "He asked us to wait outside.",
+      "explain_id": "Artinya: Dia minta kami menunggu di luar. Akhiran -ed di *asked* bunyinya tipis, jadi sering terdengar seperti *ask*."
     },
     {
       "task": "mcq",
@@ -449,7 +451,8 @@ registerUnit({
         "I'm staying in bed."
       ],
       "answer": 0,
-      "explain": "*told me to stay* reports an instruction: *Stay in bed*."
+      "explain": "*told me to stay* reports an instruction: *Stay in bed*.",
+      "explain_id": "*Told me to stay in bed* artinya \"menyuruhku tetap di tempat tidur\". Kalau diucapkan langsung, perintahnya cukup *Stay in bed*."
     },
     {
       "task": "mcq",
@@ -461,7 +464,8 @@ registerUnit({
         "We don't know anything."
       ],
       "answer": 1,
-      "explain": "The past *were* shows that Tari's words do not match what the speaker sees now."
+      "explain": "The past *were* shows that Tari's words do not match what the speaker sees now.",
+      "explain_id": "*You're here!* menunjukkan dia kaget melihatmu. *Tari said you were sick* artinya \"kata Tari kamu sakit\", tapi ternyata kamu datang."
     },
     {
       "task": "mcq",
@@ -473,7 +477,8 @@ registerUnit({
         "I didn't tell anyone."
       ],
       "answer": 1,
-      "explain": "*asked me not to* reports *Please don't*."
+      "explain": "*asked me not to* reports *Please don't*.",
+      "explain_id": "*Asked me not to tell anyone* artinya bosnya minta dia jangan cerita ke siapa pun. Kata aslinya *Please don't tell anyone*."
     }
   ],
   "practice": [
@@ -632,7 +637,8 @@ registerUnit({
         "said to"
       ],
       "answer": 1,
-      "explain": "A person and *to* + a verb follow, so use **told**."
+      "explain": "A person and *to* + a verb follow, so use **told**.",
+      "explain_id": "Setelah titik-titik langsung ada orangnya, *me*. Itu pola **told**: *told me to*. *Said* tidak bisa langsung diikuti orang."
     },
     {
       "type": "mcq",
@@ -644,7 +650,8 @@ registerUnit({
         "us to"
       ],
       "answer": 1,
-      "explain": "Use *say goodbye* **to** somebody."
+      "explain": "Use *say goodbye* **to** somebody.",
+      "explain_id": "\"Pamit ke kami\" juga butuh kata \"ke\". Dalam bahasa Inggris, setelah *said goodbye* pakai *to* sebelum orangnya: **to us**."
     },
     {
       "type": "gap",
@@ -652,7 +659,8 @@ registerUnit({
       "answer": [
         "not to park"
       ],
-      "explain": "*Don't park* is a negative order, so use **not to park**."
+      "explain": "*Don't park* is a negative order, so use **not to park**.",
+      "explain_id": "Kata aslinya *Don't park*, sebuah larangan. Setelah *told us*, larangan ditulis dengan *not to* dan kata kerja dasar: **not to park**."
     },
     {
       "type": "gap",
@@ -660,7 +668,8 @@ registerUnit({
       "answer": [
         "to call"
       ],
-      "explain": "Use *ask* + a person + **to call**."
+      "explain": "Use *ask* + a person + **to call**.",
+      "explain_id": "Sinta minta tolong. Permintaan diceritakan ulang dengan *asked*, orangnya, lalu *to*: **to call**. *Could you* tidak ikut dibawa."
     },
     {
       "type": "gap",
@@ -668,7 +677,8 @@ registerUnit({
       "answer": [
         "tell"
       ],
-      "explain": "A person, *you*, comes after the verb, so use **tell**."
+      "explain": "A person, *you*, comes after the verb, so use **tell**.",
+      "explain_id": "Langsung setelah kata kerjanya ada orang, *you*, jadi pakai **tell**. Kalau pakai *say*, harus ada *to* dulu: *say to you*."
     },
     {
       "type": "gap",
@@ -677,7 +687,8 @@ registerUnit({
         "was",
         "is"
       ],
-      "explain": "The phone stopped working, so the ad was not true. Use the past: **was**."
+      "explain": "The phone stopped working, so the ad was not true. Use the past: **was**.",
+      "explain_id": "HP-nya mati kena hujan, jadi klaim iklannya ternyata salah. Karena sudah tidak benar, *is* mundur jadi **was** setelah *said*."
     },
     {
       "type": "order",
@@ -691,7 +702,8 @@ registerUnit({
       "answer": [
         "He said not to worry."
       ],
-      "explain": "Use *say* + **not to** + the base verb, with no person."
+      "explain": "Use *say* + **not to** + the base verb, with no person.",
+      "explain_id": "Artinya: Dia bilang jangan khawatir. Orang yang diajak bicara tidak disebut, jadi *said* langsung diikuti *not to* dan kata kerja dasar."
     },
     {
       "type": "fix",
@@ -704,7 +716,8 @@ registerUnit({
         "Lisa told us that she was moving to Bali.",
         "Lisa told us she was moving to Bali."
       ],
-      "explain": "No person comes after the verb, so use **said**. Or add a person: *told me*."
+      "explain": "No person comes after the verb, so use **said**. Or add a person: *told me*.",
+      "explain_id": "*Told* di sini harus diikuti orang, misalnya *told me*. Orangnya tidak disebut, jadi ganti dengan **said**."
     },
     {
       "type": "fix",
@@ -712,13 +725,15 @@ registerUnit({
       "answer": [
         "Our coach told us to run faster."
       ],
-      "explain": "The sentence names the listener, *us*, so use **told us to**."
+      "explain": "The sentence names the listener, *us*, so use **told us to**.",
+      "explain_id": "Pelatihnya menyuruh *us*, dan orangnya disebut langsung setelah kata kerja. *Said us* tidak bisa, jadi pakai **told us**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The manager told us not to leave early.",
-      "explain": "*told us not to leave* reports a negative instruction."
+      "explain": "*told us not to leave* reports a negative instruction.",
+      "explain_id": "Artinya: Manajer menyuruh kami jangan pulang cepat. *Told us not to* diucapkan beruntun, jadi *not* gampang terlewat."
     }
   ],
   "summary": {

@@ -357,11 +357,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I had my hair cut yesterday."
+      "say": "I had my hair cut yesterday.",
+      "explain_id": "Artinya: Kemarin aku potong rambut. Yang memotong orang lain, makanya ada *had my hair*. Dengarkan urutannya: *my hair* dulu, baru *cut*."
     },
     {
       "task": "type",
-      "say": "We're getting the house painted."
+      "say": "We're getting the house painted.",
+      "explain_id": "Artinya: Rumah kami sedang dicat tukang. Akhiran -ed di *painted* dibaca \"id\", karena ada bunyi t sebelumnya."
     },
     {
       "task": "mcq",
@@ -373,7 +375,8 @@ registerUnit({
         "Nobody."
       ],
       "answer": 1,
-      "explain": "*had my laptop repaired* means someone else repaired it."
+      "explain": "*had my laptop repaired* means someone else repaired it.",
+      "explain_id": "*I had my laptop repaired* artinya dia minta orang lain memperbaiki laptopnya. Kalau dikerjakan sendiri, bilangnya *I repaired my laptop*."
     },
     {
       "task": "mcq",
@@ -385,7 +388,8 @@ registerUnit({
         "Sinta sold her phone."
       ],
       "answer": 1,
-      "explain": "This is a bad event. Somebody stole her phone."
+      "explain": "This is a bad event. Somebody stole her phone.",
+      "explain_id": "*Had her phone stolen* artinya HP-nya dicuri orang. Pola *had* ini juga dipakai untuk kejadian buruk yang menimpa seseorang."
     },
     {
       "task": "mcq",
@@ -397,7 +401,8 @@ registerUnit({
         "The speaker and a friend."
       ],
       "answer": 1,
-      "explain": "*had it made* means someone else made it."
+      "explain": "*had it made* means someone else made it.",
+      "explain_id": "*I didn't make it* artinya bukan dia yang bikin. Lalu *I had it made*, artinya dia minta orang lain membuatkannya."
     }
   ],
   "practice": [
@@ -548,7 +553,8 @@ registerUnit({
         "have painted"
       ],
       "answer": 1,
-      "explain": "*No* shows someone else did it, so use **had it painted**."
+      "explain": "*No* shows someone else did it, so use **had it painted**.",
+      "explain_id": "*No* berarti bukan dia yang mengecat. Kalau dikerjakan orang lain, bendanya di tengah: **had it painted**. *Had painted it* artinya dia sendiri yang mengecat."
     },
     {
       "type": "mcq",
@@ -560,7 +566,8 @@ registerUnit({
         "service get my car"
       ],
       "answer": 0,
-      "explain": "Use get + object + V3: **get my car serviced**."
+      "explain": "Use get + object + V3: **get my car serviced**.",
+      "explain_id": "Urutannya *get*, bendanya, lalu past participle (V3): **get my car serviced**. Mobilnya diservis orang, jadi *service* butuh -d."
     },
     {
       "type": "gap",
@@ -569,7 +576,8 @@ registerUnit({
         "had her ears pierced",
         "Mira had her ears pierced"
       ],
-      "explain": "*when she was ten* is in the past, so use **had her ears pierced**."
+      "explain": "*when she was ten* is in the past, so use **had her ears pierced**.",
+      "explain_id": "*When she was ten* menunjukkan waktu lampau, jadi *have* berubah jadi *had*. Telinganya ditindik orang lain, makanya **had her ears pierced**."
     },
     {
       "type": "gap",
@@ -577,7 +585,8 @@ registerUnit({
       "answer": [
         "have that cough checked"
       ],
-      "explain": "A doctor will check it, so use **have that cough checked**."
+      "explain": "A doctor will check it, so use **have that cough checked**.",
+      "explain_id": "Dokter yang memeriksa batuknya, bukan kamu. Taruh *that cough* di tengah, lalu V3: **have that cough checked**."
     },
     {
       "type": "gap",
@@ -585,7 +594,8 @@ registerUnit({
       "answer": [
         "get these photos printed"
       ],
-      "explain": "A shop printed them, so use **get these photos printed**."
+      "explain": "A shop printed them, so use **get these photos printed**.",
+      "explain_id": "Fotonya dicetak orang lain, misalnya di toko. Setelah *did*, *get* tetap bentuk dasar, lalu bendanya dan V3: **get these photos printed**."
     },
     {
       "type": "order",
@@ -600,7 +610,8 @@ registerUnit({
       "answer": [
         "He had his wallet stolen."
       ],
-      "explain": "This is a bad event, so use had + object + V3."
+      "explain": "This is a bad event, so use had + object + V3.",
+      "explain_id": "Kecurian memang bukan hal yang dia minta, tapi polanya sama: *had*, bendanya, lalu V3. *He had stolen his wallet* malah berarti dia pencurinya."
     },
     {
       "type": "fix",
@@ -609,7 +620,8 @@ registerUnit({
         "I want to have my shoes repaired.",
         "I want to get my shoes repaired."
       ],
-      "explain": "Put the object first: **have my shoes repaired**."
+      "explain": "Put the object first: **have my shoes repaired**.",
+      "explain_id": "Sepatunya harus di tengah: **have my shoes repaired**. *Have repaired my shoes* berarti kamu sendiri yang sudah memperbaikinya."
     },
     {
       "type": "fix",
@@ -618,13 +630,15 @@ registerUnit({
         "We're having a new kitchen built.",
         "We are having a new kitchen built."
       ],
-      "explain": "After the object, use the V3: **built**."
+      "explain": "After the object, use the V3: **built**.",
+      "explain_id": "Dapurnya dibangun tukang, jadi setelah bendanya perlu V3. V3 dari *build* adalah **built**, dengan t di akhir."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She had her bag stolen on the bus.",
-      "explain": "*had her bag stolen* means someone stole her bag."
+      "explain": "*had her bag stolen* means someone stole her bag.",
+      "explain_id": "Artinya: Tasnya dicuri di bus. Bunyi h di *her* sering melemah, jadi *had her* terdengar menyambung."
     },
     {
       "type": "mcq",
@@ -636,7 +650,8 @@ registerUnit({
         "I'm having the sofa cleaned."
       ],
       "answer": 2,
-      "explain": "A normal active verb means you did it yourself."
+      "explain": "A normal active verb means you did it yourself.",
+      "explain_id": "*I cleaned* berarti dia membersihkannya sendiri. *Had the sofa cleaned* dan *got the sofa cleaned* berarti orang lain yang membersihkan."
     }
   ],
   "summary": {

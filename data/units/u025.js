@@ -352,11 +352,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Call me as soon as you get there."
+      "say": "Call me as soon as you get there.",
+      "explain_id": "Artinya: \"Telepon aku begitu kamu sampai di sana.\" *As soon as* diucapkan bersambung, seperti satu kata panjang."
     },
     {
       "task": "type",
-      "say": "Wait here until I come back."
+      "say": "Wait here until I come back.",
+      "explain_id": "Artinya: \"Tunggu di sini sampai aku kembali.\" Setelah *until* langsung *I come*, tanpa *will*."
     },
     {
       "task": "mcq",
@@ -368,19 +370,21 @@ registerUnit({
         "Never"
       ],
       "answer": 1,
-      "explain": "*When I've finished it* means after the book is complete."
+      "explain": "*When I've finished it* means after the book is complete.",
+      "explain_id": "*When I've finished it* artinya setelah dia selesai membacanya. Jadi bukunya belum bisa dipinjam sekarang."
     },
     {
       "task": "mcq",
       "say": "If I see Rina, I'll tell her.",
       "q": "Is the speaker sure to see Rina?",
       "options": [
-        "Yes, sure",
-        "No, maybe",
-        "The speaker saw her yesterday"
+        "Yes, the speaker is sure.",
+        "No, the speaker is not sure.",
+        "The speaker saw her yesterday."
       ],
       "answer": 1,
-      "explain": "*If* means maybe, so the speaker is not sure."
+      "explain": "*If* means maybe, so the speaker is not sure.",
+      "explain_id": "Kata kuncinya *If I see Rina*, \"kalau aku ketemu Rina\". *If* berarti mungkin ketemu, mungkin tidak. Kalau yakin, dia pakai *When*."
     },
     {
       "task": "mcq",
@@ -391,7 +395,8 @@ registerUnit({
         "We'll start when everyone's here.",
         "We start when everyone was here."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Setelah *when*, bahasa Inggris pakai bentuk sekarang walaupun artinya nanti. Yang terdengar *everyone's here*, kependekan dari *everyone is here*."
     }
   ],
   "practice": [
@@ -431,8 +436,8 @@ registerUnit({
         "Unless"
       ],
       "answer": 1,
-      "explain": "You will surely turn 18, so use **When**.",
-      "explain_id": "Kamu pasti akan berumur 18, jadi pakai *When*."
+      "explain": "I will surely turn 18, so use **When**.",
+      "explain_id": "Umur 18 pasti akan datang, jadi pakai *When*."
     },
     {
       "type": "gap",
@@ -473,7 +478,7 @@ registerUnit({
         "finish"
       ],
       "explain": "You finish with it first, so use **have finished**. *Finish* is also correct.",
-      "explain_id": "Kamu pakai laptopnya setelah dia selesai, jadi pakai *have finished*."
+      "explain_id": "Aku pakai laptopnya setelah kamu selesai, jadi pakai *have finished*."
     },
     {
       "type": "gap",
@@ -581,7 +586,8 @@ registerUnit({
         "will have got"
       ],
       "answer": 1,
-      "explain": "After *when*, use the present: **get**."
+      "explain": "After *when*, use the present: **get**.",
+      "explain_id": "Sampai rumahnya memang nanti, tapi setelah *when* pakai present simple (V1): **get**. *Will* sudah ada di *I'll send*."
     },
     {
       "type": "mcq",
@@ -593,7 +599,8 @@ registerUnit({
         "As soon as"
       ],
       "answer": 1,
-      "explain": "Maybe you will see him, maybe not. So use **If**."
+      "explain": "Maybe you will see him, maybe not. So use **If**.",
+      "explain_id": "Bayu belum pasti datang, jadi pakai **If**, \"kalau\". *When* berarti kamu yakin akan bertemu dia."
     },
     {
       "type": "mcq",
@@ -605,7 +612,8 @@ registerUnit({
         "will have baked"
       ],
       "answer": 1,
-      "explain": "*Until* and the baking must be complete first, so use **has baked**."
+      "explain": "*Until* and the baking must be complete first, so use **has baked**.",
+      "explain_id": "Kuenya harus selesai dipanggang 40 menit dulu. Setelah *until* tidak pakai *will*. Untuk sesuatu yang harus selesai dulu, pakai **has baked**."
     },
     {
       "type": "gap",
@@ -616,7 +624,8 @@ registerUnit({
         "'s heard",
         "she has heard"
       ],
-      "explain": "Use *when* with the present simple: **hears**."
+      "explain": "Use *when* with the present simple: **hears**.",
+      "explain_id": "Kabar itu baru akan didengar nanti, tapi setelah *when* tidak pakai *will*. Dengan *she*, kata kerjanya mendapat -s: **hears**."
     },
     {
       "type": "gap",
@@ -624,7 +633,8 @@ registerUnit({
       "answer": [
         "go"
       ],
-      "explain": "Use *before* with the present simple."
+      "explain": "Use *before* with the present simple.",
+      "explain_id": "Setelah *before*, pakai present simple walaupun kejadiannya nanti. Subjeknya *you*, jadi kata kerjanya tetap **go**."
     },
     {
       "type": "gap",
@@ -633,7 +643,8 @@ registerUnit({
         "doesn't come",
         "does not come"
       ],
-      "explain": "After *if*, use the present: **doesn't come**."
+      "explain": "After *if*, use the present: **doesn't come**.",
+      "explain_id": "Setelah *if*, jangan pakai *won't*. *The bus* sama dengan *it*, jadi bentuk negatifnya **doesn't come**."
     },
     {
       "type": "order",
@@ -650,7 +661,8 @@ registerUnit({
         "As soon as it stops, we'll go.",
         "We'll go as soon as it stops."
       ],
-      "explain": "Use the present after *as soon as* and *will* in the main part."
+      "explain": "Use the present after *as soon as* and *will* in the main part.",
+      "explain_id": "*As soon as* artinya \"begitu\". Bagian ini memakai *it stops* tanpa *will*, dan *'ll* baru muncul di *we'll go*."
     },
     {
       "type": "fix",
@@ -660,7 +672,8 @@ registerUnit({
         "I'll phone you after I've finished work.",
         "I will phone you after I finish work."
       ],
-      "explain": "After *after*, use the present: **finish**. *I've finished* is also correct."
+      "explain": "After *after*, use the present: **finish**. *I've finished* is also correct.",
+      "explain_id": "\"Setelah aku akan selesai\" juga janggal dalam bahasa Indonesia. Setelah *after*, pakai present simple **finish**, dan *will* cukup sekali di depan."
     },
     {
       "type": "listen",
@@ -672,13 +685,15 @@ registerUnit({
         "No"
       ],
       "answer": 0,
-      "explain": "*When* means the speaker is sure to get the results."
+      "explain": "*When* means the speaker is sure to get the results.",
+      "explain_id": "Dia bilang *When I get my results*. *When* berarti hasilnya pasti keluar, tinggal tunggu waktunya. Kalau ragu, dia pakai *If*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "If you're hungry, there's rice in the kitchen.",
-      "explain": "After *if*, use the present."
+      "explain": "After *if*, use the present.",
+      "explain_id": "Artinya: \"Kalau kamu lapar, ada nasi di dapur.\" *You're* dan *there's* sama-sama pendek. Setelah *If*, yang kamu dengar *you're*, bukan *your*."
     }
   ],
   "summary": {

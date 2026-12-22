@@ -334,11 +334,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Who is the woman talking to your brother?"
+      "say": "Who is the woman talking to your brother?",
+      "explain_id": "Artinya: siapa wanita yang sedang bicara dengan saudaramu? Sesudah *woman* langsung *talking*, tanpa *who is*."
     },
     {
       "task": "type",
-      "say": "There were some children playing in the park."
+      "say": "There were some children playing in the park.",
+      "explain_id": "Artinya: ada beberapa anak yang sedang main di taman. *There were* diucapkan cepat, jadi *were* hampir tidak terdengar."
     },
     {
       "task": "mcq",
@@ -349,7 +351,8 @@ registerUnit({
         "The car parking outside is mine.",
         "The car is parked outside mine."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Dengar akhiran -ed di *parked*, bunyinya /t/ pendek. Mobil itu diparkir orang (pasif), jadi *parked*, bukan *parking*."
     },
     {
       "task": "mcq",
@@ -361,7 +364,8 @@ registerUnit({
         "Many"
       ],
       "answer": 1,
-      "explain": "*left* means still there, not taken."
+      "explain": "*left* means still there, not taken.",
+      "explain_id": "*Only one seat left* artinya tinggal satu kursi. *Left* di sini bukan \"kiri\" atau \"pergi\", tapi \"tersisa\"."
     },
     {
       "task": "mcq",
@@ -373,7 +377,8 @@ registerUnit({
         "He stopped the fire."
       ],
       "answer": 1,
-      "explain": "*injured* means he was hurt (passive)."
+      "explain": "*injured* means he was hurt (passive).",
+      "explain_id": "*Injured in the fire* artinya terluka dalam kebakaran. *Injured* itu past participle (V3) dengan arti pasif, mirip awalan \"ter-\"."
     }
   ],
   "practice": [
@@ -624,7 +629,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "The money stolen from the shop was never found.",
-      "explain": "*stolen* means it was stolen."
+      "explain": "*stolen* means it was stolen.",
+      "explain_id": "Artinya: uang yang dicuri dari toko itu tidak pernah ditemukan. *Stolen* itu V3 dari *steal*, dan artinya pasif: dicuri."
     },
     {
       "type": "listen",
@@ -637,7 +643,8 @@ registerUnit({
         "Waiting for a train"
       ],
       "answer": 1,
-      "explain": "*a woman selling flowers* means she was selling flowers."
+      "explain": "*a woman selling flowers* means she was selling flowers.",
+      "explain_id": "*A woman selling flowers* artinya wanita yang sedang jualan bunga. Stasiun cuma disebut sebagai tempatnya: *near the station*."
     }
   ],
   "summary": {

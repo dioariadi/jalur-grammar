@@ -360,11 +360,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "You needn't wait for me."
+      "say": "You needn't wait for me.",
+      "explain_id": "Artinya: Kamu tidak usah menunggu aku. Bunyi \"t\" di *needn't* hampir hilang, dan setelahnya langsung *wait*, tanpa *to*."
     },
     {
       "task": "type",
-      "say": "We mustn't be late again."
+      "say": "We mustn't be late again.",
+      "explain_id": "Artinya: Kita jangan sampai telat lagi. Huruf \"t\" di tengah *mustn't* tidak dibaca, jadi terdengar seperti \"masnt\"."
     },
     {
       "task": "mcq",
@@ -376,7 +378,8 @@ registerUnit({
         "No, it wasn't allowed."
       ],
       "answer": 0,
-      "explain": "*needn't have cooked* means the person cooked, but it was not necessary."
+      "explain": "*needn't have cooked* means the person cooked, but it was not necessary.",
+      "explain_id": "*Needn't have cooked* artinya sudah telanjur masak, padahal tidak perlu. Alasannya *everyone had already eaten*, semua orang sudah makan."
     },
     {
       "task": "mcq",
@@ -388,11 +391,13 @@ registerUnit({
         "Printing is necessary."
       ],
       "answer": 1,
-      "explain": "*don't need to* means it is not necessary."
+      "explain": "*don't need to* means it is not necessary.",
+      "explain_id": "*Don't need to print* artinya tidak perlu dicetak, karena tiketnya bisa ditunjukkan di ponsel. Mencetaknya tetap boleh."
     },
     {
       "task": "type",
-      "say": "She didn't need to pay for parking."
+      "say": "She didn't need to pay for parking.",
+      "explain_id": "Artinya: Dia tidak perlu bayar parkir. Bunyi \"t\" di *didn't* hampir hilang, dan *need to* terdengar menyambung."
     }
   ],
   "practice": [
@@ -565,7 +570,8 @@ registerUnit({
         "didn't need to"
       ],
       "answer": 1,
-      "explain": "It is dangerous, so use **mustn't**."
+      "explain": "It is dangerous, so use **mustn't**.",
+      "explain_id": "Lantainya basah, jadi berlari di sana berbahaya. Itu larangan, jadi pakai **mustn't**. *Needn't* cuma berarti \"tidak perlu\"."
     },
     {
       "type": "mcq",
@@ -577,7 +583,8 @@ registerUnit({
         "must"
       ],
       "answer": 1,
-      "explain": "It is not necessary, so use **don't need to**."
+      "explain": "It is not necessary, so use **don't need to**.",
+      "explain_id": "Konsernya gratis, jadi kamu tidak perlu beli tiket: **don't need to**. *Needn't* juga bisa, tapi sesudahnya tidak boleh ada *to*."
     },
     {
       "type": "mcq",
@@ -589,7 +596,8 @@ registerUnit({
         "needn't"
       ],
       "answer": 1,
-      "explain": "The person studied, and it was not necessary. Use **needn't have** studied."
+      "explain": "The person studied, and it was not necessary. Use **needn't have** studied.",
+      "explain_id": "Belajarnya sudah terjadi, tapi ternyata sia-sia karena ujiannya batal. \"Padahal tidak perlu\" itu **needn't have** ditambah V3 (kata kerja bentuk ketiga)."
     },
     {
       "type": "gap",
@@ -600,7 +608,8 @@ registerUnit({
         "You needn't have bought",
         "You need not have bought"
       ],
-      "explain": "You bought them, and it was not necessary. Use **needn't have bought**."
+      "explain": "You bought them, and it was not necessary. Use **needn't have bought**.",
+      "explain_id": "Bunganya sudah dibeli, padahal tidak perlu. Untuk yang sudah telanjur begini pakai **needn't have bought**. *Bought* itu V3 dari *buy*."
     },
     {
       "type": "gap",
@@ -611,7 +620,8 @@ registerUnit({
         "we didn't need to bring",
         "we did not need to bring"
       ],
-      "explain": "It was not necessary and not done, so use **didn't need to bring**."
+      "explain": "It was not necessary and not done, so use **didn't need to bring**.",
+      "explain_id": "*We left them at home* menunjukkan handuknya memang tidak dibawa. Tidak perlu dan tidak dilakukan, jadi pakai **didn't need to bring**."
     },
     {
       "type": "gap",
@@ -622,7 +632,8 @@ registerUnit({
         "You needn't wash",
         "You need not wash"
       ],
-      "explain": "This is about now, so use **needn't wash**, with no to."
+      "explain": "This is about now, so use **needn't wash**, with no to.",
+      "explain_id": "Piringnya belum dicuci dan kamu tidak perlu mencucinya. Setelah *needn't* langsung kata kerja dasar tanpa *to*: **needn't wash**."
     },
     {
       "type": "order",
@@ -636,7 +647,8 @@ registerUnit({
       "answer": [
         "We mustn't forget the tickets."
       ],
-      "explain": "Use **mustn't** + the base verb. It is important not to forget."
+      "explain": "Use **mustn't** + the base verb. It is important not to forget.",
+      "explain_id": "\"Jangan sampai lupa\" itu **mustn't** *forget*. Setelah *mustn't* langsung kata kerja dasar, lalu apa yang jangan dilupakan: *the tickets*."
     },
     {
       "type": "fix",
@@ -646,13 +658,15 @@ registerUnit({
         "You don't need to pay now. You can pay later.",
         "You don't have to pay now. You can pay later."
       ],
-      "explain": "It is not necessary, so use **needn't** or don't need to."
+      "explain": "It is not necessary, so use **needn't** or don't need to.",
+      "explain_id": "*You can pay later* menunjukkan bayar sekarang tidak wajib, tapi juga tidak dilarang. Jadi pakai **needn't**, bukan *mustn't*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "You needn't have waited for me.",
-      "explain": "*needn't have waited* means you waited, but it was not necessary."
+      "explain": "*needn't have waited* means you waited, but it was not necessary.",
+      "explain_id": "Artinya: Padahal kamu tidak perlu menunggu aku. *Have* di sini lemah sekali, hampir cuma \"ev\", tapi itu tanda menunggunya sudah terjadi."
     },
     {
       "type": "listen",
@@ -665,7 +679,8 @@ registerUnit({
         "No, it wasn't allowed."
       ],
       "answer": 1,
-      "explain": "*didn't need to* and *went straight in* tell us they did not queue."
+      "explain": "*didn't need to* and *went straight in* tell us they did not queue.",
+      "explain_id": "*Didn't need to queue* artinya tidak perlu antre. Lalu *we went straight in*, mereka langsung masuk, jadi memang tidak antre."
     }
   ],
   "summary": {

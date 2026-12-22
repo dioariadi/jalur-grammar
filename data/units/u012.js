@@ -399,11 +399,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We've been here since nine o'clock."
+      "say": "We've been here since nine o'clock.",
+      "explain_id": "Artinya: \"Kami sudah di sini sejak jam sembilan.\" *Been* pendek sekali. Bunyi v di *We've* juga pelan."
     },
     {
       "task": "type",
-      "say": "It's been ages since we met."
+      "say": "It's been ages since we met.",
+      "explain_id": "Artinya: \"Sudah lama sekali sejak kita bertemu.\" *It's been* di sini kependekan dari *It has been*."
     },
     {
       "task": "mcq",
@@ -414,7 +416,8 @@ registerUnit({
         "I haven't eaten for six hours.",
         "I didn't eat for six hours."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Six hours* adalah lamanya, jadi pasangannya *for*, bukan *since*. Di awal kalimat terdengar *haven't eaten*, bukan *didn't eat*."
     },
     {
       "task": "mcq",
@@ -426,7 +429,8 @@ registerUnit({
         "When they will leave"
       ],
       "answer": 1,
-      "explain": "*When did …?* asks for a point in the past."
+      "explain": "*When did …?* asks for a point in the past.",
+      "explain_id": "*When did you arrive?* artinya \"Kapan kamu tiba?\" Jawabannya, *twenty minutes ago*, menunjuk satu titik waktu, bukan lamanya."
     },
     {
       "task": "mcq",
@@ -438,7 +442,8 @@ registerUnit({
         "We can't tell"
       ],
       "answer": 0,
-      "explain": "*since* with the present perfect means from then until now."
+      "explain": "*since* with the present perfect means from then until now.",
+      "explain_id": "*They've been friends since primary school* artinya mereka berteman sejak SD dan masih sampai sekarang."
     }
   ],
   "practice": [
@@ -605,7 +610,8 @@ registerUnit({
         "at"
       ],
       "answer": 1,
-      "explain": "Six o'clock is a start, so use **since**."
+      "explain": "Six o'clock is a start, so use **since**.",
+      "explain_id": "*Six o'clock* adalah titik mulai, sama seperti \"sejak jam enam\". Titik mulai berpasangan dengan **since**, sedangkan *for* untuk lamanya."
     },
     {
       "type": "mcq",
@@ -617,7 +623,8 @@ registerUnit({
         "before"
       ],
       "answer": 1,
-      "explain": "Three weeks is a length, so use **for**."
+      "explain": "Three weeks is a length, so use **for**.",
+      "explain_id": "*Three weeks* menunjukkan lamanya, \"selama tiga minggu\", jadi pakai **for**. *Since* butuh titik mulai, misalnya *since Monday*."
     },
     {
       "type": "mcq",
@@ -629,7 +636,8 @@ registerUnit({
         "How often"
       ],
       "answer": 1,
-      "explain": "The answer is a length, so ask **How long**."
+      "explain": "The answer is a length, so ask **How long**.",
+      "explain_id": "Jawabannya *For ten years*, yaitu lamanya waktu. Jadi yang ditanya \"sudah berapa lama\", **How long**. *When* menanyakan kapan."
     },
     {
       "type": "gap",
@@ -637,7 +645,8 @@ registerUnit({
       "answer": [
         "since"
       ],
-      "explain": "Use since + a past event."
+      "explain": "Use since + a past event.",
+      "explain_id": "*She started yoga* adalah kejadian yang menjadi titik mulai. \"Sejak dia mulai yoga\" memakai **since**."
     },
     {
       "type": "gap",
@@ -645,7 +654,8 @@ registerUnit({
       "answer": [
         "did they move"
       ],
-      "explain": "This asks when, so use the past simple: **did they move**."
+      "explain": "This asks when, so use the past simple: **did they move**.",
+      "explain_id": "*When* menanyakan waktu di masa lalu, jadi pakai past simple. Dalam pertanyaan, *did* yang berubah dan kata kerjanya tetap: **did they move**."
     },
     {
       "type": "gap",
@@ -653,7 +663,8 @@ registerUnit({
       "answer": [
         "since"
       ],
-      "explain": "The pattern is It's + a length + **since** + the past simple."
+      "explain": "The pattern is It's + a length + **since** + the past simple.",
+      "explain_id": "Kalimat ini artinya \"Sudah lima tahun sejak kakekku meninggal.\" Kejadian meninggalnya adalah titik mulai, jadi pakai **since**."
     },
     {
       "type": "order",
@@ -670,7 +681,8 @@ registerUnit({
         "Since the party we haven't spoken.",
         "Haven't we spoken since the party?"
       ],
-      "explain": "The order is haven't + the past participle + since + a starting point."
+      "explain": "The order is haven't + the past participle + since + a starting point.",
+      "explain_id": "*The party* adalah titik mulai, jadi letaknya setelah *since* di akhir kalimat. *Haven't spoken* datang tepat setelah *We*."
     },
     {
       "type": "fix",
@@ -678,7 +690,8 @@ registerUnit({
       "answer": [
         "The shop opened two years ago."
       ],
-      "explain": "*ago* goes with the past simple: **opened**."
+      "explain": "*ago* goes with the past simple: **opened**.",
+      "explain_id": "*Ago* menunjuk waktu yang sudah lewat, jadi pakai V2 **opened** tanpa *has*. \"Sudah buka dua tahun lalu\" jangan diterjemahkan dengan *has*."
     },
     {
       "type": "listen",
@@ -691,13 +704,15 @@ registerUnit({
         "Last week"
       ],
       "answer": 0,
-      "explain": "*for four years* up to now means it started four years ago."
+      "explain": "*for four years* up to now means it started four years ago.",
+      "explain_id": "*I've been learning the piano for four years* artinya dia sudah empat tahun belajar piano. Hitung mundur dari sekarang, berarti mulainya empat tahun lalu."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "How long have you lived here?",
-      "explain": "How long takes the present perfect."
+      "explain": "This asks about the time up to now, so use the present perfect.",
+      "explain_id": "Artinya: \"Sudah berapa lama kamu tinggal di sini?\" Akhiran -d di *lived* hampir tidak terdengar sebelum *here*."
     }
   ],
   "summary": {

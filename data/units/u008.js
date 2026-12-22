@@ -423,11 +423,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Have you ever been to Lombok?"
+      "say": "Have you ever been to Lombok?",
+      "explain_id": "Artinya: \"Kamu pernah ke Lombok?\" *Been* diucapkan pendek, mirip *bin*. Kata \"pernah\" di pertanyaan ini adalah *ever*."
     },
     {
       "task": "type",
-      "say": "I've never driven a car."
+      "say": "I've never driven a car.",
+      "explain_id": "Artinya: \"Aku belum pernah menyetir mobil.\" Perhatikan *driven*, bukan *drive*. Bunyi -en di ujungnya pelan."
     },
     {
       "task": "mcq",
@@ -438,7 +440,8 @@ registerUnit({
         "It's the first time I've flown alone.",
         "It's the first time I flew alone."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Setelah *It's the first time*, bahasa Inggris pakai present perfect (have + V3): *I've flown*. Dengarkan bunyi v di *I've* dan akhiran n di *flown*."
     },
     {
       "task": "mcq",
@@ -446,11 +449,12 @@ registerUnit({
       "q": "Where is Rina now?",
       "options": [
         "She is at home again.",
-        "She is at the bank.",
+        "At the bank, or on the way.",
         "She went to the bank last week."
       ],
       "answer": 1,
-      "explain": "*She's gone to the bank* means she went there and she is still there."
+      "explain": "*She's gone to the bank* means she left for the bank and she is not back yet.",
+      "explain_id": "Kata kuncinya *She's gone to the bank*: Rina pergi ke bank dan belum kembali. Kalau sudah pulang, orang bilang *She's been to the bank*."
     },
     {
       "task": "mcq",
@@ -462,7 +466,8 @@ registerUnit({
         "The speaker never has meetings."
       ],
       "answer": 0,
-      "explain": "*today* goes with the present perfect, because the day is still open."
+      "explain": "*today* goes with the present perfect, because the day is still open.",
+      "explain_id": "Ada *today* dan *it's only two o'clock*, artinya baru jam dua siang. Harinya masih berjalan, dan rapatnya masih bisa bertambah."
     }
   ],
   "practice": [
@@ -642,7 +647,8 @@ registerUnit({
         "ago"
       ],
       "answer": 0,
-      "explain": "This asks about experience, so use **ever**."
+      "explain": "This asks about experience, so use **ever**.",
+      "explain_id": "Ini pertanyaan \"pernah atau belum\", jadi pakai **ever**. *Never* artinya \"tidak pernah\" dan biasanya muncul di kalimat jawaban."
     },
     {
       "type": "mcq",
@@ -654,7 +660,8 @@ registerUnit({
         "was having"
       ],
       "answer": 1,
-      "explain": "*today* is still open, so use **have had**."
+      "explain": "*today* is still open, so use **have had**.",
+      "explain_id": "*Today* belum selesai dan capeknya terasa sekarang, jadi pakai **have had**. *Has had* hanya cocok untuk he, she, atau it."
     },
     {
       "type": "mcq",
@@ -666,7 +673,8 @@ registerUnit({
         "goes"
       ],
       "answer": 1,
-      "explain": "He is at home now, not here, so use **has gone**."
+      "explain": "He is at home now, not here, so use **has gone**.",
+      "explain_id": "Dani pergi sepuluh menit lalu dan tidak ada di sini, jadi pakai **has gone**. *Has been* berarti dia sudah kembali."
     },
     {
       "type": "gap",
@@ -676,7 +684,8 @@ registerUnit({
         "'ve never flown",
         "My parents have never flown"
       ],
-      "explain": "Fly becomes flown, so say **have never flown**."
+      "explain": "Fly becomes flown, so say **have never flown**.",
+      "explain_id": "*My parents* itu jamak, jadi pakai *have*. *Never* ada di tengah, lalu V3 dari *fly*, yaitu *flown*: **have never flown**."
     },
     {
       "type": "gap",
@@ -687,7 +696,8 @@ registerUnit({
         "you've tried",
         "you have tried"
       ],
-      "explain": "After *the first time*, use **have tried**."
+      "explain": "After *the first time*, use **have tried**.",
+      "explain_id": "Polanya *the first time you have* + V3, walaupun dalam bahasa Indonesia cukup \"pertama kali kamu coba\". Jadi pakai **have tried**."
     },
     {
       "type": "gap",
@@ -698,7 +708,8 @@ registerUnit({
         "I haven't seen",
         "I have not seen"
       ],
-      "explain": "*for ages* runs up to now, so use **haven't seen**."
+      "explain": "*for ages* runs up to now, so use **haven't seen**.",
+      "explain_id": "*For ages* artinya \"sudah lama sekali\", dihitung sampai sekarang. Karena belum bertemu lagi, pakai **haven't seen**."
     },
     {
       "type": "order",
@@ -714,7 +725,8 @@ registerUnit({
       "answer": [
         "It's the funniest film I've ever seen."
       ],
-      "explain": "After a superlative, use **I've ever** + the past participle."
+      "explain": "After a superlative, use **I've ever** + the past participle.",
+      "explain_id": "*The funniest film* berarti film paling lucu. Setelah itu baru *I've ever seen*, artinya \"yang pernah aku tonton\"."
     },
     {
       "type": "fix",
@@ -722,7 +734,8 @@ registerUnit({
       "answer": [
         "I bought this bag last week."
       ],
-      "explain": "*last week* is finished, so use the past simple **bought**."
+      "explain": "*last week* is finished, so use the past simple **bought**.",
+      "explain_id": "*Last week* sudah lewat, jadi pakai V2 **bought**. \"Sudah beli minggu lalu\" memang wajar di bahasa Indonesia, tapi *have* tidak bisa bertemu *last week*."
     },
     {
       "type": "listen",
@@ -735,13 +748,15 @@ registerUnit({
         "A plan for next week"
       ],
       "answer": 1,
-      "explain": "*Have you ever been …?* asks about life experience."
+      "explain": "*Have you ever been …?* asks about life experience.",
+      "explain_id": "*Have you ever been to …?* artinya \"Kamu pernah ke …?\" Tidak ada waktu tertentu di situ. Yang ditanya cuma pengalaman."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We haven't had any problems so far.",
-      "explain": "*so far* means until now, so use the present perfect."
+      "explain": "*so far* means until now, so use the present perfect.",
+      "explain_id": "Artinya: \"Sejauh ini kami belum ada masalah.\" *Haven't had any* diucapkan beruntun, jadi *had* gampang terlewat."
     }
   ],
   "summary": {

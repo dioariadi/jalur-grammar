@@ -326,11 +326,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I heard you come in."
+      "say": "I heard you come in.",
+      "explain_id": "Artinya: \"Aku dengar kamu masuk.\" Kata kerjanya *come*, bukan *came*, karena setelah *heard you* dipakai kata kerja dasar."
     },
     {
       "task": "type",
-      "say": "Can you smell something burning?"
+      "say": "Can you smell something burning?",
+      "explain_id": "Artinya: \"Kamu mencium bau gosong, tidak?\" *Something burning* itu sesuatu yang sedang terbakar. Jangan sampai akhiran -ing-nya terlewat."
     },
     {
       "task": "mcq",
@@ -342,7 +344,8 @@ registerUnit({
         "Nothing at all."
       ],
       "answer": 0,
-      "explain": "The base verb *get* shows the complete action."
+      "explain": "The base verb *get* shows the complete action.",
+      "explain_id": "*I saw her get into a taxi* pakai kata kerja dasar *get*. Artinya dia melihat kejadiannya utuh, sampai orangnya masuk taksi."
     },
     {
       "task": "mcq",
@@ -354,7 +357,8 @@ registerUnit({
         "The children came inside."
       ],
       "answer": 1,
-      "explain": "*playing* shows that it was in progress."
+      "explain": "*playing* shows that it was in progress.",
+      "explain_id": "*Playing* artinya anak-anak itu sedang bermain waktu suaranya terdengar. Tidak ada kata yang bilang mereka sudah selesai."
     },
     {
       "task": "mcq",
@@ -365,7 +369,8 @@ registerUnit({
         "Sitting on the stairs.",
         "In his room."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Sitting on the stairs* artinya sedang duduk di tangga. Itu posisinya waktu dia ditemukan."
     }
   ],
   "practice": [
@@ -529,7 +534,8 @@ registerUnit({
         "stops"
       ],
       "answer": 1,
-      "explain": "It is a complete event, so use **stop**."
+      "explain": "It is a complete event, so use **stop**.",
+      "explain_id": "Mobilnya berhenti, lalu sepi. Kejadiannya selesai dan terdengar utuh, jadi pakai kata kerja dasar **stop**. Kata *heard* sudah menunjukkan waktu lampau, jadi bukan *stopped*."
     },
     {
       "type": "mcq",
@@ -541,7 +547,8 @@ registerUnit({
         "brewed"
       ],
       "answer": 2,
-      "explain": "After *smell*, use the -ing form."
+      "explain": "After *smell*, use the -ing form.",
+      "explain_id": "Kopinya sedang diseduh waktu wanginya tercium. Setelah *smell* + benda, pakai bentuk -ing: **brewing**."
     },
     {
       "type": "gap",
@@ -550,7 +557,8 @@ registerUnit({
         "rise",
         "rising"
       ],
-      "explain": "We watched the whole sunrise, so use **rise**."
+      "explain": "We watched the whole sunrise, so use **rise**.",
+      "explain_id": "*When it was fully up* menunjukkan mereka melihat matahari terbit sampai selesai. Untuk kejadian yang dilihat utuh, pakai kata kerja dasar: **rise**."
     },
     {
       "type": "gap",
@@ -558,7 +566,8 @@ registerUnit({
       "answer": [
         "hiding"
       ],
-      "explain": "After *find* + object, use the -ing form."
+      "explain": "After *find* + object, use the -ing form.",
+      "explain_id": "Waktu ditemukan, anak-anak itu sedang bersembunyi. Polanya *find* + orang + bentuk -ing, jadi **hiding**."
     },
     {
       "type": "gap",
@@ -567,7 +576,8 @@ registerUnit({
         "practising",
         "practicing"
       ],
-      "explain": "It is a long activity in progress, so use **practising**."
+      "explain": "It is a long activity in progress, so use **practising**.",
+      "explain_id": "*All evening* artinya sepanjang malam. Latihannya sedang berlangsung terus waktu kamu dengar, jadi pakai **practising**."
     },
     {
       "type": "order",
@@ -581,7 +591,8 @@ registerUnit({
       "answer": [
         "She felt the ground move."
       ],
-      "explain": "Use *feel* + object + the base verb."
+      "explain": "Use *feel* + object + the base verb.",
+      "explain_id": "Urutannya: *felt*, lalu benda yang dirasakan (*the ground*), lalu kata kerja dasar **move**. Tidak ada *to* di antaranya."
     },
     {
       "type": "fix",
@@ -590,7 +601,8 @@ registerUnit({
         "I heard her open the door.",
         "I heard her opening the door."
       ],
-      "explain": "There is no *to*, so use **heard her open**."
+      "explain": "There is no *to*, so use **heard her open**.",
+      "explain_id": "Setelah *heard* + orang, kata kerjanya tidak pakai *to*. \"Mendengar dia membuka pintu\" jadi *heard her* **open** *the door*."
     },
     {
       "type": "fix",
@@ -599,13 +611,15 @@ registerUnit({
         "Did you see him take the money?",
         "Did you see him taking the money?"
       ],
-      "explain": "Use the base verb after the object: **take**."
+      "explain": "Use the base verb after the object: **take**.",
+      "explain_id": "Waktu lampaunya sudah ditunjukkan *did*. Setelah *see him*, pakai kata kerja dasar **take**, bukan *took*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I saw him running for the bus.",
-      "explain": "*running* shows it was in progress."
+      "explain": "*running* shows it was in progress.",
+      "explain_id": "Artinya: \"Aku lihat dia lari mengejar bus.\" *Running for the bus* berarti lari supaya tidak ketinggalan bus."
     },
     {
       "type": "listen",
@@ -618,7 +632,8 @@ registerUnit({
         "Them still getting ready."
       ],
       "answer": 0,
-      "explain": "The base verb shows the whole action."
+      "explain": "The base verb shows the whole action.",
+      "explain_id": "*Watched them leave* pakai kata kerja dasar *leave*. Artinya dia melihat mereka pergi dari awal sampai selesai."
     }
   ],
   "summary": {

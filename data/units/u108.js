@@ -468,11 +468,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It's the best film I've ever seen."
+      "say": "It's the best film I've ever seen.",
+      "explain_id": "Artinya: Ini film terbagus yang pernah aku tonton. *I've ever* terdengar menyambung, dan \"v\" di *I've* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "Who is the oldest person in your family?"
+      "say": "Who is the oldest person in your family?",
+      "explain_id": "Artinya: Siapa orang yang paling tua di keluargamu? Di *oldest person*, bunyi \"t\" hampir hilang karena langsung disambung \"p\"."
     },
     {
       "task": "mcq",
@@ -484,7 +486,8 @@ registerUnit({
         "She is the best player."
       ],
       "answer": 0,
-      "explain": "*the youngest* means number one for age, counted from the bottom."
+      "explain": "*the youngest player* means every other player is older.",
+      "explain_id": "*The youngest player in the team* artinya pemain paling muda di tim. Jadi tidak ada pemain lain yang lebih muda dari Dian."
     },
     {
       "task": "mcq",
@@ -496,7 +499,8 @@ registerUnit({
         "It was a cold day."
       ],
       "answer": 1,
-      "explain": "*one of the hottest* puts it in the top group."
+      "explain": "*one of the hottest* puts it in the top group.",
+      "explain_id": "*One of the hottest days* artinya salah satu hari terpanas. Berarti ada hari lain yang sama-sama panas, bukan cuma itu."
     }
   ],
   "practice": [
@@ -660,7 +664,8 @@ registerUnit({
         "more wet"
       ],
       "answer": 0,
-      "explain": "Wet ends in one vowel and t, so double the t: **wettest**."
+      "explain": "Wet ends in one vowel and t, so double the t: **wettest**.",
+      "explain_id": "\"Paling basah\" pakai -est karena *wet* kata pendek. Hurufnya satu vokal lalu satu \"t\", jadi \"t\"-nya digandakan: **wettest**."
     },
     {
       "type": "mcq",
@@ -672,7 +677,8 @@ registerUnit({
         "ever hearing"
       ],
       "answer": 1,
-      "explain": "After the superlative comes **I've ever** + past participle."
+      "explain": "After the superlative comes **I've ever** + past participle.",
+      "explain_id": "\"Paling lucu yang pernah aku dengar\" polanya *I have ever* ditambah past participle (V3): **'ve ever heard**. *Has* tidak cocok dengan *I*."
     },
     {
       "type": "mcq",
@@ -684,23 +690,26 @@ registerUnit({
         "elderest"
       ],
       "answer": 0,
-      "explain": "This is family, so you can use **eldest** or oldest."
+      "explain": "This is family, so you can use **eldest** or oldest.",
+      "explain_id": "Yang ditanya anak paling tua di keluarga, jadi pakai **eldest**. *Elder* cuma \"lebih tua\", untuk membandingkan dua orang."
     },
     {
       "type": "gap",
-      "q": "Monday is ___ (busy) day of the week at my office.",
+      "q": "Monday is ___ (the / busy) day of the week at my office.",
       "answer": [
         "the busiest"
       ],
-      "explain": "Busy ends in -y, so change y to i: **the busiest**."
+      "explain": "Busy ends in -y, so change y to i: **the busiest**.",
+      "explain_id": "Maksudnya hari paling sibuk dalam seminggu. *Busy* berakhiran -y, jadi berubah menjadi **the busiest**, dan *the* jangan ketinggalan."
     },
     {
       "type": "gap",
-      "q": "It's one of ___ (interesting) museums in Jakarta.",
+      "q": "It's one of ___ (the / interesting) museums in Jakarta.",
       "answer": [
         "the most interesting"
       ],
-      "explain": "Use **one of the most interesting** + a plural noun."
+      "explain": "Use **one of the most interesting** + a plural noun.",
+      "explain_id": "*One of* di sini berarti \"salah satu yang paling…\". *Interesting* kata panjang, jadi pakai *the most*: **the most interesting**."
     },
     {
       "type": "gap",
@@ -708,7 +717,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "This is a group, so use **in**."
+      "explain": "This is a group, so use **in**.",
+      "explain_id": "\"Pemain terbaik di tim\" dalam bahasa Inggris pakai **in**, karena tim itu kelompok. *Of* dipakai untuk waktu, misalnya *of the year*."
     },
     {
       "type": "order",
@@ -724,7 +734,8 @@ registerUnit({
       "answer": [
         "What's the worst job you've ever had?"
       ],
-      "explain": "The pattern is the worst + noun + **you've ever** + past participle."
+      "explain": "The pattern is the worst + noun + **you've ever** + past participle.",
+      "explain_id": "Mulai dari pertanyaannya, *What's the worst job*, lalu \"yang pernah kamu punya\": **you've ever had**. Setelah *you've ever* pakai V3."
     },
     {
       "type": "fix",
@@ -732,13 +743,15 @@ registerUnit({
       "answer": [
         "Toba is one of the most beautiful lakes in Indonesia."
       ],
-      "explain": "After **one of the**, the noun is plural: lakes."
+      "explain": "After **one of the**, the noun is plural: lakes.",
+      "explain_id": "\"Salah satu\" berarti dipilih dari banyak danau. Karena itu setelah *one of the most beautiful*, bendanya jamak: **lakes**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It was the coldest night of the year.",
-      "explain": "A year is a time period, so use *of the year*."
+      "explain": "A year is a time period, so use *of the year*.",
+      "explain_id": "Artinya: Itu malam terdingin tahun itu. Di *coldest night*, bunyi \"t\" di akhir *coldest* halus sekali, tapi tetap harus ditulis."
     },
     {
       "type": "listen",
@@ -751,7 +764,8 @@ registerUnit({
         "It's more expensive than the others."
       ],
       "answer": 0,
-      "explain": "*the cheapest in town* means it costs the least."
+      "explain": "*the cheapest in town* means it costs the least.",
+      "explain_id": "*The cheapest in town* artinya paling murah di kota itu. Lalu ada *it isn't the nicest*, jadi ini bukan hotel yang paling bagus."
     }
   ],
   "summary": {

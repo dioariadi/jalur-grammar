@@ -486,11 +486,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Your glasses are on the table."
+      "say": "Your glasses are on the table.",
+      "explain_id": "Artinya: Kacamatamu ada di atas meja. *Glasses* berbunyi dua suku kata, dan karena bentuknya jamak, kata kerjanya *are*."
     },
     {
       "task": "type",
-      "say": "I'm waiting at the bus stop."
+      "say": "I'm waiting at the bus stop.",
+      "explain_id": "Artinya: Aku sedang menunggu di halte bus. *I'm* terdengar pendek, dan *at the* diucapkan cepat."
     },
     {
       "task": "mcq",
@@ -501,7 +503,8 @@ registerUnit({
         "A paper is stuck to the door.",
         "Somebody is inside the door."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*At the door* artinya di depan atau dekat pintu, misalnya ada tamu yang mengetuk. Kalau menempel di pintu, bunyinya *on the door*."
     },
     {
       "task": "mcq",
@@ -513,7 +516,8 @@ registerUnit({
         "The final destination"
       ],
       "answer": 0,
-      "explain": "Here *at* gives a point on the route, so the petrol station is a landmark."
+      "explain": "Here *at* gives a point on the route, so the petrol station is a landmark.",
+      "explain_id": "*Turn left at the petrol station* artinya belok kiri di pom bensin. Pom bensinnya cuma patokan, karena setelah itu masih jalan lurus."
     },
     {
       "task": "mcq",
@@ -524,7 +528,8 @@ registerUnit({
         "in",
         "at"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *on a small island*. Orangnya berada di atas daratan pulau itu, jadi *island* pasangannya *on*."
     }
   ],
   "practice": [
@@ -671,7 +676,8 @@ registerUnit({
         "to"
       ],
       "answer": 0,
-      "explain": "The thing is inside your closed hand, so use **in**."
+      "explain": "The thing is inside your closed hand, so use **in**.",
+      "explain_id": "Bendanya ada di dalam genggaman, jadi pakai **in**. Bahasa Indonesianya sama-sama \"di tangan\", tapi bahasa Inggris melihatnya sebagai \"di dalam\"."
     },
     {
       "type": "mcq",
@@ -683,7 +689,8 @@ registerUnit({
         "into"
       ],
       "answer": 2,
-      "explain": "A page is a surface, so use **on**."
+      "explain": "A page is a surface, so use **on**.",
+      "explain_id": "Tulisannya ada di permukaan halaman, jadi pakai **on**. *In* cocok untuk bukunya, misalnya *in the book*."
     },
     {
       "type": "mcq",
@@ -695,7 +702,8 @@ registerUnit({
         "to"
       ],
       "answer": 1,
-      "explain": "A stop is a point, so use **at**."
+      "explain": "A stop is a point, so use **at**.",
+      "explain_id": "Halte dianggap satu titik di perjalanan, jadi pakai **at**. Jangan terkecoh \"di\" yang dalam bahasa Indonesia dipakai untuk semuanya."
     },
     {
       "type": "gap",
@@ -703,7 +711,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "The sign is stuck to the surface, so use **on**."
+      "explain": "The sign is stuck to the surface, so use **on**.",
+      "explain_id": "Tandanya menempel di permukaan pintu kaca, jadi pakai **on**. Kalau *at the door*, artinya di dekat pintu."
     },
     {
       "type": "gap",
@@ -711,7 +720,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "A garden is an area, so use **in**."
+      "explain": "A garden is an area, so use **in**.",
+      "explain_id": "Kebun itu area yang ada batasnya, dan anak-anak bermain di dalamnya. Jadi pakai **in**."
     },
     {
       "type": "gap",
@@ -719,7 +729,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "**at reception** means at the reception desk."
+      "explain": "**at reception** means at the reception desk.",
+      "explain_id": "*Reception* di sini meja resepsionis, tempat orang menitipkan barang. Tempat seperti ini dianggap satu titik, jadi pakai **at**."
     },
     {
       "type": "gap",
@@ -727,7 +738,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "The beach is a surface you lie on, so use **on the beach**."
+      "explain": "The beach is a surface you lie on, so use **on the beach**.",
+      "explain_id": "Kamu berbaring di atas pasirnya, jadi pantai dianggap permukaan. Pasangannya **on**: *on the beach*."
     },
     {
       "type": "fix",
@@ -736,7 +748,8 @@ registerUnit({
         "There's a lot of water in the bottle.",
         "There is a lot of water in the bottle."
       ],
-      "explain": "The water is inside, so use **in** the bottle."
+      "explain": "The water is inside, so use **in** the bottle.",
+      "explain_id": "Airnya ada di dalam botol, jadi pakai **in**. *On the bottle* berarti airnya menempel di bagian luar."
     },
     {
       "type": "listen",
@@ -749,13 +762,15 @@ registerUnit({
         "On top of the museum"
       ],
       "answer": 0,
-      "explain": "*at the entrance* means a point by the door."
+      "explain": "*at the entrance* means a point by the door.",
+      "explain_id": "*At the entrance* artinya di pintu masuk, titik tempat mereka bertemu. Mereka belum masuk ke museumnya."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "There's a spider on the ceiling.",
-      "explain": "The ceiling is a surface, so use **on** the ceiling."
+      "explain": "The ceiling is a surface, so use **on** the ceiling.",
+      "explain_id": "Artinya: Ada laba-laba di langit-langit. *There's a* terdengar seperti satu kata pendek, jadi dengarkan baik-baik bunyi \"s\"-nya."
     }
   ],
   "summary": {

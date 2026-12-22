@@ -442,15 +442,18 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I've just made some tea."
+      "say": "I've just made some tea.",
+      "explain_id": "Artinya: \"Aku baru saja bikin teh.\" Bunyi v di *I've* sangat pendek, jadi gampang terdengar seperti *I* saja."
     },
     {
       "task": "type",
-      "say": "She hasn't called me yet."
+      "say": "She hasn't called me yet.",
+      "explain_id": "Artinya: \"Dia belum meneleponku.\" Akhiran *n't* di *hasn't* cepat lewat, padahal di situ letak arti \"belum\". Kata *yet* di akhir membantu memastikan."
     },
     {
       "task": "type",
-      "say": "Have you seen my glasses?"
+      "say": "Have you seen my glasses?",
+      "explain_id": "Artinya: \"Kamu lihat kacamataku?\" *Have you* sering terdengar menyambung jadi satu kata. *Glasses* selalu berbentuk jamak, walaupun kacamatanya cuma satu."
     },
     {
       "task": "mcq",
@@ -462,19 +465,21 @@ registerUnit({
         "She went to the bank last year"
       ],
       "answer": 1,
-      "explain": "*gone to* means she is there now or on the way."
+      "explain": "*gone to* means she is there now or on the way.",
+      "explain_id": "Di audio ada *She's gone to the bank*. *Gone to* artinya dia pergi ke sana dan belum kembali, jadi sekarang dia di bank atau masih di jalan."
     },
     {
       "task": "mcq",
       "say": "Oh no, I've left my laptop on the train.",
       "q": "What is the problem now?",
       "options": [
-        "He doesn't have his laptop.",
-        "He is on the train.",
-        "He wants to buy a laptop."
+        "The speaker doesn't have the laptop.",
+        "The speaker is on the train.",
+        "The speaker wants to buy a laptop."
       ],
       "answer": 0,
-      "explain": "*I've left it on the train* shows the result now: he does not have it."
+      "explain": "*I've left it on the train* shows the result now: the speaker does not have it.",
+      "explain_id": "Kuncinya *I've left my laptop on the train*: laptopnya ketinggalan di kereta. Orangnya sudah turun, dan sekarang laptop itu tidak ada padanya."
     }
   ],
   "practice": [
@@ -580,7 +585,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "The visits are over, so use **been**.",
-      "explain_id": "Kunjungannya sudah selesai dan dia sudah pulang, jadi *been*."
+      "explain_id": "Kunjungannya sudah selesai dan sekarang sudah pulang lagi, jadi *been*."
     },
     {
       "type": "order",
@@ -656,7 +661,8 @@ registerUnit({
         "have spill"
       ],
       "answer": 0,
-      "explain": "After I, use **have** + the past participle. The shirt is dirty now."
+      "explain": "After I, use **have** + the past participle. The shirt is dirty now.",
+      "explain_id": "Bajunya kotor sekarang karena kopi yang baru tumpah. Setelah *I*, pakai **have** dan past participle (V3), yaitu **spilled**."
     },
     {
       "type": "mcq",
@@ -668,7 +674,8 @@ registerUnit({
         "He have arrived yesterday."
       ],
       "answer": 1,
-      "explain": "*yesterday* is a finished time, so use the past simple **arrived**."
+      "explain": "*yesterday* is a finished time, so use the past simple **arrived**.",
+      "explain_id": "*Yesterday* menunjukkan waktu yang sudah lewat, jadi pakai past simple (V2) **arrived**. *Has arrived* tidak bisa digabung dengan *yesterday*."
     },
     {
       "type": "gap",
@@ -681,7 +688,8 @@ registerUnit({
         "just arrived",
         "It just arrived"
       ],
-      "explain": "It happened a moment ago, so use **has just arrived**."
+      "explain": "It happened a moment ago, so use **has just arrived**.",
+      "explain_id": "Busnya sudah di sini, berarti baru saja tiba. Taruh *just* di antara *has* dan V3: **has just arrived**."
     },
     {
       "type": "gap",
@@ -694,7 +702,8 @@ registerUnit({
         "broke",
         "Kevin broke"
       ],
-      "explain": "Break becomes **broken**. The result is now: he cannot play."
+      "explain": "Break becomes **broken**. The result is now: he cannot play.",
+      "explain_id": "Kevin tidak bisa main hari ini, jadi akibat patah tangannya masih terasa. Pakai **has broken**, karena V3 dari *break* adalah *broken*."
     },
     {
       "type": "gap",
@@ -709,7 +718,8 @@ registerUnit({
         "I didn't reply",
         "I did not reply"
       ],
-      "explain": "This is a negative with yet, so use **haven't replied**."
+      "explain": "This is a negative with yet, so use **haven't replied**.",
+      "explain_id": "Kata *yet* di akhir kalimat berarti \"belum\". Untuk *I*, bentuk \"belum membalas\" adalah **haven't replied**."
     },
     {
       "type": "mcq",
@@ -721,7 +731,8 @@ registerUnit({
         "is gone"
       ],
       "answer": 1,
-      "explain": "He is at the airport or on the way, so use **has gone**."
+      "explain": "He is at the airport or on the way, so use **has gone**.",
+      "explain_id": "Bayu tidak ada di sini karena sedang ke bandara, jadi pakai **has gone**. *Has been* berarti dia sudah pulang dari sana."
     },
     {
       "type": "order",
@@ -737,7 +748,8 @@ registerUnit({
         "They have already sold the tickets.",
         "They have sold the tickets already."
       ],
-      "explain": "The order is have + **already** + the past participle."
+      "explain": "The order is have + **already** + the past participle.",
+      "explain_id": "\"Sudah\" di sini adalah *already*, dan tempatnya di tengah: setelah *have*, sebelum V3 *sold*."
     },
     {
       "type": "fix",
@@ -745,13 +757,15 @@ registerUnit({
       "answer": [
         "Has your sister found a job yet?"
       ],
-      "explain": "Find becomes **found**, the past participle."
+      "explain": "Find becomes **found**, the past participle.",
+      "explain_id": "Pertanyaan dengan *has* butuh V3, bukan kata kerja dasar. V3 dari *find* adalah **found**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We've decided to sell the car.",
-      "explain": "*We've decided* is the short form of we have decided."
+      "explain": "*We've decided* is the short form of we have decided.",
+      "explain_id": "Artinya: \"Kami sudah memutuskan untuk menjual mobil itu.\" *We've* mudah terdengar seperti *we*, dan akhiran -d di *decided* hampir hilang di depan *to*."
     },
     {
       "type": "listen",
@@ -764,7 +778,8 @@ registerUnit({
         "On the way to the post office"
       ],
       "answer": 1,
-      "explain": "*been to* means went and came back."
+      "explain": "*been to* means went and came back.",
+      "explain_id": "Dia bilang *I've been to the post office*. *Been to* artinya pergi lalu sudah kembali, dan suratnya pun sudah dikirim."
     }
   ],
   "summary": {

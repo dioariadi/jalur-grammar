@@ -424,11 +424,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "If I'd known, I would have come."
+      "say": "If I'd known, I would have come.",
+      "explain_id": "Artinya: Kalau tahu, aku pasti datang. *I'd* di sini singkatan dari *I had*, dan *have* setelah *would* diucapkan pendek sekali."
     },
     {
       "task": "type",
-      "say": "I wish I hadn't said that."
+      "say": "I wish I hadn't said that.",
+      "explain_id": "Artinya: Andai aku tidak bilang begitu. Dengarkan *hadn't* baik-baik, karena bunyi t di akhirnya hampir hilang."
     },
     {
       "task": "mcq",
@@ -440,19 +442,21 @@ registerUnit({
         "They will leave early tomorrow."
       ],
       "answer": 1,
-      "explain": "The sentence imagines the opposite of what happened. They left late and missed the train."
+      "explain": "The sentence imagines the opposite of what happened. They left late and missed the train.",
+      "explain_id": "*If we'd left earlier* artinya \"andai kami berangkat lebih awal\". Berarti kenyataannya mereka berangkat telat dan ketinggalan kereta."
     },
     {
       "task": "mcq",
       "say": "I wish I'd brought my jacket.",
       "q": "What is true?",
       "options": [
-        "He brought his jacket.",
-        "He didn't bring his jacket.",
-        "He will bring his jacket."
+        "The speaker brought a jacket.",
+        "The speaker didn't bring a jacket.",
+        "The speaker will bring a jacket."
       ],
       "answer": 1,
-      "explain": "*I wish I'd brought* shows regret. He did not bring his jacket."
+      "explain": "*I wish I'd brought* shows regret. The speaker did not bring the jacket.",
+      "explain_id": "*I wish I'd brought my jacket* artinya \"andai tadi aku bawa jaket\". Dia menyesal, berarti jaketnya tidak dibawa."
     }
   ],
   "practice": [
@@ -619,7 +623,8 @@ registerUnit({
         "have worn"
       ],
       "answer": 1,
-      "explain": "The person was hurt, so imagine the opposite: **had worn**."
+      "explain": "The person was hurt, so imagine the opposite: **had worn**.",
+      "explain_id": "*Wouldn't have been hurt* berarti orangnya sudah terluka. Kamu mengandaikan kebalikan dari kejadian yang sudah lewat, jadi pakai **had worn**. *Wore* untuk pengandaian sekarang."
     },
     {
       "type": "mcq",
@@ -631,7 +636,8 @@ registerUnit({
         "go"
       ],
       "answer": 1,
-      "explain": "You did not go and you regret it, so use **had gone**."
+      "explain": "You did not go and you regret it, so use **had gone**.",
+      "explain_id": "Konsernya sudah lewat dan dia menyesal tidak datang. Penyesalan soal masa lalu pakai *wish* dan **had gone**. *Went* untuk mengandaikan keadaan sekarang."
     },
     {
       "type": "mcq",
@@ -643,7 +649,8 @@ registerUnit({
         "had"
       ],
       "answer": 0,
-      "explain": "*perhaps* and a past situation give **might have** gone."
+      "explain": "*perhaps* and a past situation give **might have** gone.",
+      "explain_id": "*Perhaps* artinya \"mungkin\", jadi pakai *might*. Cuacanya soal waktu yang sudah lewat, jadi *have* juga perlu: **might have** gone."
     },
     {
       "type": "gap",
@@ -654,7 +661,8 @@ registerUnit({
         "I had known",
         "I'd known"
       ],
-      "explain": "The result is *would have told*, so the if-part is **had known**."
+      "explain": "The result is *would have told*, so the if-part is **had known**.",
+      "explain_id": "*Would have told* menunjukkan ini pengandaian soal masa lalu. Pasangannya di bagian if adalah *had* dan past participle (V3): **had known**."
     },
     {
       "type": "gap",
@@ -668,7 +676,8 @@ registerUnit({
         "she would have caught",
         "she'd have caught"
       ],
-      "explain": "The result is in the past, so use **would have caught**. *could have caught* and *might have caught* are also possible."
+      "explain": "The result is in the past, so use **would have caught**. *could have caught* and *might have caught* are also possible.",
+      "explain_id": "Busnya sudah telanjur pergi, jadi hasil ini cuma bayangan soal masa lalu. Polanya *would have* dan V3: **would have caught**. *Could have caught* juga boleh."
     },
     {
       "type": "gap",
@@ -679,7 +688,8 @@ registerUnit({
         "I hadn't said",
         "I had not said"
       ],
-      "explain": "You said it and you regret it, so use **hadn't said**."
+      "explain": "You said it and you regret it, so use **hadn't said**.",
+      "explain_id": "Kata-katanya sudah telanjur keluar, dan dia menyesal. Untuk menyesali yang sudah lewat, *wish* diikuti *had* dan V3: **hadn't said**."
     },
     {
       "type": "order",
@@ -697,7 +707,8 @@ registerUnit({
         "If we had known, we would have helped.",
         "We would have helped if we had known."
       ],
-      "explain": "Use if + had + V3, then would have + V3."
+      "explain": "Use if + had + V3, then would have + V3.",
+      "explain_id": "Artinya: Kalau tahu, kami pasti membantu. *Had known* masuk ke bagian if, dan *would have helped* ke bagian hasil. Jangan taruh *would* di bagian if."
     },
     {
       "type": "fix",
@@ -707,7 +718,8 @@ registerUnit({
         "If he'd studied, he would have passed the test yesterday.",
         "If he had studied, he'd have passed the test yesterday."
       ],
-      "explain": "*yesterday* puts the result in the past, so use **would have passed**."
+      "explain": "*yesterday* puts the result in the past, so use **would have passed**.",
+      "explain_id": "Ada *yesterday*, jadi lulusnya juga soal masa lalu. *Would pass* cuma untuk sekarang atau nanti. Di sini pakai **would have passed**."
     },
     {
       "type": "listen",
@@ -720,7 +732,8 @@ registerUnit({
         "Tomorrow."
       ],
       "answer": 1,
-      "explain": "The if-part is past, but *would be … now* gives a result now."
+      "explain": "The if-part is past, but *would be … now* gives a result now.",
+      "explain_id": "Dia bilang *I wouldn't be so tired now*, artinya \"aku tidak akan secapek ini sekarang\". Yang sudah lewat cuma jam tidurnya."
     },
     {
       "type": "mcq",
@@ -732,7 +745,8 @@ registerUnit({
         "could"
       ],
       "answer": 1,
-      "explain": "A past participle (V3), *asked*, comes after *'d*, so it means **had**."
+      "explain": "A past participle (V3), *asked*, comes after *'d*, so it means **had**.",
+      "explain_id": "Lihat kata setelahnya: *asked* adalah past participle (V3), jadi pasangannya **had**. Kalau *'d* itu *would*, kata setelahnya harus kata kerja dasar *ask*."
     }
   ],
   "summary": {

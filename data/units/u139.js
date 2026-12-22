@@ -410,11 +410,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We ran out of milk this morning."
+      "say": "We ran out of milk this morning.",
+      "explain_id": "Artinya: \"Tadi pagi kami kehabisan susu.\" *Ran out of* diucapkan menyambung, jadi *of* mudah terlewat."
     },
     {
       "task": "type",
-      "say": "Make a wish and blow out the candles."
+      "say": "Make a wish and blow out the candles.",
+      "explain_id": "Artinya: \"Ucapkan permintaan, lalu tiup lilinnya.\" *And* diucapkan pendek, sering cuma terdengar \"en\"."
     },
     {
       "task": "mcq",
@@ -426,7 +428,8 @@ registerUnit({
         "The restaurant closed."
       ],
       "answer": 1,
-      "explain": "*Turn out to be* means it became clear in the end."
+      "explain": "*Turn out to be* means it became clear in the end.",
+      "explain_id": "*Turned out to be really good* artinya ternyata bagus sekali. Kata \"ternyata\" berarti mereka baru tahu belakangan."
     },
     {
       "task": "mcq",
@@ -438,7 +441,8 @@ registerUnit({
         "Solves problems at work"
       ],
       "answer": 1,
-      "explain": "If you work out at the gym, you do exercise."
+      "explain": "If you work out at the gym, you do exercise.",
+      "explain_id": "Kamu dengar *at the gym*, jadi *work out* di sini artinya berolahraga. Di kalimat lain, artinya bisa menghitung atau memecahkan masalah."
     },
     {
       "task": "mcq",
@@ -450,7 +454,8 @@ registerUnit({
         "Tell somebody about it"
       ],
       "answer": 0,
-      "explain": "*Sort out* means solve."
+      "explain": "*Sort out* means solve.",
+      "explain_id": "*I'll sort it out* artinya \"biar aku yang bereskan\". Dia akan menyelesaikan masalahnya."
     }
   ],
   "practice": [
@@ -609,7 +614,8 @@ registerUnit({
         "run out"
       ],
       "answer": 0,
-      "explain": "Here **work out** means go well."
+      "explain": "Here **work out** means go well.",
+      "explain_id": "Bima keluar karena keadaannya tidak berjalan baik. Itu arti *didn't* **work out**. *Run out* artinya habis."
     },
     {
       "type": "mcq",
@@ -621,7 +627,8 @@ registerUnit({
         "We run out from time."
       ],
       "answer": 1,
-      "explain": "We say **run out of** + noun."
+      "explain": "We say **run out of** + noun.",
+      "explain_id": "Benda yang habis disebut setelah *of*. Jadi kehabisan waktu itu **run out of** time, lengkap dengan *out* dan *of*."
     },
     {
       "type": "mcq",
@@ -633,7 +640,8 @@ registerUnit({
         "pointed out"
       ],
       "answer": 0,
-      "explain": "**It turned out that** means *ternyata*."
+      "explain": "**It turned out that** means *ternyata*.",
+      "explain_id": "Dia kira tokonya buka, ternyata hari libur. \"Ternyata\" bahasa Inggrisnya *it* **turned out** *that*."
     },
     {
       "type": "gap",
@@ -641,7 +649,8 @@ registerUnit({
       "answer": [
         "out"
       ],
-      "explain": "This is exercise, so use **work out**."
+      "explain": "This is exercise, so use **work out**.",
+      "explain_id": "*At the gym* menunjukkan dia berolahraga, jadi *work* **out**. Tanpa *out*, artinya dia bekerja di sana."
     },
     {
       "type": "gap",
@@ -650,7 +659,8 @@ registerUnit({
         "out",
         "off"
       ],
-      "explain": "You **turn out** or **turn off** a light."
+      "explain": "You **turn out** or **turn off** a light.",
+      "explain_id": "Dia mau tidur, jadi lampunya dimatikan. Untuk lampu, kamu bisa pakai *turn* **out** atau *turn off*."
     },
     {
       "type": "gap",
@@ -660,7 +670,8 @@ registerUnit({
         "work",
         "figure"
       ],
-      "explain": "Find out, work out and figure out all mean discover or understand."
+      "explain": "Find out, work out and figure out all mean discover or understand.",
+      "explain_id": "Polisi mencari tahu siapa pengirimnya, jadi **find** out. *Work out* dan *figure out* juga bisa di sini."
     },
     {
       "type": "gap",
@@ -668,7 +679,8 @@ registerUnit({
       "answer": [
         "out"
       ],
-      "explain": "You **carry out** a survey."
+      "explain": "You **carry out** a survey.",
+      "explain_id": "Survei itu kegiatan yang dijalankan peneliti. Menjalankan survei atau penelitian itu *carry* **out**."
     },
     {
       "type": "order",
@@ -686,7 +698,8 @@ registerUnit({
         "You can work out the answer.",
         "You can work the answer out."
       ],
-      "explain": "Here **work out** means calculate or solve."
+      "explain": "Here **work out** means calculate or solve.",
+      "explain_id": "*The answer* menunjukkan arti **work out** di sini, yaitu menghitung atau memecahkan. *Work the answer out* juga benar."
     },
     {
       "type": "fix",
@@ -694,13 +707,15 @@ registerUnit({
       "answer": [
         "My phone battery is running out."
       ],
-      "explain": "No noun comes after it, so use **run out** with no *of*."
+      "explain": "No noun comes after it, so use **run out** with no *of*.",
+      "explain_id": "Setelah *running out* tidak ada benda apa pun, jadi *of* dibuang. *Of* baru muncul kalau bendanya disebut: *run out of milk*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The fire went out during the night.",
-      "explain": "**Go out** means stop burning."
+      "explain": "**Go out** means stop burning.",
+      "explain_id": "Artinya: \"Apinya padam waktu malam.\" *Went out* diucapkan menyambung, dan untuk api artinya padam, bukan keluar."
     }
   ],
   "summary": {

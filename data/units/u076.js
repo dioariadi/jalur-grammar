@@ -390,11 +390,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Can you play the guitar?"
+      "say": "Can you play the guitar?",
+      "explain_id": "Artinya: \"Kamu bisa main gitar?\" *Can you* diucapkan cepat. Jangan lupa *the* sebelum alat musik, karena bunyinya pendek."
     },
     {
       "task": "type",
-      "say": "The rich should pay more tax."
+      "say": "The rich should pay more tax.",
+      "explain_id": "Artinya: \"Orang kaya seharusnya bayar pajak lebih banyak.\" *The rich* sudah berarti \"orang-orang kaya\", tanpa kata *people*."
     },
     {
       "task": "mcq",
@@ -406,7 +408,8 @@ registerUnit({
         "A tiger the speaker saw"
       ],
       "answer": 1,
-      "explain": "*The tiger* here means the type of animal."
+      "explain": "*The tiger* here means the type of animal.",
+      "explain_id": "*The tiger* di sini artinya harimau sebagai jenis hewan. *In danger in Sumatra* bicara soal nasib semua harimau di sana, bukan seekor saja."
     },
     {
       "task": "mcq",
@@ -418,7 +421,8 @@ registerUnit({
         "Young people"
       ],
       "answer": 1,
-      "explain": "*The elderly* means old people as a group."
+      "explain": "*The elderly* means old people as a group.",
+      "explain_id": "*The elderly* artinya para lansia, sebagai kelompok. Walaupun tanpa -s, maksudnya banyak orang."
     },
     {
       "task": "mcq",
@@ -430,7 +434,8 @@ registerUnit({
         "Spain"
       ],
       "answer": 1,
-      "explain": "*Swiss* means from Switzerland."
+      "explain": "*Swiss* means from Switzerland.",
+      "explain_id": "*A Swiss couple* artinya pasangan dari Swiss. Nama negaranya *Switzerland*. Jangan tertukar dengan *Sweden*, yaitu Swedia."
     }
   ],
   "practice": [
@@ -584,19 +589,21 @@ registerUnit({
         "Some"
       ],
       "answer": 1,
-      "explain": "This is the smartphone as an invention, so use **The**."
+      "explain": "This is the smartphone as an invention, so use **The**.",
+      "explain_id": "Yang mengubah hidup kita bukan satu HP, tapi smartphone sebagai penemuan. Untuk arti itu, pakai **The** + kata benda tunggal."
     },
     {
       "type": "mcq",
-      "q": "Rina is learning to play ___ drums.",
+      "q": "Rina is learning to play ___ guitar.",
       "options": [
         "the",
-        "a",
-        "—",
-        "some"
+        "an",
+        "these",
+        "much"
       ],
       "answer": 0,
-      "explain": "Drums are an instrument she plays, so use **the**."
+      "explain": "The guitar is an instrument she plays, so use **the**.",
+      "explain_id": "Setelah *play*, nama alat musik biasanya pakai **the**: *play the guitar*, *play the drums*. Bahasa Indonesianya cukup \"main gitar\"."
     },
     {
       "type": "mcq",
@@ -608,7 +615,8 @@ registerUnit({
         "Blind often use guide dogs."
       ],
       "answer": 1,
-      "explain": "**The blind** means blind people. It is plural and has no -s."
+      "explain": "**The blind** means blind people. It is plural and has no -s.",
+      "explain_id": "**The blind** artinya orang-orang tunanetra. Bentuknya tetap tanpa -s, dan tidak bisa dipakai untuk satu orang seperti *a blind*."
     },
     {
       "type": "mcq",
@@ -620,7 +628,8 @@ registerUnit({
         "A Japanese"
       ],
       "answer": 2,
-      "explain": "*Japanese* ends in -ese and means the nation here, so use **The Japanese**."
+      "explain": "*Japanese* ends in -ese and means the nation here, so use **The Japanese**.",
+      "explain_id": "Untuk menyebut orang Jepang sebagai bangsa, pakai **The Japanese**. Kata berakhiran -ese tidak pernah ditambah -s."
     },
     {
       "type": "gap",
@@ -628,7 +637,8 @@ registerUnit({
       "answer": [
         "the young"
       ],
-      "explain": "**The young** means young people."
+      "explain": "**The young** means young people.",
+      "explain_id": "Yang dilindungi itu anak-anak muda sebagai kelompok. *The* + kata sifat bisa berarti kelompok orang, jadi **the young**."
     },
     {
       "type": "gap",
@@ -636,7 +646,8 @@ registerUnit({
       "answer": [
         "The French"
       ],
-      "explain": "*French* ends in -ch, so use **The French**."
+      "explain": "*French* ends in -ch, so use **The French**.",
+      "explain_id": "Balon udara itu ciptaan orang Prancis. Untuk bangsa yang namanya berakhiran -ch, pakai *the* tanpa -s: **The French**."
     },
     {
       "type": "order",
@@ -653,7 +664,8 @@ registerUnit({
         "The yen is the currency of Japan.",
         "The currency of Japan is the yen."
       ],
-      "explain": "**The yen** means this type of money."
+      "explain": "**The yen** means this type of money.",
+      "explain_id": "Nama mata uang pakai *the*, jadi **the yen**. *Currency* juga pakai *the*, karena *of Japan* menjelaskan mata uang yang mana."
     },
     {
       "type": "fix",
@@ -663,7 +675,8 @@ registerUnit({
         "An unemployed man came to the office.",
         "An unemployed woman came to the office."
       ],
-      "explain": "This is one person, so say **an unemployed person**, man or woman."
+      "explain": "This is one person, so say **an unemployed person**, man or woman.",
+      "explain_id": "*Unemployed* itu kata sifat, jadi tidak bisa berdiri sendiri untuk satu orang. Tambahkan **person** (atau *man*, *woman*) di belakangnya."
     },
     {
       "type": "fix",
@@ -671,7 +684,8 @@ registerUnit({
       "answer": [
         "Thais and the British drink a lot of tea."
       ],
-      "explain": "*The British* is plural, so the verb is **drink**."
+      "explain": "*The British* is plural, so the verb is **drink**.",
+      "explain_id": "Subjeknya orang Thailand dan orang Inggris, jadi jamak. Kata kerjanya tanpa -s: **drink**, bukan *drinks*."
     },
     {
       "type": "listen",
@@ -684,7 +698,8 @@ registerUnit({
         "A camel the speaker owns"
       ],
       "answer": 1,
-      "explain": "This is a fact about the type of animal, so *the camel* means camels in general."
+      "explain": "This is a fact about the type of animal, so *the camel* means camels in general.",
+      "explain_id": "*Can live for days without water* itu fakta tentang unta pada umumnya. Jadi *the camel* di sini jenis hewannya, bukan seekor unta tertentu."
     }
   ],
   "summary": {

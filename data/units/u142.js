@@ -393,11 +393,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Could you turn the music down?"
+      "say": "Could you turn the music down?",
+      "explain_id": "Artinya: \"Bisa tolong kecilkan musiknya?\" *Could you* sering terdengar seperti \"kuju\"."
     },
     {
       "task": "type",
-      "say": "Please write down your name."
+      "say": "Please write down your name.",
+      "explain_id": "Artinya: \"Tolong tulis namamu.\" Huruf w di *write* tidak dibunyikan, jadi bunyinya sama dengan *right*."
     },
     {
       "task": "mcq",
@@ -409,7 +411,8 @@ registerUnit({
         "Lost the job"
       ],
       "answer": 1,
-      "explain": "If you turn down an offer, you refuse it."
+      "explain": "If you turn down an offer, you refuse it.",
+      "explain_id": "*I turned it down* artinya dia menolak tawaran itu. *But* juga menunjukkan pekerjaannya tidak diambil."
     },
     {
       "task": "mcq",
@@ -421,7 +424,8 @@ registerUnit({
         "It moved upstairs."
       ],
       "answer": 1,
-      "explain": "*Close down* means stop doing business."
+      "explain": "*Close down* means stop doing business.",
+      "explain_id": "*Closed down* artinya tutup untuk seterusnya. Kalau cuma tutup malam itu, cukup *closed*."
     },
     {
       "task": "mcq",
@@ -433,7 +437,8 @@ registerUnit({
         "Stopping all drinks"
       ],
       "answer": 0,
-      "explain": "*Cut down on* means have less."
+      "explain": "*Cut down on* means have less.",
+      "explain_id": "*Cut down on sweet drinks* artinya mengurangi minuman manis. Dia masih minum, cuma lebih sedikit."
     }
   ],
   "practice": [
@@ -556,7 +561,7 @@ registerUnit({
         "I took the pictures down.",
         "I took down the pictures."
       ],
-      "explain": "You remove it from the wall, so use **take down**.",
+      "explain": "You remove them from the wall, so use **take down**.",
       "explain_id": "Menurunkan dari dinding itu **take down**."
     },
     {
@@ -565,7 +570,7 @@ registerUnit({
       "answer": [
         "Please calm down. There's no problem."
       ],
-      "explain": "He must become calmer, so use **calm down**.",
+      "explain": "You want somebody to be calmer, so use **calm down**.",
       "explain_id": "Menjadi tenang itu **calm down**."
     },
     {
@@ -590,7 +595,8 @@ registerUnit({
         "turned down"
       ],
       "answer": 0,
-      "explain": "It stopped doing business, so use **closed down**."
+      "explain": "It stopped doing business, so use **closed down**.",
+      "explain_id": "Kafenya sudah tidak ada sejak tahun lalu. Usaha yang tutup selamanya itu **closed down**. *Broke down* dipakai untuk mesin yang rusak."
     },
     {
       "type": "mcq",
@@ -602,7 +608,8 @@ registerUnit({
         "The heater is too hot. Down turn it."
       ],
       "answer": 1,
-      "explain": "You want less heat, and the pronoun goes in the middle: **turn it down**."
+      "explain": "You want less heat, and the pronoun goes in the middle: **turn it down**.",
+      "explain_id": "Pemanasnya terlalu panas, jadi perlu dikecilkan, bukan *up*. Kata ganti seperti *it* harus di tengah: **turn it down**."
     },
     {
       "type": "mcq",
@@ -614,7 +621,8 @@ registerUnit({
         "put down"
       ],
       "answer": 0,
-      "explain": "A car hit him and he fell, so use **be knocked down**."
+      "explain": "A bus hit the cyclist, and the cyclist fell. So use **be knocked down**.",
+      "explain_id": "Dia masuk rumah sakit karena ditabrak bus. Ditabrak sampai jatuh itu **knocked down**. *Cut down* dipakai untuk pohon yang ditebang."
     },
     {
       "type": "gap",
@@ -622,7 +630,8 @@ registerUnit({
       "answer": [
         "down"
       ],
-      "explain": "Fire destroyed it, so use **burn down**."
+      "explain": "Fire destroyed it, so use **burn down**.",
+      "explain_id": "Rumahnya habis terbakar sebelum pemadam datang. *Down* menunjukkan bangunannya sampai habis, jadi *burnt* **down**."
     },
     {
       "type": "gap",
@@ -630,7 +639,8 @@ registerUnit({
       "answer": [
         "down"
       ],
-      "explain": "It was refused, so use **turned down**."
+      "explain": "It was refused, so use **turned down**.",
+      "explain_id": "*But* menunjukkan hasilnya mengecewakan: semua universitas menolak dia. Ditolak itu *be turned* **down**."
     },
     {
       "type": "gap",
@@ -638,7 +648,8 @@ registerUnit({
       "answer": [
         "up"
       ],
-      "explain": "We say **stand up**."
+      "explain": "We say **stand up**.",
+      "explain_id": "Presiden masuk, jadi semua orang berdiri untuk menghormati. Gerakannya ke atas, makanya *stand* **up**."
     },
     {
       "type": "gap",
@@ -646,7 +657,8 @@ registerUnit({
       "answer": [
         "down"
       ],
-      "explain": "You make somebody calmer, so use **calm somebody down**."
+      "explain": "You make somebody calmer, so use **calm somebody down**.",
+      "explain_id": "Saudaramu sedang kalut dan perlu ditenangkan. Menenangkan seseorang itu *calm somebody* **down**."
     },
     {
       "type": "order",
@@ -662,7 +674,8 @@ registerUnit({
       "answer": [
         "I don't want to let you down."
       ],
-      "explain": "In **let somebody down**, the pronoun goes in the middle."
+      "explain": "In **let somebody down**, the pronoun goes in the middle.",
+      "explain_id": "*Let down* artinya mengecewakan. *You* itu kata ganti, jadi harus di tengah: **let you down**."
     },
     {
       "type": "fix",
@@ -670,13 +683,15 @@ registerUnit({
       "answer": [
         "We need a ladder to put it up."
       ],
-      "explain": "The pronoun goes in the middle: **put it up**."
+      "explain": "The pronoun goes in the middle: **put it up**.",
+      "explain_id": "Kata ganti *it* harus di tengah: **put it up**. Artinya memasang sesuatu di tempat tinggi, makanya butuh tangga."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Our car broke down on the toll road.",
-      "explain": "**Break down** means stop working."
+      "explain": "**Break down** means stop working.",
+      "explain_id": "Artinya: \"Mobil kami mogok di jalan tol.\" *Broke* itu bentuk lampau *break*, dan bunyi k di akhirnya tipis."
     }
   ],
   "summary": {

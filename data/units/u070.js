@@ -480,11 +480,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I need some advice about my job."
+      "say": "I need some advice about my job.",
+      "explain_id": "Artinya: \"Aku butuh saran soal pekerjaanku.\" Dengarkan *some advice*: *advice* tidak pernah pakai -s, walaupun sarannya banyak."
     },
     {
       "task": "type",
-      "say": "The news was really good."
+      "say": "The news was really good.",
+      "explain_id": "Artinya: \"Beritanya bagus sekali.\" *News* berakhiran -s tapi dianggap tunggal, makanya yang terdengar *was*."
     },
     {
       "task": "mcq",
@@ -496,7 +498,8 @@ registerUnit({
         "There is no coffee."
       ],
       "answer": 0,
-      "explain": "*a hair* means one single hair."
+      "explain": "*a hair* means one single hair.",
+      "explain_id": "*A hair* artinya sehelai rambut. Kalau maksudnya rambut di kepala, bilang *hair* saja tanpa *a*."
     },
     {
       "task": "mcq",
@@ -508,7 +511,8 @@ registerUnit({
         "a hotel"
       ],
       "answer": 1,
-      "explain": "Here *room* is uncountable, so it means space."
+      "explain": "Here *room* is uncountable, so it means space.",
+      "explain_id": "*There isn't room* artinya tidak ada tempat untuk kopermu. *Room* tanpa *a* berarti ruang kosong, sedangkan *a room* berarti kamar."
     },
     {
       "task": "mcq",
@@ -519,7 +523,8 @@ registerUnit({
         "We had a very nice weather in Lombok.",
         "We had very nice weathers in Lombok."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *very nice weather*, tanpa *a* di depan dan tanpa -s di belakang. *Weather* tidak bisa dihitung dalam bahasa Inggris."
     }
   ],
   "practice": [
@@ -686,7 +691,8 @@ registerUnit({
         "They gave us a useful informations."
       ],
       "answer": 2,
-      "explain": "*Information* is uncountable, so say **some useful information**."
+      "explain": "*Information* is uncountable, so say **some useful information**.",
+      "explain_id": "*Information* itu uncountable (tidak bisa dihitung), jadi tidak ada *an* dan tidak ada -s. Pakai **some useful information**."
     },
     {
       "type": "mcq",
@@ -698,7 +704,8 @@ registerUnit({
         "coffees of"
       ],
       "answer": 1,
-      "explain": "You are ordering, so *two coffees* means two cups of coffee."
+      "explain": "You are ordering, so *two coffees* means two cups of coffee.",
+      "explain_id": "Saat memesan di kafe, *two coffees* artinya dua cangkir kopi. Pesanannya dua, jadi **coffees** pakai -s."
     },
     {
       "type": "mcq",
@@ -710,7 +717,8 @@ registerUnit({
         "beautifuls"
       ],
       "answer": 1,
-      "explain": "*Scenery* is uncountable, so there is no *a*: **What beautiful scenery!**"
+      "explain": "*Scenery* is uncountable, so there is no *a*: **What beautiful scenery!**",
+      "explain_id": "*Scenery* (pemandangan) tidak bisa dihitung, jadi tidak ada *a* setelah *What*. Langsung **beautiful**, dan kata sifat tidak pernah pakai -s."
     },
     {
       "type": "gap",
@@ -718,7 +726,8 @@ registerUnit({
       "answer": [
         "a"
       ],
-      "explain": "*It sounded like a door closing* shows one single sound. Use **a** noise."
+      "explain": "*It sounded like a door closing* shows one single sound. Use **a** noise.",
+      "explain_id": "Bunyinya cuma satu, seperti pintu yang ditutup, jadi pakai **a**. *Much noise* berarti kebisingan secara umum."
     },
     {
       "type": "gap",
@@ -726,7 +735,8 @@ registerUnit({
       "answer": [
         "room"
       ],
-      "explain": "Here *room* means space, so it is uncountable, with no *a*."
+      "explain": "Here *room* means space, so it is uncountable, with no *a*.",
+      "explain_id": "Kamu bertanya apakah masih ada tempat di mobil. Untuk arti \"tempat\", pakai **room** tanpa *a*. *A room* artinya kamar."
     },
     {
       "type": "gap",
@@ -734,7 +744,8 @@ registerUnit({
       "answer": [
         "damage"
       ],
-      "explain": "Here *damage* is uncountable, so there is no -s."
+      "explain": "Here *damage* is uncountable, so there is no -s.",
+      "explain_id": "*Damage* (kerusakan) tidak bisa dihitung, jadi tetap tanpa -s walaupun ada *a lot of*."
     },
     {
       "type": "fix",
@@ -744,7 +755,8 @@ registerUnit({
         "My parents bought me new furniture.",
         "My parents bought me a new piece of furniture."
       ],
-      "explain": "*Furniture* is uncountable. Say **some new furniture** or *a new piece of furniture*."
+      "explain": "*Furniture* is uncountable. Say **some new furniture** or *a new piece of furniture*.",
+      "explain_id": "*Furniture* tidak bisa dihitung, jadi *a* tidak cocok. Pakai **some new furniture**. Untuk satu barang, bilang *a new piece of furniture*."
     },
     {
       "type": "fix",
@@ -752,7 +764,8 @@ registerUnit({
       "answer": [
         "The news was shocking."
       ],
-      "explain": "*News* is singular, so use **was**."
+      "explain": "*News* is singular, so use **was**.",
+      "explain_id": "*News* kelihatannya jamak karena ada -s, padahal dianggap tunggal. Pasangannya **was**, bukan *were*."
     },
     {
       "type": "order",
@@ -767,7 +780,8 @@ registerUnit({
       "answer": [
         "That's a good piece of advice."
       ],
-      "explain": "The order is *a* + adjective + **piece of** *advice*."
+      "explain": "The order is *a* + adjective + **piece of** *advice*.",
+      "explain_id": "*Advice* tidak bisa dihitung, jadi satu saran disebut *a* **piece of** *advice*. Kata sifat *good* masuk sebelum *piece*."
     },
     {
       "type": "listen",
@@ -780,7 +794,8 @@ registerUnit({
         "a document"
       ],
       "answer": 1,
-      "explain": "Here uncountable *paper* means the material."
+      "explain": "Here uncountable *paper* means the material.",
+      "explain_id": "*Paper for the printer* artinya kertas untuk printer. *Paper* tanpa *a* berarti bahannya, sedangkan *a paper* bisa berarti koran."
     }
   ],
   "summary": {

@@ -341,11 +341,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "These are my keys."
+      "say": "These are my keys.",
+      "explain_id": "Artinya: \"Ini kunci-kunciku.\" *These* bunyinya panjang, seperti \"diiz\". Kalau pendek, seperti \"dis\", itu *this* untuk satu benda."
     },
     {
       "task": "type",
-      "say": "How much is that bag?"
+      "say": "How much is that bag?",
+      "explain_id": "Artinya: \"Tas itu berapa harganya?\" *How much is* diucapkan menyambung, jadi *is* gampang terlewat."
     },
     {
       "task": "mcq",
@@ -356,7 +358,8 @@ registerUnit({
         "Look at those birds!",
         "Look at these birds!"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Ada dua petunjuk: *those* (itu, jauh dan banyak) dan -s di *birds*. *These* juga untuk banyak, tapi yang dekat."
     },
     {
       "task": "mcq",
@@ -368,7 +371,8 @@ registerUnit({
         "saying goodbye"
       ],
       "answer": 0,
-      "explain": "You use *This is …* to introduce someone."
+      "explain": "You use *This is …* to introduce someone.",
+      "explain_id": "*This is my sister, Maya* artinya \"Ini kakakku/adikku, Maya\". Bahasa Inggris memakai *This is* untuk mengenalkan orang."
     },
     {
       "task": "mcq",
@@ -379,7 +383,8 @@ registerUnit({
         "far"
       ],
       "answer": 0,
-      "explain": "*these* means more than one thing, near you."
+      "explain": "*these* means more than one thing, near you.",
+      "explain_id": "Pertanyaannya *Are these your glasses?* Kata *these* dipakai untuk benda jamak yang dekat dengan pembicara."
     }
   ],
   "practice": [
@@ -534,7 +539,8 @@ registerUnit({
         "Those"
       ],
       "answer": 1,
-      "explain": "It is one thing and far, so use **That**."
+      "explain": "It is one thing and far, so use **That**.",
+      "explain_id": "Gunungnya satu dan jauh, sampai harus ditunjuk. Jadi \"itu\" di sini **That**. *Those* juga jauh, tapi untuk yang banyak."
     },
     {
       "type": "mcq",
@@ -546,19 +552,21 @@ registerUnit({
         "Those"
       ],
       "answer": 2,
-      "explain": "They are many and near, so use **These**."
+      "explain": "They are many and near, so use **These**.",
+      "explain_id": "Tiketnya dua dan ada di tanganmu. Untuk benda jamak yang dekat, pakai **These**. *This* hanya untuk satu benda."
     },
     {
       "type": "mcq",
-      "q": "My friend says, 'I'm getting married!' You say:",
+      "q": "My friend calls and says, 'I passed the exam!' I say: '___ great news!'",
       "options": [
-        "This is great!",
-        "That's great!",
-        "Those are great!",
-        "These great!"
+        "These are",
+        "That's",
+        "Those are",
+        "This are"
       ],
       "answer": 1,
-      "explain": "You reply to news, so say **That's great!**"
+      "explain": "You reply to news from another person, so say **That's**. *News* is singular in English.",
+      "explain_id": "Kamu menanggapi kabar dari orang lain, jadi pakai **That's**. *News* berakhiran -s, tapi dihitung satu, jadi bukan *these* atau *those*."
     },
     {
       "type": "gap",
@@ -566,7 +574,8 @@ registerUnit({
       "answer": [
         "those"
       ],
-      "explain": "They are many and far, so use **those**."
+      "explain": "They are many and far, so use **those**.",
+      "explain_id": "*People* artinya banyak orang, dan mereka jauh. Jadi pakai **those**. *That* hanya untuk satu orang atau benda."
     },
     {
       "type": "gap",
@@ -574,7 +583,8 @@ registerUnit({
       "answer": [
         "this"
       ],
-      "explain": "It is one thing and near, so use **this**."
+      "explain": "It is one thing and near, so use **this**.",
+      "explain_id": "Kaosnya satu dan sedang kamu pegang. \"Kaos ini\" jadi **this** T-shirt, dengan *this* di depan bendanya."
     },
     {
       "type": "gap",
@@ -585,7 +595,8 @@ registerUnit({
         "Those glasses aren't",
         "Those glasses are not"
       ],
-      "explain": "*Those* takes **aren't**."
+      "explain": "*Those* takes **aren't**.",
+      "explain_id": "*Those glasses* dihitung jamak, jadi pasangannya *are*. Bentuk negatifnya **aren't**."
     },
     {
       "type": "order",
@@ -599,7 +610,8 @@ registerUnit({
         "Are these your keys?",
         "These are your keys."
       ],
-      "explain": "The question starts with **Are these**, then your keys."
+      "explain": "The question starts with **Are these**, then your keys.",
+      "explain_id": "Ini pertanyaan, jadi **Are** pindah ke depan *these*. Sesudah itu baru *your keys*."
     },
     {
       "type": "fix",
@@ -608,7 +620,8 @@ registerUnit({
         "This is my cousin, Bayu.",
         "This is my cousin Bayu."
       ],
-      "explain": "You introduce one person, so use **This is**."
+      "explain": "You introduce one person, so use **This is**.",
+      "explain_id": "\"Ini\" dalam bahasa Indonesia sama untuk satu atau banyak. Di sini yang dikenalkan cuma Bayu, jadi pakai **This is**."
     },
     {
       "type": "fix",
@@ -617,13 +630,15 @@ registerUnit({
         "Look at those birds!",
         "Look at that bird!"
       ],
-      "explain": "The birds are many and far, so use **those** birds."
+      "explain": "The birds are many and far, so use **those** birds.",
+      "explain_id": "Akhiran -s di *birds* menunjukkan burungnya banyak. Karena itu *that* harus jadi **those**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Those are my neighbours.",
-      "explain": "*Those are* means many people, far away."
+      "explain": "*Those are* means many people, far away.",
+      "explain_id": "Artinya: \"Itu tetangga-tetanggaku.\" *Those* bunyinya \"douz\", beda dengan *these* yang bunyinya \"diiz\". Jangan lupa -s di *neighbours*."
     }
   ],
   "summary": {

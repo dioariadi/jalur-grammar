@@ -456,11 +456,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "She doesn't eat breakfast."
+      "say": "She doesn't eat breakfast.",
+      "explain_id": "Artinya: \"Dia tidak sarapan.\" Bunyi -s ada di *doesn't*, jadi *eat* tetap tanpa -s."
     },
     {
       "task": "type",
-      "say": "How often do you go swimming?"
+      "say": "How often do you go swimming?",
+      "explain_id": "Artinya: \"Seberapa sering kamu berenang?\" *Do you* diucapkan cepat dan menyambung. Dengarkan juga -ing di *swimming*."
     },
     {
       "task": "mcq",
@@ -471,7 +473,8 @@ registerUnit({
         "My brother walks to the airport.",
         "My brother is working at the airport."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *works at*, artinya bekerja di. *Walks to* artinya berjalan ke. Tidak ada *is* atau -ing juga di audio."
     },
     {
       "task": "mcq",
@@ -483,7 +486,8 @@ registerUnit({
         "He is teaching now."
       ],
       "answer": 1,
-      "explain": "*he doesn't teach on Fridays* means that Friday is not a teaching day for him."
+      "explain": "*he doesn't teach on Fridays* means that Friday is not a teaching day for him.",
+      "explain_id": "*He doesn't teach on Fridays* artinya dia tidak mengajar tiap Jumat. *He's a teacher* cuma menyebut pekerjaannya, bukan kegiatannya sekarang."
     },
     {
       "task": "mcq",
@@ -494,7 +498,8 @@ registerUnit({
         "At seven",
         "At eleven"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Jamnya ada di akhir: *at seven*, artinya jam tujuh. *Seven* dan *eleven* mirip akhirannya, jadi perhatikan bunyi awalnya."
     }
   ],
   "practice": [
@@ -664,7 +669,8 @@ registerUnit({
         "opening"
       ],
       "answer": 1,
-      "explain": "This is a regular timetable, and *the shop* is it, so use **opens**."
+      "explain": "This is a regular timetable, and *the shop* is it, so use **opens**.",
+      "explain_id": "*Every morning* menunjukkan jadwal rutin, jadi tidak pakai -ing. *The shop* sama seperti *it*, jadi kata kerjanya pakai -s: **opens**."
     },
     {
       "type": "mcq",
@@ -676,7 +682,8 @@ registerUnit({
         "Is"
       ],
       "answer": 2,
-      "explain": "*They* goes with the base verb *live*, so use **Do**."
+      "explain": "*They* goes with the base verb *live*, so use **Do**.",
+      "explain_id": "Kata kerjanya *live*, dan pelakunya *they*. Jadi pertanyaannya dibuka dengan **Do**. *Are* tidak bisa dipasangkan dengan *live*."
     },
     {
       "type": "gap",
@@ -686,7 +693,8 @@ registerUnit({
         "Mr Hasan fixes",
         "He fixes"
       ],
-      "explain": "The verb ends in -x, so add **-es**: fixes."
+      "explain": "The verb ends in -x, so add **-es**: fixes.",
+      "explain_id": "*For a living* berarti ini pekerjaannya sehari-hari. Mr Hasan itu *he*, dan *fix* berakhiran -x, jadi tambahannya -es: **fixes**."
     },
     {
       "type": "gap",
@@ -699,7 +707,8 @@ registerUnit({
         "It doesn't eat",
         "It does not eat"
       ],
-      "explain": "After it, use **doesn't** and the base verb."
+      "explain": "After it, use **doesn't** and the base verb.",
+      "explain_id": "*My cat* cuma satu, sama seperti *it*. \"Tidak makan\" jadi **doesn't eat**. Kata kerjanya tanpa -s, karena -s sudah ada di *doesn't*."
     },
     {
       "type": "gap",
@@ -707,7 +716,8 @@ registerUnit({
       "answer": [
         "do"
       ],
-      "explain": "After *you*, use **do**."
+      "explain": "After *you*, use **do**.",
+      "explain_id": "*How often* menanyakan kebiasaan. Pelakunya *you*, jadi pakai **do**. *Does* hanya untuk *he*, *she* dan *it*."
     },
     {
       "type": "gap",
@@ -720,7 +730,8 @@ registerUnit({
         "Mira has got",
         "She has got"
       ],
-      "explain": "After she, use **has**, not haves."
+      "explain": "After she, use **has**, not haves.",
+      "explain_id": "Mira itu *she*. Kata kerja *have* punya bentuk khusus untuk *she*, yaitu **has**. Bentuk *haves* tidak ada."
     },
     {
       "type": "order",
@@ -734,7 +745,8 @@ registerUnit({
       "answer": [
         "What does this word mean?"
       ],
-      "explain": "The order is What, **does**, subject, then the base verb."
+      "explain": "The order is What, **does**, subject, then the base verb.",
+      "explain_id": "Kata tanya dulu, lalu **does**, baru *this word*. Sesudah *does*, *mean* kembali ke bentuk dasar, tanpa -s."
     },
     {
       "type": "fix",
@@ -743,7 +755,8 @@ registerUnit({
         "My friends don't like karaoke.",
         "My friends do not like karaoke."
       ],
-      "explain": "*My friends* is they, so use **don't**."
+      "explain": "*My friends* is they, so use **don't**.",
+      "explain_id": "*My friends* itu jamak, sama seperti *they*. Jadi \"tidak suka\" pakai **don't like**. *Doesn't* hanya untuk satu orang atau benda."
     },
     {
       "type": "listen",
@@ -756,13 +769,15 @@ registerUnit({
         "Says sorry"
       ],
       "answer": 0,
-      "explain": "*I suggest* gives advice."
+      "explain": "*I suggest* gives advice.",
+      "explain_id": "*I suggest you leave early* artinya \"Saranku, berangkat lebih awal\". Kata *suggest* berarti menyarankan, jadi dia sedang memberi saran."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He never takes the bus.",
-      "explain": "*never* comes before takes, and he needs the -s."
+      "explain": "*never* comes before takes, and he needs the -s.",
+      "explain_id": "Artinya: \"Dia tidak pernah naik bus.\" Dengarkan -s di *takes*. Arti \"tidak\" sudah ada di *never*, jadi tidak perlu *doesn't*."
     }
   ],
   "summary": {

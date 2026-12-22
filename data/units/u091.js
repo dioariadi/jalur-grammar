@@ -418,11 +418,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "There's a bus every ten minutes."
+      "say": "There's a bus every ten minutes.",
+      "explain_id": "Artinya: \"Busnya ada tiap sepuluh menit.\" Biasanya *every* diikuti kata tunggal, tapi dengan angka seperti *ten*, *minutes* tetap pakai -s."
     },
     {
       "task": "type",
-      "say": "Each of the rooms has a fan."
+      "say": "Each of the rooms has a fan.",
+      "explain_id": "Artinya: \"Tiap kamar ada kipas anginnya.\" Subjeknya *each*, jadi kata kerjanya *has*, walaupun *rooms* jamak."
     },
     {
       "task": "mcq",
@@ -434,7 +436,8 @@ registerUnit({
         "Twenty thousand for all of them"
       ],
       "answer": 0,
-      "explain": "A price + *each* means for one."
+      "explain": "A price + *each* means for one.",
+      "explain_id": "*Twenty thousand rupiah each* artinya dua puluh ribu per gelang. *Each* setelah harga berarti \"satunya\"."
     },
     {
       "task": "mcq",
@@ -445,7 +448,8 @@ registerUnit({
         "I've read every one of her books.",
         "I've read everyone of her books."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *every one of her books*, dengan *one* yang jelas. Sebelum *of*, *every* butuh *one*, dan ditulis dua kata."
     },
     {
       "task": "mcq",
@@ -457,7 +461,8 @@ registerUnit({
         "Every single computer"
       ],
       "answer": 1,
-      "explain": "*Everyone* means all the people."
+      "explain": "*Everyone* means all the people.",
+      "explain_id": "*Everyone in the office* artinya semua orang di kantor. *One* di dalam kata itu bukan berarti cuma satu orang."
     }
   ],
   "practice": [
@@ -609,7 +614,8 @@ registerUnit({
         "all"
       ],
       "answer": 1,
-      "explain": "This says how often, so use **every**."
+      "explain": "This says how often, so use **every**.",
+      "explain_id": "Ini kebiasaan, \"setiap pagi\", jadi pakai **every**. *All morning* artinya sepanjang pagi, padahal menyiram tanaman tidak selama itu."
     },
     {
       "type": "mcq",
@@ -621,7 +627,8 @@ registerUnit({
         "all"
       ],
       "answer": 1,
-      "explain": "There are two bags, so use **each**."
+      "explain": "There are two bags, so use **each**.",
+      "explain_id": "Tasnya cuma dua. *Every* dipakai untuk tiga atau lebih, jadi untuk dua benda pakai **each**."
     },
     {
       "type": "mcq",
@@ -633,7 +640,8 @@ registerUnit({
         "Every one windows was open."
       ],
       "answer": 1,
-      "explain": "Use **every** + a singular noun."
+      "explain": "Use **every** + a singular noun.",
+      "explain_id": "Setelah *every*, kata bendanya langsung menyusul dan bentuknya tunggal: **Every window**. Kata kerjanya juga tunggal, *was*."
     },
     {
       "type": "mcq",
@@ -645,7 +653,8 @@ registerUnit({
         "every of"
       ],
       "answer": 1,
-      "explain": "This is a large group, all 38, so use **every** province."
+      "explain": "This is a large group, all 38, so use **every** province.",
+      "explain_id": "Semua 38 provinsi sudah dikunjungi. Untuk kelompok besar yang lengkap, pakai **every** + kata benda tunggal, tanpa *of*."
     },
     {
       "type": "gap",
@@ -653,7 +662,8 @@ registerUnit({
       "answer": [
         "each"
       ],
-      "explain": "After a price, use **each** to mean for one."
+      "explain": "After a price, use **each** to mean for one.",
+      "explain_id": "Harganya 120.000 rupiah per lampu. \"Satunya\" atau \"per buah\" setelah harga jadi **each**."
     },
     {
       "type": "gap",
@@ -661,7 +671,8 @@ registerUnit({
       "answer": [
         "one"
       ],
-      "explain": "*Of them* comes next, so use *every* **one** *of them*."
+      "explain": "*Of them* comes next, so use *every* **one** *of them*.",
+      "explain_id": "*Every* tidak bisa langsung bertemu *of*. Sisipkan *one* di antaranya: *every* **one** *of them*, artinya semuanya tanpa kecuali."
     },
     {
       "type": "gap",
@@ -670,7 +681,8 @@ registerUnit({
         "Everyone",
         "Everybody"
       ],
-      "explain": "This means all people, so use **Everyone** or *Everybody*."
+      "explain": "This means all people, so use **Everyone** or *Everybody*.",
+      "explain_id": "Artinya semua orang di kelas, jadi **Everyone** atau *Everybody*. Kata ini ditulis satu kata kalau maksudnya orang."
     },
     {
       "type": "order",
@@ -686,7 +698,8 @@ registerUnit({
         "We were each given a map.",
         "Were we each given a map?"
       ],
-      "explain": "Put **each** in the middle of the sentence: *We were each given a map.*"
+      "explain": "Put **each** in the middle of the sentence: *We were each given a map.*",
+      "explain_id": "Artinya: \"Kami masing-masing dikasih peta.\" *Each* ditaruh setelah *were* dan sebelum *given*."
     },
     {
       "type": "fix",
@@ -698,7 +711,8 @@ registerUnit({
         "Each has a picture.",
         "Every one has a picture."
       ],
-      "explain": "*Every* cannot stand alone, so use **each** or *every one*."
+      "explain": "*Every* cannot stand alone, so use **each** or *every one*.",
+      "explain_id": "*Every* harus diikuti kata benda, jadi tidak bisa berdiri sendiri. *Each* bisa. Pilihan lainnya *every one* atau *each one*."
     },
     {
       "type": "listen",
@@ -711,7 +725,8 @@ registerUnit({
         "Only to two players"
       ],
       "answer": 1,
-      "explain": "*Each* tells you he talked to them one by one."
+      "explain": "*Each* tells you he talked to them one by one.",
+      "explain_id": "*Each player* artinya tiap pemain, satu per satu. Kalau pelatihnya bicara ke semua sekaligus, biasanya dipakai *all the players*."
     }
   ],
   "summary": {

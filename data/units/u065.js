@@ -399,11 +399,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It was kind of you to come."
+      "say": "It was kind of you to come.",
+      "explain_id": "Artinya: \"Baik sekali kamu mau datang.\" *Kind of you* terdengar menyambung, dan *of*-nya pendek sekali."
     },
     {
       "task": "type",
-      "say": "This box is easy to open."
+      "say": "This box is easy to open.",
+      "explain_id": "Artinya: \"Kotak ini gampang dibuka.\" Kalimatnya berhenti di *open*, tanpa *it*."
     },
     {
       "task": "mcq",
@@ -415,7 +417,8 @@ registerUnit({
         "Asking about an accident."
       ],
       "answer": 1,
-      "explain": "*sorry to hear* means I feel bad for you."
+      "explain": "*sorry to hear* means I feel bad for you.",
+      "explain_id": "*I'm sorry to hear* artinya \"aku ikut sedih mendengarnya\". *Sorry* di sini rasa simpati, bukan permintaan maaf."
     },
     {
       "task": "mcq",
@@ -427,7 +430,8 @@ registerUnit({
         "She won the race yesterday."
       ],
       "answer": 0,
-      "explain": "*bound to* means it is almost certain."
+      "explain": "*bound to* means it is almost certain.",
+      "explain_id": "*She's bound to win* artinya dia hampir pasti menang. Lombanya belum selesai, jadi ini perkiraan, bukan cerita kemarin."
     },
     {
       "task": "mcq",
@@ -438,7 +442,8 @@ registerUnit({
         "One person: Andi.",
         "Everyone except Andi."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*The only one to say no* artinya satu-satunya orang yang bilang tidak. Orangnya cuma Andi."
     }
   ],
   "practice": [
@@ -599,7 +604,8 @@ registerUnit({
         "safe for eat"
       ],
       "answer": 1,
-      "explain": "The fish is the subject, so use **safe to eat**."
+      "explain": "The fish is the subject, so use **safe to eat**.",
+      "explain_id": "*This fish* sudah jadi subjek, jadi tidak perlu *it* lagi di belakang. \"Aman dimakan\" cukup **safe to eat**."
     },
     {
       "type": "mcq",
@@ -611,7 +617,8 @@ registerUnit({
         "with Dani"
       ],
       "answer": 0,
-      "explain": "You judge behaviour, so use **of** + person."
+      "explain": "You judge behaviour, so use **of** + person.",
+      "explain_id": "*Typical* di sini menilai kebiasaan seseorang: \"memang begitulah Dani\". Penilaian tentang sikap orang pakai **of**, bukan *for*."
     },
     {
       "type": "gap",
@@ -619,7 +626,8 @@ registerUnit({
       "answer": [
         "to see"
       ],
-      "explain": "It is a feeling, so use **to see**."
+      "explain": "It is a feeling, so use **to see**.",
+      "explain_id": "*Surprised* itu perasaan. Hal yang membuat kaget ditulis dengan *to* + kata kerja dasar, jadi *surprised* **to see**."
     },
     {
       "type": "gap",
@@ -627,7 +635,8 @@ registerUnit({
       "answer": [
         "to work"
       ],
-      "explain": "Use *easy* + **to work** with."
+      "explain": "Use *easy* + **to work** with.",
+      "explain_id": "Artinya, bekerja dengan manajer baru itu enak. Setelah kata sifat *easy*, pakai **to work**, dan *with* tetap ada di akhir."
     },
     {
       "type": "gap",
@@ -635,7 +644,8 @@ registerUnit({
       "answer": [
         "to rain"
       ],
-      "explain": "Use *bound to* + verb."
+      "explain": "Use *bound to* + verb.",
+      "explain_id": "Disuruh bawa payung karena hampir pasti hujan. Itu arti *bound to*, dan sesudahnya kata kerja dasar: *bound* **to rain**."
     },
     {
       "type": "order",
@@ -651,7 +661,8 @@ registerUnit({
         "She was the first to answer.",
         "Was she the first to answer?"
       ],
-      "explain": "Use *the first* + **to answer**."
+      "explain": "Use *the first* + **to answer**.",
+      "explain_id": "\"Orang pertama yang menjawab\" jadi *the first* **to answer**. Kata \"yang\" di sini cukup diganti *to*."
     },
     {
       "type": "fix",
@@ -659,7 +670,8 @@ registerUnit({
       "answer": [
         "His handwriting is impossible to read."
       ],
-      "explain": "The handwriting is the subject, so do not add *it*."
+      "explain": "The handwriting is the subject, so do not add *it*.",
+      "explain_id": "*His handwriting* sudah jadi subjek di depan. Kalau ditambah *it* di akhir, benda yang sama disebut dua kali. Buang *it*-nya."
     },
     {
       "type": "fix",
@@ -667,13 +679,15 @@ registerUnit({
       "answer": [
         "It was kind of you to wait for me."
       ],
-      "explain": "You judge behaviour, so use *kind* **of** you."
+      "explain": "You judge behaviour, so use *kind* **of** you.",
+      "explain_id": "*Kind* menilai sikap orang, jadi orangnya disebut dengan **of**: *kind of you*. Tanpa *of*, kalimatnya tidak lengkap."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We were glad to get home.",
-      "explain": "It is a feeling, so use **to get**."
+      "explain": "It is a feeling, so use **to get**.",
+      "explain_id": "Artinya: \"Kami senang akhirnya sampai rumah.\" *Get home* terdengar menyambung, dan bunyi *t* di *get* hampir hilang."
     },
     {
       "type": "listen",
@@ -686,7 +700,8 @@ registerUnit({
         "The meeting is cancelled."
       ],
       "answer": 1,
-      "explain": "*not likely to* means probably not."
+      "explain": "*not likely to* means probably not.",
+      "explain_id": "*Isn't likely to finish early* artinya kecil kemungkinan selesai lebih awal. Rapatnya tetap jalan, tidak dibatalkan."
     }
   ],
   "summary": {

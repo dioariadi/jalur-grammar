@@ -427,11 +427,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "What time did you get home?"
+      "say": "What time did you get home?",
+      "explain_id": "Artinya: Kamu sampai rumah jam berapa? *Did you* sering terdengar seperti \"didju\". *Home* langsung setelah *get*, tanpa *to*."
     },
     {
       "task": "type",
-      "say": "We arrived in Bandung at noon."
+      "say": "We arrived in Bandung at noon.",
+      "explain_id": "Artinya: Kami sampai di Bandung tengah hari. Akhiran *-ed* di *arrived* cuma bunyi \"d\", dan langsung menyambung ke *in*."
     },
     {
       "task": "mcq",
@@ -442,7 +444,8 @@ registerUnit({
         "They are in Lombok now.",
         "They live in Lombok."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*I've been to Lombok twice* artinya sudah dua kali ke Lombok. *Been to* berarti pernah berkunjung lalu sudah pulang."
     },
     {
       "task": "mcq",
@@ -453,7 +456,8 @@ registerUnit({
         "Back into the car",
         "Home"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Ada dua gerakan di sini. *Got out of the car* artinya keluar dari mobil, lalu *went into the bank* artinya masuk ke bank."
     },
     {
       "task": "mcq",
@@ -464,7 +468,8 @@ registerUnit({
         "Wait for another bus",
         "Get on the bus at the next stop"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Get off the bus* artinya turun dari bus, dan tempatnya *at the next stop*. Kalau naik, bunyinya *get on*."
     }
   ],
   "practice": [
@@ -620,7 +625,8 @@ registerUnit({
         "on"
       ],
       "answer": 0,
-      "explain": "They moved the people to a place, so say **taken to hospital**."
+      "explain": "They moved the people to a place, so say **taken to hospital**.",
+      "explain_id": "*Taken* berarti orangnya dibawa pindah ke suatu tempat, jadi pakai **to**. *In hospital* baru cocok kalau mereka sudah dirawat di sana."
     },
     {
       "type": "mcq",
@@ -632,7 +638,8 @@ registerUnit({
         "—"
       ],
       "answer": 2,
-      "explain": "A station is a building or place, so use **at**."
+      "explain": "A station is a building or place, so use **at**.",
+      "explain_id": "*Arrive* tidak diikuti *to*, walaupun artinya \"sampai ke\". Stasiun itu tempat atau bangunan, jadi pakai **at**."
     },
     {
       "type": "mcq",
@@ -644,7 +651,8 @@ registerUnit({
         "in home"
       ],
       "answer": 1,
-      "explain": "Say **get home**, with no preposition."
+      "explain": "Say **get home**, with no preposition.",
+      "explain_id": "\"Sampai rumah\" itu *get* **home**, tanpa kata depan apa pun. *To* baru dipakai untuk tempat lain, misalnya *get to work*."
     },
     {
       "type": "gap",
@@ -652,7 +660,8 @@ registerUnit({
       "answer": [
         "to"
       ],
-      "explain": "The meaning is visited, so use **been to** + the event."
+      "explain": "The meaning is visited, so use **been to** + the event.",
+      "explain_id": "Kalau *been* artinya \"pernah datang ke\", pasangannya **to**. Ini juga berlaku untuk acara seperti pertandingan bola."
     },
     {
       "type": "gap",
@@ -660,7 +669,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "Arrive with a country takes **in**."
+      "explain": "Arrive with a country takes **in**.",
+      "explain_id": "*Australia* itu negara. Setelah *arrive*, negara dan kota pakai **in**, bukan *to*."
     },
     {
       "type": "gap",
@@ -669,7 +679,8 @@ registerUnit({
         "into",
         "to"
       ],
-      "explain": "The money moves into the account, so use **into**."
+      "explain": "The money moves into the account, so use **into**.",
+      "explain_id": "Uangnya berpindah masuk ke rekening, jadi pakai **into**. Kata *paid* menunjukkan ada gerakan masuk itu."
     },
     {
       "type": "gap",
@@ -677,7 +688,8 @@ registerUnit({
       "answer": [
         "off"
       ],
-      "explain": "You leave a bus, so use **get off**."
+      "explain": "You leave a bus, so use **get off**.",
+      "explain_id": "Setelah itu kamu jalan kaki lima menit, berarti kamu turun dari bus. Turun dari bus itu *get* **off**."
     },
     {
       "type": "fix",
@@ -685,7 +697,8 @@ registerUnit({
       "answer": [
         "Welcome to our home!"
       ],
-      "explain": "We always say **Welcome to**."
+      "explain": "We always say **Welcome to**.",
+      "explain_id": "Dalam bahasa Indonesia kita bilang \"selamat datang di\", makanya *in* terasa pas. Bahasa Inggrisnya selalu **Welcome to**."
     },
     {
       "type": "listen",
@@ -697,13 +710,15 @@ registerUnit({
         "Left",
         "Booked"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Got to the hotel* artinya sampai di hotel. *Get to* di sini soal tiba di suatu tempat, bukan memesan kamar."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She got into the car and drove away.",
-      "explain": "She enters a car, so use **get into**, or get in."
+      "explain": "She enters a car, so use **get into**, or get in.",
+      "explain_id": "Artinya: Dia masuk ke mobil lalu pergi. *Got into* terdengar menyambung, dan *drove* itu bentuk lampau dari *drive*."
     }
   ],
   "summary": {

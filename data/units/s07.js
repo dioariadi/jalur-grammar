@@ -441,11 +441,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Where do you live?"
+      "say": "Where do you live?",
+      "explain_id": "Artinya: \"Kamu tinggal di mana?\" *Do you* diucapkan cepat, kadang terdengar seperti \"dyu\". Jangan lupa menulis *do*."
     },
     {
       "task": "type",
-      "say": "How much is this shirt?"
+      "say": "How much is this shirt?",
+      "explain_id": "Artinya: \"Kemeja ini berapa harganya?\" Bunyi *is* dan *this* berdekatan, jadi salah satunya gampang terlewat."
     },
     {
       "task": "mcq",
@@ -456,7 +458,8 @@ registerUnit({
         "by train",
         "on foot"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Jawabannya singkat: *By train*, artinya naik kereta. Untuk naik kendaraan, bahasa Inggris memakai *by*."
     },
     {
       "task": "mcq",
@@ -467,7 +470,8 @@ registerUnit({
         "It's Friday.",
         "They have a new job."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Alasannya ada sesudah *Because*: *it's Friday*, artinya karena hari Jumat."
     },
     {
       "task": "mcq",
@@ -478,7 +482,8 @@ registerUnit({
         "When does the film start?",
         "What time is the film?"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Audio dimulai dengan *What time*, lalu ada *start* di akhir. *When* artinya mirip, tapi bukan itu yang diucapkan."
     }
   ],
   "practice": [
@@ -638,7 +643,8 @@ registerUnit({
         "How much"
       ],
       "answer": 1,
-      "explain": "The answer is a number of times, so use **How often**."
+      "explain": "The answer is a number of times, so use **How often**.",
+      "explain_id": "*Three times a week* artinya tiga kali seminggu. Untuk menanyakan \"seberapa sering\", pakai **How often**. *How long* menanyakan berapa lama."
     },
     {
       "type": "mcq",
@@ -650,7 +656,8 @@ registerUnit({
         "Why"
       ],
       "answer": 2,
-      "explain": "The answer is a day, so use **When**."
+      "explain": "The answer is a day, so use **When**.",
+      "explain_id": "Jawabannya hari, *On Saturday*. Jadi yang ditanyakan \"kapan\", yaitu **When**. *Where* menanyakan tempat."
     },
     {
       "type": "mcq",
@@ -662,7 +669,8 @@ registerUnit({
         "Where do you are from?"
       ],
       "answer": 1,
-      "explain": "The order is the question word, **are**, you, then from."
+      "explain": "The order is the question word, **are**, you, then from.",
+      "explain_id": "Dalam pertanyaan, *are* pindah ke depan *you*. *From* tetap di akhir. Kalau sudah ada *are*, tidak perlu *do*."
     },
     {
       "type": "gap",
@@ -670,7 +678,8 @@ registerUnit({
       "answer": [
         "How much"
       ],
-      "explain": "The answer is a price, so use **How much**."
+      "explain": "The answer is a price, so use **How much**.",
+      "explain_id": "Jawabannya harga, 80,000 rupiah. \"Berapa harganya\" dalam bahasa Inggris **How much**, bukan *how many*."
     },
     {
       "type": "gap",
@@ -678,7 +687,8 @@ registerUnit({
       "answer": [
         "do"
       ],
-      "explain": "The subject is they, so use **do**."
+      "explain": "The subject is they, so use **do**.",
+      "explain_id": "*Your parents* itu dua orang (*they*). Untuk bertanya dengan kata kerja *live*, pakai **do**. *Does* hanya untuk satu orang."
     },
     {
       "type": "gap",
@@ -687,7 +697,8 @@ registerUnit({
         "What",
         "Which"
       ],
-      "explain": "The question asks about a type, so use **What kind of** …?"
+      "explain": "The question asks about a type, so use **What kind of** …?",
+      "explain_id": "\"Musik jenis apa\" dalam bahasa Inggris *what kind of music*. Yang ditanyakan \"apa\", jadi pakai **What**."
     },
     {
       "type": "order",
@@ -702,7 +713,8 @@ registerUnit({
       "answer": [
         "What time does the class start?"
       ],
-      "explain": "The order is **What time**, does, the class, then start."
+      "explain": "The order is **What time**, does, the class, then start.",
+      "explain_id": "*What time* di depan, lalu **does** karena kelasnya satu. *Start* di belakang, tanpa -s, karena -s-nya sudah ada di *does*."
     },
     {
       "type": "fix",
@@ -710,7 +722,8 @@ registerUnit({
       "answer": [
         "How much water do you need?"
       ],
-      "explain": "You cannot count *water*, so use **much**."
+      "explain": "You cannot count *water*, so use **much**.",
+      "explain_id": "\"Berapa banyak\" punya dua bentuk. Air tidak dihitung satu-satu, jadi pakai **How much**. *How many* untuk benda yang bisa dihitung."
     },
     {
       "type": "fix",
@@ -718,7 +731,8 @@ registerUnit({
       "answer": [
         "Why are you angry?"
       ],
-      "explain": "Put **are** before *you*."
+      "explain": "Put **are** before *you*.",
+      "explain_id": "\"Kenapa kamu marah\" urutannya *kamu* lalu *marah*. Dalam pertanyaan bahasa Inggris, **are** harus maju ke depan *you*."
     },
     {
       "type": "listen",
@@ -730,7 +744,8 @@ registerUnit({
         "their grandmother",
         "alone"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *With my grandmother*, artinya dengan nenekku. *My* dari pembicara berubah jadi *their* saat orang lain yang bercerita."
     }
   ],
   "summary": {

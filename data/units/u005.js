@@ -402,11 +402,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We didn't see the sunrise."
+      "say": "We didn't see the sunrise.",
+      "explain_id": "Artinya: \"Kami tidak melihat matahari terbit.\" Bunyi -t di *didn't* sering lemah. Sesudahnya tetap *see*, bukan *saw*."
     },
     {
       "task": "type",
-      "say": "Where were you yesterday?"
+      "say": "Where were you yesterday?",
+      "explain_id": "Artinya: \"Kemarin kamu di mana?\" *Where* dan *were* bunyinya mirip dan berurutan, jadi jangan sampai salah satunya hilang."
     },
     {
       "task": "mcq",
@@ -418,7 +420,8 @@ registerUnit({
         "I brought this jacket in Bandung."
       ],
       "answer": 1,
-      "explain": "*bought* is the past of *buy*. *brought* is the past of *bring*."
+      "explain": "*bought* is the past of *buy*. *brought* is the past of *bring*.",
+      "explain_id": "Yang terdengar *bought* (membeli), bentuk lampau dari *buy*. *Brought* punya bunyi \"r\", dan artinya membawa."
     },
     {
       "task": "mcq",
@@ -429,7 +432,8 @@ registerUnit({
         "By taxi",
         "By bus"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*So I took a taxi* artinya jadi dia naik taksi. *Train* memang disebut, tapi keretanya telat (*was late*)."
     }
   ],
   "practice": [
@@ -585,7 +589,8 @@ registerUnit({
         "leaved"
       ],
       "answer": 2,
-      "explain": "*two days ago* is the past, and *leave* is irregular. Use **left**."
+      "explain": "*two days ago* is the past, and *leave* is irregular. Use **left**.",
+      "explain_id": "*Two days ago* artinya dua hari lalu, jadi butuh bentuk lampau. *Leave* tidak beraturan: jadinya **left**, bukan *leaved*."
     },
     {
       "type": "mcq",
@@ -597,7 +602,8 @@ registerUnit({
         "Was"
       ],
       "answer": 1,
-      "explain": "The main verb is a normal verb, *enjoy*, so the past question uses **Did**."
+      "explain": "The main verb is a normal verb, *enjoy*, so the past question uses **Did**.",
+      "explain_id": "Konsernya sudah lewat, dan kata kerjanya *enjoy*. Jadi pakai **Did**. *Were* tidak bisa dipasangkan dengan *enjoy*."
     },
     {
       "type": "mcq",
@@ -609,7 +615,8 @@ registerUnit({
         "wasn't see"
       ],
       "answer": 0,
-      "explain": "In a negative, use **didn't** + the base verb *see*."
+      "explain": "In a negative, use **didn't** + the base verb *see*.",
+      "explain_id": "*Didn't* sudah menunjukkan masa lalu, jadi kata kerjanya kembali ke bentuk dasar. Pakai **didn't see**, bukan *didn't saw*."
     },
     {
       "type": "gap",
@@ -619,7 +626,8 @@ registerUnit({
         "The children were",
         "They were"
       ],
-      "explain": "*the children* is like *they*, so use **were**."
+      "explain": "*the children* is like *they*, so use **were**.",
+      "explain_id": "*Children* artinya anak-anak, sama seperti *they*. Bentuk lampau *be* untuk *they* adalah **were**. *Was* untuk satu orang."
     },
     {
       "type": "gap",
@@ -628,7 +636,8 @@ registerUnit({
         "planned",
         "I planned"
       ],
-      "explain": "This is a short verb, so double the *n*: **planned**."
+      "explain": "This is a short verb, so double the *n*: **planned**.",
+      "explain_id": "*Yesterday* menunjukkan sudah lewat, jadi tambah -ed. *Plan* kata pendek yang berakhir vokal dan *n*, jadi *n*-nya dobel: **planned**."
     },
     {
       "type": "gap",
@@ -637,7 +646,8 @@ registerUnit({
         "caught",
         "He caught"
       ],
-      "explain": "The verb *catch* is irregular. Its past form is **caught**."
+      "explain": "The verb *catch* is irregular. Its past form is **caught**.",
+      "explain_id": "Kejadiannya di masa lalu. *Catch a cold* artinya kena pilek, dan bentuk lampau *catch* adalah **caught**, bukan *catched*."
     },
     {
       "type": "order",
@@ -651,7 +661,8 @@ registerUnit({
       "answer": [
         "What time did they arrive?"
       ],
-      "explain": "The order is *What time* + **did** + *they* + base verb."
+      "explain": "The order is *What time* + **did** + *they* + base verb.",
+      "explain_id": "Sesudah *What time*, pakai **did**, lalu *they*. Kata kerjanya tetap *arrive*, karena masa lalunya sudah ditunjukkan *did*."
     },
     {
       "type": "fix",
@@ -660,7 +671,8 @@ registerUnit({
         "We didn't know the answer.",
         "We did not know the answer."
       ],
-      "explain": "After **didn't**, use the base verb *know*."
+      "explain": "After **didn't**, use the base verb *know*.",
+      "explain_id": "Masa lalunya cukup ditandai sekali, di *didn't*. Sesudah itu kata kerjanya kembali ke bentuk dasar: **know**."
     },
     {
       "type": "listen",
@@ -668,18 +680,20 @@ registerUnit({
       "say": "I wasn't at the meeting because I was sick.",
       "q": "Why did the speaker miss the meeting?",
       "options": [
-        "He was late.",
-        "He was ill.",
-        "He forgot."
+        "The speaker was late.",
+        "The speaker was ill.",
+        "The speaker forgot."
       ],
       "answer": 1,
-      "explain": "*I was sick* means I was ill."
+      "explain": "*I was sick* means I was ill.",
+      "explain_id": "Alasannya ada sesudah *because*: *I was sick*, artinya aku sakit. *Ill* sama artinya dengan *sick*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She fell and hurt her arm.",
-      "explain": "The past of *fall* is **fell**. The past of *hurt* is **hurt**."
+      "explain": "The past of *fall* is **fell**. The past of *hurt* is **hurt**.",
+      "explain_id": "Artinya: \"Dia jatuh dan lengannya cedera.\" *Fell* itu bentuk lampau *fall*. *Hurt* tidak berubah, jadi jangan tulis *hurted*."
     }
   ],
   "summary": {

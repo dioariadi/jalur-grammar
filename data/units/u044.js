@@ -376,11 +376,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I was born in Yogyakarta."
+      "say": "I was born in Yogyakarta.",
+      "explain_id": "Artinya: Aku lahir di Yogyakarta. Dengarkan *was* yang pendek sebelum *born*. Dalam bahasa Inggris, \"lahir\" selalu butuh *be*."
     },
     {
       "task": "type",
-      "say": "Nobody likes being kept waiting."
+      "say": "Nobody likes being kept waiting.",
+      "explain_id": "Artinya: Tidak ada yang suka dibuat menunggu. *Kept waiting* diucapkan menyambung, jadi bunyi t di *kept* hampir hilang."
     },
     {
       "task": "mcq",
@@ -392,7 +394,8 @@ registerUnit({
         "We will see the office."
       ],
       "answer": 1,
-      "explain": "*We were shown* means someone showed us."
+      "explain": "*We were shown* means someone showed us.",
+      "explain_id": "*We were shown the new office* artinya \"kami diajak melihat kantor baru\". Yang menunjukkan kantornya orang lain, bukan mereka."
     },
     {
       "task": "mcq",
@@ -404,11 +407,13 @@ registerUnit({
         "The speaker sold the bike."
       ],
       "answer": 0,
-      "explain": "*got stolen* is an informal way to say *was stolen*."
+      "explain": "*got stolen* is an informal way to say *was stolen*.",
+      "explain_id": "*Got stolen* artinya \"dicuri\". Ini cara santai untuk bilang *was stolen*, jadi pelakunya orang lain."
     },
     {
       "task": "type",
-      "say": "Were you paid for the extra work?"
+      "say": "Were you paid for the extra work?",
+      "explain_id": "Artinya: Kamu dibayar untuk kerja tambahan itu? *Were you* di awal diucapkan cepat, hampir seperti satu kata."
     }
   ],
   "practice": [
@@ -556,7 +561,8 @@ registerUnit({
         "born"
       ],
       "answer": 1,
-      "explain": "*My grandparents* is plural, and the birth is past. Use **were born**."
+      "explain": "*My grandparents* is plural, and the birth is past. Use **were born**.",
+      "explain_id": "\"Lahir\" dalam bahasa Inggris adalah *be born*. Kejadiannya sudah lewat dan *grandparents* lebih dari satu orang, jadi pakai **were born**."
     },
     {
       "type": "mcq",
@@ -568,7 +574,8 @@ registerUnit({
         "been told"
       ],
       "answer": 1,
-      "explain": "Other people tell me, and *of* takes the -ing form. Use **being told**."
+      "explain": "Other people tell me, and *of* takes the -ing form. Use **being told**.",
+      "explain_id": "Dia capek disuruh-suruh, jadi bentuknya pasif. Setelah *of*, *be* berubah jadi bentuk -ing: **being told**. *Telling* artinya dia yang menyuruh."
     },
     {
       "type": "gap",
@@ -577,7 +584,8 @@ registerUnit({
         "was paid",
         "Tono was paid"
       ],
-      "explain": "Start with the person who received it: **was paid**."
+      "explain": "Start with the person who received it: **was paid**.",
+      "explain_id": "Kalimat barunya mulai dari Tono, orang yang menerima bonus. Dia dibayar, bukan membayar, dan kejadiannya sudah lewat: **was paid**."
     },
     {
       "type": "gap",
@@ -586,7 +594,8 @@ registerUnit({
         "was shown",
         "I was shown"
       ],
-      "explain": "Start with the person who received it: **was shown**."
+      "explain": "Start with the person who received it: **was shown**.",
+      "explain_id": "Sekarang kalimatnya mulai dari *I*, padahal yang menunjukkan fotonya orang lain. Artinya \"aku diperlihatkan\", jadi pakai **was shown**."
     },
     {
       "type": "gap",
@@ -594,15 +603,18 @@ registerUnit({
       "answer": [
         "get hurt"
       ],
-      "explain": "Getting hurt is an event, so use **get hurt**."
+      "explain": "Getting hurt is an event, so use **get hurt**.",
+      "explain_id": "*Get hurt* artinya \"terluka\", sesuatu yang menimpa seseorang. Karena sudah ada *did*, *get* tetap bentuk dasar: **get hurt**."
     },
     {
       "type": "gap",
       "q": "My little brother hates ___ (laugh) at.",
       "answer": [
-        "being laughed"
+        "being laughed",
+        "to be laughed"
       ],
-      "explain": "People laugh at him, so use **being laughed** at."
+      "explain": "People laugh at him, so use **being laughed** at.",
+      "explain_id": "Adiknya benci ditertawakan, bukan benci tertawa. Bentuk -ing untuk arti \"di-\" adalah *being* dan past participle (V3): **being laughed** at."
     },
     {
       "type": "order",
@@ -618,7 +630,8 @@ registerUnit({
         "She has been offered a promotion.",
         "Has she been offered a promotion?"
       ],
-      "explain": "This is the present perfect passive: **has been offered**."
+      "explain": "This is the present perfect passive: **has been offered**.",
+      "explain_id": "Artinya: Dia sudah ditawari promosi. Urutannya *has*, *been*, lalu past participle (V3) *offered*. Yang menawarkan orang lain."
     },
     {
       "type": "fix",
@@ -626,7 +639,8 @@ registerUnit({
       "answer": [
         "Where were you born?"
       ],
-      "explain": "Your birth is in the past, so use **were born**."
+      "explain": "Your birth is in the past, so use **were born**.",
+      "explain_id": "Kelahiranmu sudah lewat, jadi *are* harus jadi **were**. Kata \"lahir\" tidak berubah dalam bahasa Indonesia, makanya ini gampang lupa."
     },
     {
       "type": "listen",
@@ -639,7 +653,8 @@ registerUnit({
         "Looking at old photos."
       ],
       "answer": 1,
-      "explain": "*being photographed* means other people take photos of the speaker."
+      "explain": "*being photographed* means other people take photos of the speaker.",
+      "explain_id": "*Being photographed* artinya \"difoto\". Dia tidak suka kalau orang lain memotretnya. Kalau dia yang memotret, bentuknya *photographing people*."
     },
     {
       "type": "fix",
@@ -648,7 +663,8 @@ registerUnit({
         "We weren't told about the change.",
         "We were not told about the change."
       ],
-      "explain": "The subject is *we*, so use **weren't told**."
+      "explain": "The subject is *we*, so use **weren't told**.",
+      "explain_id": "Subjeknya *we*, jadi pasangannya **weren't**. *Wasn't* untuk *I*, *he*, *she* dan *it*."
     }
   ],
   "summary": {

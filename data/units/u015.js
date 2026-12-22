@@ -346,11 +346,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The film had already started."
+      "say": "The film had already started.",
+      "explain_id": "Artinya: \"Filmnya sudah mulai waktu itu.\" Akhiran -ed di *started* terdengar sebagai suku kata tambahan, \"start-ed\"."
     },
     {
       "task": "type",
-      "say": "I hadn't seen her before."
+      "say": "I hadn't seen her before.",
+      "explain_id": "Artinya: \"Aku belum pernah bertemu dia sebelumnya.\" *Hadn't* terdengar cepat, tapi *seen* memberi tahu ada *had* di depannya."
     },
     {
       "task": "mcq",
@@ -362,7 +364,8 @@ registerUnit({
         "Both at the same time."
       ],
       "answer": 0,
-      "explain": "*He'd gone* means he had gone. Going to bed is the earlier event."
+      "explain": "*He'd gone* means he had gone. Going to bed is the earlier event.",
+      "explain_id": "Bunyi d di *he'd gone to bed* adalah *had*. Bentuk *had* + V3 menandai kejadian yang lebih dulu, jadi dia tidur sebelum ditelepon."
     },
     {
       "task": "mcq",
@@ -374,7 +377,8 @@ registerUnit({
         "We can't tell."
       ],
       "answer": 1,
-      "explain": "Both verbs are in the past simple, so the events are in order. The teacher arrived, and then they stood up."
+      "explain": "Both verbs are in the past simple, so the events are in order. The teacher arrived, and then they stood up.",
+      "explain_id": "*Arrived* dan *stood up* sama-sama past simple (V2), jadi urutannya mengikuti cerita. Guru datang, lalu murid berdiri."
     },
     {
       "task": "mcq",
@@ -385,7 +389,8 @@ registerUnit({
         "It was the first time I'd eaten durian.",
         "It's the first time I've eaten durian."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Ada *was* dan bunyi d di *I'd eaten*. Ini cerita masa lalu, jadi pasangannya *had* + V3. Kalau *It's*, pasangannya *I've*."
     }
   ],
   "practice": [
@@ -553,7 +558,8 @@ registerUnit({
         "were escape"
       ],
       "answer": 1,
-      "explain": "*By the time* points to an earlier event, so use **had escaped**."
+      "explain": "*By the time* points to an earlier event, so use **had escaped**.",
+      "explain_id": "*By the time* artinya \"waktu polisi datang, sudah…\". Pencurinya kabur lebih dulu, jadi pakai **had escaped**."
     },
     {
       "type": "mcq",
@@ -565,7 +571,8 @@ registerUnit({
         "was reading"
       ],
       "answer": 0,
-      "explain": "The reading came before that past moment, so use **had read**."
+      "explain": "The reading came before that past moment, so use **had read**.",
+      "explain_id": "Ceritanya sudah diketahui karena bukunya sudah dibaca sebelumnya. *Knew* sudah lampau, jadi kejadian yang lebih awal memakai **had read**."
     },
     {
       "type": "mcq",
@@ -576,7 +583,8 @@ registerUnit({
         "The guests arrive when we finish cooking."
       ],
       "answer": 1,
-      "explain": "*Had arrived* shows that the guests came before *we finished*."
+      "explain": "*Had arrived* shows that the guests came before *we finished*.",
+      "explain_id": "*Had arrived* menandai kejadian yang lebih awal. Kalau dua-duanya V2, *finished* dan *arrived*, artinya selesai masak dulu, baru tamunya datang."
     },
     {
       "type": "gap",
@@ -587,7 +595,8 @@ registerUnit({
         "he had moved",
         "he'd moved"
       ],
-      "explain": "He moved before my visit, so use **had moved**."
+      "explain": "He moved before my visit, so use **had moved**.",
+      "explain_id": "Waktu aku datang, Pak Joko sudah tidak ada. Pindahnya lebih dulu daripada kunjunganku, jadi pakai **had moved**."
     },
     {
       "type": "gap",
@@ -597,7 +606,8 @@ registerUnit({
         "'d driven",
         "Dani had driven"
       ],
-      "explain": "*It was the first time* talks about experience up to then, so use **had driven**."
+      "explain": "*It was the first time* talks about experience up to then, so use **had driven**.",
+      "explain_id": "Karena awalnya *It was the first time*, bukan *It is*, pakai *had* + V3. V3 dari *drive* adalah *driven*: **had driven**."
     },
     {
       "type": "gap",
@@ -610,7 +620,8 @@ registerUnit({
         "The kids had made",
         "The kids had been making"
       ],
-      "explain": "An earlier activity explains the mess, so use **had made**. *Had been making* is also correct (unit 16)."
+      "explain": "An earlier activity explains the mess, so use **had made**. *Had been making* is also correct (unit 16).",
+      "explain_id": "Dapurnya sudah berantakan karena kejadian sebelumnya. Anak-anak bikin pancake lebih dulu, jadi pakai **had made**."
     },
     {
       "type": "order",
@@ -627,7 +638,8 @@ registerUnit({
         "We had never met before that day.",
         "Before that day we had never met."
       ],
-      "explain": "The order is *had*, then *never*, then the past participle."
+      "explain": "The order is *had*, then *never*, then the past participle.",
+      "explain_id": "*Never* ada di antara *had* dan V3 *met*. *Before that day* menutup kalimat, artinya \"sebelum hari itu\"."
     },
     {
       "type": "fix",
@@ -635,7 +647,8 @@ registerUnit({
       "answer": [
         "When I opened the fridge, someone had eaten my cake."
       ],
-      "explain": "Someone ate the cake before I opened the fridge, so use **had eaten**."
+      "explain": "Someone ate the cake before I opened the fridge, so use **had eaten**.",
+      "explain_id": "Kuenya sudah habis sebelum kulkas dibuka, jadi pakai **had eaten**. Dengan *ate*, kesannya kue itu baru dimakan setelah kulkasnya terbuka."
     },
     {
       "type": "listen",
@@ -647,13 +660,15 @@ registerUnit({
         "No"
       ],
       "answer": 1,
-      "explain": "*Had already gone* means they left before the speaker woke up."
+      "explain": "*Had already gone* means they left before the speaker woke up.",
+      "explain_id": "*My parents had already gone to work* artinya orang tuanya sudah berangkat kerja lebih dulu. Waktu dia bangun, mereka sudah tidak ada."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She'd never been on a plane before.",
-      "explain": "*She'd* is short for *She had*."
+      "explain": "*She'd* is short for *She had*.",
+      "explain_id": "Artinya: \"Dia belum pernah naik pesawat sebelumnya.\" Bunyi d di *She'd* adalah *had*, dan mudah hilang di depan *never*."
     }
   ],
   "summary": {

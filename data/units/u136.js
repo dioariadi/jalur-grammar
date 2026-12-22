@@ -370,11 +370,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I prefer the train to the bus."
+      "say": "I prefer the train to the bus.",
+      "explain_id": "Artinya: \"Aku lebih suka kereta daripada bus.\" \"Daripada\" setelah *prefer* itu *to*, bukan *than*, dan bunyinya pendek."
     },
     {
       "task": "type",
-      "say": "Somebody broke into our office last night."
+      "say": "Somebody broke into our office last night.",
+      "explain_id": "Artinya: \"Tadi malam ada yang membobol kantor kami.\" *Broke into our* diucapkan menyambung dan cepat."
     },
     {
       "task": "mcq",
@@ -386,7 +388,8 @@ registerUnit({
         "Who called your phone"
       ],
       "answer": 0,
-      "explain": "*What happened to …?* asks what went wrong, or where something is now."
+      "explain": "*What happened to …?* asks what went wrong, or where something is now.",
+      "explain_id": "*What happened to your phone?* artinya \"ponselmu kenapa?\". Dia menanyakan kejadiannya, bukan tempat belinya."
     },
     {
       "task": "mcq",
@@ -398,7 +401,8 @@ registerUnit({
         "He asked someone else to pay."
       ],
       "answer": 1,
-      "explain": "If you insist on + the -ing form, you say strongly that you will do it."
+      "explain": "If you insist on + the -ing form, you say strongly that you will do it.",
+      "explain_id": "*Insisted on paying* artinya bersikeras mau membayar. Jadi dia sendiri yang mau bayar, bukan orang lain."
     },
     {
       "task": "mcq",
@@ -410,7 +414,8 @@ registerUnit({
         "Somebody lied about work."
       ],
       "answer": 0,
-      "explain": "*Believe in* here means believe it is good."
+      "explain": "*Believe in* here means believe it is good.",
+      "explain_id": "*I believe in working hard* artinya dia yakin kerja keras itu baik. *Believe in* di sini bukan soal ada atau tidak ada."
     }
   ],
   "practice": [
@@ -567,7 +572,8 @@ registerUnit({
         "on"
       ],
       "answer": 0,
-      "explain": "The cake becomes parts, so use **cut into**."
+      "explain": "The onion becomes small pieces, so use **cut into**.",
+      "explain_id": "Bawangnya berubah jadi potongan-potongan kecil. Kalau sesuatu berubah jadi beberapa bagian, pakai **into**: *cut into small pieces*."
     },
     {
       "type": "mcq",
@@ -579,7 +585,8 @@ registerUnit({
         "The school supplies with the children books."
       ],
       "answer": 1,
-      "explain": "The pattern is **supply** somebody **with** something."
+      "explain": "The pattern is **supply** somebody **with** something.",
+      "explain_id": "Setelah *supply*, sebut dulu penerimanya, yaitu *the children*. Barangnya, yaitu *books*, menyusul setelah **with**."
     },
     {
       "type": "mcq",
@@ -591,7 +598,8 @@ registerUnit({
         "of"
       ],
       "answer": 1,
-      "explain": "We say **happen to**."
+      "explain": "We say **happen to**.",
+      "explain_id": "Yang ditanya nasib jam tangannya. Benda atau orang yang mengalami kejadian disebut setelah *happen* **to**."
     },
     {
       "type": "gap",
@@ -599,7 +607,8 @@ registerUnit({
       "answer": [
         "into"
       ],
-      "explain": "He hit it by accident, so use **bump into**."
+      "explain": "It was an accident, so use **bump into**.",
+      "explain_id": "Dia tidak melihat jalan, jadi menabrak tiang lampu tanpa sengaja. Menabrak seperti itu *bump* **into**."
     },
     {
       "type": "gap",
@@ -607,7 +616,8 @@ registerUnit({
       "answer": [
         "into"
       ],
-      "explain": "They entered illegally, so use **break into**."
+      "explain": "They entered illegally, so use **break into**.",
+      "explain_id": "Pencurinya masuk paksa lalu mengambil semuanya. Membobol sebuah tempat itu *break* **into**."
     },
     {
       "type": "gap",
@@ -615,7 +625,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "We say **insist on** + the -ing form."
+      "explain": "We say **insist on** + the -ing form.",
+      "explain_id": "Dia tidak mau pergi, tapi ibunya memaksa mengantar. *Insist* berpasangan dengan **on**, lalu kata kerjanya pakai -ing: *taking*."
     },
     {
       "type": "gap",
@@ -623,7 +634,8 @@ registerUnit({
       "answer": [
         "into"
       ],
-      "explain": "You **divide into** parts."
+      "explain": "You **divide into** parts.",
+      "explain_id": "Teori dan praktik adalah hasil pembagiannya. \"Dibagi menjadi\" bahasa Inggrisnya *divided* **into**."
     },
     {
       "type": "order",
@@ -637,7 +649,8 @@ registerUnit({
       "answer": [
         "I believe in helping people."
       ],
-      "explain": "You think it is good, so use **believe in** + the -ing form."
+      "explain": "You think it is good, so use **believe in** + the -ing form.",
+      "explain_id": "Yakin bahwa sesuatu itu baik pakai **believe in**. Setelah *in*, kata kerjanya pakai -ing, jadi *helping*, bukan *to help*."
     },
     {
       "type": "fix",
@@ -645,13 +658,15 @@ registerUnit({
       "answer": [
         "I spent all my salary on a new phone."
       ],
-      "explain": "You **spend** money **on** something."
+      "explain": "You **spend** money **on** something.",
+      "explain_id": "Gajinya habis untuk ponsel, tapi \"untuk\" di sini bukan *to*. Setelah *spend* dan uangnya, pakai **on** sebelum barang yang dibeli."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The car crashed into a wall.",
-      "explain": "We say **crash into**."
+      "explain": "We say **crash into**.",
+      "explain_id": "Artinya: \"Mobilnya menabrak tembok.\" Akhiran -ed di *crashed* berbunyi t dan menyambung ke *into*."
     }
   ],
   "summary": {

@@ -428,11 +428,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'll call you back in five minutes."
+      "say": "I'll call you back in five minutes.",
+      "explain_id": "Artinya: \"Lima menit lagi aku telepon balik.\" *I'll* terdengar pendek, jadi mudah dikira *I*."
     },
     {
       "task": "type",
-      "say": "Please put the scissors back."
+      "say": "Please put the scissors back.",
+      "explain_id": "Artinya: \"Tolong kembalikan guntingnya ke tempatnya.\" Huruf c di *scissors* tidak dibunyikan, dan kata ini selalu berakhiran -s."
     },
     {
       "task": "mcq",
@@ -444,7 +446,8 @@ registerUnit({
         "He ran home."
       ],
       "answer": 1,
-      "explain": "*Get away with* means not be punished."
+      "explain": "*Get away with* means not be punished.",
+      "explain_id": "*He got away with it* artinya dia lolos tanpa hukuman, padahal dia yang memecahkan jendela."
     },
     {
       "task": "mcq",
@@ -453,10 +456,11 @@ registerUnit({
       "options": [
         "Yes, to a neighbour.",
         "No, it was a free gift.",
-        "No, he threw it away."
+        "No, the bike went in the rubbish."
       ],
       "answer": 1,
-      "explain": "*Give away* means give free."
+      "explain": "*Give away* means give free.",
+      "explain_id": "*Gave my old bike away* artinya memberikan sepedanya secara gratis. Kalau dibuang, kamu akan dengar *threw away*."
     },
     {
       "task": "mcq",
@@ -464,11 +468,12 @@ registerUnit({
       "q": "What does the speaker mean?",
       "options": [
         "They never replied.",
-        "They never paid him.",
+        "They never paid.",
         "They never came back to the office."
       ],
       "answer": 0,
-      "explain": "If you get back to somebody, you reply to them."
+      "explain": "If you get back to somebody, you reply to them.",
+      "explain_id": "*Never got back to me* artinya tidak pernah membalas. *Get back to* seseorang bukan berarti pulang atau kembali ke kantor."
     }
   ],
   "practice": [
@@ -493,7 +498,7 @@ registerUnit({
         "threw it back"
       ],
       "answer": 0,
-      "explain": "He put it in the rubbish, so use **threw it away**.",
+      "explain": "The box went in the rubbish, so use **threw it away**.",
       "explain_id": "Membuang itu **threw it away**."
     },
     {
@@ -525,7 +530,7 @@ registerUnit({
         "back",
         "away"
       ],
-      "explain": "It goes where it was before, so use **put back**.",
+      "explain": "They go where they were before, so use **put back**.",
       "explain_id": "Menaruh kembali itu **put back**."
     },
     {
@@ -544,7 +549,7 @@ registerUnit({
         "away",
         "back"
       ],
-      "explain": "It goes in its usual place, so use **put away**.",
+      "explain": "They go in their usual place, so use **put away**.",
       "explain_id": "Menyimpan di tempatnya itu **put away**."
     },
     {
@@ -609,7 +614,7 @@ registerUnit({
       "answer": [
         "I parked on the pavement and I got away with it."
       ],
-      "explain": "Nobody punished him, so use **get away with** + it.",
+      "explain": "Nobody punished the speaker, so use **get away with** + it.",
       "explain_id": "Lolos dari hukuman itu **get away with it**."
     },
     {
@@ -634,7 +639,8 @@ registerUnit({
         "threw it back"
       ],
       "answer": 0,
-      "explain": "He gave it free, so use **gave it away**."
+      "explain": "The sofa was free, so use **gave it away**.",
+      "explain_id": "Sofanya tidak dijual, tapi diberikan gratis. Itu *give away*, dan kata ganti *it* harus di tengah: **gave it away**."
     },
     {
       "type": "mcq",
@@ -646,7 +652,8 @@ registerUnit({
         "Can you call me to back?"
       ],
       "answer": 1,
-      "explain": "The pronoun goes in the middle: **call me back**."
+      "explain": "The pronoun goes in the middle: **call me back**.",
+      "explain_id": "*Me* itu kata ganti, jadi harus di antara *call* dan *back*: **call me back**. Artinya menelepon balik."
     },
     {
       "type": "mcq",
@@ -658,7 +665,8 @@ registerUnit({
         "paid back"
       ],
       "answer": 0,
-      "explain": "You turn your eyes from it, so use **look away**."
+      "explain": "You turn your eyes from it, so use **look away**.",
+      "explain_id": "Pemandangannya mengerikan, jadi dia memalingkan muka: **looked away**. *Looked back* artinya menengok ke belakang."
     },
     {
       "type": "gap",
@@ -666,7 +674,8 @@ registerUnit({
       "answer": [
         "back"
       ],
-      "explain": "You return it to the shop, so use **take back**."
+      "explain": "You return them to the shop, so use **take back**.",
+      "explain_id": "Sepatunya tidak pas, jadi dibawa kembali ke toko. \"Kembali\" di sini **back**: *take the shoes back*."
     },
     {
       "type": "gap",
@@ -674,7 +683,8 @@ registerUnit({
       "answer": [
         "away"
       ],
-      "explain": "You leave home for a trip, so use **go away**."
+      "explain": "You leave home for a trip, so use **go away**.",
+      "explain_id": "Kucingnya perlu dititipkan, jadi rumahnya akan ditinggal beberapa hari. Bepergian seperti itu *go* **away**."
     },
     {
       "type": "gap",
@@ -683,7 +693,8 @@ registerUnit({
         "away",
         "back"
       ],
-      "explain": "They go in their usual place, so use **put away**."
+      "explain": "They go in their usual place, so use **put away**.",
+      "explain_id": "Kamarnya berantakan karena barangnya tidak dibereskan. Menyimpan barang di tempatnya itu *put* **away**, dan *put back* juga bisa."
     },
     {
       "type": "gap",
@@ -691,7 +702,8 @@ registerUnit({
       "answer": [
         "with"
       ],
-      "explain": "We say **get away with** something."
+      "explain": "We say **get away with** something.",
+      "explain_id": "Mengambil uang perusahaan pasti ada hukumannya. Lolos dari hukuman itu *get away* **with**, lalu sebut perbuatannya, di sini *it*."
     },
     {
       "type": "order",
@@ -707,7 +719,8 @@ registerUnit({
         "Pay back the money you borrowed.",
         "Pay the money you borrowed back."
       ],
-      "explain": "You return money, so use **pay back**."
+      "explain": "You return money, so use **pay back**.",
+      "explain_id": "Uang pinjaman harus dikembalikan, jadi **pay back**. *You borrowed* menjelaskan uang yang mana, makanya ada setelah *the money*."
     },
     {
       "type": "fix",
@@ -716,13 +729,15 @@ registerUnit({
         "Is this your bag? I'll give it back to you.",
         "I'll give it back to you."
       ],
-      "explain": "We say **give it back to** + a person."
+      "explain": "We say **give it back to** + a person.",
+      "explain_id": "Barangnya, *it*, sudah disebut dulu. Jadi orangnya perlu **to**: *give it back to you*, sama seperti \"ke kamu\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Keep away from the edge of the cliff.",
-      "explain": "**Keep away from** means do not go near."
+      "explain": "**Keep away from** means do not go near.",
+      "explain_id": "Artinya: \"Jangan dekat-dekat tepi tebing.\" *Edge of the* diucapkan cepat, jadi *of* mudah terlewat."
     }
   ],
   "summary": {

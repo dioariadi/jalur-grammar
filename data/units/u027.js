@@ -398,11 +398,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "We could go to the cinema tonight."
+      "say": "We could go to the cinema tonight.",
+      "explain_id": "Artinya: \"Kita bisa nonton di bioskop malam ini.\" Huruf l di *could* tidak dibunyikan, dan d-nya pelan sebelum *go*."
     },
     {
       "task": "type",
-      "say": "You could have told me."
+      "say": "You could have told me.",
+      "explain_id": "Artinya: \"Kamu kan bisa bilang ke aku waktu itu.\" *Could have* sering terdengar seperti \"kudev\". Tulisannya tetap *have*, bukan *of*."
     },
     {
       "task": "mcq",
@@ -414,7 +416,8 @@ registerUnit({
         "The boss called yesterday."
       ],
       "answer": 1,
-      "explain": "*Could be* means maybe. It is a possibility now."
+      "explain": "*Could be* means maybe. It is a possibility now.",
+      "explain_id": "*It could be my boss* artinya \"bisa jadi itu bosku\". Dia hanya menebak karena HP-nya masih berbunyi."
     },
     {
       "task": "mcq",
@@ -425,7 +428,8 @@ registerUnit({
         "No"
       ],
       "answer": 1,
-      "explain": "*Could have picked up* means it was possible, but it did not happen."
+      "explain": "*Could have picked up* means it was possible, but it did not happen.",
+      "explain_id": "*I could have picked you up* artinya sebenarnya dia bisa menjemput, tapi tidak terjadi. Buktinya, temannya jalan kaki pulang."
     },
     {
       "task": "mcq",
@@ -436,7 +440,8 @@ registerUnit({
         "I'm so full I couldn't eat another bite.",
         "I was so full I couldn't eat another bite."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Ada *I'm* dan *couldn't*. Kenyangnya terasa sekarang, dan *couldn't* melebih-lebihkan: satu suap lagi pun tidak sanggup."
     }
   ],
   "practice": [
@@ -614,7 +619,8 @@ registerUnit({
         "couldn't"
       ],
       "answer": 0,
-      "explain": "This is a suggestion, so use **could**."
+      "explain": "This is a suggestion, so use **could**.",
+      "explain_id": "Temanmu minta ide kado. Untuk memberi saran, pakai **could** dan kata kerja dasar *buy*. *Could have* bicara tentang masa lalu."
     },
     {
       "type": "mcq",
@@ -626,11 +632,12 @@ registerUnit({
         "can't"
       ],
       "answer": 1,
-      "explain": "This is not realistic, so use **could**."
+      "explain": "This is not realistic, so use **could**.",
+      "explain_id": "Memandangi pemandangan seharian itu cuma ungkapan kagum, bukan rencana nyata. Untuk pengandaian seperti ini, pakai **could**."
     },
     {
       "type": "mcq",
-      "q": "The bus crash was terrible. Many people ___ killed.",
+      "q": "The bus crash was terrible. Luckily nobody died, but many people ___ killed.",
       "options": [
         "could be",
         "could have been",
@@ -638,7 +645,8 @@ registerUnit({
         "can have been"
       ],
       "answer": 1,
-      "explain": "It was possible in the past, but it did not happen. Use **could have been**."
+      "explain": "It was possible in the past, but it did not happen. Use **could have been**.",
+      "explain_id": "Kecelakaannya sudah terjadi. Kalimat ini bicara tentang akibat lebih buruk yang bisa saja terjadi waktu itu, jadi pakai **could have been**."
     },
     {
       "type": "gap",
@@ -648,7 +656,8 @@ registerUnit({
         "might be",
         "may be"
       ],
-      "explain": "This is a possibility now, so use **could be**."
+      "explain": "This is a possibility now, so use **could be**.",
+      "explain_id": "Dani tidak menjawab, jadi kamu menebak keadaannya sekarang. \"Bisa jadi dia tidur\" memakai **could be**."
     },
     {
       "type": "gap",
@@ -657,7 +666,8 @@ registerUnit({
         "could have had",
         "could've had"
       ],
-      "explain": "This was a past possibility, so use **could have had**."
+      "explain": "This was a past possibility, so use **could have had**.",
+      "explain_id": "Ngebutnya sudah lewat, dan untungnya tidak kecelakaan. Kemungkinan yang tidak jadi terjadi memakai **could have had**: *could have*, lalu V3."
     },
     {
       "type": "gap",
@@ -670,7 +680,8 @@ registerUnit({
         "I can't do",
         "I cannot do"
       ],
-      "explain": "It is impossible for me, so use **couldn't do**."
+      "explain": "It is impossible for me, so use **couldn't do**.",
+      "explain_id": "*I'd hate* menunjukkan pekerjaan itu cuma dibayangkan. \"Aku tidak bakal sanggup\" menjadi **couldn't do**."
     },
     {
       "type": "order",
@@ -685,7 +696,8 @@ registerUnit({
         "It couldn't have been better.",
         "Couldn't it have been better?"
       ],
-      "explain": "It was impossible in the past, so use *couldn't have been*."
+      "explain": "It was impossible in the past, so use *couldn't have been*.",
+      "explain_id": "Kalimat ini artinya \"Tidak mungkin lebih baik lagi\", jadi sebenarnya pujian. Urutannya *couldn't*, *have*, *been*, lalu *better*."
     },
     {
       "type": "fix",
@@ -693,7 +705,8 @@ registerUnit({
       "answer": [
         "I'm so tired I could sleep on the floor."
       ],
-      "explain": "This is an exaggeration, so use **could**."
+      "explain": "This is an exaggeration, so use **could**.",
+      "explain_id": "Ini bukan niat sungguhan untuk tidur di lantai, cuma melebih-lebihkan rasa capek. Untuk itu pakai **could**, bukan *can*."
     },
     {
       "type": "listen",
@@ -705,13 +718,15 @@ registerUnit({
         "No"
       ],
       "answer": 1,
-      "explain": "*Could have won* means it was possible, but it did not happen."
+      "explain": "*Could have won* means it was possible, but it did not happen.",
+      "explain_id": "*We could have won* artinya sebenarnya bisa menang, tapi tidak jadi. Sesudahnya ada *but we missed a penalty*, penaltinya gagal."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "It could snow in the mountains tomorrow.",
-      "explain": "*Could* here means possible in the future."
+      "explain": "*Could* here means possible in the future.",
+      "explain_id": "Artinya: \"Besok bisa saja turun salju di pegunungan.\" Bunyi d di *could* lemah sekali di depan *snow*."
     }
   ],
   "summary": {

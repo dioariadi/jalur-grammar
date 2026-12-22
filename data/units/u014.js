@@ -383,11 +383,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I didn't see her last week."
+      "say": "I didn't see her last week.",
+      "explain_id": "Artinya: \"Aku tidak bertemu dia minggu lalu.\" Bunyi t di *didn't* hampir hilang. Setelahnya tetap *see*, bukan *saw*."
     },
     {
       "task": "type",
-      "say": "Have you been busy this week?"
+      "say": "Have you been busy this week?",
+      "explain_id": "Artinya: \"Minggu ini kamu sibuk?\" *Have you been* diucapkan cepat, dan *been* terdengar seperti *bin*."
     },
     {
       "task": "mcq",
@@ -398,7 +400,8 @@ registerUnit({
         "We arrived two hours ago.",
         "We arrive two hours ago."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Two hours ago* sudah lewat, jadi bentuknya *arrived* tanpa *have*. Dengarkan akhiran -d yang pelan di *arrived*."
     },
     {
       "task": "mcq",
@@ -410,7 +413,8 @@ registerUnit({
         "We can't tell"
       ],
       "answer": 1,
-      "explain": "*From … to …* shows a finished period. He does not work there now."
+      "explain": "*From … to …* shows a finished period. He does not work there now.",
+      "explain_id": "Ada *from 2012 to 2018*, dan *worked* bentuk lampau. Masa kerjanya berakhir pada 2018, jadi sekarang dia sudah tidak kerja di sana."
     },
     {
       "task": "mcq",
@@ -422,7 +426,8 @@ registerUnit({
         "Tomorrow"
       ],
       "answer": 0,
-      "explain": "The present perfect with *this morning* tells you the morning is not over."
+      "explain": "The present perfect with *this morning* tells you the morning is not over.",
+      "explain_id": "Dia bilang *I've had three meetings this morning*. *I've had* dengan *this morning* berarti paginya belum lewat. Kalau sudah sore, orang bilang *I had*."
     }
   ],
   "practice": [
@@ -487,7 +492,7 @@ registerUnit({
         "did not eat",
         "I didn't eat"
       ],
-      "explain": "*Today* is not over and you are hungry now, so use **haven't eaten**. American English also says *didn't eat*.",
+      "explain": "*Today* is not over and I am hungry now, so use **haven't eaten**. American English also says *didn't eat*.",
       "explain_id": "Hari ini belum selesai, jadi pakai *haven't eaten*."
     },
     {
@@ -601,7 +606,8 @@ registerUnit({
         "moves"
       ],
       "answer": 1,
-      "explain": "*In 2022* is finished, so use **moved**."
+      "explain": "*In 2022* is finished, so use **moved**.",
+      "explain_id": "*In 2022* adalah waktu yang sudah selesai, jadi pakai V2 **moved**. *Has moved* hanya cocok kalau tahunnya tidak disebut."
     },
     {
       "type": "mcq",
@@ -613,7 +619,8 @@ registerUnit({
         "lose"
       ],
       "answer": 1,
-      "explain": "*This week* is not over, so use **have lost**."
+      "explain": "*This week* is not over, so use **have lost**.",
+      "explain_id": "*This week* masih berjalan, dan kuncinya bisa saja hilang lagi. Pakai **have lost** karena subjeknya *I*, bukan *has*."
     },
     {
       "type": "mcq",
@@ -625,7 +632,8 @@ registerUnit({
         "you started"
       ],
       "answer": 1,
-      "explain": "*When* needs the past simple: **did you start**."
+      "explain": "*When* needs the past simple: **did you start**.",
+      "explain_id": "*When* menanyakan titik waktu di masa lalu, jadi pakai **did you start**. Untuk *have*, pertanyaannya *How long*."
     },
     {
       "type": "gap",
@@ -634,7 +642,8 @@ registerUnit({
         "rained",
         "It rained"
       ],
-      "explain": "*Last month* is finished, so use **rained**."
+      "explain": "*Last month* is finished, so use **rained**.",
+      "explain_id": "*Last month* sudah selesai, jadi pakai past simple (V2) **rained**."
     },
     {
       "type": "gap",
@@ -645,7 +654,8 @@ registerUnit({
         "Lina hasn't called",
         "Lina has not called"
       ],
-      "explain": "*Since Sunday* goes up to now, so use **hasn't called**."
+      "explain": "*Since Sunday* goes up to now, so use **hasn't called**.",
+      "explain_id": "*Since Sunday* artinya dari Minggu sampai sekarang. Lina belum menelepon juga, jadi pakai **hasn't called**."
     },
     {
       "type": "gap",
@@ -654,7 +664,8 @@ registerUnit({
         "taught",
         "Pak Andi taught"
       ],
-      "explain": "The period is finished and he is retired now, so use **taught**."
+      "explain": "The period is finished and he is retired now, so use **taught**.",
+      "explain_id": "Dari 1990 sampai 2020 adalah masa yang sudah selesai, dan Pak Andi sudah pensiun. Pakai V2 dari *teach*, yaitu **taught**."
     },
     {
       "type": "order",
@@ -670,7 +681,8 @@ registerUnit({
         "The train left five minutes ago.",
         "Five minutes ago the train left."
       ],
-      "explain": "*Ago* points to a finished time, so use the past simple."
+      "explain": "*Ago* points to a finished time, so use the past simple.",
+      "explain_id": "*Ago* selalu datang setelah lamanya waktu: *five minutes ago*. Karena keretanya sudah berangkat tadi, kata kerjanya V2 *left*."
     },
     {
       "type": "fix",
@@ -678,7 +690,8 @@ registerUnit({
       "answer": [
         "Did you go out last night?"
       ],
-      "explain": "*Last night* is finished, so use **Did you go**."
+      "explain": "*Last night* is finished, so use **Did you go**.",
+      "explain_id": "*Last night* sudah lewat, jadi pertanyaannya memakai **Did you go**. Setelah *did*, kata kerjanya kembali ke bentuk dasar."
     },
     {
       "type": "listen",
@@ -691,13 +704,15 @@ registerUnit({
         "The speaker had a holiday."
       ],
       "answer": 0,
-      "explain": "The present perfect with *this year* tells you the year is still open."
+      "explain": "The present perfect with *this year* tells you the year is still open.",
+      "explain_id": "*I haven't had a holiday this year* artinya tahun ini dia belum liburan. Kata \"belum\" itu masuk akal karena tahunnya masih berjalan."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "When did you get home?",
-      "explain": "*When* asks about a finished time, so use the past simple."
+      "explain": "*When* asks about a finished time, so use the past simple.",
+      "explain_id": "Artinya: \"Jam berapa kamu sampai rumah?\" *Did you* sering menyatu dan terdengar seperti \"dijyu\"."
     }
   ],
   "summary": {

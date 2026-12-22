@@ -398,11 +398,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Could you close the door, please?"
+      "say": "Could you close the door, please?",
+      "explain_id": "Artinya: Bisa tolong tutup pintunya? *Could you* sering menyambung jadi \"kudju\". Bunyi akhir *close* di sini \"z\"."
     },
     {
       "task": "type",
-      "say": "Would you like some cake?"
+      "say": "Would you like some cake?",
+      "explain_id": "Artinya: Mau kue? *Would you* sering menyambung jadi \"wudju\", dan artinya menawarkan, bukan bertanya soal kesukaan."
     },
     {
       "task": "mcq",
@@ -414,7 +416,8 @@ registerUnit({
         "Inviting someone"
       ],
       "answer": 0,
-      "explain": "*Do you mind if I…?* asks for permission."
+      "explain": "*Do you mind if I…?* asks for permission.",
+      "explain_id": "*Do you mind if I open the window?* artinya \"keberatan tidak kalau aku buka jendelanya?\". Yang mau membuka pembicaranya, jadi dia minta izin."
     },
     {
       "task": "mcq",
@@ -426,11 +429,13 @@ registerUnit({
         "A question about taste"
       ],
       "answer": 1,
-      "explain": "*Would you like to…?* is an invitation."
+      "explain": "*Would you like to…?* is an invitation.",
+      "explain_id": "*Would you like to come* artinya \"mau ikut?\". Dia mengajak ke pantai hari Sabtu, bukan bertanya apakah kamu suka pantai."
     },
     {
       "task": "type",
-      "say": "I'd like a table for two, please."
+      "say": "I'd like a table for two, please.",
+      "explain_id": "Artinya: Saya mau pesan meja untuk dua orang. Bunyi \"d\" di *I'd* pendek sekali. Kalau terlewat, jadinya *I like*."
     }
   ],
   "practice": [
@@ -590,7 +595,8 @@ registerUnit({
         "Can you have these T-shirts?"
       ],
       "answer": 1,
-      "explain": "You ask for a thing, so use **Can I have**…, please?"
+      "explain": "You ask for a thing, so use **Can I have**…, please?",
+      "explain_id": "Kamu minta barang, jadi pakai **Can I have**. *I want these* terdengar kurang sopan di toko, dan *please* bikin lebih halus."
     },
     {
       "type": "mcq",
@@ -602,7 +608,8 @@ registerUnit({
         "Do you like help?"
       ],
       "answer": 0,
-      "explain": "You offer to do something, so use **Can I** help…?"
+      "explain": "You offer to do something, so use **Can I** help…?",
+      "explain_id": "Kakek itu yang perlu bantuan, dan kamu yang menawarkan. Jadi pakai **Can I help you**. *Can you help me* berarti kamu yang minta tolong."
     },
     {
       "type": "mcq",
@@ -614,7 +621,8 @@ registerUnit({
         "You can sign this?"
       ],
       "answer": 2,
-      "explain": "**Do you think you could**…? is the softest."
+      "explain": "**Do you think you could**…? is the softest.",
+      "explain_id": "Permintaannya besar dan ditujukan ke bos, jadi perlu kalimat yang paling halus: **Do you think you could**. *Can you* terlalu langsung."
     },
     {
       "type": "gap",
@@ -624,7 +632,8 @@ registerUnit({
         "could",
         "may"
       ],
-      "explain": "To ask permission on the phone, use **Can / Could / May I** speak to…?"
+      "explain": "To ask permission on the phone, use **Can / Could / May I** speak to…?",
+      "explain_id": "Di telepon kamu minta izin bicara dengan seseorang. Polanya **Can** *I speak to…?*, dan *could* atau *may* juga bisa."
     },
     {
       "type": "gap",
@@ -632,7 +641,8 @@ registerUnit({
       "answer": [
         "Would"
       ],
-      "explain": "This is an invitation, so use **Would** you like to…?"
+      "explain": "This is an invitation, so use **Would** you like to…?",
+      "explain_id": "Ini ajakan makan malam, jadi pakai **Would** *you like to…?* *Do you like* menanyakan kesukaan, bukan mengajak."
     },
     {
       "type": "gap",
@@ -640,7 +650,8 @@ registerUnit({
       "answer": [
         "if"
       ],
-      "explain": "To ask permission, use **Is it all right if I**…?"
+      "explain": "To ask permission, use **Is it all right if I**…?",
+      "explain_id": "Kamu minta izin menitipkan tas. \"Boleh tidak kalau…\" polanya *Is it all right* **if** *I…?*, dan *if* di sini artinya \"kalau\"."
     },
     {
       "type": "order",
@@ -655,7 +666,8 @@ registerUnit({
       "answer": [
         "I'd like to pay by card."
       ],
-      "explain": "**I'd like to** + verb is a polite way to say what you want."
+      "explain": "**I'd like to** + verb is a polite way to say what you want.",
+      "explain_id": "\"Saya mau\" yang sopan itu **I'd like to**, langsung diikuti kata kerja dasar *pay*. Cara bayarnya, *by card*, di akhir."
     },
     {
       "type": "fix",
@@ -665,13 +677,15 @@ registerUnit({
         "Do you think you can turn the music down?",
         "Could you turn the music down?"
       ],
-      "explain": "Use could + verb, with no *to*: **Do you think you could**…?"
+      "explain": "Use could + verb, with no *to*: **Do you think you could**…?",
+      "explain_id": "Setelah *could* langsung kata kerja dasar, jadi **could turn**, tanpa *to*. Sama seperti *can* dan *should*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Can I get a small coffee, please?",
-      "explain": "*Can I get…?* asks for a thing."
+      "explain": "*Can I get…?* asks for a thing.",
+      "explain_id": "Artinya: Bisa minta kopi kecil satu? Di *get a*, bunyi \"t\" menyambung ke *a*, jadi terdengar seperti satu kata."
     },
     {
       "type": "listen",
@@ -684,7 +698,8 @@ registerUnit({
         "Permission to go to the station"
       ],
       "answer": 1,
-      "explain": "*give me a lift* means drive me there. It is a request."
+      "explain": "*give me a lift* means drive me there. It is a request.",
+      "explain_id": "*Give me a lift* artinya mengantar aku naik kendaraan. Jadi pembicaranya yang minta diantar ke stasiun, bukan menawarkan tumpangan."
     }
   ],
   "summary": {

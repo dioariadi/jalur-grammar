@@ -387,11 +387,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Everybody was waiting outside."
+      "say": "Everybody was waiting outside.",
+      "explain_id": "Artinya: \"Semua orang menunggu di luar.\" Orangnya banyak, tapi *everybody* dianggap tunggal, jadi yang terdengar *was*."
     },
     {
       "task": "type",
-      "say": "It rained all day yesterday."
+      "say": "It rained all day yesterday.",
+      "explain_id": "Artinya: \"Kemarin hujan seharian.\" Akhiran -ed di *rained* bunyinya *d* pendek dan menyambung ke *all*."
     },
     {
       "task": "mcq",
@@ -403,7 +405,8 @@ registerUnit({
         "Once a week, on Saturdays"
       ],
       "answer": 2,
-      "explain": "*Every Saturday* tells you how often."
+      "explain": "*Every Saturday* tells you how often.",
+      "explain_id": "*Every Saturday* artinya setiap hari Sabtu, jadi seminggu sekali. Kalau seharian penuh, dia akan bilang *all Saturday*."
     },
     {
       "task": "mcq",
@@ -415,7 +418,8 @@ registerUnit({
         "Nothing at all"
       ],
       "answer": 0,
-      "explain": "*All I've had* means the only thing I have had."
+      "explain": "*All I've had* means the only thing I have had.",
+      "explain_id": "*All I've had today* artinya \"yang masuk perutku hari ini cuma\". *All* di sini berarti \"cuma itu\", bukan \"semua\"."
     },
     {
       "task": "mcq",
@@ -426,7 +430,8 @@ registerUnit({
         "Everyone say they loved the show.",
         "All said they loved the show."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *Everyone said*. *Everyone* dan *all* sama-sama berarti semua orang, tapi *all* jarang berdiri sendiri. *Said* dibaca \"sed\"."
     }
   ],
   "practice": [
@@ -581,13 +586,14 @@ registerUnit({
       "type": "mcq",
       "q": "The trip was perfect. ___ went well.",
       "options": [
-        "All",
+        "Every thing",
         "Everything",
         "Every",
         "Whole"
       ],
       "answer": 1,
-      "explain": "This means all things, so use **Everything**."
+      "explain": "This means all things, so use **Everything**.",
+      "explain_id": "Artinya \"semuanya berjalan lancar\", dan yang dimaksud hal, bukan orang. Untuk itu pakai **Everything**, ditulis satu kata."
     },
     {
       "type": "mcq",
@@ -599,7 +605,8 @@ registerUnit({
         "all the"
       ],
       "answer": 1,
-      "explain": "This says how often, so use **every** morning."
+      "explain": "This says how often, so use **every** morning.",
+      "explain_id": "Ini soal seberapa sering, \"setiap pagi\", jadi pakai **every**. *All morning* artinya lain: sepanjang pagi tanpa henti."
     },
     {
       "type": "mcq",
@@ -611,7 +618,8 @@ registerUnit({
         "I lost whole my luggage."
       ],
       "answer": 1,
-      "explain": "*Luggage* is uncountable, so use **all my luggage**."
+      "explain": "*Luggage* is uncountable, so use **all my luggage**.",
+      "explain_id": "*Luggage* tidak bisa dihitung, jadi tidak cocok dengan *every* atau *whole*. Pakai **all my luggage**, dengan *all* sebelum *my*."
     },
     {
       "type": "mcq",
@@ -623,7 +631,8 @@ registerUnit({
         "every times"
       ],
       "answer": 1,
-      "explain": "He never stops, so use **all the time**."
+      "explain": "He never stops, so use **all the time**.",
+      "explain_id": "*He never stops* berarti terus-terusan, jadi **all the time**. *Every time* artinya \"setiap kali\", dan biasanya masih ada lanjutannya."
     },
     {
       "type": "gap",
@@ -631,7 +640,8 @@ registerUnit({
       "answer": [
         "whole"
       ],
-      "explain": "This means the complete morning: the **whole** morning."
+      "explain": "This means the complete morning: the **whole** morning.",
+      "explain_id": "\"Sepanjang pagi\" bisa *all morning* atau *the whole morning*. Di sini sudah ada *the* di depannya, jadi pakai **whole**."
     },
     {
       "type": "gap",
@@ -639,7 +649,8 @@ registerUnit({
       "answer": [
         "has"
       ],
-      "explain": "*Everyone* takes a singular verb, **has**, and then *their*."
+      "explain": "*Everyone* takes a singular verb, **has**, and then *their*.",
+      "explain_id": "Artinya memang semua orang, tapi *everyone* dianggap tunggal dalam bahasa Inggris. Jadi kata kerjanya **has**, bukan *have*."
     },
     {
       "type": "gap",
@@ -648,7 +659,8 @@ registerUnit({
         "Every",
         "Each"
       ],
-      "explain": "This means on each occasion, so use **Every** time."
+      "explain": "This means on each occasion, so use **Every** time.",
+      "explain_id": "\"Setiap kali aku ketemu Bayu\" jadi **Every** *time I see Bayu*. *All the time* artinya lain, yaitu terus-menerus."
     },
     {
       "type": "order",
@@ -663,7 +675,8 @@ registerUnit({
       "answer": [
         "She knows all about old cars."
       ],
-      "explain": "**All about** means everything about."
+      "explain": "**All about** means everything about.",
+      "explain_id": "**All about** artinya \"segala hal tentang\". Taruh setelah *knows*, lalu topiknya: *old cars*, dengan kata sifat di depan."
     },
     {
       "type": "fix",
@@ -674,7 +687,8 @@ registerUnit({
         "We all enjoyed the football match.",
         "All of us enjoyed the football match."
       ],
-      "explain": "Do not use *all* alone. Use **Everybody**, or *We all*."
+      "explain": "Do not use *all* alone. Use **Everybody**, or *We all*.",
+      "explain_id": "Dalam bahasa Indonesia \"semua menikmati\" bisa, tapi *all* jarang berdiri sendiri sebagai subjek. Pakai **Everybody**, *Everyone* atau *We all*."
     },
     {
       "type": "listen",
@@ -687,7 +701,8 @@ registerUnit({
         "From morning to evening"
       ],
       "answer": 2,
-      "explain": "*The whole day* means the complete day."
+      "explain": "*The whole day* means the complete day.",
+      "explain_id": "*The whole day* artinya seharian penuh, jadi dari pagi sampai sore. *Every day* artinya lain, yaitu setiap hari."
     }
   ],
   "summary": {

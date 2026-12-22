@@ -27,6 +27,7 @@ def check_item(it, where, errs):
     t = it.get("type")
     if t not in ITEM_TYPES:
         errs.append(f"{where}: unknown type {t!r}"); return
+    if not it.get("explain_id"): errs.append(f"{where}: missing explain_id (Indonesian feedback)")
     if t == "listen":
         if not it.get("say"): errs.append(f"{where}: listen needs 'say'")
         if it.get("task") not in ("type", "mcq"): errs.append(f"{where}: listen task must be type|mcq")

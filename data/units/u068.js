@@ -370,11 +370,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "He hurt his knee playing football."
+      "say": "He hurt his knee playing football.",
+      "explain_id": "Artinya: \"Lututnya cedera waktu main bola.\" Huruf *k* di *knee* tidak dibunyikan."
     },
     {
       "task": "type",
-      "say": "Be careful crossing the road."
+      "say": "Be careful crossing the road.",
+      "explain_id": "Artinya: \"Hati-hati waktu menyeberang jalan.\" Kata \"waktu\" tidak muncul di bahasa Inggrisnya, cukup *crossing*."
     },
     {
       "task": "mcq",
@@ -386,19 +388,21 @@ registerUnit({
         "Both at the same time."
       ],
       "answer": 1,
-      "explain": "*Having finished* tells you this action was complete first."
+      "explain": "*Having finished* tells you this action was complete first.",
+      "explain_id": "*Having finished the test* artinya setelah selesai mengerjakan tes. Itu terjadi dulu, baru dia keluar ruangan."
     },
     {
       "task": "mcq",
       "say": "Not knowing the answer, I said nothing.",
       "q": "Why did the speaker say nothing?",
       "options": [
-        "He didn't know the answer.",
-        "He knew the answer.",
-        "He wasn't listening."
+        "The speaker didn't know the answer.",
+        "The speaker knew the answer.",
+        "The speaker wasn't listening."
       ],
       "answer": 0,
-      "explain": "*Not knowing* means because I did not know."
+      "explain": "*Not knowing* means because I did not know.",
+      "explain_id": "*Not knowing the answer* artinya karena tidak tahu jawabannya. Itu alasan dia diam."
     },
     {
       "task": "mcq",
@@ -409,7 +413,8 @@ registerUnit({
         "While she was reading.",
         "Before she started reading."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Fell asleep reading a book* artinya ketiduran waktu sedang membaca. Dua hal itu terjadi bersamaan."
     }
   ],
   "practice": [
@@ -423,7 +428,7 @@ registerUnit({
       ],
       "answer": 0,
       "explain": "The cut happened while I was chopping, so use **chopping**.",
-      "explain_id": "Tangannya teriris di tengah kegiatan memotong, jadi pakai **chopping**."
+      "explain_id": "Tanganku teriris di tengah kegiatan memotong, jadi pakai **chopping**."
     },
     {
       "type": "mcq",
@@ -574,7 +579,8 @@ registerUnit({
         "to play"
       ],
       "answer": 2,
-      "explain": "She hurt her wrist during the game, so use **playing**."
+      "explain": "She hurt her wrist during the game, so use **playing**.",
+      "explain_id": "Pergelangan tangannya cedera di tengah permainan. Untuk arti \"waktu sedang main\", cukup pakai bentuk -ing: **playing**."
     },
     {
       "type": "mcq",
@@ -586,7 +592,8 @@ registerUnit({
         "Saw"
       ],
       "answer": 1,
-      "explain": "Seeing the film came first and is the reason, so use **Having seen**."
+      "explain": "Seeing the film came first and is the reason, so use **Having seen**.",
+      "explain_id": "Menonton dua kali terjadi lebih dulu, dan itu alasannya. Pakai *having* + past participle (V3): **Having seen**. *Saw* itu V2, jadi tidak bisa setelah *having*."
     },
     {
       "type": "gap",
@@ -594,7 +601,8 @@ registerUnit({
       "answer": [
         "Not knowing"
       ],
-      "explain": "This is a negative reason, so use **Not knowing**."
+      "explain": "This is a negative reason, so use **Not knowing**.",
+      "explain_id": "Artinya \"karena tidak tahu harus apa\". Untuk alasan yang negatif, taruh *not* di depan bentuk -ing: **Not knowing**."
     },
     {
       "type": "gap",
@@ -602,7 +610,8 @@ registerUnit({
       "answer": [
         "laughing"
       ],
-      "explain": "They came home and laughed at the same time, so use **laughing**."
+      "explain": "They came home and laughed at the same time, so use **laughing**.",
+      "explain_id": "Mereka pulang sambil tertawa dan mengobrol. \"Sambil\" di sini cukup dengan bentuk -ing, sejajar dengan *talking*: **laughing**."
     },
     {
       "type": "gap",
@@ -610,7 +619,8 @@ registerUnit({
       "answer": [
         "checking"
       ],
-      "explain": "After *after*, use the -ing form: **checking**."
+      "explain": "After *after*, use the -ing form: **checking**.",
+      "explain_id": "*After* di sini langsung diikuti kata kerja, tanpa *we*. Kalau begitu, kata kerjanya pakai -ing: **checking**."
     },
     {
       "type": "order",
@@ -626,7 +636,8 @@ registerUnit({
       "answer": [
         "Being a vegetarian, Sari doesn't eat meat."
       ],
-      "explain": "Being a vegetarian is the reason. Start with **Being**, then the main clause."
+      "explain": "Being a vegetarian is the reason. Start with **Being**, then the main clause.",
+      "explain_id": "*Being a vegetarian* artinya \"karena dia vegetarian\". Alasannya ditaruh di depan, lalu koma, lalu kalimat utamanya mulai dari *Sari*."
     },
     {
       "type": "fix",
@@ -634,7 +645,8 @@ registerUnit({
       "answer": [
         "Not having a ticket, he couldn't get in."
       ],
-      "explain": "The negative of an -ing clause is **Not having**, not *Don't having*."
+      "explain": "The negative of an -ing clause is **Not having**, not *Don't having*.",
+      "explain_id": "\"Karena tidak punya tiket\" jadi **Not having** *a ticket*. Bentuk -ing dibuat negatif dengan *not* saja, tanpa *don't*."
     },
     {
       "type": "fix",
@@ -643,13 +655,15 @@ registerUnit({
         "He fell asleep while watching TV.",
         "He fell asleep watching TV."
       ],
-      "explain": "After *while*, use the -ing form: **watching**."
+      "explain": "After *while*, use the -ing form: **watching**.",
+      "explain_id": "Setelah *while* tidak ada subjek, jadi kata kerjanya harus berbentuk -ing: *while* **watching**. Kata dasar *watch* tidak bisa berdiri di situ."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Having paid the bill, we left.",
-      "explain": "*Having paid* means we paid first."
+      "explain": "*Having paid* means we paid first.",
+      "explain_id": "Artinya: \"Setelah membayar tagihannya, kami pergi.\" *Paid* berima dengan *made*, jangan dibaca \"pa-id\"."
     },
     {
       "type": "listen",
@@ -662,7 +676,8 @@ registerUnit({
         "While he was cooking."
       ],
       "answer": 0,
-      "explain": "*Feeling hungry* means because he felt hungry."
+      "explain": "*Feeling hungry* means because he felt hungry.",
+      "explain_id": "*Feeling hungry* artinya karena merasa lapar. Bagian -ing di awal kalimat ini memberi alasan Bayu membeli nasi goreng."
     }
   ],
   "summary": {

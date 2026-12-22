@@ -377,11 +377,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The water isn't warm enough to swim."
+      "say": "The water isn't warm enough to swim in.",
+      "explain_id": "Artinya: airnya kurang hangat untuk berenang. Bunyi /t/ di *isn't* sering hampir hilang, jadi gampang tertukar dengan *is*."
     },
     {
       "task": "type",
-      "say": "It's too far to walk from here."
+      "say": "It's too far to walk from here.",
+      "explain_id": "Artinya: terlalu jauh kalau jalan kaki dari sini. *Too* diucapkan panjang dan jelas, sedangkan *to* sebelum *walk* pendek sekali."
     },
     {
       "task": "mcq",
@@ -393,7 +395,8 @@ registerUnit({
         "It has no sugar."
       ],
       "answer": 1,
-      "explain": "*too much* means more than you want."
+      "explain": "*too much* means more than you want.",
+      "explain_id": "*Too much sugar* artinya gulanya kebanyakan. *Too much* bukan cuma \"banyak\", tapi lebih dari yang dia mau."
     },
     {
       "task": "mcq",
@@ -404,7 +407,8 @@ registerUnit({
         "He isn't enough tall to play basketball.",
         "He's too tall to play basketball."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Yang terdengar *tall enough*. Urutannya kebalikan dari \"cukup tinggi\": kata sifat dulu, baru *enough*."
     },
     {
       "task": "mcq",
@@ -416,7 +420,8 @@ registerUnit({
         "They are not hungry."
       ],
       "answer": 1,
-      "explain": "*not enough time* means less time than needed."
+      "explain": "*not enough time* means less time than needed.",
+      "explain_id": "*We don't have enough time* artinya waktu kami tidak cukup, jadi kurang dari yang dibutuhkan. Dengar *don't* sebelum *have*."
     }
   ],
   "practice": [
@@ -675,7 +680,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "These boxes are too heavy to carry.",
-      "explain": "Use *too* + adjective + *to* + verb."
+      "explain": "Use *too* + adjective + *to* + verb.",
+      "explain_id": "Artinya: kotak-kotak ini terlalu berat untuk diangkat. Akhiran -es di *boxes* bunyinya /ɪz/ dan menambah satu suku kata."
     },
     {
       "type": "listen",
@@ -688,7 +694,8 @@ registerUnit({
         "The phone is too expensive."
       ],
       "answer": 1,
-      "explain": "*not good enough* means less than they need."
+      "explain": "*not good enough* means less than they need.",
+      "explain_id": "*Isn't good enough for video calls* artinya kurang bagus untuk video call. *Not good enough* berarti belum memenuhi kebutuhan."
     }
   ],
   "summary": {

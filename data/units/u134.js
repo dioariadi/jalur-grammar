@@ -399,11 +399,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I've never heard of that restaurant."
+      "say": "I've never heard of that restaurant.",
+      "explain_id": "Artinya: \"Aku belum pernah dengar soal restoran itu.\" *I've* singkatan dari *I have*, dan bunyi v-nya tipis sekali."
     },
     {
       "task": "type",
-      "say": "Please remind me about the meeting."
+      "say": "Please remind me about the meeting.",
+      "explain_id": "Artinya: \"Tolong ingatkan aku soal rapatnya.\" *About the* diucapkan cepat, jadi *the* mudah terlewat."
     },
     {
       "task": "mcq",
@@ -415,7 +417,8 @@ registerUnit({
         "If you heard news about Lina"
       ],
       "answer": 0,
-      "explain": "*Hear from* means a person contacts you."
+      "explain": "*Hear from* means a person contacts you.",
+      "explain_id": "*Heard from Lina* artinya dapat kabar langsung dari Lina, misalnya lewat telepon. Kabar tentang Lina itu *heard about*."
     },
     {
       "task": "mcq",
@@ -427,7 +430,8 @@ registerUnit({
         "The speaker forgot the grandmother's address."
       ],
       "answer": 1,
-      "explain": "*Remind of* means it makes you remember something similar."
+      "explain": "*Remind of* means it makes you remember something similar.",
+      "explain_id": "*Reminds me of my grandmother's house* artinya tempat ini bikin dia teringat rumah neneknya. Tidak ada yang menyuruhnya berkunjung."
     },
     {
       "task": "mcq",
@@ -439,7 +443,8 @@ registerUnit({
         "Give an opinion now"
       ],
       "answer": 0,
-      "explain": "*Think about* means consider."
+      "explain": "*Think about* means consider.",
+      "explain_id": "*I'll think about it* artinya \"aku pikirkan dulu\". Jawabannya baru dia beri besok."
     }
   ],
   "practice": [
@@ -599,7 +604,8 @@ registerUnit({
         "for"
       ],
       "answer": 1,
-      "explain": "You know they exist, so use **heard of**."
+      "explain": "You know they exist, so use **heard of**.",
+      "explain_id": "Dia tidak tahu band itu ada. Tahu bahwa sesuatu itu ada pakai *hear* **of**, sedangkan *hear from* artinya dapat kabar langsung."
     },
     {
       "type": "mcq",
@@ -611,7 +617,8 @@ registerUnit({
         "for"
       ],
       "answer": 0,
-      "explain": "The person contacted you, so use **hear from**."
+      "explain": "The person contacted you, so use **hear from**.",
+      "explain_id": "*How are you?* menunjukkan orang itu sendiri yang menghubungi. Dapat kabar langsung dari seseorang itu *hear* **from**."
     },
     {
       "type": "mcq",
@@ -623,7 +630,8 @@ registerUnit({
         "I thought of it."
       ],
       "answer": 1,
-      "explain": "**Wouldn't dream of** means would never do it."
+      "explain": "**Wouldn't dream of** means would never do it.",
+      "explain_id": "**Wouldn't dream of it** artinya membayangkannya saja tidak, apalagi melakukannya. *I dream of doing it* malah artinya ingin sekali."
     },
     {
       "type": "gap",
@@ -632,7 +640,8 @@ registerUnit({
         "about",
         "of"
       ],
-      "explain": "This is a dream in your sleep, so use **dream about**. People also say *of* here."
+      "explain": "This is a dream in your sleep, so use **dream about**. People also say *of* here.",
+      "explain_id": "*A strange dream* menunjukkan ini mimpi waktu tidur. Isi mimpinya pakai **about**, dan *of* juga bisa."
     },
     {
       "type": "gap",
@@ -640,7 +649,8 @@ registerUnit({
       "answer": [
         "about"
       ],
-      "explain": "This is the problem, so use **complain about**."
+      "explain": "This is the problem, so use **complain about**.",
+      "explain_id": "Suara bising itu masalah yang dikeluhkan, jadi pakai **about**. Orang yang menerima keluhan pakai *to*."
     },
     {
       "type": "gap",
@@ -648,7 +658,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "They are similar, so use **remind of**."
+      "explain": "They are similar, so use **remind of**.",
+      "explain_id": "Mira mirip sekali dengan ibunya. Kalau seseorang bikin kamu teringat orang lain karena mirip, pakai *remind me* **of**."
     },
     {
       "type": "gap",
@@ -656,7 +667,8 @@ registerUnit({
       "answer": [
         "of"
       ],
-      "explain": "You produce an idea, so use **think of**."
+      "explain": "You produce an idea, so use **think of**.",
+      "explain_id": "Yang ditanya siapa pencetus idenya. Mendapat ide itu *think* **of**, sedangkan *think about* artinya mempertimbangkan."
     },
     {
       "type": "order",
@@ -672,7 +684,8 @@ registerUnit({
         "Please remind me about the tickets.",
         "Remind me about the tickets, please."
       ],
-      "explain": "You do not want to forget, so use **remind me about**."
+      "explain": "You do not want to forget, so use **remind me about**.",
+      "explain_id": "Kamu minta diingatkan supaya tidak lupa, jadi pakai *remind me* **about**. *Remind me of* artinya bikin teringat karena mirip."
     },
     {
       "type": "fix",
@@ -681,7 +694,8 @@ registerUnit({
         "We complained to the manager about the slow service.",
         "We complained about the slow service to the manager."
       ],
-      "explain": "This is the problem, so use **complain about**. *Complain of* is for a pain."
+      "explain": "This is the problem, so use **complain about**. *Complain of* is for a pain.",
+      "explain_id": "Pelayanan lambat itu masalahnya, jadi pakai **about**. *Complain of* biasanya untuk rasa sakit, misalnya *complain of a headache*."
     },
     {
       "type": "listen",
@@ -694,7 +708,8 @@ registerUnit({
         "If Rudi called you"
       ],
       "answer": 1,
-      "explain": "*Hear about* means somebody tells you the news."
+      "explain": "*Hear about* means somebody tells you the news.",
+      "explain_id": "*Hear about Rudi's accident* artinya mendengar berita kecelakaannya. Kalau Rudi sendiri yang memberi kabar, pakai *hear from*."
     }
   ],
   "summary": {

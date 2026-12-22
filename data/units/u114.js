@@ -308,11 +308,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Bring an umbrella just in case."
+      "say": "Bring an umbrella just in case.",
+      "explain_id": "Artinya: bawa payung, buat jaga-jaga. *Just in case* itu satu frasa, jadi *just* di sini tidak berarti \"hanya\"."
     },
     {
       "task": "type",
-      "say": "In case of emergency, call this number."
+      "say": "In case of emergency, call this number.",
+      "explain_id": "Artinya: kalau ada keadaan darurat, hubungi nomor ini. *In case of* + kata benda sering muncul di papan pengumuman."
     },
     {
       "task": "mcq",
@@ -324,7 +326,8 @@ registerUnit({
         "Tomorrow"
       ],
       "answer": 1,
-      "explain": "*In case* means you do it now, to be ready."
+      "explain": "*In case* means you do it now, to be ready.",
+      "explain_id": "*In case your friends come* artinya siapa tahu temanmu datang. Nasinya dimasak dulu buat jaga-jaga, entah mereka jadi datang atau tidak."
     },
     {
       "task": "mcq",
@@ -336,7 +339,8 @@ registerUnit({
         "Never"
       ],
       "answer": 0,
-      "explain": "*If* means you do it only if they come."
+      "explain": "*If* means you do it only if they come.",
+      "explain_id": "*If your friends come* artinya kalau temanmu datang, dan itu syaratnya. Kalau mereka tidak datang, dia tidak masak nasi tambahan."
     }
   ],
   "practice": [
@@ -593,7 +597,8 @@ registerUnit({
       "type": "listen",
       "task": "type",
       "say": "I saved a copy in case the file got lost.",
-      "explain": "The action is past, so it is *in case* + past."
+      "explain": "The action is past, so it is *in case* + past.",
+      "explain_id": "Artinya: aku menyimpan salinan, siapa tahu filenya hilang. *Saved* sudah lewat, jadi sesudah *in case* juga bentuk lampau: *got lost*."
     },
     {
       "type": "listen",
@@ -606,7 +611,8 @@ registerUnit({
         "Because the roads are empty"
       ],
       "answer": 1,
-      "explain": "*In case* means \"because it is possible\"."
+      "explain": "*In case* means \"because it is possible\".",
+      "explain_id": "*In case the roads are busy* artinya siapa tahu jalanan ramai. Dia belum tahu pasti, jadi berangkat lebih awal buat jaga-jaga."
     }
   ],
   "summary": {

@@ -371,11 +371,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'll be working late tomorrow."
+      "say": "I'll be working late tomorrow.",
+      "explain_id": "Artinya: \"Besok aku kerja sampai malam.\" *I'll be* diucapkan singkat, dan bunyi l di *I'll* gampang hilang."
     },
     {
       "task": "type",
-      "say": "We'll have finished by six."
+      "say": "We'll have finished by six.",
+      "explain_id": "Artinya: \"Jam enam nanti kami sudah selesai.\" *We'll have* sering terdengar seperti \"wil-ev\", jadi *have* mudah terlewat."
     },
     {
       "task": "mcq",
@@ -386,7 +388,8 @@ registerUnit({
         "I'll be living in Surabaya.",
         "I'll have lived in Surabaya."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Ada *be* dan akhiran -ing di *I'll be living*. *This time next month* menunjuk satu saat di masa depan, dan waktu itu dia sedang tinggal di sana."
     },
     {
       "task": "mcq",
@@ -398,7 +401,8 @@ registerUnit({
         "It will start when you arrive."
       ],
       "answer": 1,
-      "explain": "*Will have ended* means it is finished before you arrive."
+      "explain": "*Will have ended* means it is finished before you arrive.",
+      "explain_id": "*The meeting will have ended* artinya rapatnya sudah selesai. *By the time you arrive* memberi tahu selesainya sebelum kamu datang."
     },
     {
       "task": "mcq",
@@ -410,7 +414,8 @@ registerUnit({
         "Talking about the past"
       ],
       "answer": 0,
-      "explain": "*Will you be …ing?* is a polite question about plans. People often ask it before a request."
+      "explain": "*Will you be …ing?* is a polite question about plans. People often ask it before a request.",
+      "explain_id": "*Will you be using the car* artinya \"Kamu bakal pakai mobilnya?\" Ini cara sopan menanyakan rencana orang, sering kali sebelum meminjam."
     }
   ],
   "practice": [
@@ -463,7 +468,7 @@ registerUnit({
         "I will be lying"
       ],
       "explain": "*This time tomorrow* is in the middle of the activity, so use **will be lying**.",
-      "explain_id": "Besok jam segini kamu sedang berbaring, jadi pakai *will be lying*."
+      "explain_id": "Besok jam segini aku sedang berbaring, jadi pakai *will be lying*."
     },
     {
       "type": "gap",
@@ -488,8 +493,8 @@ registerUnit({
         "am working",
         "I'm working"
       ],
-      "explain": "You are busy then, so use **will be working**. *I'm working* is also fine for a plan.",
-      "explain_id": "Hari Sabtu kamu sedang bekerja, jadi pakai *will be working*."
+      "explain": "I am busy then, so use **will be working**. *I'm working* is also fine for a plan.",
+      "explain_id": "Hari Sabtu aku sedang bekerja, jadi pakai *will be working*."
     },
     {
       "type": "gap",
@@ -543,8 +548,8 @@ registerUnit({
         "At midnight I will be sleeping, so don't phone.",
         "At midnight I'll be sleeping, so don't phone."
       ],
-      "explain": "You are in the middle of sleeping at midnight, so use **will be sleeping**.",
-      "explain_id": "Tengah malam kamu sedang tidur, jadi pakai *will be sleeping*."
+      "explain": "I am in the middle of sleeping at midnight, so use **will be sleeping**.",
+      "explain_id": "Tengah malam aku sedang tidur, jadi pakai *will be sleeping*."
     },
     {
       "type": "fix",
@@ -581,7 +586,8 @@ registerUnit({
         "sleeps"
       ],
       "answer": 1,
-      "explain": "The baby is in the middle of sleeping after ten, so use **will be sleeping**."
+      "explain": "The baby is in the middle of sleeping after ten, so use **will be sleeping**.",
+      "explain_id": "Setelah jam sepuluh, bayinya sedang tidur. Kegiatan yang sedang berlangsung di masa depan memakai **will be sleeping**: *will be*, lalu bentuk -ing."
     },
     {
       "type": "mcq",
@@ -593,7 +599,8 @@ registerUnit({
         "will leave already"
       ],
       "answer": 1,
-      "explain": "I leave before you read the message, so use **will have left**."
+      "explain": "I leave before you read the message, so use **will have left**.",
+      "explain_id": "Waktu pesannya kamu baca, aku sudah pergi. *By the time* menandai sesuatu yang selesai lebih dulu, jadi pakai **will have left**."
     },
     {
       "type": "mcq",
@@ -605,7 +612,8 @@ registerUnit({
         "have seen"
       ],
       "answer": 1,
-      "explain": "I see him at the gym anyway, as a routine. So use **'ll be seeing**."
+      "explain": "I see him at the gym anyway, as a routine. So use **'ll be seeing**.",
+      "explain_id": "Bertemu Bayu di gym memang sudah jadwalnya, jadi pesannya bisa sekalian dititip. Untuk acara yang memang akan terjadi, pakai **'ll be seeing**."
     },
     {
       "type": "gap",
@@ -616,7 +624,8 @@ registerUnit({
         "I'll be driving",
         "I will be driving"
       ],
-      "explain": "At 8 you are in the middle of driving, so use **will be driving**."
+      "explain": "At 8 I am in the middle of driving, so use **will be driving**.",
+      "explain_id": "Tepat jam 8 besok, aku sedang di tengah perjalanan. Jadi pakai **will be driving**, bukan *will drive*."
     },
     {
       "type": "gap",
@@ -626,7 +635,8 @@ registerUnit({
         "'ll have saved",
         "Rina will have saved"
       ],
-      "explain": "The saving is complete before next month, so use **will have saved**."
+      "explain": "The saving is complete before next month, so use **will have saved**.",
+      "explain_id": "*By next month* artinya paling lambat bulan depan uangnya sudah cukup. Untuk hasil yang sudah selesai nanti, pakai **will have saved**."
     },
     {
       "type": "gap",
@@ -639,7 +649,8 @@ registerUnit({
         "we will have lived",
         "we'll have lived"
       ],
-      "explain": "This is a length of time up to a future point, so use **will have lived**."
+      "explain": "This is a length of time up to a future point, so use **will have lived**.",
+      "explain_id": "Tahun depan, lama tinggalnya genap sepuluh tahun. Lamanya dihitung sampai titik di masa depan, jadi pakai **will have lived**."
     },
     {
       "type": "order",
@@ -656,7 +667,8 @@ registerUnit({
         "On Monday we won't be working.",
         "Won't we be working on Monday?"
       ],
-      "explain": "For the negative, use *won't be* and the -ing form."
+      "explain": "For the negative, use *won't be* and the -ing form.",
+      "explain_id": "*Not* menempel di *will* menjadi *won't*. Setelah itu tetap ada *be* dan bentuk -ing: *won't be working*."
     },
     {
       "type": "fix",
@@ -665,7 +677,8 @@ registerUnit({
         "By the time you come home, I'll have cleaned the house.",
         "By the time you come home, I will have cleaned the house."
       ],
-      "explain": "After *by the time*, use the present simple: **you come**."
+      "explain": "After *by the time*, use the present simple: **you come**.",
+      "explain_id": "Setelah *by the time*, pakai present simple (V1) walaupun artinya masa depan: **you come**. *Will* cukup muncul di bagian satunya, *I'll have cleaned*."
     },
     {
       "type": "listen",
@@ -678,13 +691,15 @@ registerUnit({
         "Cooking breakfast for the boss"
       ],
       "answer": 1,
-      "explain": "*Will be having* means breakfast is in progress at nine."
+      "explain": "*Will be having* means breakfast is in progress at nine.",
+      "explain_id": "*At nine I'll be having breakfast* artinya jam sembilan dia sedang sarapan. Bentuk *be* + -ing menunjukkan kegiatannya belum selesai."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "They'll have arrived by midnight.",
-      "explain": "The form is *will have* and the past participle."
+      "explain": "The form is *will have* and the past participle.",
+      "explain_id": "Artinya: \"Tengah malam nanti mereka sudah sampai.\" *They'll have* terdengar menyatu, jadi *have* mudah hilang sebelum *arrived*."
     }
   ],
   "summary": {

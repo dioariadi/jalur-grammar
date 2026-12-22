@@ -381,11 +381,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I've been waiting for twenty minutes."
+      "say": "I've been waiting for twenty minutes.",
+      "explain_id": "Artinya: \"Aku sudah menunggu dua puluh menit.\" *I've been* terdengar cepat dan lemah, sedangkan *waiting* lebih jelas."
     },
     {
       "task": "type",
-      "say": "Have you been working all day?"
+      "say": "Have you been working all day?",
+      "explain_id": "Artinya: \"Kamu kerja seharian?\" *Been* cepat sekali di antara *you* dan *working*, jadi coba putar ulang bagian itu."
     },
     {
       "task": "mcq",
@@ -396,19 +398,21 @@ registerUnit({
         "It's been raining all night.",
         "It rained all night."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*It's been raining* punya *been*, jadi *'s* di sini kependekan dari *has*. Tanpa *been*, *It's raining* artinya hujan sekarang."
     },
     {
       "task": "mcq",
       "say": "Sorry I'm so hot. I've been cycling.",
       "q": "Why is the speaker hot?",
       "options": [
-        "She is cycling now.",
-        "She cycled and just stopped.",
-        "She cycles every week."
+        "The speaker is cycling now.",
+        "The speaker cycled and just stopped.",
+        "The speaker cycles every week."
       ],
       "answer": 1,
-      "explain": "*I've been cycling* means the activity stopped a moment ago. The result, feeling hot, is now."
+      "explain": "*I've been cycling* means the activity stopped a moment ago. The result, feeling hot, is now.",
+      "explain_id": "*I've been cycling* artinya tadi dia bersepeda dan baru berhenti. Panasnya masih terasa sekarang. Kalau masih di atas sepeda, dia bilang *I'm cycling*."
     },
     {
       "task": "mcq",
@@ -420,7 +424,8 @@ registerUnit({
         "We don't know"
       ],
       "answer": 0,
-      "explain": "*since 2019* with have been living means it started in 2019 and is still true now."
+      "explain": "*since 2019* with have been living means it started in 2019 and is still true now.",
+      "explain_id": "*We've been living in Surabaya since 2019* artinya tinggal di sana sejak 2019 dan sampai sekarang masih."
     }
   ],
   "practice": [
@@ -597,7 +602,8 @@ registerUnit({
         "Did you working"
       ],
       "answer": 0,
-      "explain": "Dirty shoes now are the result of a recent activity. Use **Have you been working**."
+      "explain": "Dirty shoes now are the result of a recent activity. Use **Have you been working**.",
+      "explain_id": "Sepatunya kotor, jadi ada kegiatan yang baru saja dilakukan. Pakai **Have you been working**. *Are you working* menanyakan kegiatan yang sedang berlangsung."
     },
     {
       "type": "mcq",
@@ -609,7 +615,8 @@ registerUnit({
         "go"
       ],
       "answer": 2,
-      "explain": "The action repeats over a period up to now, so use **has been going**."
+      "explain": "The action repeats over a period up to now, so use **has been going**.",
+      "explain_id": "*For ten years* menghitung lamanya sampai sekarang, jadi pakai **has been going**. *Goes* cocok untuk kebiasaan tanpa keterangan \"sudah berapa lama\"."
     },
     {
       "type": "mcq",
@@ -621,7 +628,8 @@ registerUnit({
         "tried"
       ],
       "answer": 1,
-      "explain": "This is now, with no length of time, so use **am trying**."
+      "explain": "This is now, with no length of time, so use **am trying**.",
+      "explain_id": "*Right now* menunjukkan kejadian saat ini, dan tidak ada keterangan lamanya. Cukup **am trying**."
     },
     {
       "type": "gap",
@@ -635,7 +643,8 @@ registerUnit({
         "have looked",
         "I've looked"
       ],
-      "explain": "*all day* and a result now, so use **have been looking**. It is more natural than have looked."
+      "explain": "*all day* and a result now, so use **have been looking**. It is more natural than have looked.",
+      "explain_id": "*All day* menunjukkan kegiatan yang berlangsung lama, dan matanya sakit sekarang. Pakai **have been looking**: *have been*, lalu bentuk -ing."
     },
     {
       "type": "gap",
@@ -650,7 +659,8 @@ registerUnit({
         "It hasn't rained",
         "It has not rained"
       ],
-      "explain": "The negative is **hasn't been raining**."
+      "explain": "The negative is **hasn't been raining**.",
+      "explain_id": "*For long* bicara soal lamanya hujan sampai sekarang. *It* berpasangan dengan *has*, jadi bentuk negatifnya **hasn't been raining**."
     },
     {
       "type": "gap",
@@ -663,7 +673,8 @@ registerUnit({
         "'ve watched",
         "The kids have watched"
       ],
-      "explain": "*since breakfast* runs up to now, so use **have been watching**. It is more natural than have watched."
+      "explain": "*since breakfast* runs up to now, so use **have been watching**. It is more natural than have watched.",
+      "explain_id": "*Since breakfast* artinya dari sarapan sampai sekarang. *The kids* itu jamak, jadi pakai **have been watching**."
     },
     {
       "type": "order",
@@ -677,7 +688,8 @@ registerUnit({
       "answer": [
         "What have you been doing?"
       ],
-      "explain": "The order is question word + have + you + **been doing**."
+      "explain": "The order is question word + have + you + **been doing**.",
+      "explain_id": "Dalam pertanyaan, *have* pindah ke depan *you*: *What have you*. Sesudah itu baru *been doing*."
     },
     {
       "type": "fix",
@@ -686,7 +698,8 @@ registerUnit({
         "How long have you been working here?",
         "How long have you worked here?"
       ],
-      "explain": "*How long* asks about the time up to now, so use **have you been working**."
+      "explain": "*How long* asks about the time up to now, so use **have you been working**.",
+      "explain_id": "\"Sudah berapa lama\" menghitung waktu dari dulu sampai sekarang, jadi pakai **have you been working**. *Are you working* hanya bicara tentang saat ini."
     },
     {
       "type": "listen",
@@ -699,13 +712,15 @@ registerUnit({
         "He wants to fix cars."
       ],
       "answer": 0,
-      "explain": "*since he was eighteen* with has been fixing means it is still true now."
+      "explain": "*since he was eighteen* with has been fixing means it is still true now.",
+      "explain_id": "*He's been fixing cars since he was eighteen* artinya dia memperbaiki mobil sejak umur 18 tahun. Pekerjaan itu masih berjalan."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She's been crying, hasn't she?",
-      "explain": "*She's been crying* is the short form of she has been crying."
+      "explain": "*She's been crying* is the short form of she has been crying.",
+      "explain_id": "Artinya: \"Dia habis menangis, ya?\" *She's* di sini adalah *she has*. Buktinya ada *been* sesudahnya dan *hasn't she* di akhir."
     }
   ],
   "summary": {

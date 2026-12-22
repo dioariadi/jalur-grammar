@@ -450,11 +450,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Where is the nearest bus stop?"
+      "say": "Where is the nearest bus stop?",
+      "explain_id": "Artinya: \"Halte bus terdekat di mana, ya?\" Di *nearest bus stop*, bunyi *t* pada *nearest* hampir hilang."
     },
     {
       "task": "type",
-      "say": "It's a ten-minute walk from here."
+      "say": "It's a ten-minute walk from here.",
+      "explain_id": "Artinya: \"Dari sini jalan kaki sepuluh menit.\" Yang terdengar *minute*, tanpa -s, karena posisinya sebelum kata benda *walk*."
     },
     {
       "task": "mcq",
@@ -466,7 +468,8 @@ registerUnit({
         "A cup for tea, to buy"
       ],
       "answer": 1,
-      "explain": "*A cup of tea* means a cup with tea in it."
+      "explain": "*A cup of tea* means a cup with tea in it.",
+      "explain_id": "*A cup of tea* artinya secangkir teh, jadi ada isinya. Kalau cangkirnya saja, bahasa Inggrisnya *a tea cup*."
     },
     {
       "task": "mcq",
@@ -478,7 +481,8 @@ registerUnit({
         "sister"
       ],
       "answer": 1,
-      "explain": "The last noun, *attendant*, is the main thing. *Flight* tells us what kind."
+      "explain": "The last noun, *attendant*, is the main thing. *Flight* tells us what kind.",
+      "explain_id": "*Flight attendant* artinya pramugari atau pramugara. Kata benda utamanya selalu yang terakhir, dan *flight* cuma menjelaskan jenisnya."
     },
     {
       "task": "mcq",
@@ -489,7 +493,8 @@ registerUnit({
         "Five hours",
         "Fifteen hours"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*A five-hour train* artinya perjalanan keretanya lima jam. *Hour* terdengar tanpa -s, tapi angkanya tetap lima."
     }
   ],
   "practice": [
@@ -656,7 +661,8 @@ registerUnit({
         "juice of mangoes drink"
       ],
       "answer": 2,
-      "explain": "The first noun is singular, and the main noun goes last: **mango juice**."
+      "explain": "The first noun is singular, and the main noun goes last: **mango juice**.",
+      "explain_id": "Dalam bahasa Indonesia \"jus\" di depan, tapi dalam bahasa Inggris dibalik. Buahnya dulu dalam bentuk tunggal, baru minumannya: **mango juice**."
     },
     {
       "type": "mcq",
@@ -668,7 +674,8 @@ registerUnit({
         "teas cups"
       ],
       "answer": 1,
-      "explain": "You put the cups away, so you mean the empty cups: **tea cups**."
+      "explain": "You put the cups away, so you mean the empty cups: **tea cups**.",
+      "explain_id": "Yang dicuci dan disimpan itu cangkirnya, bukan tehnya. Untuk cangkir kosong, pakai **tea cups**. *Cups of tea* artinya cangkir yang berisi teh."
     },
     {
       "type": "mcq",
@@ -680,7 +687,8 @@ registerUnit({
         "a run six-kilometre"
       ],
       "answer": 1,
-      "explain": "It comes before a noun, so use **six-kilometre**, singular with a hyphen."
+      "explain": "It comes before a noun, so use **six-kilometre**, singular with a hyphen.",
+      "explain_id": "*Six-kilometre* di sini menjelaskan *run*. Angka + satuan sebelum kata benda ditulis tunggal dan pakai tanda hubung, jadi bukan *kilometres*."
     },
     {
       "type": "gap",
@@ -688,7 +696,8 @@ registerUnit({
       "answer": [
         "months"
       ],
-      "explain": "It comes after a verb, so use the plural **months**."
+      "explain": "It comes after a verb, so use the plural **months**.",
+      "explain_id": "*Six* + satuan ada di akhir kalimat, tanpa kata benda lagi sesudahnya. Jadi bentuknya jamak seperti biasa: *six* **months**."
     },
     {
       "type": "gap",
@@ -696,7 +705,8 @@ registerUnit({
       "answer": [
         "month"
       ],
-      "explain": "It comes before a noun, so use the singular **month**."
+      "explain": "It comes before a noun, so use the singular **month**.",
+      "explain_id": "Sesudahnya ada kata benda *course*, dan ada tanda hubung di depannya. Di posisi ini satuannya tunggal, jadi **month** tanpa -s."
     },
     {
       "type": "gap",
@@ -704,7 +714,8 @@ registerUnit({
       "answer": [
         "frying"
       ],
-      "explain": "The -ing form + noun shows what it is for: **frying pan**."
+      "explain": "The -ing form + noun shows what it is for: **frying pan**.",
+      "explain_id": "Wajan ini dipakai untuk menggoreng. Fungsi benda ditulis dengan bentuk -ing di depannya, jadi **frying** *pan*."
     },
     {
       "type": "order",
@@ -719,7 +730,8 @@ registerUnit({
       "answer": [
         "They bought two bags of rice."
       ],
-      "explain": "They bought the rice inside, so use **bags of rice**."
+      "explain": "They bought the rice inside, so use **bags of rice**.",
+      "explain_id": "\"Dua karung beras\" jadi *two* **bags of rice**. Yang dibeli berasnya, jadi pakai *of*. Akhiran -s ada di *bags*, bukan di *rice*."
     },
     {
       "type": "fix",
@@ -728,7 +740,8 @@ registerUnit({
         "Is there a car park near the station?",
         "Is there a parking lot near the station?"
       ],
-      "explain": "The main noun goes last: **car park**."
+      "explain": "The main noun goes last: **car park**.",
+      "explain_id": "Urutannya terbalik karena mengikuti \"parkir mobil\". Dalam bahasa Inggris kata utamanya di belakang, jadi **car park**."
     },
     {
       "type": "fix",
@@ -736,13 +749,15 @@ registerUnit({
       "answer": [
         "We stayed in a five-star hotel."
       ],
-      "explain": "It comes before a noun, so use the singular **five-star**."
+      "explain": "It comes before a noun, so use the singular **five-star**.",
+      "explain_id": "\"Hotel bintang lima\" jadi *a* **five-star** *hotel*. Sebelum kata benda, *star* tidak pakai -s walaupun bintangnya lima."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I need a phone charger.",
-      "explain": "*Phone charger* means a charger for a phone."
+      "explain": "*Phone charger* means a charger for a phone.",
+      "explain_id": "Artinya: \"Aku butuh charger HP.\" Tekanannya di *phone*, dan *a* sebelumnya pendek sekali."
     }
   ],
   "summary": {

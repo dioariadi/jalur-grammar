@@ -385,11 +385,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Have you got a charger?"
+      "say": "Have you got a charger?",
+      "explain_id": "Artinya: \"Kamu punya charger?\" *Got a* terdengar menyambung, jadi *a* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "We're having dinner at the moment."
+      "say": "We're having dinner at the moment.",
+      "explain_id": "Artinya: \"Kami sedang makan malam.\" *We're* terdengar pendek. *Having* di sini berarti makan, jadi boleh pakai -ing."
     },
     {
       "task": "mcq",
@@ -397,11 +399,12 @@ registerUnit({
       "q": "What is the problem?",
       "options": [
         "The speaker has no cash.",
-        "The speaker lost his card.",
+        "The speaker lost a bank card.",
         "The speaker has a lot of cash."
       ],
       "answer": 0,
-      "explain": "*haven't got* means the same as *don't have*."
+      "explain": "*haven't got* means the same as *don't have*.",
+      "explain_id": "*I haven't got any cash* artinya tidak punya uang tunai sama sekali. *Haven't got* sama artinya dengan *don't have*."
     },
     {
       "task": "mcq",
@@ -412,7 +415,8 @@ registerUnit({
         "Did you have a good time at the wedding?",
         "Had you a good time at the wedding?"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Kata pertamanya *Did*, jadi yang ditanyakan acara yang sudah lewat. *Do* dan *Did* mirip, jadi dengarkan bunyi -d di akhir."
     }
   ],
   "practice": [
@@ -450,7 +454,7 @@ registerUnit({
       ],
       "answer": 1,
       "explain": "The shower is happening now. It is an action, so use **'m having**.",
-      "explain_id": "Dia sedang mandi sekarang, jadi pakai *having*."
+      "explain_id": "Aku sedang mandi sekarang, jadi pakai *having*."
     },
     {
       "type": "gap",
@@ -573,7 +577,8 @@ registerUnit({
         "having"
       ],
       "answer": 1,
-      "explain": "A cough is an illness, so use **has got** or *has*. There is no -ing."
+      "explain": "A cough is an illness, so use **has got** or *has*. There is no -ing.",
+      "explain_id": "Untuk punya penyakit, *have* tidak pakai -ing. Ana itu *she*, jadi **has got**. *Have got* untuk *I*, *you*, *we* dan *they*."
     },
     {
       "type": "mcq",
@@ -585,7 +590,8 @@ registerUnit({
         "has"
       ],
       "answer": 1,
-      "explain": "*Shh!* tells you the nap is happening now, so use **is having**."
+      "explain": "*Shh!* tells you the nap is happening now, so use **is having**.",
+      "explain_id": "*Have a nap* artinya tidur siang. Ini kegiatan, bukan \"punya\", dan *Shh!* menandakan sedang terjadi. Jadi pakai **is having**."
     },
     {
       "type": "mcq",
@@ -597,7 +603,8 @@ registerUnit({
         "haven't"
       ],
       "answer": 1,
-      "explain": "The words *when I was at school* show the past, so the negative is **didn't have**."
+      "explain": "The words *when I was at school* show the past, so the negative is **didn't have**.",
+      "explain_id": "*When I was at school* menunjukkan masa lalu. \"Dulu tidak punya\" paling umum pakai **didn't have**. *Don't have* itu untuk sekarang."
     },
     {
       "type": "gap",
@@ -605,7 +612,8 @@ registerUnit({
       "answer": [
         "Does"
       ],
-      "explain": "The subject is like *he*, so the *do* pattern uses **Does**."
+      "explain": "The subject is like *he*, so the *do* pattern uses **Does**.",
+      "explain_id": "Sesudahnya ada *have* tanpa *got*, jadi pertanyaannya butuh bantuan *do*. *Your brother* itu *he*, jadi **Does**."
     },
     {
       "type": "gap",
@@ -616,7 +624,8 @@ registerUnit({
         "She is having",
         "She's having"
       ],
-      "explain": "She cannot answer the door because the action is in progress now. Use **is having**."
+      "explain": "She cannot answer the door because the action is in progress now. Use **is having**.",
+      "explain_id": "*Have a shower* artinya mandi, bukan \"punya\". Mandinya sedang berlangsung, makanya dia tidak bisa buka pintu. Pakai **is having**."
     },
     {
       "type": "gap",
@@ -627,7 +636,8 @@ registerUnit({
         "They've got",
         "They have got"
       ],
-      "explain": "**have got** means the same as *have* here."
+      "explain": "**have got** means the same as *have* here.",
+      "explain_id": "Artinya \"punya tiga anak\". *They* berpasangan dengan *have*, jadi **have got**, disingkat *they've got*."
     },
     {
       "type": "order",
@@ -641,7 +651,8 @@ registerUnit({
       "answer": [
         "Have you got a minute?"
       ],
-      "explain": "The question order is **Have** + *you* + *got*."
+      "explain": "The question order is **Have** + *you* + *got*.",
+      "explain_id": "Dalam pola *have got*, *have* sendiri yang pindah ke depan: **Have you got**. Tidak perlu *do*."
     },
     {
       "type": "fix",
@@ -651,7 +662,8 @@ registerUnit({
         "We've got a lovely garden.",
         "We have got a lovely garden."
       ],
-      "explain": "This is about owning a garden, so there is no -ing."
+      "explain": "This is about owning a garden, so there is no -ing.",
+      "explain_id": "\"Punya taman\" itu keadaan, bukan kegiatan. Jadi pakai **have** saja. *Having* cuma untuk kegiatan, misalnya *having lunch*."
     },
     {
       "type": "listen",
@@ -659,18 +671,20 @@ registerUnit({
       "say": "Can I call you back? I'm having lunch with a client.",
       "q": "Why can't the speaker talk?",
       "options": [
-        "He has a client meeting tomorrow.",
-        "He is eating lunch now.",
-        "He has no phone."
+        "The client meeting is tomorrow.",
+        "The speaker is eating lunch now.",
+        "The speaker has no phone."
       ],
       "answer": 1,
-      "explain": "*I'm having lunch* means he is eating lunch now."
+      "explain": "*I'm having lunch* means the speaker is eating lunch now.",
+      "explain_id": "*I'm having lunch with a client* artinya sedang makan siang dengan klien. Itu terjadi sekarang, bukan besok."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She hasn't got a sister.",
-      "explain": "*hasn't got* means the same as *doesn't have*."
+      "explain": "*hasn't got* means the same as *doesn't have*.",
+      "explain_id": "Artinya: \"Dia tidak punya saudara perempuan.\" *Got a* terdengar menyambung. Bunyi -t di *hasn't* juga hampir hilang."
     }
   ],
   "summary": {

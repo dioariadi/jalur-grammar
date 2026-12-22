@@ -426,11 +426,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "My brother is an engineer."
+      "say": "My brother is an engineer.",
+      "explain_id": "Artinya: \"Kakakku insinyur.\" *An engineer* terdengar menyambung, jadi *an*-nya gampang terlewat. Dalam bahasa Inggris kata kecil itu wajib ada."
     },
     {
       "task": "type",
-      "say": "Some shops close on Sunday."
+      "say": "Some shops close on Sunday.",
+      "explain_id": "Artinya: \"Ada toko yang tutup di hari Minggu.\" *Some* di sini berarti sebagian, tidak semua toko."
     },
     {
       "task": "mcq",
@@ -441,7 +443,8 @@ registerUnit({
         "Rina and Bayu are a doctors.",
         "Rina and Bayu are some doctors."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Orangnya dua, jadi *doctors* pakai -s dan tidak ada *a*. Setelah *are* langsung terdengar *doctors*."
     },
     {
       "task": "mcq",
@@ -453,7 +456,8 @@ registerUnit({
         "No, none of them."
       ],
       "answer": 1,
-      "explain": "*Some … don't* means not all of them."
+      "explain": "*Some … don't* means not all of them.",
+      "explain_id": "*Some of my friends don't eat meat* artinya sebagian temannya tidak makan daging. *But most do* artinya kebanyakan makan, jadi tidak semuanya."
     },
     {
       "task": "mcq",
@@ -464,7 +468,8 @@ registerUnit({
         "What an amazing view!",
         "What a amazing view!"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Bunyi *n* di *an* menyambung ke *amazing*. *View* di sini tunggal dan bisa dihitung, jadi setelah *What* perlu *an*."
     }
   ],
   "practice": [
@@ -613,7 +618,8 @@ registerUnit({
         "My father is the engineer."
       ],
       "answer": 2,
-      "explain": "This is a job, and *engineer* starts with a vowel sound. Use **an engineer**."
+      "explain": "This is a job, and *engineer* starts with a vowel sound. Use **an engineer**.",
+      "explain_id": "Bahasa Indonesia cukup bilang \"ayahku insinyur\", tapi bahasa Inggris perlu *a* atau *an* sebelum pekerjaan. *Engineer* mulai dengan bunyi vokal, jadi **an**."
     },
     {
       "type": "mcq",
@@ -625,7 +631,8 @@ registerUnit({
         "the awful shoes"
       ],
       "answer": 1,
-      "explain": "*Shoes* is plural, so there is no *a*: **What awful shoes!**"
+      "explain": "*Shoes* is plural, so there is no *a*: **What awful shoes!**",
+      "explain_id": "*Shoes* itu jamak, jadi tidak bisa pakai *a* atau *an*. Setelah *What* langsung **awful shoes**."
     },
     {
       "type": "mcq",
@@ -636,7 +643,8 @@ registerUnit({
         "A child needs love."
       ],
       "answer": 1,
-      "explain": "*Some children* means some, but not all children."
+      "explain": "*Some children* means some, but not all children.",
+      "explain_id": "**Some children** artinya sebagian anak, tidak semua. Kalau cuma *Children*, maksudnya anak-anak pada umumnya."
     },
     {
       "type": "gap",
@@ -644,7 +652,8 @@ registerUnit({
       "answer": [
         "a"
       ],
-      "explain": "This is a job, and *farmer* starts with a consonant sound. Use **a** farmer."
+      "explain": "This is a job, and *farmer* starts with a consonant sound. Use **a** farmer.",
+      "explain_id": "Petani itu pekerjaan, jadi perlu *a* atau *an*. *Farmer* mulai dengan bunyi konsonan, makanya **a**."
     },
     {
       "type": "gap",
@@ -652,7 +661,8 @@ registerUnit({
       "answer": [
         "some"
       ],
-      "explain": "*Sunglasses* is plural, so use **some** new sunglasses. It means a new pair."
+      "explain": "*Sunglasses* is plural, so use **some** new sunglasses. It means a new pair.",
+      "explain_id": "*Sunglasses* selalu jamak dalam bahasa Inggris, walaupun kacamatanya cuma satu. Jadi pakai **some**, bukan *a*."
     },
     {
       "type": "gap",
@@ -660,7 +670,8 @@ registerUnit({
       "answer": [
         "a"
       ],
-      "explain": "This describes a person, so use **a** beautiful smile."
+      "explain": "This describes a person, so use **a** beautiful smile.",
+      "explain_id": "Kamu menggambarkan seperti apa senyum Dian, bukan menunjuk senyum yang sudah dibahas. Jadi pakai **a**, bukan *the*."
     },
     {
       "type": "fix",
@@ -668,7 +679,8 @@ registerUnit({
       "answer": [
         "Cows and goats are animals."
       ],
-      "explain": "The noun is plural, so use no *a/an*: **are animals**."
+      "explain": "The noun is plural, so use no *a/an*: **are animals**.",
+      "explain_id": "*Cows and goats* itu jamak, jadi *animals* juga jamak. *An* hanya untuk satu benda, makanya harus dibuang."
     },
     {
       "type": "fix",
@@ -676,7 +688,8 @@ registerUnit({
       "answer": [
         "Would you like to be a journalist?"
       ],
-      "explain": "This is a job, so use **a** journalist."
+      "explain": "This is a job, so use **a** journalist.",
+      "explain_id": "\"Jadi jurnalis\" dalam bahasa Indonesia tidak perlu kata tambahan. Dalam bahasa Inggris, nama pekerjaan perlu *a*: **a journalist**."
     },
     {
       "type": "order",
@@ -692,13 +705,15 @@ registerUnit({
         "Are they really kind people?",
         "They really are kind people."
       ],
-      "explain": "*people* is plural, so it stands alone with no *a*."
+      "explain": "*people* is plural, so it stands alone with no *a*.",
+      "explain_id": "*People* sudah jamak, jadi tidak perlu *a*. *Really* ada sebelum *kind* karena artinya \"benar-benar baik\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She's a very good cook.",
-      "explain": "*a very good cook* says what kind of person she is."
+      "explain": "*a very good cook* says what kind of person she is.",
+      "explain_id": "Artinya: \"Dia pintar masak.\" *Cook* di sini orangnya, bukan kegiatannya. *She's a* diucapkan menyambung, jadi *a* gampang terlewat."
     }
   ],
   "summary": {

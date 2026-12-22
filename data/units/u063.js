@@ -400,11 +400,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It's not worth waiting."
+      "say": "It's not worth waiting.",
+      "explain_id": "Artinya: \"Tidak ada gunanya menunggu.\" Setelah *worth*, kata kerjanya langsung pakai -ing, tanpa *to*."
     },
     {
       "task": "type",
-      "say": "We went camping last weekend."
+      "say": "We went camping last weekend.",
+      "explain_id": "Artinya: \"Akhir pekan lalu kami pergi berkemah.\" Tidak ada *to* di antara *went* dan *camping*, jadi jangan ditambah waktu menulis."
     },
     {
       "task": "mcq",
@@ -416,7 +418,8 @@ registerUnit({
         "She will call you."
       ],
       "answer": 1,
-      "explain": "*no point in calling* means it is useless to call."
+      "explain": "*no point in calling* means it is useless to call.",
+      "explain_id": "*There's no point in calling her* artinya percuma meneleponnya. Alasannya ada di kalimat berikutnya: *She's asleep*, dia sedang tidur."
     },
     {
       "task": "mcq",
@@ -425,10 +428,11 @@ registerUnit({
       "options": [
         "Yes, very hard.",
         "No, it was easy.",
-        "He didn't find it."
+        "The speaker didn't find it."
       ],
       "answer": 1,
-      "explain": "*no trouble* means it was easy."
+      "explain": "*no trouble* means it was easy.",
+      "explain_id": "*I had no trouble finding* artinya dia tidak kesulitan mencari rumahnya. Kalau yang kamu tangkap cuma *trouble*, artinya jadi terbalik."
     },
     {
       "task": "mcq",
@@ -439,7 +443,8 @@ registerUnit({
         "Complaining about the museum.",
         "Asking about the price."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Really worth visiting* artinya memang layak dikunjungi. Itu pujian, jadi pembicaranya sedang menyarankan museum itu."
     }
   ],
   "practice": [
@@ -601,7 +606,8 @@ registerUnit({
         "tried"
       ],
       "answer": 2,
-      "explain": "After *no good*, use the -ing form."
+      "explain": "After *no good*, use the -ing form.",
+      "explain_id": "*It's no good* di sini artinya \"percuma\". Kata kerja sesudahnya pakai bentuk -ing, jadi **trying**, bukan *to try*."
     },
     {
       "type": "mcq",
@@ -613,7 +619,8 @@ registerUnit({
         "for finding"
       ],
       "answer": 1,
-      "explain": "After *trouble*, use the -ing form."
+      "explain": "After *trouble*, use the -ing form.",
+      "explain_id": "\"Kesulitan mencari parkir\" jadi *trouble* **finding** *a parking space*. Bentuk -ing langsung menempel setelah *trouble*, tanpa *to* atau *for*."
     },
     {
       "type": "gap",
@@ -621,7 +628,8 @@ registerUnit({
       "answer": [
         "repairing"
       ],
-      "explain": "After *not worth*, use the -ing form."
+      "explain": "After *not worth*, use the -ing form.",
+      "explain_id": "HP-nya sudah tua, jadi tidak sepadan kalau diperbaiki. Setelah *not worth*, pakai bentuk -ing: **repairing**."
     },
     {
       "type": "gap",
@@ -629,7 +637,8 @@ registerUnit({
       "answer": [
         "hiking"
       ],
-      "explain": "For an activity, say **go hiking**."
+      "explain": "For an activity, say **go hiking**.",
+      "explain_id": "Mendaki itu kegiatan rekreasi, sama seperti *go swimming* atau *go camping*. Polanya *go* + bentuk -ing, jadi *went* **hiking**."
     },
     {
       "type": "gap",
@@ -637,7 +646,8 @@ registerUnit({
       "answer": [
         "playing"
       ],
-      "explain": "After *waste time*, use the -ing form."
+      "explain": "After *waste time*, use the -ing form.",
+      "explain_id": "*Wastes hours* artinya membuang waktu berjam-jam. Kegiatan yang menghabiskan waktu itu ditulis dengan -ing: **playing**."
     },
     {
       "type": "order",
@@ -651,7 +661,8 @@ registerUnit({
       "answer": [
         "There's no point in worrying."
       ],
-      "explain": "After *There's no point in*, use the -ing form."
+      "explain": "After *There's no point in*, use the -ing form.",
+      "explain_id": "*There's no point* (tidak ada gunanya) disambung dengan *in* + bentuk -ing. Jadi *worrying* ada di paling akhir, tepat setelah *in*."
     },
     {
       "type": "fix",
@@ -660,7 +671,8 @@ registerUnit({
         "She is busy preparing the presentation.",
         "She's busy preparing the presentation."
       ],
-      "explain": "After *busy*, use the -ing form."
+      "explain": "After *busy*, use the -ing form.",
+      "explain_id": "\"Sibuk menyiapkan\" jadi *busy* **preparing**. Setelah *busy*, kata kerjanya langsung pakai -ing, tanpa *to*."
     },
     {
       "type": "fix",
@@ -668,13 +680,15 @@ registerUnit({
       "answer": [
         "This place is worth visiting."
       ],
-      "explain": "After *worth*, use the -ing form."
+      "explain": "After *worth*, use the -ing form.",
+      "explain_id": "\"Layak dikunjungi\" jadi *worth* **visiting**. *Worth* tidak pernah diikuti *to* + kata kerja."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I spent the whole day cleaning.",
-      "explain": "After *spend* + time, use the -ing form."
+      "explain": "After *spend* + time, use the -ing form.",
+      "explain_id": "Artinya: \"Aku seharian bersih-bersih.\" Kata *whole* dibaca seperti *hole*, huruf *w*-nya tidak dibunyikan."
     },
     {
       "type": "mcq",
@@ -686,7 +700,8 @@ registerUnit({
         "Let's go to shop."
       ],
       "answer": 1,
-      "explain": "For an activity, use *go* + the -ing form: **go shopping**."
+      "explain": "For an activity, use *go* + the -ing form: **go shopping**.",
+      "explain_id": "Untuk kegiatan seperti belanja atau berenang, polanya *go* + bentuk -ing: **go shopping**. Kata \"ke\" atau \"untuk\" tidak perlu diterjemahkan jadi *to* atau *for*."
     }
   ],
   "summary": {

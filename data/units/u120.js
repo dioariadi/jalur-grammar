@@ -358,11 +358,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The shop stays open until midnight."
+      "say": "The shop stays open until midnight.",
+      "explain_id": "Artinya: tokonya buka terus sampai tengah malam. Akhiran -s di *stays* bunyinya /z/ dan menyambung ke *open*."
     },
     {
       "task": "type",
-      "say": "Please be here by seven o'clock."
+      "say": "Please be here by seven o'clock.",
+      "explain_id": "Artinya: tolong sudah ada di sini paling lambat jam tujuh. *By* itu batas waktu: boleh lebih awal, asal tidak lewat."
     },
     {
       "task": "mcq",
@@ -374,7 +376,8 @@ registerUnit({
         "We ate all the food."
       ],
       "answer": 0,
-      "explain": "*Had gone* means the food was already finished when we arrived."
+      "explain": "*Had gone* means the food was already finished when we arrived.",
+      "explain_id": "*By the time we arrived* artinya waktu kami sampai, dan *had gone* artinya sudah habis. Jadi makanannya habis sebelum mereka datang."
     },
     {
       "task": "mcq",
@@ -386,7 +389,8 @@ registerUnit({
         "Not later than eleven, maybe earlier."
       ],
       "answer": 1,
-      "explain": "*Until eleven* means the work continues and stops at eleven."
+      "explain": "*Until eleven* means the work continues and stops at eleven.",
+      "explain_id": "*Until eleven* artinya sampai jam sebelas. Kerjanya jalan terus dan baru berhenti jam itu. Kalau \"paling lambat jam sebelas\", bilangnya *by eleven*."
     },
     {
       "task": "mcq",
@@ -398,7 +402,8 @@ registerUnit({
         "On Tuesday or before."
       ],
       "answer": 2,
-      "explain": "*By Tuesday* means not later than Tuesday."
+      "explain": "*By Tuesday* means not later than Tuesday.",
+      "explain_id": "*By Tuesday* artinya paling lambat hari Selasa. Dikirim hari Senin juga boleh, asal tidak lewat Selasa."
     }
   ],
   "practice": [
@@ -443,7 +448,7 @@ registerUnit({
         "by"
       ],
       "explain": "*By now* means now or before now. She is probably home already.",
-      "explain_id": "*By now* artinya seharusnya sudah."
+      "explain_id": "*By now* artinya saat ini sudah. Jadi dia seharusnya sudah sampai di rumah sekarang."
     },
     {
       "type": "gap",
@@ -558,7 +563,8 @@ registerUnit({
         "during"
       ],
       "answer": 0,
-      "explain": "5 pm is a deadline, so use **by**."
+      "explain": "5 pm is a deadline, so use **by**.",
+      "explain_id": "Jam 5 sore itu batas akhirnya, dan bayar lebih awal juga boleh. Untuk \"paling lambat\", pakai **by**. *Until* untuk kegiatan yang berlangsung terus."
     },
     {
       "type": "mcq",
@@ -570,7 +576,8 @@ registerUnit({
         "while"
       ],
       "answer": 1,
-      "explain": "Being at the office continues up to 7, so use **until**."
+      "explain": "Being at the office continues up to 7, so use **until**.",
+      "explain_id": "Dia ada di kantor terus, lalu pulang jam 7. Keadaannya berlanjut sampai jam itu, jadi pakai **until**. *By* artinya \"paling lambat\"."
     },
     {
       "type": "gap",
@@ -578,7 +585,8 @@ registerUnit({
       "answer": [
         "by"
       ],
-      "explain": "The clue says \"not later than\", so use **by**."
+      "explain": "The clue says \"not later than\", so use **by**.",
+      "explain_id": "Petunjuknya *not later than*, artinya paling lambat tanggal 20. Dani boleh pulang lebih awal. Untuk batas waktu seperti ini, pakai **by**."
     },
     {
       "type": "gap",
@@ -587,7 +595,8 @@ registerUnit({
         "until",
         "till"
       ],
-      "explain": "Not opening the box continues up to your birthday, so use **until**."
+      "explain": "Not opening the box continues up to your birthday, so use **until**.",
+      "explain_id": "Kotaknya harus tetap tertutup sampai hari ulang tahunmu. Keadaan itu berlangsung terus, jadi pakai **until**. *Till* juga bisa."
     },
     {
       "type": "gap",
@@ -600,7 +609,8 @@ registerUnit({
         "will have closed",
         "'ll have closed"
       ],
-      "explain": "This is a result in the future, so use **will be** closed."
+      "explain": "This is a result in the future, so use **will be** closed.",
+      "explain_id": "Sesudah *by the time* pakai bentuk sekarang, *we get*, walaupun kejadiannya nanti. Hasilnya ada di bagian kedua, dan di situ pakai **will be**."
     },
     {
       "type": "gap",
@@ -608,7 +618,8 @@ registerUnit({
       "answer": [
         "by"
       ],
-      "explain": "*By then* means by that time. The train was already gone."
+      "explain": "*By then* means by that time. The train was already gone.",
+      "explain_id": "*Had left* artinya keretanya sudah berangkat sebelum Karin sampai. Untuk \"saat itu sudah\", pakai **by** then. *Until then* artinya \"sampai saat itu\"."
     },
     {
       "type": "order",
@@ -623,7 +634,8 @@ registerUnit({
       "answer": [
         "Let's wait until it stops raining."
       ],
-      "explain": "Use **until** + subject + verb."
+      "explain": "Use **until** + subject + verb.",
+      "explain_id": "Artinya: ayo tunggu sampai hujannya berhenti. Sesudah **until** pakai *it stops*, tanpa *will*, walaupun hujannya berhenti nanti."
     },
     {
       "type": "fix",
@@ -632,7 +644,8 @@ registerUnit({
         "We have to be home by 11 o'clock.",
         "We have to be home by 11."
       ],
-      "explain": "The time is a deadline, so it needs **by**."
+      "explain": "The time is a deadline, so it needs **by**.",
+      "explain_id": "Jam 11 itu batas waktunya: paling lambat jam segitu sudah di rumah. Untuk \"paling lambat\", taruh **by** di depan jamnya."
     },
     {
       "type": "listen",
@@ -645,7 +658,8 @@ registerUnit({
         "After Thursday."
       ],
       "answer": 0,
-      "explain": "*By Thursday* means not later than Thursday."
+      "explain": "*By Thursday* means not later than Thursday.",
+      "explain_id": "*By Thursday* artinya paling lambat hari Kamis, dan *I'll have finished* artinya sudah selesai. Jadi bisa selesai Kamis atau sebelumnya."
     },
     {
       "type": "mcq",
@@ -656,7 +670,8 @@ registerUnit({
         "setelah jam 10"
       ],
       "answer": 0,
-      "explain": "*By* means \"paling lambat\". *Until* means \"sampai\"."
+      "explain": "*By* means \"paling lambat\". *Until* means \"sampai\".",
+      "explain_id": "*By* itu batas waktu, jadi sebelum jam 10 juga boleh. Kalau \"sampai jam 10\", bahasa Inggrisnya *until 10 o'clock*."
     }
   ],
   "summary": {

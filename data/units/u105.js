@@ -442,11 +442,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The bus is cheaper than the train."
+      "say": "The bus is cheaper than the train.",
+      "explain_id": "Artinya: Naik bus lebih murah daripada naik kereta. *Than* diucapkan pendek dan lemah, hampir seperti \"dhen\", jadi gampang tertukar dengan *then*."
     },
     {
       "task": "type",
-      "say": "Could you speak more slowly?"
+      "say": "Could you speak more slowly?",
+      "explain_id": "Artinya: Bisa bicara lebih pelan? *Could you* sering menyambung jadi \"kudju\". Dengarkan juga akhiran *-ly* di *slowly*."
     },
     {
       "task": "mcq",
@@ -458,7 +460,8 @@ registerUnit({
         "It's cheaper."
       ],
       "answer": 1,
-      "explain": "*bigger* means larger in size, and *further* means a longer distance away."
+      "explain": "*bigger* means larger in size, and *further* means a longer distance away.",
+      "explain_id": "*Bigger* artinya lebih besar, dan *further from the office* artinya lebih jauh dari kantor. Harganya tidak disebut."
     },
     {
       "task": "mcq",
@@ -470,7 +473,8 @@ registerUnit({
         "They were the same"
       ],
       "answer": 0,
-      "explain": "The second film was *worse*, so the first one was better."
+      "explain": "The second film was *worse*, so the first one was better.",
+      "explain_id": "*Worse* artinya lebih jelek, dan yang lebih jelek film kedua. Berarti yang lebih bagus film pertama."
     }
   ],
   "practice": [
@@ -628,7 +632,8 @@ registerUnit({
         "newest"
       ],
       "answer": 1,
-      "explain": "*new* is a short word, so say **newer**."
+      "explain": "*new* is a short word, so say **newer**.",
+      "explain_id": "*New* cuma satu suku kata, jadi langsung ditambah -er: **newer**. \"Lebih\" sudah ada di akhiran itu, jadi *more* tidak perlu lagi."
     },
     {
       "type": "mcq",
@@ -640,7 +645,8 @@ registerUnit({
         "more cheaper"
       ],
       "answer": 0,
-      "explain": "*cheap* has one syllable, so say **cheaper**."
+      "explain": "*cheap* has one syllable, so say **cheaper**.",
+      "explain_id": "*Cheap* itu kata pendek, jadi \"lebih murah\" cukup **cheaper**. *More cheaper* salah karena \"lebih\"-nya jadi dobel."
     },
     {
       "type": "mcq",
@@ -652,7 +658,8 @@ registerUnit({
         "more wider"
       ],
       "answer": 0,
-      "explain": "*wide* ends in -e, so add -r: **wider**."
+      "explain": "*wide* ends in -e, so add -r: **wider**.",
+      "explain_id": "*Wide* sudah berakhiran -e, jadi tinggal ditambah -r: **wider**. Huruf \"d\"-nya tidak digandakan."
     },
     {
       "type": "gap",
@@ -660,7 +667,8 @@ registerUnit({
       "answer": [
         "earlier"
       ],
-      "explain": "*early* ends in -y, so it becomes **earlier**."
+      "explain": "*early* ends in -y, so it becomes **earlier**.",
+      "explain_id": "Ada *than*, jadi ini perbandingan. *Early* berakhiran -y, jadi \"y\" diganti \"i\" dulu, baru ditambah -er: **earlier**."
     },
     {
       "type": "gap",
@@ -668,7 +676,8 @@ registerUnit({
       "answer": [
         "more difficult"
       ],
-      "explain": "*difficult* is a long word, so say **more difficult**."
+      "explain": "*difficult* is a long word, so say **more difficult**.",
+      "explain_id": "*Difficult* punya tiga suku kata, jadi tidak ditambah -er. Untuk kata panjang, \"lebih\" diterjemahkan dengan *more*: **more difficult**."
     },
     {
       "type": "gap",
@@ -676,7 +685,8 @@ registerUnit({
       "answer": [
         "better"
       ],
-      "explain": "*good* becomes **better**."
+      "explain": "*good* becomes **better**.",
+      "explain_id": "*Getting* menunjukkan bahasa Inggrismu makin bagus. *Good* bentuknya tidak beraturan: \"lebih bagus\" itu **better**, bukan *gooder*."
     },
     {
       "type": "order",
@@ -691,7 +701,8 @@ registerUnit({
       "answer": [
         "She drives more carefully than me."
       ],
-      "explain": "*carefully* is an -ly adverb, so say **more carefully** + than."
+      "explain": "*carefully* is an -ly adverb, so say **more carefully** + than.",
+      "explain_id": "*Carefully* itu kata keterangan berakhiran -ly, jadi perbandingannya pakai **more**. Setelah itu baru *than me*."
     },
     {
       "type": "fix",
@@ -699,13 +710,15 @@ registerUnit({
       "answer": [
         "Bandung is cooler than Jakarta."
       ],
-      "explain": "*cool* is a short word, so say **cooler**."
+      "explain": "*cool* is a short word, so say **cooler**.",
+      "explain_id": "*Cool* cuma satu suku kata, jadi pakai akhiran -er: **cooler**. *More* dipakai untuk kata yang lebih panjang."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "The weather is worse than yesterday.",
-      "explain": "*bad* becomes *worse*."
+      "explain": "*bad* becomes *worse*.",
+      "explain_id": "Artinya: Cuacanya lebih buruk daripada kemarin. *Worse* itu bentuk perbandingan dari *bad*. Bunyi akhirnya \"s\", jangan tertukar dengan *worst*."
     },
     {
       "type": "listen",
@@ -718,7 +731,8 @@ registerUnit({
         "It's bigger."
       ],
       "answer": 0,
-      "explain": "*quieter* means less noisy."
+      "explain": "*quieter* means less noisy.",
+      "explain_id": "*It's quieter* artinya di sana lebih tenang, jadi tidak seberisik kafe yang ini. Harga dan ukurannya tidak disebut."
     }
   ],
   "summary": {

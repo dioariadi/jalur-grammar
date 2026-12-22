@@ -482,11 +482,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I spoke to her on the phone yesterday."
+      "say": "I spoke to her on the phone yesterday.",
+      "explain_id": "Artinya: \"Kemarin aku bicara dengan dia lewat telepon.\" Bunyi h di *her* sering hilang, jadi *to her* terdengar menyambung."
     },
     {
       "task": "type",
-      "say": "In my opinion, the food was too salty."
+      "say": "In my opinion, the food was too salty.",
+      "explain_id": "Artinya: \"Menurutku, makanannya terlalu asin.\" *Was* diucapkan lemah dan pendek, jadi mudah terlewat."
     },
     {
       "task": "mcq",
@@ -498,7 +500,8 @@ registerUnit({
         "They are on holiday."
       ],
       "answer": 0,
-      "explain": "*On strike* means they refuse to work as a protest."
+      "explain": "*On strike* means they refuse to work as a protest.",
+      "explain_id": "Kamu dengar *on strike*, artinya mogok kerja. Sampai Jumat mereka menolak bekerja, jadi ini bukan libur."
     },
     {
       "task": "mcq",
@@ -510,7 +513,8 @@ registerUnit({
         "They will do it later."
       ],
       "answer": 1,
-      "explain": "*Not on purpose* means they did not mean to do it."
+      "explain": "*Not on purpose* means they did not mean to do it.",
+      "explain_id": "*I didn't do it on purpose* artinya \"aku tidak sengaja\". Dia tidak berniat melakukannya."
     },
     {
       "task": "mcq",
@@ -521,7 +525,8 @@ registerUnit({
         "Her age.",
         "Her speed."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*She left school at sixteen* artinya dia selesai sekolah waktu umurnya enam belas tahun. *At* + angka tidak selalu berarti jam."
     }
   ],
   "practice": [
@@ -686,7 +691,8 @@ registerUnit({
         "by"
       ],
       "answer": 0,
-      "explain": "The radio takes **on**: *on the radio*."
+      "explain": "The radio takes **on**: *on the radio*.",
+      "explain_id": "Radio itu saluran siaran, sama seperti TV. Keduanya pakai **on**: *on the radio*, *on TV*. Jadi \"di\" di sini bukan *in*."
     },
     {
       "type": "mcq",
@@ -698,7 +704,8 @@ registerUnit({
         "with"
       ],
       "answer": 2,
-      "explain": "A speed takes **at**."
+      "explain": "A speed takes **at**.",
+      "explain_id": "*200 km an hour* itu kecepatan. Kita bilang \"dengan kecepatan\", tapi bahasa Inggris pakai **at**, bukan *with*."
     },
     {
       "type": "gap",
@@ -706,7 +713,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "A currency takes **in**."
+      "explain": "A currency takes **in**.",
+      "explain_id": "Rupiah itu mata uang, dan pertanyaannya \"berapa kalau dalam rupiah?\". Untuk mata uang, pakai **in**."
     },
     {
       "type": "gap",
@@ -714,7 +722,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "The fixed phrase is **in love**."
+      "explain": "The fixed phrase is **in love**.",
+      "explain_id": "Mereka saling senyum terus, tandanya sedang jatuh cinta. Frasa tetapnya **in love**."
     },
     {
       "type": "gap",
@@ -722,7 +731,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "The fixed phrase is **on a diet**."
+      "explain": "The fixed phrase is **on a diet**.",
+      "explain_id": "Berat badannya naik, jadi dia perlu diet. *A diet* berpasangan dengan **on**: *go on a diet*."
     },
     {
       "type": "gap",
@@ -730,7 +740,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "*On the whole* means \"in general\"."
+      "explain": "*On the whole* means \"in general\".",
+      "explain_id": "Kadang pekerjaannya berat, tapi secara umum dia suka. \"Secara umum\" bahasa Inggrisnya **on the whole**."
     },
     {
       "type": "gap",
@@ -738,7 +749,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "The fixed phrase is **in the shade**."
+      "explain": "The fixed phrase is **in the shade**.",
+      "explain_id": "*The shade* itu tempat teduh yang menaungi kamu, jadi pakai **in**. Lawannya juga begitu: *in the sun*."
     },
     {
       "type": "order",
@@ -756,10 +768,10 @@ registerUnit({
       ],
       "answer": [
         "One day I'd like to go on a world tour.",
-        "I'd like to go on a world tour one day.",
         "I'd like to go on a world tour one day."
       ],
-      "explain": "You *go on a tour* or *go on a trip*."
+      "explain": "You *go on a tour* or *go on a trip*.",
+      "explain_id": "*A tour* dan *a trip* berpasangan dengan *go on*. Setelah *I'd like*, pakai *to* dulu: **to go on** a world tour."
     },
     {
       "type": "fix",
@@ -768,13 +780,15 @@ registerUnit({
         "My grandfather started working at the age of 14.",
         "My grandfather started working at 14."
       ],
-      "explain": "An age takes **at**: *at the age of*."
+      "explain": "An age takes **at**: *at the age of*.",
+      "explain_id": "Umur pakai **at**, bukan *in*, walaupun kita bilang \"di usia 14 tahun\". Jadi *at the age of 14*, atau cukup *at 14*."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "My dad is in Medan on business.",
-      "explain": "*On business* means travelling for work."
+      "explain": "*On business* means travelling for work.",
+      "explain_id": "Artinya: \"Ayahku sedang di Medan untuk urusan kerja.\" *Business* cuma dua suku kata, kira-kira \"biz-nis\"."
     }
   ],
   "summary": {

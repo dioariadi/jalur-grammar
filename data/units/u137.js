@@ -458,11 +458,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Turn it off, please."
+      "say": "Turn it off, please.",
+      "explain_id": "Artinya: \"Tolong matikan.\" *Turn it off* diucapkan menyambung, kira-kira \"ternitof\", jadi *it* mudah terlewat."
     },
     {
       "task": "type",
-      "say": "Our car broke down on the highway."
+      "say": "Our car broke down on the highway.",
+      "explain_id": "Artinya: \"Mobil kami mogok di jalan raya.\" Di *broke down*, tekanan suaranya ada di *down*."
     },
     {
       "task": "mcq",
@@ -474,7 +476,8 @@ registerUnit({
         "To give the thing back"
       ],
       "answer": 0,
-      "explain": "*Don't throw it away* means keep it."
+      "explain": "*Don't throw it away* means keep it.",
+      "explain_id": "*Throw it away* artinya membuangnya, tapi di depannya ada *don't*. Dia juga bilang *I need it*, jadi barangnya mau disimpan."
     },
     {
       "task": "mcq",
@@ -486,7 +489,8 @@ registerUnit({
         "Somebody took the plane away."
       ],
       "answer": 0,
-      "explain": "When a plane takes off, it goes into the air."
+      "explain": "When a plane takes off, it goes into the air.",
+      "explain_id": "*Took off an hour late* artinya lepas landas telat satu jam. Kalau mendarat, kamu akan dengar *landed*."
     },
     {
       "task": "mcq",
@@ -498,11 +502,13 @@ registerUnit({
         "Found the answer"
       ],
       "answer": 1,
-      "explain": "*Give up* means stop trying."
+      "explain": "*Give up* means stop trying.",
+      "explain_id": "*In the end I gave up* artinya akhirnya dia menyerah. *Tried for hours* cuma menceritakan usaha sebelumnya."
     },
     {
       "task": "type",
-      "say": "I'm looking forward to the weekend."
+      "say": "I'm looking forward to the weekend.",
+      "explain_id": "Artinya: \"Aku tidak sabar menunggu akhir pekan.\" *I'm* terdengar pendek, dan *to the* diucapkan cepat."
     }
   ],
   "practice": [
@@ -658,7 +664,8 @@ registerUnit({
         "came back"
       ],
       "answer": 0,
-      "explain": "A plane leaves the ground, so use **take off**."
+      "explain": "A plane leaves the ground, so use **take off**.",
+      "explain_id": "Yang bergerak itu pesawatnya, dan pesawat yang meninggalkan landasan itu **took off**. *Got on* dipakai untuk penumpang yang naik."
     },
     {
       "type": "mcq",
@@ -670,7 +677,8 @@ registerUnit({
         "Throw away them."
       ],
       "answer": 3,
-      "explain": "A pronoun must go in the middle: *throw them away*."
+      "explain": "A pronoun must go in the middle: *throw them away*.",
+      "explain_id": "Kata ganti seperti *them* harus di tengah: **throw them away**. Kata benda seperti *the old newspapers* boleh di tengah atau di belakang."
     },
     {
       "type": "mcq",
@@ -682,7 +690,8 @@ registerUnit({
         "find out"
       ],
       "answer": 0,
-      "explain": "**Get on** here means do or progress."
+      "explain": "**Get on** here means do or progress.",
+      "explain_id": "Jawabannya *Quite well*, jadi yang ditanya lancar atau tidaknya wawancara. Itu arti **get on** di sini. *Get by* artinya hidup pas-pasan."
     },
     {
       "type": "gap",
@@ -690,7 +699,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "You **look up at** something."
+      "explain": "You **look up at** something.",
+      "explain_id": "*Look up* baru menunjukkan arahnya, yaitu ke atas. Benda yang dilihat tetap perlu **at**: *look up at the sky*."
     },
     {
       "type": "gap",
@@ -698,7 +708,8 @@ registerUnit({
       "answer": [
         "by"
       ],
-      "explain": "**Get by** means manage."
+      "explain": "**Get by** means manage.",
+      "explain_id": "Gajinya tidak besar, tapi cukup untuk hidup. Bisa bertahan dengan uang yang ada itu *get* **by**."
     },
     {
       "type": "gap",
@@ -706,7 +717,8 @@ registerUnit({
       "answer": [
         "it"
       ],
-      "explain": "The pronoun **it** goes in the middle."
+      "explain": "The pronoun **it** goes in the middle.",
+      "explain_id": "Yang dimatikan itu TV-nya, jadi pakai **it**. Kata ganti (seperti *it*, *them*) harus di tengah: *switch it off*."
     },
     {
       "type": "gap",
@@ -714,7 +726,8 @@ registerUnit({
       "answer": [
         "out"
       ],
-      "explain": "**Find out** means discover."
+      "explain": "**Find out** means discover.",
+      "explain_id": "Dia ingin tahu jam bukanya. Mendapat informasi itu *find* **out**, sedangkan *find* saja dipakai untuk menemukan barang."
     },
     {
       "type": "order",
@@ -729,7 +742,8 @@ registerUnit({
         "I turned the light on.",
         "I turned on the light."
       ],
-      "explain": "A noun between the verb and the particle is also correct."
+      "explain": "A noun between the verb and the particle is also correct.",
+      "explain_id": "*Turn on* bisa dipisah kalau objeknya kata benda. Jadi **turned the light on** dan *turned on the light* sama-sama benar."
     },
     {
       "type": "fix",
@@ -738,13 +752,15 @@ registerUnit({
         "The baby is asleep. Please don't wake her up.",
         "Please don't wake her up."
       ],
-      "explain": "The pronoun goes in the middle: **wake her up**."
+      "explain": "The pronoun goes in the middle: **wake her up**.",
+      "explain_id": "*Her* itu kata ganti, jadi harus di tengah: **wake her up**. Kalau kata benda, *wake up the baby* boleh."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Take your shoes off, please.",
-      "explain": "A noun object can go in the middle."
+      "explain": "A noun object can go in the middle.",
+      "explain_id": "Artinya: \"Tolong lepas sepatumu.\" *Shoes off* diucapkan menyambung, jadi *off* mudah terlewat."
     }
   ],
   "summary": {

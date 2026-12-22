@@ -409,11 +409,13 @@ registerUnit({
       "answer": [
         "The trip has been cancelled.",
         "The trip has been canceled."
-      ]
+      ],
+      "explain_id": "Artinya: Perjalanannya dibatalkan. *Has been* diucapkan cepat, dan *been* bisa terdengar pendek seperti \"bin\"."
     },
     {
       "task": "type",
-      "say": "A new hospital is being built."
+      "say": "A new hospital is being built.",
+      "explain_id": "Artinya: Rumah sakit baru sedang dibangun. Dengarkan *being* di antara *is* dan *built*. Kata itu yang memberi arti \"sedang\"."
     },
     {
       "task": "mcq",
@@ -425,7 +427,8 @@ registerUnit({
         "The room will be cleaned later."
       ],
       "answer": 1,
-      "explain": "*was being cleaned* means the cleaning was in progress."
+      "explain": "*was being cleaned* means the cleaning was in progress.",
+      "explain_id": "*Was being cleaned* artinya \"sedang dibersihkan\". Waktu dia datang, bersih-bersihnya belum selesai."
     },
     {
       "task": "mcq",
@@ -437,7 +440,8 @@ registerUnit({
         "The parcel will be sent tomorrow."
       ],
       "answer": 1,
-      "explain": "*might have been sent* is a possibility about the past."
+      "explain": "*might have been sent* is a possibility about the past.",
+      "explain_id": "*Might have been sent* artinya \"mungkin terkirim\". *Might* menunjukkan dia cuma menduga, belum yakin."
     }
   ],
   "practice": [
@@ -590,7 +594,8 @@ registerUnit({
         "are introduce"
       ],
       "answer": 1,
-      "explain": "*next week* shows the future, so use **will be introduced**."
+      "explain": "*next week* shows the future, so use **will be introduced**.",
+      "explain_id": "*Next week* menunjukkan waktunya nanti, dan aturannya diberlakukan orang. Setelah *will* perlu *be* dan past participle (V3): **will be introduced**."
     },
     {
       "type": "mcq",
@@ -602,7 +607,8 @@ registerUnit({
         "knocks"
       ],
       "answer": 1,
-      "explain": "*Look!* shows it is in progress now, and the school receives the action. Use **is being knocked** down."
+      "explain": "*Look!* shows it is in progress now, and the school receives the action. Use **is being knocked** down.",
+      "explain_id": "*Look!* menandakan ini sedang terjadi, dan gedungnya dirobohkan orang. Untuk arti \"sedang di-\", perlu *being*: **is being knocked** down."
     },
     {
       "type": "mcq",
@@ -614,7 +620,8 @@ registerUnit({
         "didn't been invited"
       ],
       "answer": 1,
-      "explain": "Nobody invited you, and the result is now. Use **haven't been invited**."
+      "explain": "Nobody invited you, and the result is now. Use **haven't been invited**.",
+      "explain_id": "Kamu tidak diundang, jadi kalimatnya pasif dan perlu *been*: **haven't been invited**. *You haven't invited* artinya \"kamu belum mengundang\"."
     },
     {
       "type": "gap",
@@ -622,7 +629,8 @@ registerUnit({
       "answer": [
         "be explained"
       ],
-      "explain": "After *can't*, use be + V3: **be explained**."
+      "explain": "After *can't*, use be + V3: **be explained**.",
+      "explain_id": "Misterinya tidak bisa dijelaskan orang, jadi kalimatnya pasif. Setelah *can't*, *be* tetap bentuk dasar: **be explained**."
     },
     {
       "type": "gap",
@@ -630,7 +638,8 @@ registerUnit({
       "answer": [
         "have been stolen"
       ],
-      "explain": "This imagines the past, so use *wouldn't* + **have been stolen**."
+      "explain": "This imagines the past, so use *wouldn't* + **have been stolen**.",
+      "explain_id": "Sepedanya sudah telanjur dicuri, jadi ini pengandaian soal masa lalu. Setelah *wouldn't*, pakai *have been* dan V3: **have been stolen**."
     },
     {
       "type": "gap",
@@ -638,9 +647,11 @@ registerUnit({
       "answer": [
         "had been cooked",
         "'d been cooked",
-        "They had been cooked"
+        "They had been cooked",
+        "were cooked"
       ],
-      "explain": "The cooking happened before the moment they were soft. Use **had been cooked**."
+      "explain": "The cooking happened before that moment. Use **had been cooked**. *Were cooked* is also correct.",
+      "explain_id": "Sayurnya lembek karena sebelumnya dimasak terlalu lama. Kejadian yang lebih dulu pakai *had*, lalu *been* dan V3 untuk pasif: **had been cooked**."
     },
     {
       "type": "order",
@@ -655,7 +666,8 @@ registerUnit({
         "The flight has been delayed.",
         "Has the flight been delayed?"
       ],
-      "explain": "Use *has* + *been* + V3."
+      "explain": "Use *has* + *been* + V3.",
+      "explain_id": "*Delayed* artinya \"ditunda\". Urutannya *has*, *been*, lalu V3. *Has* dipakai karena penerbangannya cuma satu."
     },
     {
       "type": "fix",
@@ -664,13 +676,15 @@ registerUnit({
         "The office is being cleaned at the moment, so please wait outside.",
         "The office is being cleaned at the moment."
       ],
-      "explain": "*at the moment* shows the cleaning is in progress, so use **is being cleaned**."
+      "explain": "*at the moment* shows the cleaning is in progress, so use **is being cleaned**.",
+      "explain_id": "*At the moment* dan *please wait outside* menunjukkan kantornya sedang dibersihkan. *Is clean* artinya sudah bersih, jadi ganti dengan **is being cleaned**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Your order will be delivered tomorrow.",
-      "explain": "*will be delivered* is the future passive."
+      "explain": "*will be delivered* is the future passive.",
+      "explain_id": "Artinya: Pesananmu akan diantar besok. Akhiran -ed di *delivered* cuma berbunyi \"d\" pelan, jadi gampang terlewat."
     },
     {
       "type": "mcq",
@@ -682,7 +696,8 @@ registerUnit({
         "The report must being finished today."
       ],
       "answer": 2,
-      "explain": "After *must*, use **be** + V3."
+      "explain": "After *must*, use **be** + V3.",
+      "explain_id": "Setelah *must*, kata kerjanya bentuk dasar, jadi **be**, bukan *being*. Laporannya diselesaikan orang, makanya lanjut ke V3 *finished*, bukan *finish*."
     }
   ],
   "summary": {

@@ -392,11 +392,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Most people like music."
+      "say": "Most people like music.",
+      "explain_id": "Artinya: \"Kebanyakan orang suka musik.\" Setelah *most* langsung *people*, tanpa *the*. *Music* juga tanpa *the*."
     },
     {
       "task": "type",
-      "say": "Can you pass the salt, please?"
+      "say": "Can you pass the salt, please?",
+      "explain_id": "Artinya: \"Bisa tolong ambilkan garamnya?\" Akhiran \"-nya\" di sini jadi *the*, yang diucapkan pendek sekali sebelum *salt*."
     },
     {
       "task": "mcq",
@@ -408,7 +410,8 @@ registerUnit({
         "Nobody."
       ],
       "answer": 1,
-      "explain": "*The people in my new office* is a specific group."
+      "explain": "*The people in my new office* is a specific group.",
+      "explain_id": "*The people in my new office* artinya orang-orang di kantor barunya. Kelompoknya jelas, bukan semua orang di dunia."
     },
     {
       "task": "mcq",
@@ -416,11 +419,12 @@ registerUnit({
       "q": "Who is the speaker talking about?",
       "options": [
         "Children in general.",
-        "Her own children.",
+        "The speaker's own children.",
         "One child."
       ],
       "answer": 0,
-      "explain": "There is no *the*, so it means children in general."
+      "explain": "There is no *the*, so it means children in general.",
+      "explain_id": "*Children* di sini tanpa *the* dan tanpa *my*. Jadi maksudnya anak-anak secara umum, bukan anaknya sendiri."
     },
     {
       "task": "mcq",
@@ -431,7 +435,8 @@ registerUnit({
         "The flowers that you gave.",
         "Flowers in a shop."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*The flowers you gave me* artinya bunga yang kamu kasih. *You gave me* menjelaskan bunga yang mana."
     }
   ],
   "practice": [
@@ -592,7 +597,8 @@ registerUnit({
         "Trusts"
       ],
       "answer": 1,
-      "explain": "This is a general idea, so use **Trust** with no *the*."
+      "explain": "This is a general idea, so use **Trust** with no *the*.",
+      "explain_id": "Ini soal kepercayaan secara umum, bukan kepercayaan tertentu. Untuk hal umum, pakai **Trust** saja, tanpa *the* dan tanpa -s."
     },
     {
       "type": "mcq",
@@ -604,15 +610,17 @@ registerUnit({
         "a bananas"
       ],
       "answer": 1,
-      "explain": "These are the bananas I bought, so use **the bananas**."
+      "explain": "These are the bananas I bought, so use **the bananas**.",
+      "explain_id": "*I bought this morning* menjelaskan pisang yang mana, yaitu yang aku beli tadi pagi. Barangnya sudah jelas, jadi pakai **the bananas**."
     },
     {
       "type": "gap",
       "q": "Do you like ___ (Japanese food)? (write it with or without the)",
       "answer": [
-        "japanese food"
+        "Japanese food"
       ],
-      "explain": "This is a type of food in general, so use **Japanese food** with no *the*."
+      "explain": "This is a type of food in general, so use **Japanese food** with no *the*.",
+      "explain_id": "Yang ditanya makanan Jepang secara umum, bukan hidangan tertentu di meja. Jadi *the* tidak perlu."
     },
     {
       "type": "gap",
@@ -621,7 +629,8 @@ registerUnit({
         "the children",
         "children"
       ],
-      "explain": "These are the children in my street, a specific group. So use **The children**."
+      "explain": "These are the children in my street, a specific group. So use **The children**.",
+      "explain_id": "*In my street* menunjukkan anak-anak yang mana. Kelompoknya jelas, jadi **The children** paling pas."
     },
     {
       "type": "gap",
@@ -630,7 +639,8 @@ registerUnit({
         "most",
         "most of the"
       ],
-      "explain": "Use **Most** people with no *the*, or *most of the* people I know."
+      "explain": "Use **Most** people with no *the*, or *most of the* people I know.",
+      "explain_id": "\"Kebanyakan orang\" itu *most people*, bukan *the most people*. Kalau mau pakai *the*, bentuknya harus *most of the people*."
     },
     {
       "type": "order",
@@ -644,7 +654,8 @@ registerUnit({
       "answer": [
         "I don't like violent films."
       ],
-      "explain": "Violent films are a type of film, so there is no *the*."
+      "explain": "Violent films are a type of film, so there is no *the*.",
+      "explain_id": "Yang tidak disukai film kekerasan secara umum, jadi tanpa *the*. Kata sifat *violent* ditaruh sebelum *films*, kebalikan dari urutan bahasa Indonesia."
     },
     {
       "type": "fix",
@@ -653,7 +664,8 @@ registerUnit({
         "Cats are better pets than dogs.",
         "In general, cats are better pets than dogs."
       ],
-      "explain": "*In general* is the clue, so use *cats* and *dogs* with no *the*."
+      "explain": "*In general* is the clue, so use *cats* and *dogs* with no *the*.",
+      "explain_id": "*In general* artinya \"secara umum\". Ini tentang semua kucing dan anjing, jadi *the* dibuang: **cats** dan **dogs**."
     },
     {
       "type": "fix",
@@ -664,13 +676,15 @@ registerUnit({
         "Can you close the window? It's cold in here.",
         "Can you close the window?"
       ],
-      "explain": "These are the windows in this room, so use **the windows**."
+      "explain": "These are the windows in this room, so use **the windows**.",
+      "explain_id": "*In here* menunjukkan jendela di ruangan ini. Pendengarnya tahu jendela yang mana, jadi perlu **the**. Dalam bahasa Indonesia, ini seperti \"-nya\" di \"jendelanya\"."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Life is not always easy.",
-      "explain": "This is about life in general, so there is no *the*."
+      "explain": "This is about life in general, so there is no *the*.",
+      "explain_id": "Artinya: \"Hidup tidak selalu mudah.\" Kalimatnya langsung mulai dari *Life*, tanpa *the*, karena ini tentang hidup secara umum."
     },
     {
       "type": "listen",
@@ -683,7 +697,8 @@ registerUnit({
         "No students."
       ],
       "answer": 1,
-      "explain": "*The students who passed* is a specific group."
+      "explain": "*The students who passed* is a specific group.",
+      "explain_id": "*The students who passed* artinya murid yang lulus. Bagian *who passed* membatasi, jadi yang tidak lulus tidak kebagian sertifikat."
     }
   ],
   "summary": {

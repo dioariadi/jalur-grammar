@@ -388,11 +388,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "You haven't seen my glasses, have you?"
+      "say": "You haven't seen my glasses, have you?",
+      "explain_id": "Artinya: \"Kamu tidak lihat kacamataku, ya?\" Di depan ada *haven't*, jadi tag di akhir positif: *have you*."
     },
     {
       "task": "type",
-      "say": "Let's have lunch now, shall we?"
+      "say": "Let's have lunch now, shall we?",
+      "explain_id": "Artinya: \"Kita makan siang sekarang, yuk?\" Ajakan dengan *Let's* ditutup dengan *shall we*, dan *shall* di situ terdengar pendek."
     },
     {
       "task": "mcq",
@@ -403,7 +405,8 @@ registerUnit({
         "isn't he?",
         "didn't he?"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Works* itu bentuk sekarang, jadi tag-nya *doesn't he*. Dengarkan awalnya, \"da\", bukan \"di\" seperti di *didn't he*."
     },
     {
       "task": "mcq",
@@ -415,7 +418,8 @@ registerUnit({
         "Complaining about the sambal"
       ],
       "answer": 0,
-      "explain": "A negative sentence with a positive tag and the voice up is a polite request."
+      "explain": "A negative sentence with a positive tag and the voice up is a polite request.",
+      "explain_id": "*You couldn't pass me the sambal, could you?* artinya kira-kira \"bisa tolong ambilkan sambalnya?\". Kalimat negatif dengan tag positif membuat permintaannya sopan."
     },
     {
       "task": "mcq",
@@ -426,7 +430,8 @@ registerUnit({
         "That you don't know",
         "That you liked it"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Wasn't it?* di sini seperti \"kan?\". Pembicara sudah menganggap filmnya kepanjangan, dan dia berharap kamu setuju."
     }
   ],
   "practice": [
@@ -564,7 +569,8 @@ registerUnit({
         "isn't she"
       ],
       "answer": 1,
-      "explain": "*Will* is positive, so the tag is **won't she**."
+      "explain": "*Will* is positive, so the tag is **won't she**.",
+      "explain_id": "Bagian depannya positif, jadi tag-nya negatif. Kata kerja bantunya *will*, jadi **won't she**, bukan *doesn't she*."
     },
     {
       "type": "mcq",
@@ -576,7 +582,8 @@ registerUnit({
         "doesn't it"
       ],
       "answer": 1,
-      "explain": "The sentence is negative, so the tag is positive: **do they**."
+      "explain": "The sentence is negative, so the tag is positive: **do they**.",
+      "explain_id": "*Don't* sudah negatif, jadi tag-nya positif. *The shops* diganti dengan *they*, hasilnya **do they**."
     },
     {
       "type": "mcq",
@@ -588,7 +595,8 @@ registerUnit({
         "You help me, isn't it?"
       ],
       "answer": 1,
-      "explain": "A negative sentence with a positive tag, voice up, is a **polite request**."
+      "explain": "A negative sentence with a positive tag, voice up, is a **polite request**.",
+      "explain_id": "Minta tolong dengan sopan pakai kalimat negatif dan tag positif, **could you?** *You can help me, can't you?* lebih terdengar seperti memastikan."
     },
     {
       "type": "gap",
@@ -597,7 +605,8 @@ registerUnit({
         "wasn't",
         "was not"
       ],
-      "explain": "*Was* is positive, so the tag is **wasn't he**."
+      "explain": "*Was* is positive, so the tag is **wasn't he**.",
+      "explain_id": "*Was* positif, jadi tag-nya negatif. Kata kerjanya tetap sama, cuma ditambah *n't*: **wasn't** *he*."
     },
     {
       "type": "gap",
@@ -605,7 +614,8 @@ registerUnit({
       "answer": [
         "did"
       ],
-      "explain": "*Didn't* is negative, so the tag is **did you**."
+      "explain": "*Didn't* is negative, so the tag is **did you**.",
+      "explain_id": "*Didn't* negatif, jadi tag-nya positif. Kata kerja bantunya tetap sama, tanpa *n't*: **did** *you*."
     },
     {
       "type": "gap",
@@ -613,7 +623,8 @@ registerUnit({
       "answer": [
         "shall"
       ],
-      "explain": "The sentence starts with *Let's*, so the tag is **shall we**."
+      "explain": "The sentence starts with *Let's*, so the tag is **shall we**.",
+      "explain_id": "*Let's* artinya \"ayo kita\". Tag untuk ajakan ini khusus, yaitu **shall** *we*."
     },
     {
       "type": "gap",
@@ -624,7 +635,8 @@ registerUnit({
         "does not",
         "has not"
       ],
-      "explain": "*Has* is the main verb here, so the tag is **doesn't she**. British English also says *hasn't she*."
+      "explain": "*Has* is the main verb here, so the tag is **doesn't she**. British English also says *hasn't she*.",
+      "explain_id": "*Has* di sini artinya \"punya\", jadi kata kerja utama, bukan kata kerja bantu. Tag-nya pakai **doesn't**. Orang Inggris kadang juga bilang *hasn't she*."
     },
     {
       "type": "fix",
@@ -635,7 +647,8 @@ registerUnit({
         "Don't touch that, won't you?",
         "Don't touch that, can you?"
       ],
-      "explain": "The sentence starts with *Don't*, so the tag is **will you**."
+      "explain": "The sentence starts with *Don't*, so the tag is **will you**.",
+      "explain_id": "*Don't touch that* adalah larangan, bukan kalimat biasa tentang *you*. Tag untuk larangan seperti ini **will you**."
     },
     {
       "type": "listen",
@@ -648,13 +661,15 @@ registerUnit({
         "Maybe"
       ],
       "answer": 0,
-      "explain": "*Yes, I am* means I am coming."
+      "explain": "*Yes, I am* means I am coming.",
+      "explain_id": "*Yes, I am* artinya \"aku datang, kok\". Dalam bahasa Inggris, *yes* mengikuti faktanya, walaupun pertanyaannya negatif."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I'm a bit late, aren't I?",
-      "explain": "The sentence starts with *I'm*, so the tag is **aren't I**."
+      "explain": "The sentence starts with *I'm*, so the tag is **aren't I**.",
+      "explain_id": "Artinya: \"Aku agak telat, ya?\" Tag untuk *I'm* bentuknya khusus, *aren't I*, dan terdengar menyambung."
     }
   ],
   "summary": {

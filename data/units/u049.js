@@ -409,11 +409,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Where did you buy that jacket?"
+      "say": "Where did you buy that jacket?",
+      "explain_id": "Artinya: \"Kamu beli jaket itu di mana?\" *Did you* sering diucapkan cepat, seperti \"didju\". Setelah *did*, yang terdengar *buy*, bukan *bought*."
     },
     {
       "task": "type",
-      "say": "Who wants something to drink?"
+      "say": "Who wants something to drink?",
+      "explain_id": "Artinya: \"Siapa yang mau minum?\" Dengarkan -s di *wants*, bunyinya hampir menyatu dengan *something*."
     },
     {
       "task": "mcq",
@@ -425,7 +427,8 @@ registerUnit({
         "Why Dani went to the airport"
       ],
       "answer": 0,
-      "explain": "*Who did Dani meet* means Dani met somebody, and you ask who."
+      "explain": "*Who did Dani meet* means Dani met somebody, and you ask who.",
+      "explain_id": "*Who did Dani meet* artinya \"Dani ketemu siapa?\". Dani yang bertemu, dan yang ditanyakan adalah orang yang dia temui."
     },
     {
       "task": "mcq",
@@ -437,7 +440,8 @@ registerUnit({
         "Bored"
       ],
       "answer": 0,
-      "explain": "A negative question often shows surprise."
+      "explain": "A negative question often shows surprise.",
+      "explain_id": "*Didn't you get my message?* artinya \"loh, pesanku tidak sampai?\". Pertanyaan negatif seperti ini sering menunjukkan rasa kaget."
     },
     {
       "task": "mcq",
@@ -449,7 +453,8 @@ registerUnit({
         "Complaining about the warung"
       ],
       "answer": 0,
-      "explain": "*Why don't we…?* is a suggestion."
+      "explain": "*Why don't we…?* is a suggestion.",
+      "explain_id": "*Why don't we…?* artinya \"bagaimana kalau kita …?\". Bentuknya seperti menanyakan alasan, padahal ini usul untuk makan di warung."
     }
   ],
   "practice": [
@@ -602,7 +607,8 @@ registerUnit({
         "Has"
       ],
       "answer": 1,
-      "explain": "This is the present continuous: **Is**, then *Bayu*, then *working*."
+      "explain": "This is the present continuous: **Is**, then *Bayu*, then *working*.",
+      "explain_id": "*Working* dan *at the moment* menunjukkan sedang terjadi sekarang, jadi pakai **Is**. *Does* berpasangan dengan kata kerja dasar, *work*."
     },
     {
       "type": "mcq",
@@ -614,7 +620,8 @@ registerUnit({
         "is go"
       ],
       "answer": 1,
-      "explain": "*Which train* is the subject, so there is no *does*: **goes**."
+      "explain": "*Which train* is the subject, so there is no *does*: **goes**.",
+      "explain_id": "*Which train* di sini subjeknya, karena kereta itu yang pergi. Kalau kata tanyanya jadi subjek, tidak perlu *does*. Langsung **goes**."
     },
     {
       "type": "gap",
@@ -622,7 +629,8 @@ registerUnit({
       "answer": [
         "did"
       ],
-      "explain": "This is a past simple question, so use **did**, then *you*, then *say*."
+      "explain": "This is a past simple question, so use **did**, then *you*, then *say*.",
+      "explain_id": "*Yesterday* menunjukkan waktunya sudah lewat, dan *say* masih bentuk dasar. Jadi perlu **did** sebelum *you*."
     },
     {
       "type": "gap",
@@ -630,7 +638,8 @@ registerUnit({
       "answer": [
         "broke"
       ],
-      "explain": "*Who* is the subject, so say **broke**, with no *did*."
+      "explain": "*Who* is the subject, so say **broke**, with no *did*.",
+      "explain_id": "*Who* di sini pelakunya, jadi tidak perlu *did*. Kejadiannya sudah lewat, makanya *break* jadi **broke**."
     },
     {
       "type": "gap",
@@ -638,7 +647,8 @@ registerUnit({
       "answer": [
         "to"
       ],
-      "explain": "The verb is *belong to*, so the preposition goes **at the end**."
+      "explain": "The verb is *belong to*, so the preposition goes **at the end**.",
+      "explain_id": "\"Milik\" dalam bahasa Inggris itu *belong to*. *Who* pindah ke depan karena ini pertanyaan, tapi **to** tetap tinggal di akhir."
     },
     {
       "type": "order",
@@ -652,7 +662,8 @@ registerUnit({
       "answer": [
         "What does this word mean?"
       ],
-      "explain": "Use the question word, **does**, the subject, then the base verb."
+      "explain": "Use the question word, **does**, the subject, then the base verb.",
+      "explain_id": "Setelah *What*, taruh **does**, lalu *this word*, lalu *mean*. *Mean* tidak pakai -s karena sudah ada *does*."
     },
     {
       "type": "order",
@@ -668,7 +679,8 @@ registerUnit({
       "answer": [
         "How many people came to the party?"
       ],
-      "explain": "*How many people* is the subject, so say **came**, with no *did*."
+      "explain": "*How many people* is the subject, so say **came**, with no *did*.",
+      "explain_id": "*How many people* adalah subjeknya, karena mereka yang datang. Jadi langsung **came**, tanpa *did*."
     },
     {
       "type": "fix",
@@ -676,7 +688,8 @@ registerUnit({
       "answer": [
         "What happened to your car?"
       ],
-      "explain": "*What* is the subject, so say **What happened**."
+      "explain": "*What* is the subject, so say **What happened**.",
+      "explain_id": "*What* di sini subjeknya, \"apa yang terjadi\". Kalau kata tanyanya jadi subjek, buang *did* dan pakai **happened**."
     },
     {
       "type": "listen",
@@ -689,13 +702,15 @@ registerUnit({
         "Dani is late."
       ],
       "answer": 0,
-      "explain": "This negative question expects *yes*. The speaker thinks it is Dani."
+      "explain": "This negative question expects *yes*. The speaker thinks it is Dani.",
+      "explain_id": "*Isn't that Dani?* artinya \"itu Dani, kan?\". Walaupun ada *n't*, pembicara mengira jawabannya iya."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "What are you looking at?",
-      "explain": "The preposition *at* goes at the end."
+      "explain": "The preposition *at* goes at the end.",
+      "explain_id": "Artinya: \"Kamu sedang lihat apa?\" *Look at* tetap berpasangan, jadi *at* muncul di akhir. Bunyinya pendek dan gampang terlewat."
     }
   ],
   "summary": {

@@ -436,11 +436,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "My new shorts are too big."
+      "say": "My new shorts are too big.",
+      "explain_id": "Artinya: \"Celana pendekku yang baru kebesaran.\" *Shorts* selalu jamak, jadi yang terdengar *are*, walaupun celananya cuma satu."
     },
     {
       "task": "type",
-      "say": "Economics is a difficult subject."
+      "say": "Economics is a difficult subject.",
+      "explain_id": "Artinya: \"Ekonomi itu pelajaran yang sulit.\" *Economics* berakhiran -s, tapi pasangannya tetap *is*, dan dua kata itu terdengar menyambung."
     },
     {
       "task": "mcq",
@@ -451,7 +453,8 @@ registerUnit({
         "The police are asking people questions.",
         "The polices are asking people questions."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Setelah *police* terdengar *are*. *Police* tidak punya -s, tapi dianggap jamak karena artinya para polisi."
     },
     {
       "task": "mcq",
@@ -462,11 +465,13 @@ registerUnit({
         "Ten kilometres is too far to walk.",
         "There are ten roads."
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "*Too far to walk* artinya terlalu jauh untuk jalan kaki. *Ten kilometres* dianggap satu jarak, makanya pakai *is*."
     },
     {
       "task": "type",
-      "say": "I need a new pair of glasses."
+      "say": "I need a new pair of glasses.",
+      "explain_id": "Artinya: \"Aku butuh kacamata baru.\" *Pair of* terdengar menyambung, dan *glasses* berakhir dengan bunyi \"-iz\"."
     }
   ],
   "practice": [
@@ -615,7 +620,8 @@ registerUnit({
         "was"
       ],
       "answer": 1,
-      "explain": "*Trousers* is plural, so use **are**."
+      "explain": "*Trousers* is plural, so use **are**.",
+      "explain_id": "*Trousers* selalu jamak dalam bahasa Inggris, walaupun celananya cuma satu. Jadi pakai **are**, bukan *is*."
     },
     {
       "type": "mcq",
@@ -627,7 +633,8 @@ registerUnit({
         "Politics be boring for me."
       ],
       "answer": 1,
-      "explain": "Politics is a subject in -ics, so use singular **is**."
+      "explain": "Politics is a subject in -ics, so use singular **is**.",
+      "explain_id": "*Politics* (politik) adalah nama satu bidang. Akhiran -s-nya bukan tanda jamak, jadi pasangannya **is**."
     },
     {
       "type": "mcq",
@@ -639,7 +646,8 @@ registerUnit({
         "Police officer"
       ],
       "answer": 1,
-      "explain": "Use **The police** with a plural verb. Do not say *a police*."
+      "explain": "Use **The police** with a plural verb. Do not say *a police*.",
+      "explain_id": "Polisi sebagai kelompok disebut **The police**. Kalau maksudnya satu orang, bilang *a police officer*, bukan *a police*."
     },
     {
       "type": "gap",
@@ -647,7 +655,8 @@ registerUnit({
       "answer": [
         "is"
       ],
-      "explain": "One million rupiah is one sum of money, so use **is**."
+      "explain": "One million rupiah is one sum of money, so use **is**.",
+      "explain_id": "Satu juta rupiah dianggap satu jumlah uang, bukan sejuta benda terpisah. Jadi pakai **is**."
     },
     {
       "type": "gap",
@@ -655,7 +664,8 @@ registerUnit({
       "answer": [
         "are"
       ],
-      "explain": "*Binoculars* is plural, so use **are**."
+      "explain": "*Binoculars* is plural, so use **are**.",
+      "explain_id": "*Binoculars* (teropong) selalu jamak karena punya dua bagian, sama seperti *glasses*. Jadi pakai **are**."
     },
     {
       "type": "gap",
@@ -663,7 +673,8 @@ registerUnit({
       "answer": [
         "means"
       ],
-      "explain": "*Means* has the same form in the singular: **a means of transport**."
+      "explain": "*Means* has the same form in the singular: **a means of transport**.",
+      "explain_id": "\"Alat transportasi\" bahasa Inggrisnya *a* **means** *of transport*. Bentuknya selalu dengan -s, walaupun cuma satu."
     },
     {
       "type": "fix",
@@ -673,7 +684,8 @@ registerUnit({
         "I want to buy some shorts for the beach.",
         "I want to buy shorts for the beach."
       ],
-      "explain": "*Shorts* is plural. Say **a pair of shorts** or **some shorts**."
+      "explain": "*Shorts* is plural. Say **a pair of shorts** or **some shorts**.",
+      "explain_id": "*Shorts* selalu jamak, jadi tidak cocok dengan *a*. Untuk satu celana, bilang **a pair of shorts**. *Some shorts* juga boleh."
     },
     {
       "type": "fix",
@@ -681,7 +693,8 @@ registerUnit({
       "answer": [
         "Physics is my favourite subject."
       ],
-      "explain": "Physics is a subject in -ics, so use **is**."
+      "explain": "Physics is a subject in -ics, so use **is**.",
+      "explain_id": "*Physics* (fisika) adalah nama satu pelajaran. Walaupun berakhiran -s, pasangannya **is**, bukan *are*."
     },
     {
       "type": "order",
@@ -697,7 +710,8 @@ registerUnit({
         "Two weeks is a short holiday.",
         "Is two weeks a short holiday?"
       ],
-      "explain": "Two weeks is one period of time, so use singular **is**."
+      "explain": "Two weeks is one period of time, so use singular **is**.",
+      "explain_id": "*Two weeks* di sini dianggap satu masa liburan, bukan dua benda. Karena itu setelahnya **is**, bukan *are*."
     },
     {
       "type": "listen",
@@ -710,7 +724,8 @@ registerUnit({
         "two hundred specie"
       ],
       "answer": 1,
-      "explain": "*Species* has the same form in the singular and plural."
+      "explain": "*Species* has the same form in the singular and plural.",
+      "explain_id": "*Species* bentuknya sama untuk satu atau banyak. Jadi setelah *two hundred* tetap *species*, tanpa akhiran tambahan."
     }
   ],
   "summary": {

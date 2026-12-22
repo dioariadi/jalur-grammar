@@ -387,11 +387,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'll pay you back tomorrow."
+      "say": "I'll pay you back tomorrow.",
+      "explain_id": "Artinya: \"Besok uangmu aku ganti.\" *I'll* terdengar pendek sekali, dan bunyi *'ll* di belakangnya gampang terlewat."
     },
     {
       "task": "type",
-      "say": "Shall we go for a walk?"
+      "say": "Shall we go for a walk?",
+      "explain_id": "Artinya: \"Kita jalan-jalan sebentar, yuk?\" *For a* diucapkan cepat dan hampir menyatu dengan *walk*."
     },
     {
       "task": "mcq",
@@ -403,7 +405,8 @@ registerUnit({
         "The scooter is new."
       ],
       "answer": 0,
-      "explain": "*won't start* means the scooter does not work."
+      "explain": "*won't start* means the scooter does not work.",
+      "explain_id": "*Won't start* di sini artinya motornya tidak mau menyala. Sama seperti bahasa Indonesia, benda juga bisa \"tidak mau\"."
     },
     {
       "task": "mcq",
@@ -415,7 +418,8 @@ registerUnit({
         "Refusing to do something"
       ],
       "answer": 1,
-      "explain": "*Shall I…?* is an offer."
+      "explain": "*Shall I…?* is an offer.",
+      "explain_id": "*Shall I turn on…?* artinya \"mau aku nyalakan?\". Pembicara menawarkan diri, bukan menyuruh kamu."
     }
   ],
   "practice": [
@@ -578,7 +582,8 @@ registerUnit({
         "helped"
       ],
       "answer": 1,
-      "explain": "B offers help at this moment, so use **'ll help**."
+      "explain": "B offers help at this moment, so use **'ll help**.",
+      "explain_id": "B menawarkan bantuan setelah mendengar keluhan A. Tawaran yang muncul saat itu juga pakai **'ll help**. *I help* lebih cocok untuk kebiasaan."
     },
     {
       "type": "mcq",
@@ -590,7 +595,8 @@ registerUnit({
         "shan't"
       ],
       "answer": 0,
-      "explain": "*I think it's stuck* shows the window does not work. Use **won't**."
+      "explain": "*I think it's stuck* shows the window does not work. Use **won't**.",
+      "explain_id": "*I think it's stuck* artinya jendelanya macet. Untuk benda yang \"tidak mau\" bergerak, pakai **won't**."
     },
     {
       "type": "mcq",
@@ -602,7 +608,8 @@ registerUnit({
         "I won't dance."
       ],
       "answer": 1,
-      "explain": "*Shall we…?* is a suggestion."
+      "explain": "*Shall we…?* is a suggestion.",
+      "explain_id": "*Shall we…?* artinya \"kita …, yuk?\", jadi ini ajakan. *Will you dance with me?* mirip, tapi itu permintaan ke lawan bicara."
     },
     {
       "type": "gap",
@@ -613,7 +620,8 @@ registerUnit({
         "I'll call",
         "I will call"
       ],
-      "explain": "*Oh no, I forgot!* shows a decision now, so use **'ll call**."
+      "explain": "*Oh no, I forgot!* shows a decision now, so use **'ll call**.",
+      "explain_id": "*Oh no, I forgot!* artinya B baru ingat, lalu langsung memutuskan untuk menelepon. Keputusan mendadak seperti ini pakai **'ll call**."
     },
     {
       "type": "gap",
@@ -624,7 +632,8 @@ registerUnit({
         "I'll take",
         "I will take"
       ],
-      "explain": "B decides in the shop, so use **'ll take**."
+      "explain": "B decides in the shop, so use **'ll take**.",
+      "explain_id": "B baru memilih saat ditanya, seperti \"aku ambil yang putih, deh\". Keputusan saat itu juga pakai **'ll take**."
     },
     {
       "type": "gap",
@@ -635,7 +644,8 @@ registerUnit({
         "'m going to have",
         "am going to have"
       ],
-      "explain": "The pattern is *I don't think I* + **'ll** + base verb."
+      "explain": "The pattern is *I don't think I* + **'ll** + base verb.",
+      "explain_id": "\"Tidak\"-nya sudah ada di *I don't think*, jadi bagian setelahnya tetap positif: **'ll have**. Bahasa Inggris jarang bilang *I think I won't*."
     },
     {
       "type": "order",
@@ -649,7 +659,8 @@ registerUnit({
       "answer": [
         "Shall I close the door?"
       ],
-      "explain": "This is an offer, so use **Shall I** + base verb?"
+      "explain": "This is an offer, so use **Shall I** + base verb?",
+      "explain_id": "Ini tawaran untuk menutup pintu. Mulai dengan **Shall I**, lalu kata kerja dasar *close*."
     },
     {
       "type": "fix",
@@ -659,7 +670,8 @@ registerUnit({
         "Is she going to bring the food?",
         "Is she bringing the food?"
       ],
-      "explain": "*Shall* goes with *I* and *we*. With *she*, use **will** or a plan form."
+      "explain": "*Shall* goes with *I* and *we*. With *she*, use **will** or a plan form.",
+      "explain_id": "*Shall* untuk bertanya cocoknya dengan *I* dan *we*. Di sini subjeknya *she*, jadi pakai **Will**."
     },
     {
       "type": "listen",
@@ -672,13 +684,15 @@ registerUnit({
         "Asking for help"
       ],
       "answer": 1,
-      "explain": "*I'll pay you back … I promise* is a promise."
+      "explain": "*I'll pay you back … I promise* is a promise.",
+      "explain_id": "*I'll pay you back* artinya uangnya akan dikembalikan, dan *I promise* menegaskan bahwa ini janji."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Will you turn down the music, please?",
-      "explain": "*Will you…?* is a request."
+      "explain": "*Will you…?* is a request.",
+      "explain_id": "Artinya: \"Tolong kecilkan musiknya, ya?\" *Will you…?* di sini permintaan. *Turn down* artinya mengecilkan suara, lawannya *turn up*."
     }
   ],
   "summary": {

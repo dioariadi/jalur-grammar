@@ -397,11 +397,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I'm really tired after that long trip."
+      "say": "I'm really tired after that long trip.",
+      "explain_id": "Artinya: Aku capek sekali setelah perjalanan panjang itu. *Tired* akhirannya cuma bunyi \"d\", jadi jangan sampai tertulis *tire*."
     },
     {
       "task": "type",
-      "say": "The news was very shocking."
+      "say": "The news was very shocking.",
+      "explain_id": "Artinya: Beritanya bikin syok sekali. *News* berakhiran \"s\", tapi dianggap tunggal, makanya kata kerjanya *was*."
     },
     {
       "task": "mcq",
@@ -409,11 +411,12 @@ registerUnit({
       "q": "What was boring?",
       "options": [
         "The lecture",
-        "The speaker",
+        "The person who fell asleep",
         "The student"
       ],
       "answer": 0,
-      "explain": "*boring* describes the lecture, because the lecture is the cause."
+      "explain": "*boring* describes the lecture, because the lecture is the cause.",
+      "explain_id": "*The lecture was so boring* artinya kuliahnya yang membosankan. Akibatnya, orang yang bicara di audio itu sampai tertidur."
     },
     {
       "task": "mcq",
@@ -424,7 +427,8 @@ registerUnit({
         "She makes Japanese interesting.",
         "She is a Japanese teacher."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Interested in learning Japanese* artinya tertarik belajar bahasa Jepang. Itu perasaan Sari, dan tidak ada yang bilang dia guru."
     },
     {
       "task": "mcq",
@@ -435,7 +439,8 @@ registerUnit({
         "Happy and excited",
         "Bored"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Embarrassed* artinya malu. Ponselnya bunyi waktu rapat (*my phone rang in the meeting*), jadi wajar dia tidak enak hati."
     }
   ],
   "practice": [
@@ -579,7 +584,8 @@ registerUnit({
         "boredom"
       ],
       "answer": 1,
-      "explain": "The talk made you sleepy, so it was **boring**."
+      "explain": "The talk made you sleepy, so it was **boring**.",
+      "explain_id": "*It* di sini ceramahnya, dan ceramah itu yang bikin kamu mengantuk. Penyebabnya pakai akhiran -ing: **boring**. *Bored* itu perasaan orangnya."
     },
     {
       "type": "mcq",
@@ -591,7 +597,8 @@ registerUnit({
         "shocks"
       ],
       "answer": 1,
-      "explain": "This is your feeling, so use **shocked**."
+      "explain": "This is your feeling, so use **shocked**.",
+      "explain_id": "Kamu yang merasa kaget waktu melihat tagihannya. Untuk perasaan orang, pakai akhiran -ed: **shocked**. Yang *shocking* itu tagihannya."
     },
     {
       "type": "mcq",
@@ -603,7 +610,8 @@ registerUnit({
         "She's interest in cooking."
       ],
       "answer": 1,
-      "explain": "The feeling takes -ed, with in after it: **interested in**."
+      "explain": "The feeling takes -ed, with in after it: **interested in**.",
+      "explain_id": "Dia yang merasa tertarik, jadi pakai -ed, dan pasangannya *in*: **interested in**. *Interesting* berarti dia orang yang menarik."
     },
     {
       "type": "gap",
@@ -611,7 +619,8 @@ registerUnit({
       "answer": [
         "embarrassing"
       ],
-      "explain": "Forgetting your lines is the cause, so use **embarrassing**."
+      "explain": "Forgetting your lines is the cause, so use **embarrassing**.",
+      "explain_id": "Lupa dialog di panggung itu kejadian yang bikin malu. Karena itu penyebabnya, pakai **embarrassing**. Orangnya baru *embarrassed*."
     },
     {
       "type": "gap",
@@ -619,7 +628,8 @@ registerUnit({
       "answer": [
         "amazed"
       ],
-      "explain": "The people feel it, so use **amazed**."
+      "explain": "The people feel it, so use **amazed**.",
+      "explain_id": "Yang kagum semua orang, dan suaranya cuma penyebab. Perasaan orang pakai -ed, jadi **amazed**."
     },
     {
       "type": "gap",
@@ -627,7 +637,8 @@ registerUnit({
       "answer": [
         "relaxing"
       ],
-      "explain": "The sunset causes the feeling, so use **relaxing**."
+      "explain": "The sunset causes the feeling, so use **relaxing**.",
+      "explain_id": "Melihat matahari terbenam itu yang bikin santai, jadi pakai **relaxing**. Kalau kamu yang merasa santai, baru *relaxed*."
     },
     {
       "type": "gap",
@@ -635,7 +646,8 @@ registerUnit({
       "answer": [
         "satisfied"
       ],
-      "explain": "The manager feels it, so use **satisfied** with."
+      "explain": "The manager feels it, so use **satisfied** with.",
+      "explain_id": "Manajernya yang merasa puas, jadi pakai **satisfied**. Kata *with* di belakangnya menunjukkan puas dengan apa."
     },
     {
       "type": "fix",
@@ -645,7 +657,8 @@ registerUnit({
         "I am confused. Can you say that again?",
         "I'm confused."
       ],
-      "explain": "This is your feeling, so use **confused**."
+      "explain": "This is your feeling, so use **confused**.",
+      "explain_id": "Kamu yang bingung, makanya minta diulang. Jadi pakai **confused**. *I'm confusing* artinya kamu yang bikin orang lain bingung."
     },
     {
       "type": "listen",
@@ -658,13 +671,15 @@ registerUnit({
         "He is bored."
       ],
       "answer": 0,
-      "explain": "An -ing word for a person gives the effect on others. He makes people laugh."
+      "explain": "An -ing word for a person gives the effect on others. He makes people laugh.",
+      "explain_id": "*He always makes us laugh* artinya dia selalu bikin kami tertawa. Jadi *amusing* itu efeknya ke orang lain, yaitu lucu atau menghibur."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "We were disappointed with the hotel.",
-      "explain": "This is their feeling, so use **disappointed with**."
+      "explain": "This is our feeling, so use **disappointed with**.",
+      "explain_id": "Artinya: Kami kecewa dengan hotelnya. Akhiran *-ed* di *disappointed* terdengar jelas sebagai \"id\", jadi jangan sampai hilang."
     }
   ],
   "summary": {

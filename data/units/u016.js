@@ -335,11 +335,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It had been raining all night."
+      "say": "It had been raining all night.",
+      "explain_id": "Artinya: \"Hujan turun semalaman.\" *Had been* diucapkan lemah dan cepat, sedangkan *raining* lebih jelas."
     },
     {
       "task": "type",
-      "say": "We'd been waiting for an hour."
+      "say": "We'd been waiting for an hour.",
+      "explain_id": "Artinya: \"Waktu itu kami sudah menunggu satu jam.\" Bunyi d di *We'd* adalah *had*, dan gampang terlewat sebelum *been*."
     },
     {
       "task": "mcq",
@@ -351,7 +353,8 @@ registerUnit({
         "No, she never cried."
       ],
       "answer": 1,
-      "explain": "*Had been crying* happened before that moment. We see the result, for example red eyes."
+      "explain": "*Had been crying* happened before that moment. We see the result, for example red eyes.",
+      "explain_id": "*Had been crying* menunjukkan tangisnya terjadi sebelum aku sampai rumah. Kalau dia menangis tepat saat itu, kalimatnya *was crying*."
     },
     {
       "task": "mcq",
@@ -362,7 +365,8 @@ registerUnit({
         "How long had you been working there when you left?",
         "How long were you working there?"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Kuncinya *had you been working* dan *when you left*. Keduanya bicara tentang waktu sebelum kejadian lampau, jadi pakai *had*, bukan *have*."
     },
     {
       "task": "mcq",
@@ -374,7 +378,8 @@ registerUnit({
         "They will play football."
       ],
       "answer": 1,
-      "explain": "*They'd been playing* explains why the kids were dirty."
+      "explain": "*They'd been playing* explains why the kids were dirty.",
+      "explain_id": "*They'd been playing football* artinya mereka habis main bola. *'d* di sini adalah *had*, jadi mainnya terjadi sebelum mereka terlihat kotor."
     }
   ],
   "practice": [
@@ -552,7 +557,8 @@ registerUnit({
         "cried already"
       ],
       "answer": 1,
-      "explain": "An earlier activity explains her red eyes, so use **had been crying**."
+      "explain": "An earlier activity explains her red eyes, so use **had been crying**.",
+      "explain_id": "Matanya merah waktu itu karena sebelumnya dia menangis. *Were* sudah lampau, jadi penyebabnya memakai **had been crying**, bukan *has been crying*."
     },
     {
       "type": "mcq",
@@ -564,7 +570,8 @@ registerUnit({
         "am living"
       ],
       "answer": 0,
-      "explain": "*For five years* goes up to a past moment, so use **had been living**."
+      "explain": "*For five years* goes up to a past moment, so use **had been living**.",
+      "explain_id": "*For five years* dihitung sampai *when I got my first job*, titik di masa lalu. Jadi pakai **had been living**, bukan *have been living*."
     },
     {
       "type": "mcq",
@@ -576,7 +583,8 @@ registerUnit({
         "has wanted"
       ],
       "answer": 1,
-      "explain": "*Want* is a state verb, so use **had wanted**."
+      "explain": "*Want* is a state verb, so use **had wanted**.",
+      "explain_id": "*Want* menunjukkan keinginan, bukan kegiatan, jadi tidak pakai -ing. Keinginannya ada sebelum HP itu dibeli, maka **had wanted**."
     },
     {
       "type": "gap",
@@ -590,7 +598,8 @@ registerUnit({
         "'d swum",
         "They had swum"
       ],
-      "explain": "An earlier activity explains why they were hungry, so use **had been swimming**. *Had swum* is possible but less natural."
+      "explain": "An earlier activity explains why they were hungry, so use **had been swimming**. *Had swum* is possible but less natural.",
+      "explain_id": "Mereka lapar karena berenang sepanjang siang sebelumnya. Kegiatan panjang sebelum kejadian lampau memakai **had been swimming**."
     },
     {
       "type": "gap",
@@ -604,7 +613,8 @@ registerUnit({
         "'d worked",
         "we had worked"
       ],
-      "explain": "*For three hours* goes up to a past moment, so use **had been working**. *Had worked* is also possible."
+      "explain": "*For three hours* goes up to a past moment, so use **had been working**. *Had worked* is also possible.",
+      "explain_id": "Waktu bos datang, kami sudah tiga jam bekerja. Lamanya dihitung sampai titik di masa lalu, jadi pakai **had been working**."
     },
     {
       "type": "gap",
@@ -617,7 +627,8 @@ registerUnit({
         "Rina hadn't been sleeping",
         "Rina hadn't slept"
       ],
-      "explain": "For the negative, use **hadn't been sleeping**. *Hadn't slept* is also correct."
+      "explain": "For the negative, use **hadn't been sleeping**. *Hadn't slept* is also correct.",
+      "explain_id": "Rina merasa tidak enak badan di rapat karena sebelumnya kurang tidur. Bentuk negatifnya **hadn't been sleeping**: *not* menempel di *had*."
     },
     {
       "type": "order",
@@ -633,7 +644,8 @@ registerUnit({
         "We had been driving for hours.",
         "Had we been driving for hours?"
       ],
-      "explain": "The order is *had been*, the -ing form, then *for*."
+      "explain": "The order is *had been*, the -ing form, then *for*.",
+      "explain_id": "Urutannya *had*, *been*, lalu *driving*. Lamanya, *for hours*, ditaruh di akhir dan artinya \"berjam-jam\"."
     },
     {
       "type": "fix",
@@ -642,7 +654,8 @@ registerUnit({
         "He had been running for twenty minutes when he fell.",
         "He'd been running for twenty minutes when he fell."
       ],
-      "explain": "*For twenty minutes* goes up to the fall, so use **had been running**."
+      "explain": "*For twenty minutes* goes up to the fall, so use **had been running**.",
+      "explain_id": "*For twenty minutes* menghitung lamanya lari sampai dia jatuh, jadi pakai **had been running**. *Was running* hanya bilang dia sedang lari saat jatuh."
     },
     {
       "type": "listen",
@@ -655,13 +668,15 @@ registerUnit({
         "After I met him"
       ],
       "answer": 0,
-      "explain": "*Since 2015* tells you when he started. It goes up to the past moment *when I met him*."
+      "explain": "*Since 2015* tells you when he started. It goes up to the past moment *when I met him*.",
+      "explain_id": "*He'd been working there since 2015* artinya dia sudah kerja di situ sejak 2015. *When I met him* hanya menunjukkan kapan kami bertemu."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "She'd been looking forward to it for weeks.",
-      "explain": "*She'd been* is short for *She had been*."
+      "explain": "*She'd been* is short for *She had been*.",
+      "explain_id": "Artinya: \"Dia sudah berminggu-minggu menantikannya.\" *She'd been* terdengar seperti satu kata, dan bunyi d-nya pelan sekali."
     }
   ],
   "summary": {

@@ -387,11 +387,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Do you know where the post office is?"
+      "say": "Do you know where the post office is?",
+      "explain_id": "Artinya: \"Kamu tahu kantor pos di mana?\" Dengarkan *is* di paling akhir, bukan tepat setelah *where*."
     },
     {
       "task": "type",
-      "say": "I wonder why she left early."
+      "say": "I wonder why she left early.",
+      "explain_id": "Artinya: \"Aku penasaran kenapa dia pergi lebih awal.\" Setelah *why* langsung *she left*, tidak ada *did*."
     },
     {
       "task": "mcq",
@@ -402,7 +404,8 @@ registerUnit({
         "If the museum is open today",
         "Where the museum is"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*What time the museum closes* artinya jam berapa museumnya tutup. Bagian *Could you tell me* cuma membuat pertanyaannya lebih sopan."
     },
     {
       "task": "mcq",
@@ -414,7 +417,8 @@ registerUnit({
         "Are you going?"
       ],
       "answer": 0,
-      "explain": "The reported words *where we were going* come from the direct question *Where are you going?*"
+      "explain": "The reported words *where we were going* come from the direct question *Where are you going?*",
+      "explain_id": "*Asked us where we were going* artinya petugas bertanya kami mau ke mana. Dalam cerita, *are* di pertanyaan aslinya mundur jadi *were*."
     },
     {
       "task": "mcq",
@@ -425,7 +429,8 @@ registerUnit({
         "What the message said",
         "Where Dani is"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "*Whether Dani got my message* artinya apakah pesannya sudah sampai ke Dani. *Whether* di sini artinya sama dengan *if*."
     }
   ],
   "practice": [
@@ -577,7 +582,8 @@ registerUnit({
         "the lift"
       ],
       "answer": 1,
-      "explain": "Use statement order: **the lift is**."
+      "explain": "Use statement order: **the lift is**.",
+      "explain_id": "*Could you tell me* sudah menjadi pertanyaannya. Setelah *where*, urutannya seperti kalimat biasa, yaitu subjek dulu, baru *is*: **the lift is**."
     },
     {
       "type": "mcq",
@@ -589,7 +595,8 @@ registerUnit({
         "what bought she"
       ],
       "answer": 1,
-      "explain": "*Did* disappears, so say **what she bought**."
+      "explain": "*Did* disappears, so say **what she bought**.",
+      "explain_id": "Setelah *I wonder*, urutannya seperti kalimat biasa dan *did* hilang. Tanda lampaunya pindah ke kata kerja, jadi **what she bought**."
     },
     {
       "type": "mcq",
@@ -601,7 +608,8 @@ registerUnit({
         "that I had finished"
       ],
       "answer": 0,
-      "explain": "This is a yes/no question, so use **if**, statement order and the past perfect."
+      "explain": "This is a yes/no question, so use **if**, statement order and the past perfect.",
+      "explain_id": "Pertanyaan ya/tidak disambung dengan **if** (apakah), bukan *that*. Setelah itu subjek dulu, dan *have finished* mundur jadi **had finished**."
     },
     {
       "type": "gap",
@@ -609,7 +617,8 @@ registerUnit({
       "answer": [
         "arrives"
       ],
-      "explain": "There is no *does*, so the verb is **arrives**."
+      "explain": "There is no *does*, so the verb is **arrives**.",
+      "explain_id": "*Do you know* sudah menjadi pertanyaannya, jadi *does* hilang. Subjeknya *the train*, makanya **arrives** pakai -s."
     },
     {
       "type": "gap",
@@ -617,7 +626,8 @@ registerUnit({
       "answer": [
         "is"
       ],
-      "explain": "Use statement order: the subject, then **is**."
+      "explain": "Use statement order: the subject, then **is**.",
+      "explain_id": "Setelah *I don't know*, urutannya seperti kalimat biasa. Subjek *that woman* dulu, lalu **is** di akhir."
     },
     {
       "type": "gap",
@@ -626,7 +636,8 @@ registerUnit({
         "if",
         "whether"
       ],
-      "explain": "This is a reported yes/no question, so use **if** or **whether**."
+      "explain": "This is a reported yes/no question, so use **if** or **whether**.",
+      "explain_id": "Pertanyaan aslinya dijawab ya atau tidak, dan tidak punya kata tanya. Jadi perlu **if** atau *whether*, yang artinya \"apakah\"."
     },
     {
       "type": "order",
@@ -644,7 +655,8 @@ registerUnit({
       "answer": [
         "Do you have any idea how much it costs?"
       ],
-      "explain": "After *how much*, use statement order: **it costs**."
+      "explain": "After *how much*, use statement order: **it costs**.",
+      "explain_id": "*Do you have any idea* sudah menjadi pertanyaannya. Setelah *how much*, pakai urutan biasa, **it costs**, tanpa *does*."
     },
     {
       "type": "fix",
@@ -652,13 +664,15 @@ registerUnit({
       "answer": [
         "He asked me where I worked."
       ],
-      "explain": "A reported question has no *did* and uses statement order: **where I worked**."
+      "explain": "A reported question has no *did* and uses statement order: **where I worked**.",
+      "explain_id": "*He asked me* menceritakan pertanyaan, jadi setelah *where* urutannya seperti kalimat biasa. Buang *did*, lalu *work* jadi **worked**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Can you tell me how this machine works?",
-      "explain": "*How this machine works* has the subject, then the verb with -s."
+      "explain": "*How this machine works* has the subject, then the verb with -s.",
+      "explain_id": "Artinya: \"Bisa kasih tahu aku cara kerja mesin ini?\" Dengarkan -s di *works*, karena tidak ada *does* di kalimat ini."
     },
     {
       "type": "listen",
@@ -671,7 +685,8 @@ registerUnit({
         "Did you help me on Saturday?"
       ],
       "answer": 0,
-      "explain": "The reported words *if I could help her* come from the direct question *Can you help me?*"
+      "explain": "The reported words *if I could help her* come from the direct question *Can you help me?*",
+      "explain_id": "*She asked if I could help her* artinya dia minta bantuanku. Waktu bicara langsung, dia menyebut dirinya *me*, dan *could* awalnya *can*."
     }
   ],
   "summary": {

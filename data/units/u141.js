@@ -385,11 +385,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Carry on with your work."
+      "say": "Carry on with your work.",
+      "explain_id": "Artinya: \"Lanjutkan pekerjaanmu.\" *Carry on* diucapkan menyambung, jadi kedengarannya seperti satu kata."
     },
     {
       "task": "type",
-      "say": "I dozed off on the train."
+      "say": "I dozed off on the train.",
+      "explain_id": "Artinya: \"Aku ketiduran di kereta.\" Akhiran -ed di *dozed* menyambung ke *off*, jadi mudah terlewat."
     },
     {
       "task": "mcq",
@@ -401,7 +403,8 @@ registerUnit({
         "Who your friends are"
       ],
       "answer": 1,
-      "explain": "*Get on* here means progress."
+      "explain": "*Get on* here means progress.",
+      "explain_id": "*How are you getting on* artinya \"bagaimana, lancar?\". Yang ditanya keadaannya di sekolah, bukan cara berangkatnya."
     },
     {
       "task": "mcq",
@@ -413,7 +416,8 @@ registerUnit({
         "She bought a new plate."
       ],
       "answer": 0,
-      "explain": "*Tell off* means speak angrily."
+      "explain": "*Tell off* means speak angrily.",
+      "explain_id": "*My mum told me off* artinya ibunya memarahi dia. Penyebabnya *breaking the plate*, dia memecahkan piring."
     },
     {
       "task": "mcq",
@@ -425,7 +429,8 @@ registerUnit({
         "Bought it later"
       ],
       "answer": 1,
-      "explain": "If something puts you off, it makes you not want to do it."
+      "explain": "If something puts you off, it makes you not want to do it.",
+      "explain_id": "*Put me off buying it* artinya bikin dia tidak jadi membeli. Penyebabnya *the high price*."
     }
   ],
   "practice": [
@@ -438,7 +443,7 @@ registerUnit({
         "told off"
       ],
       "answer": 0,
-      "explain": "He fell asleep, so use **dozed off**.",
+      "explain": "The students fell asleep, so use **dozed off**.",
       "explain_id": "Ketiduran itu **dozed off**."
     },
     {
@@ -570,8 +575,8 @@ registerUnit({
         "Carry on talking.",
         "Don't stop. Go on talking."
       ],
-      "explain": "The same action continues, so use **go on** + the -ing form.",
-      "explain_id": "Kegiatannya sama dan berlanjut, jadi pakai **go on** + -ing."
+      "explain": "The same action continues, so use **carry on** + the -ing form.",
+      "explain_id": "Kegiatannya sama dan berlanjut, jadi pakai **carry on** + -ing."
     }
   ],
   "test": [
@@ -585,7 +590,8 @@ registerUnit({
         "keep off"
       ],
       "answer": 0,
-      "explain": "They continue driving, so use **drive on**."
+      "explain": "They continue driving, so use **drive on**.",
+      "explain_id": "Mereka tidak berhenti di sini, tapi lanjut ke rest area berikutnya. *On* menunjukkan gerakannya diteruskan, jadi **drive on**."
     },
     {
       "type": "mcq",
@@ -597,7 +603,8 @@ registerUnit({
         "shown off"
       ],
       "answer": 1,
-      "explain": "We paid too much, so we were **ripped off**."
+      "explain": "You paid too much, so you were **ripped off**.",
+      "explain_id": "Dua juta untuk ponsel tua itu kemahalan. Kena tipu harga itu **ripped off**, sedangkan *told off* artinya dimarahi."
     },
     {
       "type": "mcq",
@@ -609,7 +616,8 @@ registerUnit({
         "I'll finish off later it."
       ],
       "answer": 1,
-      "explain": "The pronoun goes in the middle."
+      "explain": "The pronoun goes in the middle.",
+      "explain_id": "*It* harus di antara *finish* dan *off*: **finish it off**. *Later* ditaruh paling belakang."
     },
     {
       "type": "gap",
@@ -617,7 +625,8 @@ registerUnit({
       "answer": [
         "off"
       ],
-      "explain": "He fell asleep, so use **nod off**."
+      "explain": "Grandma falls asleep without planning it, so use **nod off**.",
+      "explain_id": "Habis makan siang, Nenek sering ketiduran. Tertidur tanpa sengaja itu *nod* **off**, mirip dengan *doze off*."
     },
     {
       "type": "gap",
@@ -625,7 +634,8 @@ registerUnit({
       "answer": [
         "off"
       ],
-      "explain": "**Put somebody off** doing something means make them not want it."
+      "explain": "**Put somebody off** doing something means make them not want it.",
+      "explain_id": "Penonton yang ribut bikin dia malas ke konser. Bikin seseorang jadi tidak mau itu *put somebody* **off**."
     },
     {
       "type": "gap",
@@ -633,7 +643,8 @@ registerUnit({
       "answer": [
         "off"
       ],
-      "explain": "**Be told off** means somebody criticised you angrily."
+      "explain": "**Be told off** means somebody criticised you angrily.",
+      "explain_id": "Dina main ponsel di kelas, jadi dia dimarahi. Dimarahi itu *be told* **off**. Tanpa *off*, *told* cuma berarti diberi tahu."
     },
     {
       "type": "gap",
@@ -641,7 +652,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "This is about progress, so use **get on** or get on with."
+      "explain": "This is about progress, so use **get on** or get on with.",
+      "explain_id": "Jawabannya *Very well*, jadi yang ditanya lancar atau tidaknya les mengemudi. Menanyakan kemajuan pakai *get* **on**."
     },
     {
       "type": "order",
@@ -657,7 +669,8 @@ registerUnit({
         "The party went on until midnight.",
         "Until midnight the party went on."
       ],
-      "explain": "**Go on** means continue."
+      "explain": "**Go on** means continue.",
+      "explain_id": "*Until midnight* menunjukkan pestanya terus berlangsung. Berlanjut itu *go on*, dan bentuk lampaunya **went on**."
     },
     {
       "type": "fix",
@@ -665,13 +678,15 @@ registerUnit({
       "answer": [
         "My phone alarm went off at 4 am by mistake."
       ],
-      "explain": "The alarm makes a sound, so use **go off**. *Go out* means stop shining."
+      "explain": "The alarm makes a sound, so use **go off**. *Go out* means stop shining.",
+      "explain_id": "Alarm berbunyi itu **go off**, walaupun *off* sering berarti mati. *Go out* dipakai untuk api atau lampu yang padam."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "Stop showing off, please.",
-      "explain": "**Show off** means try to impress."
+      "explain": "**Show off** means try to impress.",
+      "explain_id": "Artinya: \"Tolong berhenti pamer.\" *Showing off* diucapkan menyambung, jadi *off* mudah terlewat."
     }
   ],
   "summary": {

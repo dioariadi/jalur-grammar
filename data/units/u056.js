@@ -403,11 +403,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Remember to turn off the lights."
+      "say": "Remember to turn off the lights.",
+      "explain_id": "Artinya: Jangan lupa matikan lampunya. *Turn off* diucapkan menyambung, dan -s di *lights* gampang terlewat."
     },
     {
       "task": "type",
-      "say": "I regret not taking that job."
+      "say": "I regret not taking that job.",
+      "explain_id": "Artinya: Aku menyesal tidak mengambil pekerjaan itu. Dengarkan *not* tepat sebelum *taking*, karena kata itu membalik artinya."
     },
     {
       "task": "mcq",
@@ -419,7 +421,8 @@ registerUnit({
         "They forgot."
       ],
       "answer": 0,
-      "explain": "*remember + -ing* tells us about a memory of something done."
+      "explain": "*remember + -ing* tells us about a memory of something done.",
+      "explain_id": "*I remember switching off* artinya \"aku ingat sudah mematikan\". Bentuk -ing setelah *remember* menunjuk ke hal yang sudah dilakukan."
     },
     {
       "task": "mcq",
@@ -431,7 +434,8 @@ registerUnit({
         "The bank called the speaker."
       ],
       "answer": 1,
-      "explain": "*forgot to call* means the person did not call."
+      "explain": "*forgot to call* means the person did not call.",
+      "explain_id": "*I forgot to call* artinya \"aku lupa menelepon\". Berarti dia belum menelepon banknya."
     },
     {
       "task": "mcq",
@@ -443,7 +447,8 @@ registerUnit({
         "She stopped working."
       ],
       "answer": 1,
-      "explain": "*went on to + verb* means the next thing was something new."
+      "explain": "*went on to + verb* means the next thing was something new.",
+      "explain_id": "*Went on to start* artinya \"kemudian mendirikan\". *Go on to* menandai langkah baru, bukan meneruskan hal yang sama."
     }
   ],
   "practice": [
@@ -497,7 +502,7 @@ registerUnit({
       "answer": [
         "not studying"
       ],
-      "explain": "You are sorry about the past, so use *regret* + **not** + the -ing form.",
+      "explain": "He is sorry about the past, so use *regret* + **not** + the -ing form.",
       "explain_id": "Dia menyesal karena dulu tidak belajar, jadi pakai **not studying**."
     },
     {
@@ -515,8 +520,8 @@ registerUnit({
       "answer": [
         "playing"
       ],
-      "explain": "He continues the same thing, so use *go on* + the -ing form.",
-      "explain_id": "Dia melanjutkan hal yang sama, jadi pakai **playing**."
+      "explain": "The band continues the same thing, so use *go on* + the -ing form.",
+      "explain_id": "Band itu melanjutkan hal yang sama, jadi pakai **playing**."
     },
     {
       "type": "gap",
@@ -603,7 +608,8 @@ registerUnit({
         "gave"
       ],
       "answer": 1,
-      "explain": "This is a memory, so use **giving**."
+      "explain": "This is a memory, so use **giving**.",
+      "explain_id": "*I'm sure I paid* menunjukkan uangnya sudah diberikan. Mengingat hal yang sudah terjadi pakai **giving**. *To give* untuk tugas yang belum dikerjakan."
     },
     {
       "type": "mcq",
@@ -615,7 +621,8 @@ registerUnit({
         "announced"
       ],
       "answer": 1,
-      "explain": "This is formal bad news, so use **regret to announce**."
+      "explain": "This is formal bad news, so use **regret to announce**.",
+      "explain_id": "Kabar buruknya baru disampaikan sekarang, dengan bahasa resmi: \"dengan menyesal kami umumkan\". Untuk itu pakai **to announce**. *Announcing* berarti menyesali pengumuman yang sudah lewat."
     },
     {
       "type": "gap",
@@ -623,7 +630,8 @@ registerUnit({
       "answer": [
         "to lock"
       ],
-      "explain": "This is a task, so use **to lock**."
+      "explain": "This is a task, so use **to lock**.",
+      "explain_id": "Kamu mengingatkan orang supaya mengunci pagar, dan itu belum dikerjakan. Untuk tugas seperti ini, *forget* diikuti **to lock**."
     },
     {
       "type": "gap",
@@ -631,7 +639,8 @@ registerUnit({
       "answer": [
         "flying"
       ],
-      "explain": "This is a memory, so use **flying**."
+      "explain": "This is a memory, so use **flying**.",
+      "explain_id": "Terbang pertama kali itu pengalaman yang sudah lewat. Kamu ditanya masih ingat atau tidak, jadi pakai bentuk -ing: **flying**."
     },
     {
       "type": "gap",
@@ -640,7 +649,8 @@ registerUnit({
         "lending",
         "having lent"
       ],
-      "explain": "You are sorry about the past, so use **lending**."
+      "explain": "You are sorry about the past, so use **lending**.",
+      "explain_id": "Mobilnya sudah telanjur dipinjamkan, malah ditabrakkan. Menyesali hal yang sudah terjadi pakai *regret* dan bentuk -ing: **lending**."
     },
     {
       "type": "gap",
@@ -648,7 +658,8 @@ registerUnit({
       "answer": [
         "to describe"
       ],
-      "explain": "He moves to a new topic, so use **went on to describe**."
+      "explain": "She moves to a new topic, so use **went on to describe**.",
+      "explain_id": "Dia selesai cerita soal masa kecil, lalu pindah ke kerja pertamanya. Topiknya baru, jadi pakai **to describe**. *Describing* berarti meneruskan topik yang sama."
     },
     {
       "type": "order",
@@ -664,7 +675,8 @@ registerUnit({
         "They went on arguing for hours.",
         "For hours they went on arguing."
       ],
-      "explain": "She continues the same thing, so use *go on* + the -ing form."
+      "explain": "They continue the same thing, so use *go on* + the -ing form.",
+      "explain_id": "Artinya: Mereka terus bertengkar berjam-jam. Kegiatannya sama dan tidak berhenti, jadi *went on* diikuti bentuk -ing."
     },
     {
       "type": "fix",
@@ -672,7 +684,8 @@ registerUnit({
       "answer": [
         "I forgot to buy milk, so we had black coffee."
       ],
-      "explain": "The task was not done, so use **forgot to buy**."
+      "explain": "The task was not done, so use **forgot to buy**.",
+      "explain_id": "Mereka minum kopi hitam karena susunya tidak dibeli. Lupa mengerjakan sesuatu pakai **to buy**. *Forgot buying* berarti sudah beli, tapi tidak ingat."
     },
     {
       "type": "fix",
@@ -681,7 +694,8 @@ registerUnit({
         "It's beginning to get dark.",
         "It is beginning to get dark."
       ],
-      "explain": "Two -ing forms in a row sound wrong, so use **beginning to get**."
+      "explain": "Two -ing forms in a row sound wrong, so use **beginning to get**.",
+      "explain_id": "*Begin* memang bisa diikuti -ing atau *to*. Tapi di sini sudah ada *beginning*, dan dua -ing berurutan terdengar janggal, jadi pakai **to get**."
     },
     {
       "type": "listen",
@@ -694,7 +708,8 @@ registerUnit({
         "Sorry they must tell him."
       ],
       "answer": 0,
-      "explain": "*regret + -ing* means you are sorry about something you did."
+      "explain": "*regret + -ing* means you are sorry about something you did.",
+      "explain_id": "*I regret telling him* artinya \"aku menyesal sudah cerita ke dia\". Bentuk -ing menunjukkan rahasianya sudah telanjur keluar."
     }
   ],
   "summary": {

@@ -415,11 +415,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "Please switch off your phones."
+      "say": "Please switch off your phones.",
+      "explain_id": "Artinya: \"Mohon matikan ponselnya.\" Akhiran -s di *phones* tipis, jadi mudah terlewat."
     },
     {
       "task": "type",
-      "say": "Can I try on this jacket?"
+      "say": "Can I try on this jacket?",
+      "explain_id": "Artinya: \"Boleh coba jaket ini?\" *Try on* diucapkan menyambung, jadi *on* mudah terlewat."
     },
     {
       "task": "mcq",
@@ -431,7 +433,8 @@ registerUnit({
         "It was moved to tomorrow."
       ],
       "answer": 0,
-      "explain": "*Call off* means cancel."
+      "explain": "*Call off* means cancel.",
+      "explain_id": "*Has been called off* artinya sudah dibatalkan. Kalau cuma dipindah ke hari lain, kamu akan dengar *put off*."
     },
     {
       "task": "mcq",
@@ -443,7 +446,8 @@ registerUnit({
         "They woke up."
       ],
       "answer": 1,
-      "explain": "*Set off* means start a journey."
+      "explain": "*Set off* means start a journey.",
+      "explain_id": "*We set off at six* artinya mereka berangkat jam enam. Jadi itu awal perjalanan, belum sampai."
     },
     {
       "task": "mcq",
@@ -455,7 +459,8 @@ registerUnit({
         "The speaker lost weight."
       ],
       "answer": 1,
-      "explain": "If you put on weight or kilos, you get heavier."
+      "explain": "If you put on weight or kilos, you get heavier.",
+      "explain_id": "*Put on three kilos* artinya berat badannya naik tiga kilo. *Put on* juga dipakai untuk baju, tapi di sini ada *kilos*."
     }
   ],
   "practice": [
@@ -528,7 +533,7 @@ registerUnit({
       "answer": [
         "off"
       ],
-      "explain": "You remove it, so use **take off**.",
+      "explain": "You remove them, so use **take off**.",
       "explain_id": "Melepas itu **take off**."
     },
     {
@@ -616,7 +621,8 @@ registerUnit({
         "put it off"
       ],
       "answer": 1,
-      "explain": "It is not on, so use **switched it off**, with the pronoun in the middle."
+      "explain": "It is not on, so use **switched it off**, with the pronoun in the middle.",
+      "explain_id": "Jawabannya *No*, jadi komputernya sudah mati. Kata ganti seperti *it* harus di tengah: **switched it off**."
     },
     {
       "type": "mcq",
@@ -628,7 +634,8 @@ registerUnit({
         "set off"
       ],
       "answer": 1,
-      "explain": "It is delayed, so use **put off**."
+      "explain": "It is delayed, so use **put off**.",
+      "explain_id": "*It will happen then* menunjukkan pemilunya tetap jadi, cuma ditunda. Ditunda itu **put off**. *Called off* artinya dibatalkan."
     },
     {
       "type": "mcq",
@@ -640,7 +647,8 @@ registerUnit({
         "The plane put off late."
       ],
       "answer": 1,
-      "explain": "There is no object, so use **took off** with no passive."
+      "explain": "There is no object, so use **took off** with no passive.",
+      "explain_id": "Pesawat lepas landas itu **took off**. *Take off* dengan arti ini tidak punya objek, jadi tidak bisa dipasifkan atau dipisah."
     },
     {
       "type": "gap",
@@ -648,7 +656,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "You **put on** clothes."
+      "explain": "You **put on** clothes.",
+      "explain_id": "Cuacanya mulai dingin, jadi sweternya perlu dipakai. Memakai baju itu *put* **on**, dan bajunya boleh di tengah."
     },
     {
       "type": "gap",
@@ -656,7 +665,8 @@ registerUnit({
       "answer": [
         "on"
       ],
-      "explain": "**Leave something on** means let it keep working."
+      "explain": "**Leave something on** means let it keep working.",
+      "explain_id": "Kipasnya jangan dimatikan, jadi biarkan menyala. Menyala itu **on**, lawannya *off*."
     },
     {
       "type": "gap",
@@ -665,7 +675,8 @@ registerUnit({
         "off",
         "going"
       ],
-      "explain": "**Be off** or be off to means be leaving."
+      "explain": "**Be off** or be off to means be leaving.",
+      "explain_id": "Besok dia berangkat ke Surabaya. *I'm* **off** *to* artinya \"aku berangkat ke\". *Going* juga bisa di sini."
     },
     {
       "type": "gap",
@@ -674,7 +685,8 @@ registerUnit({
         "off",
         "away"
       ],
-      "explain": "He leaves, so use **ride off**. Ride away is similar."
+      "explain": "He leaves, so use **ride off**. Ride away is similar.",
+      "explain_id": "Ari naik motor lalu pergi. Setelah kata kerja gerak, **off** menunjukkan orangnya pergi menjauh. *Rode away* juga bisa."
     },
     {
       "type": "order",
@@ -687,7 +699,8 @@ registerUnit({
       "answer": [
         "I've put on weight."
       ],
-      "explain": "**Put on weight** means get heavier."
+      "explain": "**Put on weight** means get heavier.",
+      "explain_id": "Berat badan naik itu **put on weight**. Kita bilang \"berat badanku naik\", tapi di sini subjeknya *I*, bukan *my weight*."
     },
     {
       "type": "fix",
@@ -695,13 +708,15 @@ registerUnit({
       "answer": [
         "My friends came to the station to see me off."
       ],
-      "explain": "The pronoun goes in the middle: **see me off**."
+      "explain": "The pronoun goes in the middle: **see me off**.",
+      "explain_id": "*Me* itu kata ganti, jadi harus di tengah: **see me off**. Artinya mengantar orang yang mau berangkat."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I'll put the kettle on.",
-      "explain": "We say **put the kettle on**."
+      "explain": "We say **put the kettle on**.",
+      "explain_id": "Artinya: \"Aku mau masak air dulu.\" *I'll* terdengar pendek, jadi mudah dikira *I*. *Kettle* artinya ketel."
     }
   ],
   "summary": {

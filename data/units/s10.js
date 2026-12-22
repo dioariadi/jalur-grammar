@@ -478,11 +478,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "It's quarter past six."
+      "say": "It's quarter past six.",
+      "explain_id": "Artinya: \"Sekarang jam enam lewat seperempat.\" *Past* artinya lewat. Bunyi -t di akhirnya sering tidak terdengar."
     },
     {
       "task": "type",
-      "say": "See you on Friday."
+      "say": "See you on Friday.",
+      "explain_id": "Artinya: \"Sampai ketemu hari Jumat.\" *On* diucapkan pelan. Waktu menulis, *Friday* pakai huruf besar."
     },
     {
       "task": "mcq",
@@ -494,7 +496,8 @@ registerUnit({
         "10:15"
       ],
       "answer": 0,
-      "explain": "*half past ten* means 10:30 (setengah sebelas)."
+      "explain": "*half past ten* means 10:30 (setengah sebelas).",
+      "explain_id": "*Half past ten* artinya setengah jam lewat dari jam sepuluh, jadi 10:30. Orang Indonesia menyebutnya setengah sebelas."
     },
     {
       "task": "mcq",
@@ -505,7 +508,8 @@ registerUnit({
         "22nd March",
         "20th March"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain_id": "Yang terdengar *twenty-second*, artinya tanggal 22. Kalau *second* saja, itu tanggal 2."
     },
     {
       "task": "mcq",
@@ -517,7 +521,8 @@ registerUnit({
         "10:09"
       ],
       "answer": 1,
-      "explain": "*ten to nine* means 10 minutes before 9, so it is 8:50."
+      "explain": "*ten to nine* means 10 minutes before 9, so it is 8:50.",
+      "explain_id": "*Ten to nine* artinya sepuluh menit sebelum jam sembilan, jadi 8:50. Kalau 9:10, bahasa Inggrisnya *ten past nine*."
     }
   ],
   "practice": [
@@ -699,7 +704,8 @@ registerUnit({
         "six and half"
       ],
       "answer": 1,
-      "explain": "6:30 is **half past six**."
+      "explain": "6:30 is **half past six**.",
+      "explain_id": "Kita menyebut jam berikutnya (tujuh), tapi bahasa Inggris menyebut jam yang sudah lewat. Jadi 6:30 itu **half past six**."
     },
     {
       "type": "mcq",
@@ -711,7 +717,8 @@ registerUnit({
         "25th December in"
       ],
       "answer": 2,
-      "explain": "A date takes **on**."
+      "explain": "A date takes **on**.",
+      "explain_id": "Ada tanggalnya, 25, jadi pakai **on**. *In* dipakai kalau cuma bulannya, misalnya *in December*."
     },
     {
       "type": "mcq",
@@ -723,7 +730,8 @@ registerUnit({
         "I have a cute very cat."
       ],
       "answer": 1,
-      "explain": "The order is **very, adjective, noun**: a very cute cat."
+      "explain": "The order is **very, adjective, noun**: a very cute cat.",
+      "explain_id": "\"Kucing yang lucu sekali\" urutannya terbalik: *very*, lalu *cute*, baru *cat*. Kata *a* paling depan: **a very cute cat**."
     },
     {
       "type": "gap",
@@ -731,7 +739,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "A month takes **in**."
+      "explain": "A month takes **in**.",
+      "explain_id": "Yang disebut cuma bulannya, *July*, tanpa tanggal. Untuk bulan, pakai **in**."
     },
     {
       "type": "gap",
@@ -739,7 +748,8 @@ registerUnit({
       "answer": [
         "at"
       ],
-      "explain": "A clock time takes **at**."
+      "explain": "A clock time takes **at**.",
+      "explain_id": "*Quarter past eight* itu jam, jadi \"pada\" di sini **at**. *On* dipakai untuk hari dan tanggal."
     },
     {
       "type": "gap",
@@ -747,7 +757,8 @@ registerUnit({
       "answer": [
         "twelfth"
       ],
-      "explain": "You spell 12th as **twelfth**, with f, not ve."
+      "explain": "You spell 12th as **twelfth**, with f, not ve.",
+      "explain_id": "Hati-hati dengan ejaannya. Bagian akhir *twelve* berubah: -ve jadi *f*, lalu tambah *th*. Hasilnya **twelfth**."
     },
     {
       "type": "order",
@@ -761,7 +772,8 @@ registerUnit({
       "answer": [
         "Dani has a new phone."
       ],
-      "explain": "The order is subject, verb, then **a new phone**."
+      "explain": "The order is subject, verb, then **a new phone**.",
+      "explain_id": "Pelakunya dulu, Dani, lalu *has*. \"HP baru\" jadi **a new phone**, dengan *new* di depan bendanya."
     },
     {
       "type": "fix",
@@ -769,7 +781,8 @@ registerUnit({
       "answer": [
         "See you on Friday."
       ],
-      "explain": "A day takes **on** and a capital letter."
+      "explain": "A day takes **on** and a capital letter.",
+      "explain_id": "Untuk hari, pakai **on**, bukan *in*. Nama hari dalam bahasa Inggris juga selalu pakai huruf besar: *Friday*."
     },
     {
       "type": "fix",
@@ -780,7 +793,8 @@ registerUnit({
         "At 7 we eat dinner at home.",
         "At 7, we eat dinner at home."
       ],
-      "explain": "The place comes before the time: **at home at 7**."
+      "explain": "The place comes before the time: **at home at 7**.",
+      "explain_id": "Dalam bahasa Inggris, tempat biasanya disebut dulu, baru waktu. Jadi **at home**, lalu **at 7**."
     },
     {
       "type": "listen",
@@ -793,7 +807,8 @@ registerUnit({
         "6:45"
       ],
       "answer": 1,
-      "explain": "*quarter to six* means 15 minutes before 6, so it is 5:45."
+      "explain": "*quarter to six* means 15 minutes before 6, so it is 5:45.",
+      "explain_id": "*Quarter to six* artinya lima belas menit sebelum jam enam, jadi 5:45. Kalau 6:15, yang terdengar *quarter past six*."
     }
   ],
   "summary": {

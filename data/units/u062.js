@@ -416,11 +416,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "I don't feel like cooking tonight."
+      "say": "I don't feel like cooking tonight.",
+      "explain_id": "Artinya: \"Malam ini aku lagi malas masak.\" Setelah *feel like*, kata kerjanya pakai -ing. Bunyi *t* di *don't* sering hampir tidak terdengar."
     },
     {
       "task": "type",
-      "say": "Thank you for coming."
+      "say": "Thank you for coming.",
+      "explain_id": "Artinya: \"Terima kasih sudah datang.\" *For* diucapkan pendek sekali dan langsung menempel ke *coming*."
     },
     {
       "task": "mcq",
@@ -432,7 +434,8 @@ registerUnit({
         "She fixed the window."
       ],
       "answer": 1,
-      "explain": "*be accused of* means someone says you did something bad."
+      "explain": "*be accused of* means someone says you did something bad.",
+      "explain_id": "*Was accused of breaking* artinya \"dituduh memecahkan\". Yang bilang begitu orang lain, bukan dia yang mengaku."
     },
     {
       "task": "mcq",
@@ -444,7 +447,8 @@ registerUnit({
         "They don't know yet."
       ],
       "answer": 1,
-      "explain": "*decide against -ing* means you decide not to do it."
+      "explain": "*decide against -ing* means you decide not to do it.",
+      "explain_id": "*Decided against buying* artinya mereka memutuskan untuk tidak membeli. Kata *against* di sini sudah berarti \"tidak jadi\", walaupun kalimatnya tanpa *not*."
     },
     {
       "task": "mcq",
@@ -456,7 +460,8 @@ registerUnit({
         "He asked me to drive."
       ],
       "answer": 1,
-      "explain": "*insist on* means you say strongly that you will do it."
+      "explain": "*insist on* means you say strongly that you will do it.",
+      "explain_id": "*Insisted on driving me* artinya ayahnya bersikeras mau mengantar. Jadi dia bukan menolak, malah memaksa."
     }
   ],
   "practice": [
@@ -621,7 +626,8 @@ registerUnit({
         "of buying"
       ],
       "answer": 0,
-      "explain": "*decide against* + the -ing form means you decide not to do it."
+      "explain": "*decide against* + the -ing form means you decide not to do it.",
+      "explain_id": "Rumahnya terlalu mahal, jadi mereka memutuskan tidak membeli. Polanya *decide* **against** + bentuk -ing. *Against to buy* salah karena setelah preposisi (kata depan) tidak boleh ada *to* + kata kerja."
     },
     {
       "type": "mcq",
@@ -633,7 +639,8 @@ registerUnit({
         "from robbing"
       ],
       "answer": 1,
-      "explain": "After *suspect somebody of*, use the -ing form."
+      "explain": "After *suspect somebody of*, use the -ing form.",
+      "explain_id": "*Suspect* (mencurigai) berpasangan dengan *of*: *suspect* orangnya **of** + bentuk -ing. *From* itu pasangan *stop* atau *prevent*, bukan *suspect*."
     },
     {
       "type": "gap",
@@ -641,7 +648,8 @@ registerUnit({
       "answer": [
         "learning"
       ],
-      "explain": "After *think about*, use the -ing form."
+      "explain": "After *think about*, use the -ing form.",
+      "explain_id": "*About* itu preposisi (kata depan). Kata kerja sesudah preposisi selalu berbentuk -ing, jadi **learning**."
     },
     {
       "type": "gap",
@@ -650,7 +658,8 @@ registerUnit({
         "doing",
         "from doing"
       ],
-      "explain": "After *stop somebody*, use the -ing form. *from* is optional."
+      "explain": "After *stop somebody*, use the -ing form. *from* is optional.",
+      "explain_id": "Polanya *stop* + orang + bentuk -ing, artinya mencegah orang itu melakukan sesuatu. Kamu boleh menambah *from*: *stop him from doing*."
     },
     {
       "type": "gap",
@@ -658,7 +667,8 @@ registerUnit({
       "answer": [
         "for waiting"
       ],
-      "explain": "After *thank you for*, use the -ing form."
+      "explain": "After *thank you for*, use the -ing form.",
+      "explain_id": "Dalam bahasa Indonesia cukup \"terima kasih sudah menunggu\". Dalam bahasa Inggris harus ada *for* dulu, lalu bentuk -ing: **for waiting**."
     },
     {
       "type": "order",
@@ -673,7 +683,8 @@ registerUnit({
       "answer": [
         "They succeeded in climbing the mountain."
       ],
-      "explain": "*succeed* takes *in*, so use **in climbing**."
+      "explain": "*succeed* takes *in*, so use **in climbing**.",
+      "explain_id": "*Succeed* (berhasil) selalu butuh *in*, lalu bentuk -ing. \"Berhasil mendaki\" jadi *succeeded* **in climbing**, bukan *succeeded to climb*."
     },
     {
       "type": "fix",
@@ -682,7 +693,8 @@ registerUnit({
         "The teacher congratulated us on winning.",
         "The teacher congratulated us for winning."
       ],
-      "explain": "Use *congratulate …* **on** + the -ing form."
+      "explain": "Use *congratulate …* **on** + the -ing form.",
+      "explain_id": "*Congratulate* (memberi selamat) tidak berpasangan dengan *of*. Pakai **on** + bentuk -ing, jadi *congratulated us on winning*."
     },
     {
       "type": "fix",
@@ -690,13 +702,15 @@ registerUnit({
       "answer": [
         "She insisted on cooking dinner for us."
       ],
-      "explain": "*insist* takes *on*, so use **on cooking**."
+      "explain": "*insist* takes *on*, so use **on cooking**.",
+      "explain_id": "*Insist* (bersikeras) berpasangan dengan *on*, bukan *to*. Setelah *on*, kata kerjanya pakai -ing: **on cooking**."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "He apologised for being late.",
-      "explain": "Use *apologise* **for** + the -ing form."
+      "explain": "Use *apologise* **for** + the -ing form.",
+      "explain_id": "Artinya: \"Dia minta maaf karena terlambat.\" Akhiran -ed di *apologised* bunyinya cuma *d* pendek, gampang terlewat."
     },
     {
       "type": "listen",
@@ -709,7 +723,8 @@ registerUnit({
         "They didn't start."
       ],
       "answer": 0,
-      "explain": "*Nothing prevented them* means they finished."
+      "explain": "*Nothing prevented them* means they finished.",
+      "explain_id": "*Nothing prevented them* artinya tidak ada yang menghalangi mereka. Kata *prevented* memang terdengar negatif, tapi *nothing* membaliknya: mereka sampai garis akhir."
     }
   ],
   "summary": {

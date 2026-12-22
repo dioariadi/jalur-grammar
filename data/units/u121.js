@@ -501,11 +501,13 @@ registerUnit({
   "listening": [
     {
       "task": "type",
-      "say": "The meeting is on Thursday afternoon."
+      "say": "The meeting is on Thursday afternoon.",
+      "explain_id": "Artinya: Rapatnya hari Kamis sore. Kata *on* terdengar pendek sekali dan menempel ke *Thursday*, jadi gampang terlewat."
     },
     {
       "task": "type",
-      "say": "I'll call you back in five minutes."
+      "say": "I'll call you back in five minutes.",
+      "explain_id": "Artinya: Nanti aku telepon balik lima menit lagi. *I'll* terdengar pendek, hampir seperti satu bunyi \"ail\"."
     },
     {
       "task": "mcq",
@@ -516,7 +518,8 @@ registerUnit({
         "Sunday, 6 p.m.",
         "Saturday, 6 a.m."
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Audionya bilang *at six in the morning on Sunday*, artinya hari Minggu jam enam pagi. *In the morning* itu pagi, jadi bukan 6 p.m."
     },
     {
       "task": "mcq",
@@ -527,7 +530,8 @@ registerUnit({
         "The exact date",
         "The time of day"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain_id": "Kamu dengar *in 2019* (tahunnya) dan *in the rainy season* (musim hujan). Tanggal dan jamnya tidak disebut sama sekali."
     },
     {
       "task": "mcq",
@@ -539,7 +543,8 @@ registerUnit({
         "After it takes twenty minutes to eat"
       ],
       "answer": 0,
-      "explain": "*in twenty minutes* means twenty minutes from now."
+      "explain": "*in twenty minutes* means twenty minutes from now.",
+      "explain_id": "*In twenty minutes* artinya dua puluh menit lagi, dihitung dari sekarang. Kalau sudah lewat, bunyinya *twenty minutes ago*."
     }
   ],
   "practice": [
@@ -695,7 +700,8 @@ registerUnit({
         "—"
       ],
       "answer": 2,
-      "explain": "9 p.m. is a clock time, so use **at**."
+      "explain": "9 p.m. is a clock time, so use **at**.",
+      "explain_id": "*9 p.m.* itu jam, dan untuk jam kita pakai **at**. Kalau hari, baru pakai *on*."
     },
     {
       "type": "mcq",
@@ -707,7 +713,8 @@ registerUnit({
         "—"
       ],
       "answer": 1,
-      "explain": "There is a day name before evening, so use **on**."
+      "explain": "There is a day name before evening, so use **on**.",
+      "explain_id": "*Evening* saja memang pakai *in the*. Tapi di sini ada nama harinya, *Saturday*, jadi pakai **on**."
     },
     {
       "type": "mcq",
@@ -719,16 +726,19 @@ registerUnit({
         "— (nothing)"
       ],
       "answer": 3,
-      "explain": "*every* comes before Tuesday, so use no preposition."
+      "explain": "*every* comes before Tuesday, so use no preposition.",
+      "explain_id": "Sudah ada *every* di depan *Tuesday*, jadi *on* tidak dipakai lagi. Cukup *every Tuesday*."
     },
     {
       "type": "gap",
       "q": "Many people go back to their villages ___ Eid.",
       "answer": [
         "at",
-        "during"
+        "during",
+        "for"
       ],
-      "explain": "Eid here is the holiday period, so use **at**, like *at Christmas*."
+      "explain": "Eid here is the holiday period, so use **at**, like *at Christmas*.",
+      "explain_id": "*Eid* di sini maksudnya masa libur Lebaran, bukan satu hari tertentu. Untuk masa hari raya pakai **at**, sama seperti *at Christmas*."
     },
     {
       "type": "gap",
@@ -736,7 +746,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "The 2010s is a decade, so use **in**."
+      "explain": "The 2010s is a decade, so use **in**.",
+      "explain_id": "*The 2010s* artinya tahun 2010-an, satu dekade penuh. Untuk waktu sepanjang itu pakai **in**."
     },
     {
       "type": "gap",
@@ -744,7 +755,8 @@ registerUnit({
       "answer": [
         "in"
       ],
-      "explain": "The train leaves two minutes from now, so use **in**."
+      "explain": "The train leaves two minutes from now, so use **in**.",
+      "explain_id": "*Hurry up!* tandanya kereta sebentar lagi berangkat. \"Dua menit lagi\" dalam bahasa Inggris jadi **in** *two minutes*."
     },
     {
       "type": "gap",
@@ -753,7 +765,8 @@ registerUnit({
         "in",
         "during"
       ],
-      "explain": "This is one particular night, so use **in the night**."
+      "explain": "This is one particular night, so use **in the night**.",
+      "explain_id": "Yang diceritakan satu malam tertentu, waktu ada suara keras. Jadi pakai **in the night**. Kalau malam secara umum, baru *at night*."
     },
     {
       "type": "fix",
@@ -761,13 +774,15 @@ registerUnit({
       "answer": [
         "My appointment is on Friday at 10."
       ],
-      "explain": "Friday is a day, so use **on** Friday."
+      "explain": "Friday is a day, so use **on** Friday.",
+      "explain_id": "*Friday* itu nama hari, jadi pasangannya **on**. Jamnya tetap pakai *at*, makanya *at 10* tidak berubah."
     },
     {
       "type": "listen",
       "task": "type",
       "say": "I'm very busy at the moment.",
-      "explain": "This is a fixed phrase. **at the moment** means now."
+      "explain": "This is a fixed phrase. **at the moment** means now.",
+      "explain_id": "Artinya: Aku sedang sibuk sekali sekarang. *At the moment* itu satu paket yang artinya \"sekarang\", dan *at the* diucapkan cepat."
     },
     {
       "type": "listen",
@@ -780,7 +795,8 @@ registerUnit({
         "She drove for three weeks."
       ],
       "answer": 0,
-      "explain": "Here *in* + a period means how long something takes."
+      "explain": "Here *in* + a period means how long something takes.",
+      "explain_id": "*Learnt* menunjukkan belajarnya sudah selesai. Jadi *in three weeks* di sini artinya \"dalam waktu tiga minggu\", bukan \"tiga minggu lagi\"."
     }
   ],
   "summary": {

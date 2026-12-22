@@ -206,13 +206,48 @@
   // ---------- PROGRESS ----------
   // Best test score per lesson and module as [correct, questions], plus the last opened lesson. Kept in this browser only (localStorage), never sent anywhere.
   const moduleSize = (m) => m.units.length * Math.max(2, Math.ceil(12 / m.units.length)); // questions in a module test
+  // ---------- STREAK ----------
+  // days = sorted local day numbers (days since 1970) on which the learner finished a test or answered 10 practice questions.
+  // One missed day is forgiven, at most once in any 7 days. Rest days do not add to the count.
+  const Streak = {
+    GOAL: 10,
+    today() { const t = new Date(); return Math.floor((t.getTime() - t.getTimezoneOffset() * 60000) / 864e5); },
+    calc(days, today) {
+      let run = 0, best = 0, prev = null, rest = -99; const rests = [];
+      const free = (d) => d - rest >= 7; // may day d be a rest day?
+      days.filter((d) => d <= today).forEach((d) => {
+        if (prev != null && d - prev === 1) run++;
+        else if (prev != null && d - prev === 2 && free(d - 1)) { rest = d - 1; rests.push(rest); run++; }
+        else { run = 1; rest = -99; }
+        prev = d; best = Math.max(best, run);
+      });
+      const gap = prev == null ? 99 : today - prev;
+      if (gap === 2 && free(today - 1)) { rest = today - 1; rests.push(rest); } else if (gap > 1) { run = 0; rest = -99; }
+      return { run, best, done: gap === 0, rests, restLeft: today - rest >= 7 };
+    },
+    // Adds activity for today. Returns the new streak the moment today starts to count, otherwise null.
+    add(questions) {
+      const d = Progress.load(), t = this.today();
+      if (d.days.includes(t)) return null;
+      const n = (d.count[0] === t ? d.count[1] : 0) + questions;
+      d.count = [t, Math.min(n, this.GOAL)];
+      if (n >= this.GOAL) d.days = d.days.concat(t).sort((a, b) => a - b);
+      const s = this.calc(d.days, t); d.record = Math.max(d.record, s.best);
+      return Progress.save(d) && n >= this.GOAL ? s.run : null;
+    }
+  };
+
   const Progress = {
     KEY: "jg-progress",
     slots() { const S = window.SYLLABUS; return S.modules.flatMap((m) => m.units.map((u) => u[0])).sort().concat(S.modules.map((m) => m.id).sort()); },
     clean(d) { // trust nothing that comes from storage or a pasted code
       const best = {}, ok = this.slots();
       if (d && typeof d.best === "object" && d.best) ok.forEach((id) => { const v = d.best[id]; if (Array.isArray(v) && v.length === 2 && v.every(Number.isInteger) && v[0] >= 0 && v[1] > 0 && v[1] <= 250 && v[0] <= v[1]) best[id] = [v[0], v[1]]; });
-      return { best, last: d && ok.includes(d.last) && d.last[0] !== "M" ? d.last : null };
+      const day = (x) => Number.isInteger(x) && x > 20000 && x < 60000;
+      const days = d && Array.isArray(d.days) ? [...new Set(d.days.filter(day))].sort((a, b) => a - b).slice(-1500) : [];
+      const record = d && Number.isInteger(d.record) && d.record > 0 && d.record < 10000 ? d.record : 0;
+      const count = d && Array.isArray(d.count) && day(d.count[0]) && Number.isInteger(d.count[1]) && d.count[1] >= 0 ? [d.count[0], d.count[1]] : [0, 0];
+      return { best, last: d && ok.includes(d.last) && d.last[0] !== "M" ? d.last : null, days, record, count };
     },
     load() { try { return this.clean(JSON.parse(localStorage.getItem(this.KEY))); } catch (e) { return this.clean(null); } },
     save(d) { try { localStorage.setItem(this.KEY, JSON.stringify(d)); return true; } catch (e) { return false; } },
@@ -227,7 +262,7 @@
       if (!this.save(d)) return "Browser ini tidak mengizinkan penyimpanan, jadi nilai ini tidak tersimpan.";
       return up ? "Nilai ini tersimpan di browser ini." : `Nilai terbaikmu tetap ${old[0]}/${old[1]}.`;
     },
-    any(d) { return !!d.last || Object.keys(d.best).length > 0; },
+    any(d) { return !!d.last || d.days.length > 0 || Object.keys(d.best).length > 0; },
     passed(d, id) { const b = d.best[id]; return !!b && b[0] / b[1] >= 0.8; },
     label(d, id) { const b = d.best[id]; return !b ? "Belum ambil" : (this.passed(d, id) ? "✓ Lulus " : "Belum lulus ") + b[0] + "/" + b[1]; },
     state(d, id) { return !d.best[id] ? "none" : this.passed(d, id) ? "ok" : "try"; },
@@ -236,10 +271,13 @@
       const at = idx.findIndex((u) => u.id === d.last), from = at < 0 ? 0 : at;
       return idx.slice(from).concat(idx.slice(0, from)).find((u) => !this.passed(d, u.id)) || null;
     },
-    // backup code: version, last lesson, one byte per slot (0 = not taken, otherwise correct answers + 1), checksum.
+    // backup code: version, last lesson, one byte per slot (0 = not taken, otherwise correct answers + 1),
+    // streak record (2 bytes), newest active day (2 bytes), the 365 days before it as bits (46 bytes), checksum.
     // The number of questions is not in the code: a lesson test has 10, a module test has moduleSize(m).
     toCode(d) {
-      const ids = this.slots(), b = [1, d.last ? ids.indexOf(d.last) + 1 : 0, ...ids.map((id) => (d.best[id] ? d.best[id][0] + 1 : 0))];
+      const ids = this.slots(), top = d.days[d.days.length - 1] || 0, bits = new Array(46).fill(0);
+      d.days.forEach((x) => { const k = top - x; if (k < 368) bits[k >> 3] |= 1 << (k & 7); });
+      const b = [2, d.last ? ids.indexOf(d.last) + 1 : 0, ...ids.map((id) => (d.best[id] ? d.best[id][0] + 1 : 0)), d.record >> 8, d.record & 255, top >> 8, top & 255, ...bits];
       b.push(b.reduce((a, x, i) => (a + x * (i + 1)) % 251, 0));
       return "JG1-" + btoa(String.fromCharCode(...b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
     },
@@ -247,14 +285,57 @@
       const t = String(code).replace(/\s+/g, ""), ids = this.slots();
       if (!/^JG1-[\w-]+$/.test(t)) return null;
       let b; try { b = [...atob(t.slice(4).replace(/-/g, "+").replace(/_/g, "/"))].map((c) => c.charCodeAt(0)); } catch (e) { return null; }
-      if (b.length !== ids.length + 3 || b[0] !== 1) return null;
+      if (b.length !== ids.length + 53 || b[0] !== 2) return null;
       const sum = b.pop(); if (b.reduce((a, x, i) => (a + x * (i + 1)) % 251, 0) !== sum) return null;
       const best = {}; const size = (id) => (id[0] === "M" ? moduleSize(window.SYLLABUS.modules.find((m) => m.id === id)) : 10);
       ids.forEach((id, i) => { if (b[i + 2]) best[id] = [Math.min(b[i + 2] - 1, size(id)), size(id)]; });
-      return this.clean({ best, last: ids[b[1] - 1] });
+      const x = b.slice(ids.length + 2), top = x[2] * 256 + x[3], days = [];
+      if (top) x.slice(4).forEach((v, i) => { for (let k = 0; k < 8; k++) if (v & (1 << k)) days.push(top - i * 8 - k); });
+      return this.clean({ best, last: ids[b[1] - 1], days, record: x[0] * 256 + x[1] });
     },
-    merge(a, b) { const best = Object.assign({}, a.best); for (const id in b.best) if (this.better(b.best[id], best[id])) best[id] = b.best[id]; return { best, last: b.last || a.last }; }
+    merge(a, b) { const best = Object.assign({}, a.best); for (const id in b.best) if (this.better(b.best[id], best[id])) best[id] = b.best[id];
+      return this.clean({ best, last: b.last || a.last, days: a.days.concat(b.days), record: Math.max(a.record, b.record), count: a.count }); }
   };
+
+  // ---------- CELEBRATION ----------
+  // Learner's choice, kept on this device: fx = moving effects (on), snd = sound (off). The system setting for less motion always wins.
+  const Fx = {
+    get(k) { try { const v = localStorage.getItem("jg-" + k); return v == null ? k === "fx" : v === "1"; } catch (e) { return k === "fx"; } },
+    set(k, on) { try { localStorage.setItem("jg-" + k, on ? "1" : "0"); } catch (e) {} },
+    moving() { return this.get("fx") && !matchMedia("(prefers-reduced-motion: reduce)").matches; },
+    confetti(perfect) {
+      if (!this.moving()) return;
+      const c = el("canvas", { class: "confetti", "aria-hidden": "true" }), W = innerWidth, H = innerHeight, r = Math.min(devicePixelRatio || 1, 2), g = c.getContext("2d");
+      c.width = W * r; c.height = H * r; g.scale(r, r); document.body.append(c);
+      const colors = perfect ? ["#FFC928", "#FFE27A", "#D98A00", "#2E6BE6", "#fff"] : ["#2E6BE6", "#D98A00", "#B8306F", "#FFE27A", "#12805C"];
+      // two bursts from the lower corners, falling like paper
+      const bits = Array.from({ length: perfect ? 170 : 110 }, (_, i) => { const left = i % 2, a = (left ? -60 : -120) * Math.PI / 180 + (Math.random() - 0.5) * 0.9, v = (0.55 + Math.random() * 0.6) * Math.min(H, 900) * 1.25;
+        return { x: left ? -10 : W + 10, y: H * 0.8, vx: Math.cos(a) * v * (W < 600 ? 0.55 : 1), vy: Math.sin(a) * v, w: 6 + Math.random() * 6, h: 4 + Math.random() * 5, t: Math.random() * 6, s: 3 + Math.random() * 7, c: colors[i % colors.length] }; });
+      const life = perfect ? 3000 : 2400; let start = null, last = null;
+      const step = (now) => { start ??= now; const dt = Math.min((now - (last ?? now)) / 1000, 0.05), age = now - start; last = now;
+        g.clearRect(0, 0, W, H); g.globalAlpha = Math.max(0, Math.min(1, (life - age) / 500));
+        bits.forEach((b) => { b.vy += 1100 * dt; b.vx *= 1 - 1.1 * dt; b.vy = Math.min(b.vy, 260); b.x += b.vx * dt; b.y += b.vy * dt; b.t += b.s * dt;
+          g.save(); g.translate(b.x, b.y); g.rotate(b.t); g.scale(1, Math.cos(b.t * 1.7)); g.fillStyle = b.c; g.fillRect(-b.w / 2, -b.h / 2, b.w, b.h); g.restore(); });
+        if (age < life) requestAnimationFrame(step); else c.remove(); };
+      requestAnimationFrame(step); setTimeout(() => c.remove(), life + 1500);
+    },
+    chime(perfect) {
+      if (!this.get("snd")) return;
+      try { const A = new (window.AudioContext || window.webkitAudioContext)(); (perfect ? [523, 659, 784, 1047] : [523, 659, 784]).forEach((f, i) => { const o = A.createOscillator(), v = A.createGain(), t = A.currentTime + i * 0.11;
+        o.type = "triangle"; o.frequency.value = f; v.gain.setValueAtTime(0, t); v.gain.linearRampToValueAtTime(0.16, t + 0.02); v.gain.exponentialRampToValueAtTime(0.001, t + 0.45); o.connect(v).connect(A.destination); o.start(t); o.stop(t + 0.5); });
+        setTimeout(() => A.close(), 1500); } catch (e) {}
+    },
+    countUp(node, to) { // the final number is in the page from the start, so nothing is lost if the animation is off
+      if (!this.moving() || !to) return;
+      const t0 = performance.now(), step = (t) => { const k = Math.min(1, (t - t0) / 800); node.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + "%"; if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); setTimeout(() => (node.textContent = to + "%"), 1200);
+    }
+  };
+  const streakText = (n) => (n === 1 ? "Hari ini tercatat. Streak-mu mulai dari hari ini." : `Hari ini tercatat. Streak-mu sekarang ${n} hari.`);
+  function toast(text) {
+    document.querySelectorAll(".toast").forEach((x) => x.remove());
+    const t = el("div", { class: "toast", role: "status" }, el("span", { "aria-hidden": "true" }, "🔥"), text); document.body.append(t); setTimeout(() => t.remove(), 5000);
+  }
 
   const footer = () => el("footer", { class: "site" }, el("div", { class: "wrap" },
     "Materi, contoh, dan soal ditulis khusus untuk situs ini. Suara memakai text-to-speech bawaan browser."));
@@ -431,7 +512,7 @@
     const box = el("div");
     let right = 0, done = 0;
     const tally = el("p", { class: "step-intro", "aria-live": "polite" }, `0 dari ${items.length} soal dijawab.`);
-    items.forEach((it, i) => { const q = makeItem(it, i, "practice"); q.onResult((ok) => { done++; if (ok) right++; tally.textContent = `${done} dari ${items.length} soal dijawab · ${right} benar.`; }); box.append(q.node); });
+    items.forEach((it, i) => { const q = makeItem(it, i, "practice"); q.onResult((ok) => { done++; if (ok) right++; const n = Streak.add(1); if (n) toast(streakText(n)); tally.textContent = `${done} dari ${items.length} soal dijawab · ${right} benar.`; }); box.append(q.node); });
     return el("div", null, tally, box);
   }
 
@@ -450,14 +531,18 @@
         qs.forEach((q, i) => { const r = q.check(); if (r) ok++; per.push({ item: pick[i], ok: !!r }); });
         submit.disabled = true;
         const pct = Math.round((ok / qs.length) * 100), passed = ok / qs.length >= pass;
-        const saved = opts.save ? opts.save([ok, qs.length]) : null;
+        const saved = opts.save ? opts.save([ok, qs.length]) : null, perfect = ok === qs.length, need = Math.ceil(pass * qs.length - 1e-9) - ok;
+        const streak = qs.length - empty >= qs.length / 2 ? Streak.add(Streak.GOAL) : null; // a mostly blank test does not count as a day
+        const score = el("div", { class: "score", "aria-hidden": "true" }, pct + "%"), won = passed && !opts.neutral;
         const again = el("button", { class: "btn", type: "button", onclick: () => { if (opts.neutral) return location.reload(); run(); holder.scrollIntoView(); } }, opts.neutral ? "Coba lagi dengan soal baru" : "Ulangi tes");
         result.replaceChildren(el("div", { class: "result " + (opts.neutral ? "info" : passed ? "pass" : "fail") },
-          el("div", { class: "score" }, pct + "%"),
-          opts.neutral ? el("p", null, `${ok} dari ${qs.length} benar` + (empty ? `, ${empty} dikosongkan.` : ".")) : el("p", null, el("b", null, passed ? "Lulus! " : "Belum lulus. "), `${ok} dari ${qs.length} benar. Batas lulus ${Math.round(pass * 100)}%.`),
-          opts.neutral ? null : el("p", null, passed ? (opts.passMsg || "Lanjut ke materi berikutnya.") : (opts.failMsg || "Baca penjelasan di bawah soal yang salah, lalu coba tes sekali lagi.")),
+          score,
+          opts.neutral ? el("p", null, `${ok} dari ${qs.length} benar` + (empty ? `, ${empty} dikosongkan.` : ".")) : el("p", null, el("b", null, won ? (perfect ? "Sempurna, semua benar! " : "Lulus! ") : "Belum lulus. "), `${ok} dari ${qs.length} benar. `, won ? null : `Kurang ${need} soal lagi untuk lulus.`),
+          opts.neutral ? null : el("p", null, passed ? (opts.passMsg !== undefined ? opts.passMsg : "Kamu sudah menguasai modul ini.") : (opts.failMsg || "Baca penjelasan di bawah soal yang salah, lalu coba tes sekali lagi.")),
+          won && opts.route ? opts.route() : null, streak ? el("p", { class: "streak-line" }, el("span", { "aria-hidden": "true" }, "🔥 "), streakText(streak)) : null,
           opts.extra ? opts.extra(per) : null, saved ? el("p", { class: "saved" }, saved) : null, again));
         result.scrollIntoView({ block: "center" });
+        if (won) { Fx.countUp(score, pct); Fx.confetti(perfect); Fx.chime(perfect); }
         if (opts.onDone) opts.onDone({ ok, total: qs.length, passed, per });
       };
       holder.append(...qs.map((q) => q.node), el("div", { class: "row" }, submit), result);
@@ -468,6 +553,12 @@
 
   // ---------- UNIT PAGE ----------
   const STEPS = [["pahami", "Pahami"], ["kapan", "Kapan dipakai"], ["hindari", "Hindari salah"], ["kosakata", "Kosakata"], ["dengar", "Dengar"], ["latihan", "Latihan"], ["ringkasan", "Ringkasan"], ["tes", "Tes"]];
+
+  // The line runs from this station to the next one. The next station is the button to go there.
+  function routeTo(from, to) {
+    return el("div", { class: "route" + (Fx.moving() ? " run" : "") }, el("span", { class: "stop here" }, "✓"), el("span", { class: "rail", "aria-hidden": "true" }), el("span", { class: "stop next", "aria-hidden": "true" }),
+      el("span", { class: "name" }, "Pelajaran " + from.no), el("a", { class: "btn go", href: "unit.html?u=" + to.id }, `Lanjut ke pelajaran ${to.no}: ${to.title}`));
+  }
 
   // Grammar words used in this lesson, with plain Indonesian definitions.
   function termBox(id) {
@@ -547,7 +638,7 @@
     S("tes", "Tes pelajaran", `${arr(d.test).length} soal tanpa petunjuk. Lulus kalau benar minimal 80%.`);
     const next = idx[meta.no] || null;
     sec.tes.append(el("p", null, el("span", { class: "badge" })));
-    sec.tes.append(test(arr(d.test), { save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, passMsg: next ? `Lanjut ke pelajaran berikutnya: ${next.title}.` : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
+    sec.tes.append(test(arr(d.test), { save: (now) => { const t = Progress.record(id, now); drawBadge(); return t; }, route: next ? () => routeTo(meta, next) : null, passMsg: next ? null : "Ini pelajaran terakhir. Coba tes modulnya untuk memastikan semuanya masih ingat." }));
 
     const nav = el("ol", { class: "steps", "aria-label": "Langkah belajar" }, STEPS.map(([k, t]) => el("li", null, el("a", { href: "#" + k, "data-k": k }, t))));
     const prev = idx[meta.no - 2];
@@ -564,6 +655,19 @@
 
   // ---------- HOME ----------
   const scoreTag = (pr, id) => el("span", { class: "score-tag " + Progress.state(pr, id) }, Progress.label(pr, id));
+  function streakBox(pr) {
+    const t = Streak.today(), k = Streak.calc(pr.days, t), monday = t - ((t + 3) % 7), left = Streak.GOAL - (pr.count[0] === t ? pr.count[1] : 0);
+    const names = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
+    const day = (i) => { const d = monday + i, on = pr.days.includes(d), rest = k.rests.includes(d);
+      return el("li", { class: (on ? "on" : rest ? "rest" : "") + (d === t ? " today" : "") }, el("span", { class: "dot", "aria-hidden": "true" }, on ? "✓" : rest ? "–" : ""), names[i], el("span", { class: "sr" }, on ? ", belajar" : rest ? ", libur" : ", belum")); };
+    const toggle = (key, text) => { const c = el("input", { type: "checkbox" }); c.checked = Fx.get(key); c.addEventListener("change", () => { Fx.set(key, c.checked); if (key === "snd" && c.checked) Fx.chime(); }); return el("label", { class: "check" }, c, text); };
+    const best = Math.max(pr.record, k.best);
+    return el("div", { class: "streak" }, el("p", { class: "streak-now" }, el("span", { class: k.run ? "flame" : "flame off", "aria-hidden": "true" }, "🔥"), el("b", null, k.run), k.run ? " hari streak" : " hari", best > k.run ? el("span", { class: "record" }, `Rekor ${best} hari`) : null),
+      el("ol", { class: "week", "aria-label": "Minggu ini" }, names.map((_, i) => day(i))),
+      el("p", null, k.done ? "Hari ini sudah tercatat. Sampai ketemu besok!" : `Hari ini belum tercatat. Selesaikan satu tes, atau jawab ${left} soal latihan${left < Streak.GOAL ? " lagi" : ""}.`),
+      el("details", null, el("summary", null, "Cara kerja streak"), el("p", { class: "fine" }, "Streak adalah jumlah hari kamu belajar tanpa putus. Satu hari dihitung kalau kamu menyelesaikan satu tes atau menjawab 10 soal latihan. Bolong satu hari tidak memutus streak, paling banyak sekali dalam 7 hari."),
+        el("p", { class: "fine" }, k.restLeft ? "Jatah liburmu masih ada." : "Jatah liburmu sudah terpakai dalam 7 hari terakhir."), toggle("fx", "Tampilkan animasi waktu lulus"), toggle("snd", "Bunyikan suara waktu lulus")));
+  }
   function progressBox(pr, idx) {
     const S = window.SYLLABUS, count = (l) => l.filter((u) => Progress.passed(pr, u.id)).length;
     const msg = el("p", { class: "backup-msg", role: "status" });
@@ -581,7 +685,7 @@
     return el("div", { class: "progress" + (started ? "" : " empty") },
       started ? [el("h2", null, "Progresmu"), el("p", { class: "total" }, el("b", null, count(idx)), ` dari ${idx.length} pelajaran lulus`),
         el("div", { class: "bars" }, S.levels.map((L) => { const l = idx.filter((u) => u.level.id === L.id), n = count(l);
-          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); }))] : null,
+          return el("div", { class: "bar", style: `--line:${L.color}` }, el("span", null, L.name), el("progress", { max: l.length, value: n, "aria-label": L.name }), el("span", { class: "n" }, `${n}/${l.length}`)); })), streakBox(pr)] : null,
       Progress.works() ? null : el("p", { class: "notice" }, "Browser ini tidak mengizinkan penyimpanan, jadi progresmu tidak akan tersimpan. Coba buka tanpa mode penyamaran."),
       el("details", { class: "backup" }, el("summary", null, started ? "Cadangkan atau pindahkan progres" : "Punya kode cadangan? Pulihkan progres"),
         el("p", { class: "fine" }, "Progres disimpan di browser ini saja dan tidak dikirim ke mana pun. Kalau data browser dihapus, progresnya ikut hilang. Di iPhone, Safari juga bisa menghapusnya kalau situs ini lama tidak dibuka. Karena itu, simpan kodenya sesekali."),
@@ -754,5 +858,5 @@
     }));
   }
 
-  window.JG = { Progress, words, diffText, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
+  window.JG = { Progress, Streak, Fx, words, diffText, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
 })();

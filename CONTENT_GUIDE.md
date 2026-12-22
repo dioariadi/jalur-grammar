@@ -53,7 +53,7 @@ Result keys = option values of each control, in control order, joined by `|`. Ev
 ### Quiz items
 
 - `mcq`: `{type, q, options[3–4], answer: index, explain, explain_id}`. Exactly ONE option is correct. Make the distractors the real mistakes learners make.
-- `gap`: `q` contains `___`. Put the verb or hint in brackets when the answer depends on it: `"She ___ (not / like) coffee."`. `answer` lists EVERY acceptable string: full and contracted forms, and a version with the subject when learners may type it. The checker ignores case and the final punctuation, and treats ’ the same as '.
+- `gap`: `q` contains `___`. Put the verb or hint in brackets when the answer depends on it: `"She ___ (not / like) coffee."`. `answer` lists EVERY acceptable string: full and contracted forms, and a version with the subject when learners may type it. The checker ignores case and the final punctuation, and treats ’ the same as '. It also accepts full and short forms of the same words, except in question tags.
 - `order`: `{type, words[], answer:[sentence]}`. The words must be exactly the words of `answer[0]` (punctuation attached to a word is fine; the first word may be capitalized in answer only).
 - `fix`: `{type, q: wrong sentence, answer:[correct versions], explain, explain_id}`
 - `listen` (in test): `{type:"listen", task:"type"|"mcq", say, …}`

@@ -351,3 +351,4 @@ a.badge{text-decoration:none}
 .badge.none,.score-tag.none{background:#E6EAF2;color:var(--ink-soft)}
 .score-tag{font-variant-numeric:tabular-nums}
 .mod-score .score-tag{font-size:.95rem;padding:2px 10px}
+.fb-diff{margin-top:6px;padding:6px 10px;background:#fff;border-radius:var(--radius-s)}

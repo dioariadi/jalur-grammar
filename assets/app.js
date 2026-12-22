@@ -59,6 +59,62 @@
     if (loose) t = t.replace(/[,;:"]/g, "").replace(/\s+/g, " ").trim();
     return t;
   }
+  // ---------- same sentence, written another way ----------
+  // "we're" = "we are", "six" = "6", "apologised" = "apologized". Used for dictation and for corrected sentences.
+  const NUM = Object.fromEntries("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(" ").map((w, i) => [w, String(i)]).concat([["thirty", "30"], ["forty", "40"], ["fifty", "50"], ["sixty", "60"]]));
+  const SPELL = [[/^(apolog|real|organ|recogn)iz/, "$1is"], [/^(neighb|col|fav|behavi)or/, "$1our"], [/^(cancel|travel)(ed|ing)$/, "$1l$2"], [/^center/, "centre"], [/^theater/, "theatre"], [/^gray/, "grey"], [/^ok$/, "okay"]];
+  const V3 = /^(been|got|had|sent|gone|left|eaten|seen|written|bought|forgotten|known|become|taken|given|met|told|heard|spoken|driven|found|come|drunk|slept)$/;
+  const ADV = /^(never|always|just|already|only|also|still|ever|not)$/, PRON = /^(i|you|he|she|it|we|they)$/;
+  const WHO = /^(he|she|it|that|there|here|what|who|where|when|how|somebody|someone|everybody|everyone|nobody|something|everything|nothing)'s$/;
+  // written = true keeps commas and hyphens, because the learner sees the sentence and those can be the point
+  function words(text, written) {
+    let t = String(text ?? "").toLowerCase().replace(/[’‘`´]/g, "'").replace(/\b(mr|mrs|ms|dr)\./g, "$1").replace(/["“”]/g, "");
+    t = written ? t.replace(/\s*,\s*/g, " , ").replace(/[.!?;:]+/g, " ") : t.replace(/[.,!?;:–—-]+/g, " ");
+    const w = t.replace(/\bcannot\b/g, "can not").replace(/\banymore\b/g, "any more").replace(/\balright\b/g, "all right").split(/\s+/).filter(Boolean), out = [];
+    w.forEach((x, i) => {
+      let j = i + 1; while (ADV.test(w[j] || "")) j++;
+      const next = w[j] || "";
+      if (x === "let's") out.push("let", "us");
+      // "hasn't she?" cannot be written "has not she?", so a tag or question keeps its short form
+      else if (/n't$/.test(x) && x !== "n't") { if (PRON.test(w[i + 1] || "")) out.push(x); else out.push({ "can't": "can", "won't": "will", "shan't": "shall" }[x] || x.slice(0, -3), "not"); }
+      else if (/^i'm$/.test(x)) out.push("i", "am");
+      else if (/'re$/.test(x)) out.push(x.slice(0, -3), "are");
+      else if (/'ve$/.test(x)) out.push(x.slice(0, -3), "have");
+      else if (/'ll$/.test(x)) out.push(x.slice(0, -3), "will");
+      else if (/'d$/.test(x)) out.push(x.slice(0, -2), next === "better" || V3.test(next) || (/ed$/.test(next) && !/^(need|feed|speed|succeed)$/.test(next)) ? "had" : "would");
+      else if (WHO.test(x)) out.push(x.slice(0, -2), V3.test(next) ? "has" : "is");
+      else { x = NUM[x] || x; SPELL.forEach(([a, b]) => (x = x.replace(a, b))); out.push(x); }
+    });
+    return out;
+  }
+  // What is different, word by word: [{ got: [...], want: [...] }]
+  function wordDiff(a, b) {
+    const n = a.length, m = b.length, L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0)), out = [];
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    let i = 0, j = 0, cur = null;
+    while (i < n || j < m) {
+      if (i < n && j < m && a[i] === b[j]) { cur = null; i++; j++; continue; }
+      if (!cur) out.push((cur = { got: [], want: [] }));
+      if (j < m && (i >= n || L[i][j + 1] >= L[i + 1][j])) cur.want.push(b[j++]); else cur.got.push(a[i++]);
+    }
+    return out;
+  }
+  function diffText(typed, right, written) {
+    const a = words(typed, written), b = words(right, written), d = wordDiff(a, b), miss = [], extra = [], swap = [];
+    if (a.length === b.length && a.slice().sort().join(" ") === b.slice().sort().join(" ")) return "Katanya sudah lengkap, tapi urutannya belum tepat.";
+    if (!d.length || d.reduce((k, x) => k + Math.max(x.got.length, x.want.length), 0) > Math.max(3, b.length / 2)) return null; // too different to explain word by word
+    const show = (x) => (x === "," ? "tanda koma" : `**${x === "i" ? "I" : x}**`);
+    d.forEach(({ got, want }) => {
+      if (got.length && got.length === want.length) got.forEach((g, k) => swap.push(`kamu tulis ${show(g)}, seharusnya ${show(want[k])}`));
+      else if (got.length && want.length) swap.push(`kamu tulis **${got.join(" ")}**, seharusnya **${want.join(" ")}**`);
+      else if (want.length) miss.push(...want); else extra.push(...got);
+    });
+    const parts = [];
+    if (miss.length) parts.push("kurang " + miss.map(show).join(", "));
+    if (extra.length) parts.push(extra.map(show).join(", ") + " tidak perlu");
+    return "Yang perlu diperbaiki: " + parts.concat(swap).join("; ") + ".";
+  }
+
   function params() { return new URLSearchParams(location.search); }
   function loadScript(src) {
     return new Promise((res, rej) => { const s = el("script", { src }); s.onload = res; s.onerror = () => rej(new Error(src)); document.head.append(s); });
@@ -330,7 +386,23 @@
       if (item.type === "mcq" || (item.type === "listen" && item.task === "mcq")) return a === item.answer;
       const loose = item.type === "listen" || item.type === "order"; // commas never decide a word-order answer
       const accept = arr(item.answer).length ? arr(item.answer) : arr(item.say);
-      return accept.some((x) => norm(x, loose) === norm(a, loose));
+      if (accept.some((x) => norm(x, loose) === norm(a, loose))) return true;
+      if (item.type === "listen") return accept.some((x) => words(x).join(" ") === words(a).join(" "));
+      // A corrected sentence may use the full or the short form, unless that is the very thing being corrected.
+      if (item.type === "fix") { const same = (x, y) => words(x, true).join(" ") === words(y, true).join(" "); return accept.some((x) => same(x, a) && !same(x, item.q)); }
+      // A gap is compared inside its sentence, because "didn't ___ they?" and "'s" depend on the next word.
+      if (item.type === "gap" && !/spell|short|full form|a number/i.test(item.q)) { const same = (x) => words(item.q.replace("___", () => x), true).join(" "); return accept.some((x) => same(x) === same(a)); }
+      return false;
+    };
+    // for typed sentences: the accepted answer closest to what the learner wrote, and what differs
+    const hint = () => {
+      const a = getAnswer(), typed = (item.type === "listen" && item.task !== "mcq") || item.type === "fix";
+      if (!typed || !a || !a.trim()) return null;
+      const keep = item.type === "fix", accept = arr(item.answer).length ? arr(item.answer) : arr(item.say);
+      const size = (x) => wordDiff(words(a, keep), words(x, keep)).reduce((k, y) => k + y.got.length + y.want.length, 0);
+      const best = accept.slice().sort((x, y) => size(x) - size(y))[0];
+      if (keep && norm(a) === norm(item.q)) return { best, text: "Kalimatnya masih sama dengan soal." };
+      return { best, text: diffText(a, best, keep) };
     };
     function check() {
       if (answered) return;
@@ -338,8 +410,11 @@
       const blank = getAnswer() == null || getAnswer() === "";
       answered = true; const ok = isRight(); mark(ok);
       fb.className = "fb show " + (ok ? "ok" : "no"); fb.replaceChildren();
+      const h = ok ? null : hint();
+      if (h) item._right = h.best;
       fb.append(el("div", null, ok ? "✓ Benar. " : blank ? "Belum dijawab. " : "✗ Belum tepat. ", ok ? null : el("span", null, "Jawaban: ", R("span", item._right, { class: "ans" }))));
-      if (item.type === "listen") fb.append(el("div", null, "Audio: ", el("i", null, plain(item.say))));
+      if (h && h.text) fb.append(R("div", h.text, { class: "fb-diff", lang: "id" }));
+      if (item.type === "listen" && (ok || item.task === "mcq")) fb.append(el("div", null, "Audio: ", el("i", null, plain(item.say))));
       if (item.explain_id) fb.append(R("div", item.explain_id, { class: "fb-id", lang: "id" })); // Indonesian first: the learner needs it right now
       if (item.explain) fb.append(R("div", item.explain, { class: "fb-en", lang: "en" }));
       if (cb) cb(ok);
@@ -679,5 +754,5 @@
     }));
   }
 
-  window.JG = { Progress, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
+  window.JG = { Progress, words, diffText, unitPage, homePage, testPage, glossaryPage, search, courseIndex, rich, plain, norm, pdfRef };
 })();

@@ -4,6 +4,7 @@
   node tools/list_speech.js > _work/voice/list.json
   <python with kokoro_onnx> tools/build_audio.py plan                 how each sentence will be read (no audio)
   <python with kokoro_onnx> tools/build_audio.py make [part] [parts]  record what is missing (split over processes)
+  <python with kokoro_onnx> tools/build_audio.py retry                forget doubtful recordings; then "make <part> <parts> hard" tries more settings
   <python with kokoro_onnx> tools/build_audio.py prune                delete recordings of sentences that no longer exist
 
 Each recording is checked by a speech recogniser (faster_whisper). If it hears other words, the sentence is
@@ -31,7 +32,7 @@ wijayas wɪdʒˈaɪəz|merdeka mədˈeɪkə|bunaken buːnˈɑːkən|yusuf jˈuː
 aceh ˈɑːtʃeɪ|maninjau mənˈɪndʒaʊ|gorengan ɡɔːɹˈɛŋən|kapuas kˈɑːpuːəs|uduk ˈuːdʊk|parangtritis pˌɑːɹɑːŋtɹˈiːtɪs|borobudur bˌɒɹəbʊdˈʊə|gili ɡˈiːli|delapan dəlˈɑːpɑːn
 gadjah ɡˈɑːdʒə|rian ɹˈiːən|rinca ɹˈɪntʃə|ngurah ŋˈʊəɹə|setengah sətˈɛŋə|labuan lˌɑːbuːˈɑːn|purwakarta pˌʊəwəkˈɑːtə|martapura mˌɑːtəpˈʊəɹə|merapi məɹˈɑːpi
 mochi mˈəʊtʃi|tini tˈiːni|chairil tʃˈaɪɹɪl|maldives mˈɔːldiːvz|dubai duːbˈaɪ|gobi ɡˈəʊbi|monas mˈəʊnɑːs|angklung ˈɑːŋklʊŋ|nasi nˈɑːsi|batik bətˈiːk|sate sˈɑːteɪ
-rupiah ɹuːpˈiːə|es ˈɛs|sambal sˈɑːmbəl|jogja dʒˈɒɡdʒə|jepara dʒəpˈɑːɹə|shh ʃˈː|hendra hˈɛndɹə|wulan wˈuːlɑːn|anwar ˈɑːnwɑː|raka ɹˈɑːkə|tari tˈɑːɹi
+rupiah ɹuːpˈiːə|es ˈɛs|sambal sˈɑːmbəl|jogja dʒˈɒɡdʒə|jepara dʒəpˈɑːɹə|shh ʃˈː|hendra hˈɛndɹə|wulan wˈuːlɑːn|anwar ˈɑːnwɑː|raka ɹˈɑːkə|mall mˈɔːl|malls mˈɔːlz|ana ˈanə|pontianak pˌɒntiˈɑːnak|tari tˈɑːɹi
 """.strip().splitlines() for k, v in [e.split(" ", 1) for e in line.split("|")]}
 CLOSE_ADJ = re.compile(r"close (friends?|relationship)|(was|were|is|are|so|very|too|quite) close\b")
 READ_PAST = {"Rina read a novel while Bayu played games.", "I read a novel last night.", "I read about it in the newspaper.", "I read about it in the Jakarta Post.", "Rina read the whole book in one night.", "I read each of the reports."}
@@ -85,6 +86,8 @@ You aren't coming tomorrow, are you? | Yes, I am.
 I've never been to Lombok. | Neither have I.
 Let's go out somewhere. | Where?
 """.strip().splitlines())}
+# vocabulary words that never came out clearly on their own: only their example sentence is read
+ONLY_IN_SENTENCE = {"offer", "sore", "warn", "chop", "far", "half", "scissors", "each", "own", "bark", "whole", "ought to", "stare at", "orphan", "except if", "steal", "shout at", "rule", "packet", "pierce", "staff", "needn't"}
 KEEP = {"that", "who", "to", "of", "someone", "somebody", "something", "with", "a", "the"}
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "x x twenty thirty forty fifty sixty seventy eighty ninety".split()
@@ -136,6 +139,7 @@ def segments(text, where, key):
         w = re.sub(r"\+.*", "", w).replace(" / ", ", ").replace("/", ", ").replace("?", "")
         parts = [("E", tidy(w).rstrip(",. ") + ".", 0)]
         rest = segments(ex, "vocab-example", key)
+        if parts[0][1].rstrip(".").lower() in ONLY_IN_SENTENCE and rest: return rest
         return parts + [(v, x, 0.45 if i == 0 else p) for i, (v, x, p) in enumerate(rest)]
     if turns and len(turns) > 1: return [((first if i % 2 == 0 else second), tidy(x), 0.35 if i else 0) for i, x in enumerate(turns)]
     v = "G" if where == "listen" and int(key[-1], 16) % 2 == 0 and not re.search(r"\b(husband|pregnant)\b", t, re.I) else "E"
@@ -176,12 +180,14 @@ def ipa(tok, text):
 SAME = [("there|theyre|they are|they're", "their"), ("no", "know"), ("here", "hear"), ("your|you're|youre", "you are"), ("it's|its", "it is"), ("buy|bye", "by"), ("knew", "new"), ("whose|who's", "who is"),
         ("mom", "mum"), ("okay", "ok"), ("write", "right"), ("read", "red"), ("weather", "whether"), ("won", "one"), ("our", "are"), ("wear", "where"), ("meet", "meat"), ("too|two|2", "to"), ("for", "four"), ("ate", "eight"),
         ("lets|let's", "let us"), ("can't|cant|cannot", "can not"), ("won't", "will not"), ("gonna", "going to"), ("wanna", "want to"), ("mr", "mister"), ("tv", "t v"), ("been", "bin"), ("we're", "we are"), ("i'm", "i am"), ("allowed", "aloud"), ("seen", "scene")]
-NUMW = set(ONES + TENS[2:] + ["hundred", "thousand", "oh", "o'clock", "oclock", "am", "pm"]) - {"one"}
+NUMW = set(ONES + TENS[2:] + ["first", "second", "third", "ninth", "fiftieth", "eighties", "nineties", "hundred", "thousand", "oh", "o'clock", "oclock", "am", "pm"]) - {"one"}
+NAMES = set("ana ayu bayu bu budi dani dian lina maya pak rina rini sari tari tono sinta wati bali malacca durian seblak warung gambir strait sri".split())
 WORDS = None
 
 
 def plain_words(t):
-    t = re.sub(r"[-–—/]", " ", t.lower().replace("’", "'")); t = re.sub(r"[^a-z0-9' ]", " ", re.sub(r"(?<=\d)[:.,](?=\d)", "", t)); t = " " + re.sub(r"\s+", " ", t) + " "
+    t = t.lower().replace("’", "'").replace("é", "e").replace("licence", "license").replace("practise", "practice").replace("chillies", "chilies").replace("per cent", "%").replace("%", " percent ").replace("used to", "use to")
+    t = re.sub(r"(\d) ?km\b", r"\1 kilometers", re.sub(r"(\d) ?([ap])\.?m\b\.?", r"\1 \2m", t)); t = re.sub(r"[-–—/]", " ", t); t = re.sub(r"[^a-z0-9' ]", " ", re.sub(r"(?<=\d)[:.,](?=\d)", "", t)); t = " " + re.sub(r"\s+", " ", t) + " "
     for a, b in SAME: t = re.sub(rf"(?<= )({a})(?= )", b, t)
     t = re.sub(r"n't(?= )", " not", t); t = re.sub(r"'(s|d|ll|ve|re|m)(?= )", "", t.replace("'re ", " are ").replace("'ll ", " will ").replace("'ve ", " have "))
     t = re.sub(r"(?<= )(is|has|had|would)(?= )", "", t)  # 's and 'd are often written out
@@ -193,14 +199,29 @@ def matcher(text):
     global WORDS
     if WORDS is None: WORDS = {w.strip() for w in open("/usr/share/dict/words") if w[0].islower()}
     names = {re.sub(r"'s$|'d$|'ll$", "", w).lower() for w in re.findall(r"[A-Z][a-z]+(?:'[a-z]+)?", text)}
-    names = {w for w in names if w in SAY or w not in WORDS or w in {"rose", "mark"}} | {w for w in re.findall(r"[a-z]+", text.lower()) if w in SAY}
+    names = {w for w in names if w in SAY or w not in WORDS or w in NAMES or w in {"rose", "mark"}} | {w for w in re.findall(r"[a-z]+", text.lower()) if w in SAY}
     out = []
     for w in plain_words(text): out.append(r"[a-z]{1,16}" if w in names else r"[a-z0-9]{1,30}" if w in NUMW or re.search(r"\d", w) else re.escape(w))
     return re.compile("".join(out))
 
 
+def retry():
+    """Forget the recordings that are still doubtful under the current rules, and those whose pronunciation was corrected later."""
+    fixed = re.compile(r"\b(malls?|Ana|Pontianak)\b"); rows = json.loads(LIST.read_text()); keys = set()
+    for f in LIST.parent.glob("doubt_*.jsonl"):
+        for d in map(json.loads, f.read_text().splitlines()):
+            if not matcher(d["said"]).fullmatch("".join(plain_words(d["heard"]))): keys.add(d["key"])
+        f.unlink()
+    keys |= {r["key"] for r in rows if fixed.search(r["text"])}
+    LIST.with_name("retry.json").write_text(json.dumps([r for r in rows if r["key"] in keys], ensure_ascii=False))
+    for k in keys: (OUT / k[:2] / (k + ".mp3")).unlink(missing_ok=True)
+    print("to record again:", len(keys))
+
+
 def main():
     cmd = sys.argv[1]; rows = json.loads(LIST.read_text())
+    if cmd == "retry": return retry()
+    if len(sys.argv) > 4: rows = json.loads(LIST.with_name("retry.json").read_text())  # make <part> <parts> hard: more settings
     if cmd == "prune":
         want = {r["key"] for r in rows if segments(r["text"], r["where"], r["key"])}
         gone = [p for p in OUT.glob("*/*.mp3") if p.stem not in want]
@@ -231,10 +252,13 @@ def main():
     def record(v, text):
         sound, want, best = ipa(tok, text), matcher(text), None
         flat = "".join(plain_words(text))
-        for share, speed, stop in TRIES[v]:
+        more = [(0, 1.04, 1), (0.5, 0.88, 1), (0.7, 0.93, 1), (0.2, 0.9, 1), (0, 0.84, 1), (0.4, 1.0, 0)] if len(sys.argv) > 4 else []
+        for share, speed, stop in TRIES[v] + more + ([(0, 0.93, "G"), (0, 0.98, "G")] if more and v == "E" else []):  # last resort: George reads it
             if not stop and not text.endswith("."): continue
             p = sound if stop else sound.rstrip(". ")
-            st = style[VOICE[v]] * (1 - share) + style[SECOND[v]] * share if share else style[VOICE[v]]
+            if stop == "G": share, speaker = 0, "G"
+            else: speaker = v
+            st = style[VOICE[speaker]] * (1 - share) + style[SECOND[v]] * share if share else style[VOICE[speaker]]
             a = level(k.create(p, voice=st, speed=speed, lang="en-gb", is_phonemes=True)[0]); heard = ""
             for model in (quick, sure):
                 heard = hear(model, a); got = "".join(plain_words(heard))
